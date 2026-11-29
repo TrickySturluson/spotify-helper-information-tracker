@@ -1,6 +1,18 @@
+## 2026-11-29 — Shared-handoff and successor audit refreshed (09:34 Eastern)
+
+- **Current main:** `b1c8b7cdd2d99ee9255cd35612979c0499b66593`. Buddy PR #201 is open/draft on `babel/chatgpt-buddy-v2`, audit-start head `a7d11fa8e310d0fa89c873a03817cdc5ba6c79b7`, 113 ahead / 52 behind, 12 changed files. Compare status is diverged despite GitHub reporting mergeable=true.
+- **Exact-head CI at audit start:** Daily #46273283729, broker #46273283737, security #46273283713, and the Cloudflare Workers Builds preview all passed on `a7d11fa8e310d0fa89c873a03817cdc5ba6c79b7`; `commit-lockfile` was skipped. This is a preview, not a production deployment. The current documentation commit requires its own exact-head checks.
+- **Successor readiness:** Jockey is BLOCKED (automation disabled; matching run/result `033cfef5-9bf8-8331-b179-a3632dca5fe2`; PR #200 67/46 with historical exact-head checks passing). Boots fallback is BLOCKED (automation disabled; matching but truncated run/result `183a1311-bac4-832d-b8a7-21afa10020d3`; branch 14/123, no PR, Daily/security/Workers Builds failed). All worker environment statuses are unknown. Phase 2 cross-repair remains disabled.
+- **Shared-file state:** #201's Buddy guide and docs index already preserve the v2 policy, historical Codex/API status, Trio handoff, Daily recommendation-memory entry, and 22-workflow count; the two Buddy-owned handoff files are refreshed in this batch. #202's handoff snapshots remain dated November 23, and its PR-description claim that #201 lacks Trio additions is stale. PR #200 overlaps both handoff files. The protocol remains on #202's branch, not main.
+- **Additional merge dependencies:** main has 14 goal workspaces, each with ROADMAP/README/ACTIONS; PR #202 adds a 15th Trio workspace, so the #201 Maintainability README's count of 14 needs refresh after #202 reaches main. PR #200 and #203 overlap on the Tricky Daily ROADMAP/ACTIONS pair. Mainline NEXT_WORK/goals-index priority statements also conflict with the live Jockey Daily assignment.
+- **Next:** keep #201 draft; obtain an owner-approved merge order across #201/#202/#200 and resolve the #200/#203 Daily roadmap overlap before any merge. Keep Jockey and Boots blocked pending owner-directed recovery. Continue Babel semantic/safety audits and the fresh-session simulation; Babel remains in progress.
+
+> The preceding 09:24 checkpoint is retained below as history and superseded for current branch, automation, and CI status by this 09:34 audit.
+
+
 # Maintainability & Documentation — Roadmap
 
-## 2026-11-29 — Post-publication exact-head verification (09:24 Eastern)
+## Superseded checkpoint — 2026-11-29 (09:24 Eastern)
 
 - The preceding Buddy-owned handoff batch committed as `b75abf9047f1a404728ff353570cf6fd297dca0d` on `babel/chatgpt-buddy-v2`; PR #201 remained open/draft, 112 ahead / 52 behind current main `b1c8b7cdd2d99ee9255cd35612979c0499b66593`, with 12 changed files. Compare status is diverged despite GitHub reporting mergeable=true.
 - Exact-head CI on `b75abf9047f1a404728ff353570cf6fd297dca0d` completed successfully: Daily curator tests #46272550302; Mobile Auth Broker Tests #46272550300; public repository security scan #46272550301; Cloudflare Workers Builds preview check success. `commit-lockfile` was skipped. This is a non-production preview, not a deployment.
