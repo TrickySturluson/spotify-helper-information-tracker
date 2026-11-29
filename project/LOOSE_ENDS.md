@@ -38,6 +38,18 @@ PR #201 and PR #202 overlap on exactly four files: `docs/BABEL_CHATGPT_BUDDY.md`
 - Main has **14** goal directories and each contains `ROADMAP.md`, `README.md`, and `ACTIONS.md`. PR #202 adds `trio-coordination` as a 15th workspace on its branch. The #201 Maintainability README's 14-workspace count is accurate against current main but needs refresh to 15 after #202 reaches main through an approved merge.
 - PR #200 overlaps PR #203 on `project/goals/tricky-daily/ROADMAP.md` and `project/goals/tricky-daily/ACTIONS.md`; resolve that ownership/merge-order conflict before integrating either Daily draft.
 
+## Additional open-PR path overlaps — read-only inventory
+
+The four-file #201/#202 overlap is not the only merge dependency. The current open-PR inventory shows:
+
+- PR #186 (open/draft; `feature/codespaces-development-environment`, head `391b8984368119824772e4cdbddf9dd442f7f778`, 15/123) also changes `docs/README.md`, `project/ACTIVE_SESSION_BRIEF.md`, and `project/LOOSE_ENDS.md`. Its exact-head test and security scan failed, Workers Builds failed, and its Codespaces validation passed on November 9; these checks are old.
+- PR #176 (open, not draft; `feature/mobile-spotify-reauth-plan`, head `1d38979a801ae3b5a8b635537f46f931f7048c9e`, 161/142) also changes those same three shared paths. Its tests/security checks passed November 8, but are stale and do not resolve the branch divergence.
+- PR #161 (open/draft; `docs/semantic-documentation-audit`, head `8eee8ea4124ccbc085772fd616062548b3bdea88`, 571/535) overlaps `docs/README.md`, `project/LOOSE_ENDS.md`, this goal's `ROADMAP.md`/`ACTIONS.md`, and the Tricky Daily `ROADMAP.md`/`ACTIONS.md`. Its November 6 tests/security passed but are stale.
+- PR #121 (open/draft; head `1ef6637b0410b3b0cb30e057a0dc14ea10506a2b`, 10/954) and PR #120 (open/draft; head `2686ab8a8ac16645afa8caf0bb4b403772060494`, 5/954) each also change `project/LOOSE_ENDS.md`. No check-runs surfaced for #121; #120's tests/security passed November 2 and are stale.
+
+These are path-level overlaps requiring diff-level/merge-order review; no content conflict is asserted without that review. None of these PRs was modified. Reconcile all open PRs sharing these paths before integrating the affected handoff/index/goal files.
+
+
 ## Next safe actions
 
 1. Keep PR #201 draft and verify its final post-update head, complete changed-file list, and exact-head CI.

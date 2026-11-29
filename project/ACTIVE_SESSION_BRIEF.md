@@ -28,6 +28,18 @@ Comparisons use current `main` at `b1c8b7cdd2d99ee9255cd35612979c0499b66593`. Th
 
 PR #203 is open/draft with two Tricky Daily roadmap/action-log files, **2 ahead / 20 behind**, and does not overlap the four Babel/Trio shared paths. PR #161 remains open/draft (117 files, 571/535; November 6 tests/security checks passed but are stale). PR #162 remains open/draft (one file, 2/401; November 6 tests failed and security passed; stale). Both #161 and #162 were inspected read-only and left untouched.
 
+## Additional open-PR path overlaps — read-only inventory
+
+The four-file #201/#202 overlap is not the only merge dependency. The current open-PR inventory shows:
+
+- PR #186 (open/draft; `feature/codespaces-development-environment`, head `391b8984368119824772e4cdbddf9dd442f7f778`, 15/123) also changes `docs/README.md`, `project/ACTIVE_SESSION_BRIEF.md`, and `project/LOOSE_ENDS.md`. Its exact-head test and security scan failed, Workers Builds failed, and its Codespaces validation passed on November 9; these checks are old.
+- PR #176 (open, not draft; `feature/mobile-spotify-reauth-plan`, head `1d38979a801ae3b5a8b635537f46f931f7048c9e`, 161/142) also changes those same three shared paths. Its tests/security checks passed November 8, but are stale and do not resolve the branch divergence.
+- PR #161 (open/draft; `docs/semantic-documentation-audit`, head `8eee8ea4124ccbc085772fd616062548b3bdea88`, 571/535) overlaps `docs/README.md`, `project/LOOSE_ENDS.md`, this goal's `ROADMAP.md`/`ACTIONS.md`, and the Tricky Daily `ROADMAP.md`/`ACTIONS.md`. Its November 6 tests/security passed but are stale.
+- PR #121 (open/draft; head `1ef6637b0410b3b0cb30e057a0dc14ea10506a2b`, 10/954) and PR #120 (open/draft; head `2686ab8a8ac16645afa8caf0bb4b403772060494`, 5/954) each also change `project/LOOSE_ENDS.md`. No check-runs surfaced for #121; #120's tests/security passed November 2 and are stale.
+
+These are path-level overlaps requiring diff-level/merge-order review; no content conflict is asserted without that review. None of these PRs was modified. Reconcile all open PRs sharing these paths before integrating the affected handoff/index/goal files.
+
+
 ## Four-file PR #201 / #202 reconciliation
 
 The shared paths are `docs/BABEL_CHATGPT_BUDDY.md`, `docs/README.md`, `project/ACTIVE_SESSION_BRIEF.md`, and `project/LOOSE_ENDS.md`.
