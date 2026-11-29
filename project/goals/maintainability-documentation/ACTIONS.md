@@ -1,3 +1,5 @@
+# Maintainability & Documentation — Actions & Evidence
+
 ## 2026-11-29 — Refreshed shared-handoff and successor evidence (09:34 Eastern)
 
 - **Selected task:** reconcile the Buddy-owned side of the PR #201/#202 four-file overlap and refresh the live successor handoff. Jockey and Boots were checked read-only; no implementation ownership was transferred.
@@ -16,8 +18,6 @@
 - **Next:** read back all four files, refresh PR #201 metadata and its complete changed-file list, verify exact-head CI for the new head, and keep #201 draft. Obtain an owner-approved merge order across #201/#202/#200 and resolve the #200/#203 Daily overlap before any merge. Continue the Babel semantic/safety audit and fresh-session simulation.
 
 ---
-
-# Maintainability & Documentation — Actions & Evidence
 
 ## Superseded checkpoint — 2026-11-29 — Post-publication exact-head CI verified (09:24 Eastern)
 

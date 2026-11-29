@@ -1,3 +1,5 @@
+# Maintainability & Documentation — Roadmap
+
 ## 2026-11-29 — Shared-handoff and successor audit refreshed (09:34 Eastern)
 
 - **Current main:** `b1c8b7cdd2d99ee9255cd35612979c0499b66593`. Buddy PR #201 is open/draft on `babel/chatgpt-buddy-v2`, audit-start head `a7d11fa8e310d0fa89c873a03817cdc5ba6c79b7`, 113 ahead / 52 behind, 12 changed files. Compare status is diverged despite GitHub reporting mergeable=true.
@@ -11,8 +13,6 @@
 
 > The preceding 09:24 checkpoint is retained below as history and superseded for current branch, automation, and CI status by this 09:34 audit.
 
-
-# Maintainability & Documentation — Roadmap
 
 ## Superseded checkpoint — 2026-11-29 (09:24 Eastern)
 
