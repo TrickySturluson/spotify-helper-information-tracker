@@ -1,5 +1,16 @@
 # Maintainability & Documentation — Actions & Evidence
 
+## 2026-11-29 — Post-publication exact-head CI verified (09:24 Eastern)
+
+- **Follow-up:** after publishing the shared-handoff checkpoint, re-fetched PR #201 and confirmed final pre-follow-up head `b75abf9047f1a404728ff353570cf6fd297dca0d`, open/draft, 112 ahead / 52 behind current main `b1c8b7cdd2d99ee9255cd35612979c0499b66593`, 12 changed files.
+- **Exact-head CI:** Daily curator tests [#46272550302](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/46272550302), Mobile Auth Broker Tests [#46272550300](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/46272550300), and public repository security scan [#46272550301](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/46272550301) all passed on that exact SHA. Cloudflare Workers Builds preview check also succeeded; `commit-lockfile` was skipped. This is not a production deployment.
+- **Read-back/PR state:** all four files from the preceding batch matched their expected blob SHAs. PR #201 remains open/draft; its complete 12-file list is unchanged. The PR description was refreshed and read back with the current head, branch comparison, exact-head CI, successor blockers, and merge gate.
+- **Review:** the 12-path PR diff was checked against the allowlist and current source/test/workflow evidence. The Buddy guide and docs index were left unchanged because their required content is already present on #201; the mainline index still lacks the Trio entry until an approved merge.
+- **Next:** this follow-up commit advances the Buddy branch again and requires fresh exact-head CI. Keep #201 draft; obtain an owner-approved merge order across #201/#202/#200; keep Jockey and Boots blocked pending owner-directed recovery; continue the Babel semantic audit and fresh-session simulation.
+
+---
+
+
 ## 2026-11-29 — Refreshed Buddy-owned shared-handoff checkpoint (09:07 Eastern)
 
 - **Selected task:** update the Buddy-owned active-session brief and loose-ends register with current, source-grounded worker/PR evidence; reconcile the Maintainability & Documentation roadmap/action log. The Buddy guide and docs index were read on #201 and #202 and left unchanged because #201 already has the v2 branch/PR rules, historical Codex/API status, Trio handoff, Trio Start here entry, Daily recommendation-memory guide entry, and 22-workflow count.

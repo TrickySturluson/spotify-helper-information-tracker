@@ -1,5 +1,15 @@
 # Maintainability & Documentation — Roadmap
 
+## 2026-11-29 — Post-publication exact-head verification (09:24 Eastern)
+
+- The preceding Buddy-owned handoff batch committed as `b75abf9047f1a404728ff353570cf6fd297dca0d` on `babel/chatgpt-buddy-v2`; PR #201 remained open/draft, 112 ahead / 52 behind current main `b1c8b7cdd2d99ee9255cd35612979c0499b66593`, with 12 changed files. Compare status is diverged despite GitHub reporting mergeable=true.
+- Exact-head CI on `b75abf9047f1a404728ff353570cf6fd297dca0d` completed successfully: Daily curator tests #46272550302; Mobile Auth Broker Tests #46272550300; public repository security scan #46272550301; Cloudflare Workers Builds preview check success. `commit-lockfile` was skipped. This is a non-production preview, not a deployment.
+- Jockey remains BLOCKED (automation disabled; last run/result `033cfef5-9bf8-8331-b179-a3632dca5fe2`; PR #200 67/46, historical exact-head checks pass). Boots fallback remains BLOCKED (automation disabled; last run/result `183a1311-bac4-832d-b8a7-21afa10020d3` truncated; branch 14/123, no PR, Daily/security/Workers Builds fail).
+- The four #201/#202 shared files remain reconciled on the Buddy branch: guide/index content is already correct; the active-session/loose-ends snapshots now reflect live November 29 evidence. PR #202's handoff snapshots and its claim that #201 lacks the Trio additions remain stale. PR #200 still overlaps both handoff files. The merge gate remains unchanged.
+- **Next:** keep PR #201 draft; obtain owner-approved merge order across #201/#202/#200; do not merge until all shared files and #200's overlap are reconciled; continue the remaining Babel semantic and cold-start acceptance work.
+
+> The 09:07 audit-start checkpoint below is retained as history and superseded for current Buddy head/CI by this 09:24 post-publication verification.
+
 ## 2026-11-29 — Current verified shared-handoff and successor checkpoint (09:07 Eastern)
 
 - **Current main:** `b1c8b7cdd2d99ee9255cd35612979c0499b66593`. PR #201 remains open/draft on `babel/chatgpt-buddy-v2`; audit-start head `848724f47333afea460845620b8485d4f87bb901`, 111 ahead / 52 behind, 12 changed files. The compare is diverged despite GitHub reporting mergeable=true. This batch advances the branch; re-fetch its final head and exact-head CI before treating checks as current.
