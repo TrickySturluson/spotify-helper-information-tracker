@@ -50,6 +50,14 @@ The four-file #201/#202 overlap is not the only merge dependency. The current op
 
 These are path-level overlaps requiring diff-level/merge-order review; no content conflict is asserted without that review. None of these PRs was modified. Reconcile all open PRs sharing these paths before integrating the affected handoff/index/goal files.
 
+## Additional documentation-index and test-contract conflicts
+
+- The #201 `docs/README.md` correctly includes the Trio Start here entry, Daily recommendation-memory guide, and 22-workflow count, but it does not yet include the Codespaces guide entry present on #186 or the Mobile Cloud Operation guide entry present on #176/#186. Preserve those entries if the corresponding PRs are integrated.
+- PR #186's README says 21 workflows while its own `docs/WORKFLOWS.md` has 22 rows. PR #176's README/catalogue both say 21. PR #161's README/catalogue both say 17 and its index lacks the Daily recommendation-memory and Trio entries. Current main has 22 workflow YAMLs and #201's index/catalogue are aligned at 22; reconcile these older indexes before any path-sharing PR is merged.
+- PR #161 also overlaps #201 on `tests/test_documentation_contract.py` and the Maintainability `README.md`/`ROADMAP.md`/`ACTIONS.md`. Its current docs describe 13 goal workspaces and 17 workflows, while current main has 14 goal directories with all three required files and 22 workflow YAMLs. PR #161 is open/draft, 571/535 and GitHub reports mergeable=false; its November 6 green checks are stale. Do not modify it.
+- The #186/#176/#161/#121/#120 shared paths are path-level overlaps requiring a full diff and owner-approved merge order. The evidence above identifies known index/count mismatches; it does not authorize changing those PRs.
+
+
 
 ## Next safe actions
 
