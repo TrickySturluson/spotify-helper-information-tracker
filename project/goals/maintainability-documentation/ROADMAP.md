@@ -1,5 +1,20 @@
 # Maintainability & Documentation — Roadmap
 
+## 2026-11-29 — Current verified shared-handoff and successor checkpoint (09:07 Eastern)
+
+- **Current main:** `b1c8b7cdd2d99ee9255cd35612979c0499b66593`. PR #201 remains open/draft on `babel/chatgpt-buddy-v2`; audit-start head `848724f47333afea460845620b8485d4f87bb901`, 111 ahead / 52 behind, 12 changed files. The compare is diverged despite GitHub reporting mergeable=true. This batch advances the branch; re-fetch its final head and exact-head CI before treating checks as current.
+- **Buddy daily gate:** automation `6aed3a70baf88191ab1dbfaa8f7dba91` is enabled. Current run `735aba19-a87c-8320-b25d-e56b6d3211a8` is in progress; latest result `2f7e6607-213c-832e-b018-449250e32d2c` is from November 28 and does not match. Buddy is pending today at audit time. Environment unknown.
+- **Jockey — BLOCKED:** automation `6af1645551a48191900c77833073fdfd` is disabled; daily 11:00 Eastern. Last run/result `033cfef5-9bf8-8331-b179-a3632dca5fe2` match and completed with no repository changes because the branch was divergent. PR #200 is open/draft at `4f0291b8990987ca5bb84bdea06d6d6bad1113fe`, 67/46, 14 files; exact-head Daily, broker, security, and Workers Builds checks passed November 21. Environment unknown. Owner review and an approved branch-recovery/re-enablement decision are required.
+- **Boots fallback — BLOCKED:** automation `Automation_2e1357c87e688191829bd2380047f46d` is disabled; daily 16:30 Eastern. Last run/result `183a1311-bac4-832d-b8a7-21afa10020d3` match, but the completed result is truncated and its available excerpt reports a safe stop on the divergent branch. `engineering/general` is 14/123 with no PR; exact-head Daily/security/Workers Builds failed while broker tests passed. Environment unknown. Owner-approved recovery and a fresh PR/check baseline are required before re-enablement.
+- **Shared-file gate:** #201/#202 overlap on the Buddy guide, docs index, active-session brief, and loose-ends register. The guide/index content on both branches already preserves the v2 Buddy policy, historical Codex/API status, Trio handoff, Daily recommendation-memory guide, and 22-workflow count. The protocol is on #202's branch but absent from main. PR #202's handoff snapshots and its claim that #201 lacks the Trio additions are stale. PR #200 also overlaps both handoff files.
+- **Cross-project priority conflict:** mainline NEXT_WORK and the top of the goals index say authentication is the sole priority, while a later goals-index section says Babel remains active with authentication in parallel and the live Jockey prompt/PR #200 assign Tricky Daily. PR #202's proposed handoff changes are unmerged; do not infer a priority change.
+- **Next:** keep #201 draft; obtain an owner-approved merge order across #201/#202/#200 before any merge; keep Jockey and Boots blocked pending owner decisions; then continue the maintained-file/technical-guide semantic audit, safety-contract audit, and fresh-session simulation.
+
+> The 2026-11-28 checkpoint below is retained as history and superseded for current worker, branch, PR, and CI status by this 2026-11-29 checkpoint.
+
+---
+
+
 ## 2026-11-28 — Current shared-handoff and successor checkpoint (09:24 Eastern)
 
 - **Current main:** `ce0f634673832b84eeb2263aea33b93ea9b49d81`. PR #201 is open/draft on `babel/chatgpt-buddy-v2`, pre-update head `9858e0e1076352263462eb036d2e773fa6f0f47f`, 107 ahead / 46 behind, 12 changed files. The compare is diverged even though GitHub reports mergeable=true.

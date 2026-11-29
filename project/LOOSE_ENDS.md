@@ -1,3 +1,49 @@
+# Current verified blockers — 2026-11-29 09:07 Eastern
+
+**Current main:** `b1c8b7cdd2d99ee9255cd35612979c0499b66593`. This checkpoint uses live automation records/prompts, current PR metadata, branch comparisons, exact-head check-runs, and direct reads of the #201/#202 shared files. All checks of Jockey and Boots were read-only. Buddy, Jockey, and Boots inherit environments; no environment details were returned, so all three environment statuses are **unknown**. GitHub read access was verified.
+
+## Worker readiness blockers
+
+- **Buddy — pending today at audit time.** Automation `6aed3a70baf88191ab1dbfaa8f7dba91` is enabled on a daily 09:00 Eastern schedule. Current run `735aba19-a87c-8320-b25d-e56b6d3211a8` is `in_progress`, scheduled for November 29 at 09:00 and started at 09:07:12.548 Eastern. Latest result `2f7e6607-213c-832e-b018-449250e32d2c` is from November 28 and does not match. No completed report-bearing result for November 29 was visible at audit time. Environment **unknown**.
+- **Jockey — BLOCKED.** Automation `6af1645551a48191900c77833073fdfd` exists but is disabled; daily 11:00 Eastern, next recorded time November 29 at 11:00 while disabled. Last run/result `033cfef5-9bf8-8331-b179-a3632dca5fe2` match; the completed, non-truncated result was created after run start and reports no repository changes because the persistent branch was divergent. PR #200 is open/draft at head `4f0291b8990987ca5bb84bdea06d6d6bad1113fe`, 67/46, 14 files. Its exact-head Daily #44928121273, broker #44928121259, security #44928121262, and Workers Builds 136918835209 passed November 21; `commit-lockfile` was skipped. Environment **unknown**. The disabled task and 46-commit divergence remain blockers; owner review and an approved branch-recovery/re-enablement decision are required.
+- **Boots fallback — BLOCKED.** Automation `Automation_2e1357c87e688191829bd2380047f46d` exists but is disabled; daily 16:30 Eastern, next recorded time November 29 at 16:30 while disabled. Last run/result `183a1311-bac4-832d-b8a7-21afa10020d3` match; the completed result was created after run start but is truncated. The available excerpt reports a safe stop on the divergent branch and task self-disablement. `engineering/general` head `a58e6b7d953428adf9932499a79234fc2ed06150` is 14/123 with no matching open PR. Exact-head Daily #42578252673 failed, broker #42578252704 passed, security #42578252818 failed, and Workers Builds 129030859800 failed; `commit-lockfile` was skipped. Environment **unknown**. Owner-approved branch recovery and a fresh PR/check baseline are required before re-enablement.
+- The saved prompts still match their intended roles and Phase 1 read-only successor/fallback mappings. No complete runtime Buddy → Jockey → Boots → Buddy cycle has been observed. Phase 2 cross-repair remains disabled and unauthorized.
+
+## Branch and exact-head evidence
+
+| PR / branch | Head | Ahead / behind main | Exact-head CI |
+|---|---|---:|---|
+| #201 Buddy (open/draft; 12 files before this batch) | `848724f47333afea460845620b8485d4f87bb901` | 111 / 52 | Daily #46155728866 pass; broker #46155728899 pass; security #46155728864 pass; Workers Builds 141012255498 success |
+| #202 Trio (open/draft; 12 files) | `8d4a25e2516d404610fdf6cd9e1e9c55f062b6e0` | 68 / 52 | Daily #45097778095 pass; broker #45097778021 pass; security #45097778028 pass; Workers Builds 137441608988 success |
+| #200 Jockey (open/draft; 14 files) | `4f0291b8990987ca5bb84bdea06d6d6bad1113fe` | 67 / 46 | Daily #44928121273 pass; broker #44928121259 pass; security #44928121262 pass; Workers Builds 136918835209 success |
+| Boots (no matching open PR) | `a58e6b7d953428adf9932499a79234fc2ed06150` | 14 / 123 | Daily #42578252673 fail; broker #42578252704 pass; security #42578252818 fail; Workers Builds 129030859800 fail |
+
+PR #201's checks above are attached to its pre-update head and do not transfer to the new commit created by this batch. All three open PR branches compare as diverged from current main despite GitHub's mergeable flags. Do not treat a mergeable flag or historical green checks as a merge decision.
+
+## Shared PR and merge blockers
+
+PR #201 and #202 overlap on exactly four files: `docs/BABEL_CHATGPT_BUDDY.md`, `docs/README.md`, `project/ACTIVE_SESSION_BRIEF.md`, and `project/LOOSE_ENDS.md`.
+
+- The Buddy guide on both branches preserves the v2 branch/PR rules, historical Codex/API status, and Trio handoff. #201 has more detailed fallback/read-only wording. Its protocol link points to #202's review branch because the protocol file exists there but is absent from main.
+- Both docs-index versions include the Trio Protocol in Start here, the Daily recommendation-memory guide entry, and the 22-workflow catalogue count. The current main workflow directory contains 22 YAML files and `docs/WORKFLOWS.md` catalogs all 22. #201 uses the temporary #202 branch URL; #202 uses a relative link valid on its own branch. Main's docs index still lacks the Trio entry because neither proposal is merged.
+- #202's handoff snapshots are dated November 23 and stale. Its PR description's claim that #201 lacks the Trio additions is contradicted by the current #201 guide and index. PR #200 also changes both handoff files.
+- **PR #201 and PR #202 must not be merged until their shared files and merge order are reconciled.** Any approved order must also account for PR #200's overlap on the two handoff files. The suggested #202-first sequence is a proposal, not authorization. Keep #201, #202, and #200 draft.
+
+## Cross-project handoff contradiction
+
+Mainline `project/NEXT_WORK.md` and the top of `project/goals/README.md` still present authentication as the sole focused engineering priority. A later section of the goals index says Babel remains active with authentication in parallel, while the live Jockey prompt and PR #200 assign Tricky Daily reliability. PR #202's proposed handoff updates remain unmerged. Do not infer a new priority or modify another worker's branch.
+
+## Next safe action
+
+Keep PR #201 draft. Obtain an owner-approved merge order across #201/#202/#200 before any merge, and reconcile all four shared files plus #200's two-file handoff overlap. Keep Jockey blocked and Boots disabled pending owner-directed recovery decisions. After the Trio Protocol reaches main, replace the temporary branch links and rerun link checks. Continue Babel's maintained-file/guide semantic audit, operational safety-contract audit, and fresh-session simulation. No other worker's task, prompt, schedule, environment, branch, PR, provider, playlist, credential, production setting, or canonical Library state was changed.
+
+
+---
+
+> The 2026-11-28 checkpoint and older snapshots below are retained as history and superseded for current worker, branch, PR, and CI status by the 2026-11-29 checkpoint above.
+
+---
+
 # Current verified blockers — 2026-11-28 09:24 Eastern
 
 **Current main:** `ce0f634673832b84eeb2263aea33b93ea9b49d81`. This checkpoint uses live automation records/prompts, current PR metadata, branch comparisons, exact-head check-runs, and direct reads of the #201/#202 shared paths. All checks of Jockey and Boots were read-only. Buddy, Jockey, and Boots inherit environments; no environment details were returned, so all three environment statuses are **unknown**. GitHub read access was verified.
