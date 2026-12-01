@@ -1,6 +1,18 @@
 # Maintainability & Documentation — Actions & Evidence
 
-## 2026-12-01 — Refreshed Buddy-owned shared handoff and successor readiness (09:25 Eastern)
+## 2026-12-01 — Verified post-publication Buddy head and CI (09:34 Eastern)
+
+- **Follow-up:** after commit `a62faf091968bf46fc7b8713706dc565551f33cf`, re-fetched PR #201 and confirmed it remained open/draft, 12 changed files, 120 ahead / 62 behind current main `07acf9087d48f40d9d8ab66a742752494f0b66fc`.
+- **Exact-head CI:** Daily curator tests [#46668326734](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/46668326734), Mobile Auth Broker Tests [#46668326531](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/46668326531), and public repository security scan [#46668326619](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/46668326619) passed. Cloudflare Workers Builds preview passed on the exact same head; `commit-lockfile` was skipped. Every check-run `head_sha` equals `a62faf091968bf46fc7b8713706dc565551f33cf`.
+- **PR description/read-back:** updated PR #201's body with the final `a62faf` head, 120/62 comparison, exact-head checks, complete 12-path list, successor blockers, and shared-file merge gate; fetched PR metadata again and confirmed the body/head/draft state.
+- **Review:** the full changed-file list remains 11 Markdown paths plus one narrowly scoped documentation-contract test. This follow-up handoff checkpoint changes only four allowlisted Markdown files. Read-back SHAs and preserved-history comparisons passed.
+- **Verification boundary:** the next checkpoint commit advances the branch and requires fresh exact-head CI. No tests were run manually and no workflow was dispatched.
+- **Safety:** no other worker's branch/PR, automation, prompt, schedule, environment, workflow, production setting, secret, provider, playlist, credential, or canonical Library state was changed. PR #201 remains draft; no PR was marked ready, approved, merged, closed, or self-merged.
+- **Next:** verify the new checkpoint head's exact-head CI, keep #201 draft, obtain an owner-approved merge order across #201/#202/#200 and wider path-sharing PRs, and keep Jockey/Boots blocked pending owner-directed recovery. Continue Babel semantic/safety audits and the fresh-session simulation.
+
+---
+
+## Superseded checkpoint — 2026-12-01 — Refreshed Buddy-owned shared handoff and successor readiness (09:25 Eastern)
 
 - **Selected task:** update the Buddy-owned active-session brief and loose-ends register with current, source-grounded automation/branch/PR/CI evidence; reconcile this goal's ROADMAP and ACTIONS. Jockey and Boots were checked read-only because Jockey is blocked. The guide and docs index were re-read and left unchanged because the required content is already present on #201.
 - **Current repository/branch evidence:** main `07acf9087d48f40d9d8ab66a742752494f0b66fc`; Buddy PR #201 is open/draft on `babel/chatgpt-buddy-v2` at pre-update head `9422c56de3d8489c427432ce5e3d65f4ddf97bc7`, 119/62, 12 files, diverged. No rebase or force-push was attempted.

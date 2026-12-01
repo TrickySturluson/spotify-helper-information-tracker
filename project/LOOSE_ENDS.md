@@ -1,4 +1,33 @@
-# Current verified blockers — 2026-12-01 09:25 Eastern
+# Post-publication verified blockers — 2026-12-01 09:34 Eastern
+
+**Current main:** `07acf9087d48f40d9d8ab66a742752494f0b66fc`. At this checkpoint, PR #201 is open/draft on `babel/chatgpt-buddy-v2` at post-publication head `a62faf091968bf46fc7b8713706dc565551f33cf`, **120 ahead / 62 behind**, 12 files. Its exact-head Daily, broker, security, and Cloudflare Workers preview checks passed; lockfile was skipped. The next handoff-only checkpoint commit requires its own exact-head CI. All three worker environments are unknown. No complete runtime trio cycle is verified; Phase 2 cross-repair remains disabled and unauthorized.
+
+## Worker readiness
+
+- **Jockey — BLOCKED.** Automation `6af1645551a48191900c77833073fdfd` is disabled; daily 11:00 Eastern, next recorded occurrence December 1 at 11:00 while disabled. Run/result `033cfef5-9bf8-8331-b179-a3632dca5fe2` match and the completed report is non-truncated; it reports no repository changes because the branch was divergent. Environment unknown. `engineering/priority` / PR #200 head `4f0291b8990987ca5bb84bdea06d6d6bad1113fe`, 67/56, open/draft, 14 files. Exact-head Daily #44928121273, broker #44928121259, security #44928121262, and Workers Builds preview passed November 21; stale checks do not resolve the disabled task or divergence. Owner-directed branch recovery/re-enablement is required.
+- **Boots fallback — BLOCKED.** Automation `Automation_2e1357c87e688191829bd2380047f46d` is disabled; daily 16:30 Eastern, next recorded occurrence December 1 at 16:30 while disabled. Run/result `183a1311-bac4-832d-b8a7-21afa10020d3` match, but the completed result is truncated. Environment unknown. `engineering/general` head `a58e6b7d953428adf9932499a79234fc2ed06150` is 14/133 with no PR; exact-head Daily #42578252673 and security #42578252818 failed, broker #42578252704 passed, Workers Builds failed. Owner-approved recovery and a fresh PR/check baseline are required before re-enablement.
+- Saved prompts still match each worker's role and safety contract. GitHub access was verified read-only. Neither worker's task, prompt, schedule, environment, branch, or PR was changed.
+
+## Shared PR and merge blockers
+
+- PR #201/#202 overlap on exactly four files: `docs/BABEL_CHATGPT_BUDDY.md`, `docs/README.md`, `project/ACTIVE_SESSION_BRIEF.md`, and `project/LOOSE_ENDS.md`. The Buddy guide/index on #201 already satisfy the v2 policy, historical Codex/API status, Trio handoff/link, Daily recommendation-memory entry, and 22-workflow count; they were left unchanged.
+- PR #202's handoff snapshots remain dated November 23; its description still claims #201 lacks the Trio additions. The #202 protocol's Boots-fallback triggers omit disabled-task and blocked-branch/PR conditions present in #201's guide. Align the protocol on #202's branch; Buddy must not edit that branch.
+- PR #200 overlaps both handoff files. #200/#203 overlap Tricky Daily ROADMAP/ACTIONS. #186/#176 overlap docs index/workflow and handoffs; #161 overlaps docs index/workflow, loose ends, Maintainability and Tricky Daily goal files; #121/#120 overlap loose ends.
+- Main has 14 goal workspaces and 22 workflow YAMLs; #202 adds a 15th Trio workspace. Mainline NEXT_WORK and the top of goals README say authentication is the sole focused priority, while the later goals-index section says Babel remains active with auth in parallel and Jockey's prompt/PR #200 assign Tricky Daily.
+- **PR #201 and PR #202 must not be merged until the four shared files and merge order are reconciled**, including PR #200's two-file overlap and the wider path-sharing PRs. The suggested #202-first order is not authorization. Keep #201, #202, and #200 draft.
+
+## Next safe actions
+
+1. Keep PR #201 draft; verify exact-head CI for the new handoff-only checkpoint commit.
+2. Obtain an owner-approved merge order across #201/#202/#200 and wider path-sharing PRs; align fallback-trigger wording on #202's branch.
+3. Keep Jockey and Boots blocked pending owner-directed recovery/re-enablement decisions.
+4. Continue the maintained-file/technical-guide semantic audit, operational safety-contract audit, and fresh-session simulation. Babel remains incomplete.
+
+---
+
+> The 09:25 blocker snapshot below is retained as history and superseded for Buddy head/CI state by this 09:34 post-publication checkpoint.
+
+## Superseded audit-start blocker snapshot — 2026-12-01 09:25 Eastern
 
 **Current main:** `07acf9087d48f40d9d8ab66a742752494f0b66fc`. This read-only audit checked the live Buddy/Jockey/Boots task records and prompts, branch refs and comparisons, current PR metadata, exact-head check-runs, the mandatory repository guidance, and the four shared #201/#202 paths. All three automations inherit an environment, but environment details were unavailable; all environment statuses are **unknown**. No complete runtime trio cycle is verified. Phase 2 cross-repair remains disabled and unauthorized.
 

@@ -1,6 +1,16 @@
 # Maintainability & Documentation — Roadmap
 
-## 2026-12-01 — Successor readiness and shared-handoff state refreshed (09:25 Eastern)
+## 2026-12-01 — Post-publication Buddy checkpoint (09:34 Eastern)
+
+- **Buddy PR:** #201 remains open/draft on `babel/chatgpt-buddy-v2` at verified head `a62faf091968bf46fc7b8713706dc565551f33cf`, 120 ahead / 62 behind current main `07acf9087d48f40d9d8ab66a742752494f0b66fc`, 12 files, diverged. The PR description and full file list were refreshed/read back.
+- **Exact-head CI:** Daily #46668326734, Mobile Auth Broker Tests #46668326531, security #46668326619, and Cloudflare Workers Builds preview all passed on the exact `a62faf` head; `commit-lockfile` was skipped. This follow-up checkpoint commit creates a new head and requires fresh exact-head CI.
+- **Successor readiness:** Jockey remains BLOCKED (disabled automation; run/result `033cfef5-9bf8-8331-b179-a3632dca5fe2`; PR #200 67/56, historical exact-head CI pass). Boots remains BLOCKED (disabled automation; truncated matching run/result `183a1311-bac4-832d-b8a7-21afa10020d3`; branch 14/133, no PR, Daily/security/Workers Builds fail). Both environments unknown; no configuration or branch changes were made.
+- **Merge gate:** #201/#202 still share four documentation files; #202's handoff snapshots/PR description remain stale and its fallback-trigger wording is narrower than #201's guide. PR #200 overlaps both handoffs; #200/#203 overlap Daily ROADMAP/ACTIONS. Do not merge #201/#202 until shared files and order are reconciled; keep all affected PRs draft.
+- **Next:** verify CI on this follow-up checkpoint, then keep #201 draft and obtain owner-approved merge/recovery decisions. Babel remains incomplete.
+
+> The 09:25 checkpoint below is retained as history and superseded for post-publication Buddy head/CI by this 09:34 checkpoint.
+
+## Superseded checkpoint — 2026-12-01 — Successor readiness and shared-handoff state refreshed (09:25 Eastern)
 
 - **Repository baseline:** current main `07acf9087d48f40d9d8ab66a742752494f0b66fc`. Buddy PR #201 is open/draft on `babel/chatgpt-buddy-v2` at `9422c56de3d8489c427432ce5e3d65f4ddf97bc7`, 119 ahead / 62 behind, 12 changed files; compare status is diverged.
 - **Buddy daily gate:** automation `6aed3a70baf88191ab1dbfaa8f7dba91` is enabled, daily 09:00 Eastern. Current run `763f0fe7-fa04-832b-b0d5-0dfabbe8a1c4` was in progress at 09:25:24.953 Eastern; latest result `735aba19-a87c-8320-b25d-e56b6d3211a8` is from November 29 and does not match. No completed report-bearing result for December 1 was available. Environment unknown.
