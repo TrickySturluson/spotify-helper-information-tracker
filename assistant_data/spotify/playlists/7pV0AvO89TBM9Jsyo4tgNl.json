@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-11-30T19:15:35.543274+00:00",
+  "captured_at": "2026-12-02T02:33:01.187060+00:00",
   "id": "7pV0AvO89TBM9Jsyo4tgNl",
   "name": "Travel ",
   "description": "",
@@ -10,8 +10,8 @@
   },
   "public": true,
   "collaborative": false,
-  "snapshot_id": "AAABT5oWgZoLI60vCHmE036EFzOV6721",
-  "total_items_reported": 345,
+  "snapshot_id": "AAABVPbBr57aqnu2csCpwAr6J4cYuiW0",
+  "total_items_reported": 348,
   "item_count_fetched": 0,
   "items_accessible": false,
   "items_error": "Spotify API returned HTTP 403 while fetching playlist items; contents are unavailable and are not treated as an empty playlist.",
