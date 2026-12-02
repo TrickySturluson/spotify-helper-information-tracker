@@ -1,3 +1,28 @@
+# Current verified blockers — 2026-12-02 09:39 Eastern
+
+**Current main:** `9988063ef4be2a791c72194e7b00d3a5535ba9ab` (2026-12-02 05:54:48 UTC). PR #201 is open/draft on `babel/chatgpt-buddy-v2` at pre-update head `d1d47aa401deec29742dcdd96400fc904d590912`, 121/66, 12 changed files, diverged. Its exact-head Daily, broker, security, and Cloudflare Workers preview checks all passed; lockfile was skipped. This batch advances the branch, so new exact-head CI is required.
+
+## Successor readiness
+
+- **Jockey — BLOCKED.** Automation `6af1645551a48191900c77833073fdfd` is disabled; daily 11:00 Eastern, next recorded occurrence December 2 at 11:00 while disabled. Last run/result `033cfef5-9bf8-8331-b179-a3632dca5fe2` match; completed run started 2026-11-27 16:09:57.765 UTC and completed 16:17:16.856 UTC; matching non-truncated result was created at 16:17:16.269 UTC. The report says no repository changes because the branch was divergent. Environment unknown. Branch `engineering/priority`, PR #200 open/draft at `4f0291b8990987ca5bb84bdea06d6d6bad1113fe`, 67/60, 14 files, diverged. Its exact-head Daily #44928121273, broker #44928121259, security #44928121262 and Workers preview #136918835209 passed November 21; lockfile skipped. Historical green CI does not clear disabled/divergent blockers. Owner-directed branch recovery and re-enablement decision required.
+- **Boots fallback — BLOCKED.** Automation `Automation_2e1357c87e688191829bd2380047f46d` is disabled; daily 16:30 Eastern, next recorded occurrence December 2 at 16:30 while disabled. Last run/result `183a1311-bac4-832d-b8a7-21afa10020d3` match; completed run started 2026-11-25 21:38:52.043 UTC and completed 21:45:29.725 UTC; result created 21:45:28.686 UTC, after run start, but is truncated. Environment unknown. Branch `engineering/general` at `a58e6b7d953428adf9932499a79234fc2ed06150`, 14/137, diverged, no matching PR. Exact-head Daily #42578252673 failed, broker #42578252704 passed, security #42578252818 failed, Workers Builds #129030859800 failed; lockfile skipped. Disabled state, divergence, failed checks and absent PR block readiness. Owner-approved branch recovery and a fresh PR/check baseline required before re-enablement.
+- Both saved prompts still match the correct role and Phase 1 safety contract. Both environments are inherited with no returned environment details: **unknown**, not confirmed offline. GitHub read access was verified. Neither worker's task, prompt, schedule, environment, branch, or PR was changed.
+
+## Shared PR and merge blockers
+
+- PR #201/#202 overlap on exactly four paths: `docs/BABEL_CHATGPT_BUDDY.md`, `docs/README.md`, `project/ACTIVE_SESSION_BRIEF.md`, and `project/LOOSE_ENDS.md`. The Buddy guide and docs index on #201 already meet the requested v2/Codex/Trio/Daily-memory/22-workflow content and were not changed in this batch.
+- PR #202's active-session and loose-ends files remain dated November 23. Its description still says #201 lacks Trio additions, contradicted by the current #201 guide/index. Its protocol's Boots fallback trigger covers failed, incomplete, missing or late runs; #201's guide additionally covers disabled Jockey and blocked branch/PR. Align on #202's branch; Buddy did not edit it.
+- PR #200 overlaps both handoff files. #200/#203 overlap Tricky Daily ROADMAP/ACTIONS. #186/#176 also overlap docs index/workflow and both handoffs; #161 overlaps docs index/workflow, loose ends and goal files; #121/#120 overlap loose ends.
+- Main has 14 goal directories and 22 workflow YAMLs; #202 adds a 15th Trio workspace. Mainline NEXT_WORK and the top of goals README say authentication is the sole focused priority, while the later goals-index section says Babel and auth proceed in parallel and Jockey's prompt/PR #200 assign Tricky Daily. This remains an unresolved handoff conflict.
+
+**Merge restriction:** PR #201 and PR #202 must not be merged until all four shared files and their merge order are reconciled, including PR #200's two-file overlap and the wider path-sharing PRs. The #202-first sequence is a proposal, not authorization. Keep #201, #202 and #200 draft.
+
+## Next safe action
+
+Keep #201 draft; read back the Buddy-owned files and verify fresh exact-head CI after publication. Obtain an owner-approved merge order, align the fallback trigger on #202's branch, and keep Jockey/Boots blocked pending owner-directed recovery/re-enablement. Continue Babel semantic/safety audits and fresh-session simulation; Babel remains in progress.
+
+---
+
 # Post-publication verified blockers — 2026-12-01 09:34 Eastern
 
 **Current main:** `07acf9087d48f40d9d8ab66a742752494f0b66fc`. At this checkpoint, PR #201 is open/draft on `babel/chatgpt-buddy-v2` at post-publication head `a62faf091968bf46fc7b8713706dc565551f33cf`, **120 ahead / 62 behind**, 12 files. Its exact-head Daily, broker, security, and Cloudflare Workers preview checks passed; lockfile was skipped. The next handoff-only checkpoint commit requires its own exact-head CI. All three worker environments are unknown. No complete runtime trio cycle is verified; Phase 2 cross-repair remains disabled and unauthorized.
