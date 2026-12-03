@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-03T07:23:25.905763+00:00",
+  "id": "39Iv5k5sZ1CrBPjWUZzpB7",
+  "name": "888",
+  "description": "",
+  "owner": {
+    "id": "filipmit",
+    "display_name": "filipmit"
+  },
+  "public": true,
+  "collaborative": false,
+  "snapshot_id": "AAAAU613YsypX9eCNPGSUMUBoKxoFSjh",
+  "total_items_reported": 106,
+  "item_count_fetched": 0,
+  "items_accessible": false,
+  "items_error": "Spotify API returned HTTP 403 while fetching playlist items; contents are unavailable and are not treated as an empty playlist.",
+  "last_items_accessible_at": null,
+  "items_snapshot_id": null,
+  "playability_market": "from_token",
+  "playability_market_context": "spotify_user_account_country",
+  "items": []
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-03T07:23:26.419755+00:00",
+  "id": "1fbEa8ROPKZN1dkgij9M31",
+  "name": "A Tricky Life",
+  "description": "Songs screaming me over the years",
+  "owner": {
+    "id": "a_thought",
+    "display_name": "Tricky Sturluson"
+  },
+  "public": true,
+  "collaborative": false,
+  "snapshot_id": "AAAADVU9X5ChGbDIlytCI4kSLfNNyKtu",
+  "total_items_reported": 6,
+  "item_count_fetched": 6,
+  "items_accessible": true,
+  "items_error": null,
+  "last_items_accessible_at": "2026-12-03T07:23:26.419761+00:00",
+  "items_snapshot_id": "AAAADVU9X5ChGbDIlytCI4kSLfNNyKtu",
+  "playability_market": "from_token",
+  "playability_market_context": "spotify_user_account_country",
+  "items": [
+    {
+      "position": 0,
+      "added_at": "2026-12-03T00:01:45Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "2vJXkBYTfhmszE7ggfDc9E",
+      "uri": "spotify:track:2vJXkBYTfhmszE7ggfDc9E",
+      "name": "I'm Just Your Problem (feat. Olivia Olson)",
+      "artists": [
+        "Adventure Time",
+        "Olivia Olson"
+      ],
+      "artist_ids": [
+        "3Op7D6tFVJCOHW6EAV0ck1",
+        "6md7K2UM0UBU0fzI5erQCb"
+      ],
+      "album": "Adventure Time, Vol.1 (Original Soundtrack)",
+      "album_id": "65tIpVeX7kDv9ZCyZDV90e",
+      "duration_ms": 116811,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-03T07:23:26.419719+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCAEE1919484"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 1,
+      "added_at": "2026-12-02T23:21:51Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "6uv3Rjz9ewGngeoXyESWNF",
+      "uri": "spotify:track:6uv3Rjz9ewGngeoXyESWNF",
+      "name": "世界を壊している",
+      "artists": [
+        "Neru"
+      ],
+      "artist_ids": [
+        "0rhcL1Mw7J9YJRDpD6mhXr"
+      ],
+      "album": "マイネームイズラヴソング",
+      "album_id": "0wXGs05kabqnFogRuAaz2a",
+      "duration_ms": 209586,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-03T07:23:26.419737+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPPI01500930"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 2,
+      "added_at": "2026-12-02T23:41:38Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "2PnKfYqETMpykVOtI4n628",
+      "uri": "spotify:track:2PnKfYqETMpykVOtI4n628",
+      "name": "Pedestrian At Best",
+      "artists": [
+        "Courtney Barnett"
+      ],
+      "artist_ids": [
+        "4OOlG5eBXSkSAAEeKjJb5Y"
+      ],
+      "album": "Sometimes I Sit And Think, And Sometimes I Just Sit",
+      "album_id": "1aRfZLbUoaAgA6WWr6poyI",
+      "duration_ms": 230560,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-03T07:23:26.419741+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBX721400144"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 3,
+      "added_at": "2026-12-02T23:17:17Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "6RSm3RZIpnGRdrN40nIHTY",
+      "uri": "spotify:track:6RSm3RZIpnGRdrN40nIHTY",
+      "name": "Welcome to the Circus",
+      "artists": [
+        "Skittish"
+      ],
+      "artist_ids": [
+        "2ywD4Qa0z1r1KcjmZfV83X"
+      ],
+      "album": "The Perfect Shade of Green",
+      "album_id": "2vangM4rkeOILzBB87KVCt",
+      "duration_ms": 207706,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-03T07:23:26.419745+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USLUR1000018"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 4,
+      "added_at": "2026-12-02T23:16:57Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "3sWcYSiFPCL5CNzU0H5Wau",
+      "uri": "spotify:track:3sWcYSiFPCL5CNzU0H5Wau",
+      "name": "アブノーマリティ・ダンシンガール",
+      "artists": [
+        "ぐちり"
+      ],
+      "artist_ids": [
+        "7AhWr9uwljlOcqY6eiX7ww"
+      ],
+      "album": "憂象夢象",
+      "album_id": "5HdP7JlJXuOhqnraTBVeUP",
+      "duration_ms": 208004,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-03T07:23:26.419748+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPA652105408"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 5,
+      "added_at": "2026-12-02T23:18:04Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "46Cec5dxngueMCy0IBO3YJ",
+      "uri": "spotify:track:46Cec5dxngueMCy0IBO3YJ",
+      "name": "Soviet Trumpeter",
+      "artists": [
+        "Katzenjammer"
+      ],
+      "artist_ids": [
+        "7K4k5g1ie2qHIH42UMNO7n"
+      ],
+      "album": "A Kiss Before You Go",
+      "album_id": "69GpC0pO9n7gY0DVgQhvOQ",
+      "duration_ms": 251946,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-03T07:23:26.419752+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "NOPRR1102080"
+      },
+      "available_markets_count": 0
+    }
+  ]
+}
