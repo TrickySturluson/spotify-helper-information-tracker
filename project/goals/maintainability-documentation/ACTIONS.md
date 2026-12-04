@@ -1,3 +1,18 @@
+## 2026-12-04 — Buddy overlap review; handoff edits held for safe reconciliation (09:15 Eastern)
+
+- Completed the required Jockey readiness check first, then Boots fallback because Jockey is disabled. Both checks were read-only. Both tasks remain disabled; both environments are unknown (inherited, no environment details); no task, prompt, schedule, environment, branch, or PR belonging to either worker was changed.
+- Current main: `04c2a078d3db0f5ded71af90f30b868c278e514f`. Buddy PR #201 head `db52e0293d0b381d81e09e0ed617a480744ebd9d`, 122/70, open/draft. Exact-head Daily tests #46906752597 passed, broker dependency audit #46906752518 failed (six findings; unit/integration steps skipped), security #46906752797 passed; no current-head Workers preview surfaced.
+- PR #202 head `8d4a25e2516d404610fdf6cd9e1e9c55f062b6e0`, 68/70, open/draft. Its commit-associated Daily #45097778095, broker #45097778021, and security #45097778028 passed on that historical exact head. Its handoff snapshots and PR description are stale relative to current #201 and main.
+- #201's Buddy guide and docs index were read back: they already preserve Buddy v2 branch/PR policy, historical Codex/API quota status, Buddy → Jockey → Boots → Buddy readiness/link, Trio Start here entry, Daily recommendation-memory guide entry, and the 22-workflow count. No edit was needed to either file.
+- The two remaining shared files (`project/ACTIVE_SESSION_BRIEF.md` and `project/LOOSE_ENDS.md`) were left untouched because #202 also modifies both and #200 overlaps both. Their concurrent handoff additions and stale snapshots cannot be safely reconciled into one canonical chronology without a merge-order decision. Do not edit #202 or #200.
+- Jockey: disabled automation `6af1645551a48191900c77833073fdfd`; run/result `033cfef5-9bf8-8331-b179-a3632dca5fe2` match; daily 11:00 Eastern, next 2026-12-04 11:00; environment unknown. PR #200 open/draft, head `4f0291b8990987ca5bb84bdea06d6d6bad1113fe`, 67/64; exact-head Daily #44928121273, broker #44928121259, security #44928121262 passed historically. Blocked by disabled task and divergent branch.
+- Boots fallback: disabled automation `Automation_2e1357c87e688191829bd2380047f46d`; run/result `183a1311-bac4-832d-b8a7-21afa10020d3` match, result truncated; daily 16:30 Eastern, next 2026-12-04 16:30; environment unknown. Branch `engineering/general`, 14/141, no matching open PR; exact-head Daily #42578252673 and security #42578252818 failed, broker #42578252704 passed. Blocked by disabled task, divergence, failed checks, and missing PR.
+- No tests were run manually and no workflow was dispatched manually. The commit-associated PR checks are the only CI evidence cited.
+- **Merge gate:** PR #201 and #202 must not be merged until their four shared files and merge order are reconciled, including #200's overlapping handoff edits. Keep #201, #202, and #200 draft. No merge order is authorized by this review.
+- **Next safe action:** obtain owner-directed merge/reconciliation order and branch recovery decisions; then update the shared handoffs on the appropriate owned branch and rerun exact-head CI.
+
+---
+
 # Maintainability & Documentation — Actions & Evidence
 
 ## 2026-12-02 — Reconciled Buddy-owned handoff against current main and live successor records (09:39 Eastern)
