@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T07:53:51.170846+00:00",
+  "generated_at": "2026-12-04T14:53:21.679393+00:00",
   "playlists": {
     "total": 64,
     "accessible": 45,
@@ -20,12 +20,12 @@
       "reason": "segment_file_missing",
       "segment_count": 0,
       "latest_segment_at": null,
-      "observed_at": "2026-12-02T05:47:41.277740+00:00",
+      "observed_at": "2026-12-03T10:15:39.683347+00:00",
       "file_present": false
     },
     "lastfm_status": "available",
     "liked_songs_status": "observed",
-    "updated_at": "2026-12-02T05:47:42.257492+00:00",
+    "updated_at": "2026-12-03T10:15:40.458725+00:00",
     "segments_file_in_sync_environment": false
   },
   "overall_status": "warning"

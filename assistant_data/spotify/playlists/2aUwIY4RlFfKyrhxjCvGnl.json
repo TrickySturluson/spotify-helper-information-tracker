@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-03T07:23:25.670385+00:00",
+  "captured_at": "2026-12-04T14:53:03.924709+00:00",
   "id": "2aUwIY4RlFfKyrhxjCvGnl",
   "name": "Swallow Rocks",
   "description": "Copied from your Liked Songs on 12&#x2F;2&#x2F;26",
@@ -15,8 +15,8 @@
   "item_count_fetched": 0,
   "items_accessible": false,
   "items_error": "Spotify API returned HTTP 403 while fetching playlist items; contents are unavailable and are not treated as an empty playlist.",
-  "last_items_accessible_at": null,
-  "items_snapshot_id": null,
+  "last_items_accessible_at": "2026-12-03T07:23:25.670385+00:00",
+  "items_snapshot_id": "AAAADQkUBQRZIp3Xhj4if4BVgkNlv4FA",
   "playability_market": "from_token",
   "playability_market_context": "spotify_user_account_country",
   "items": []
