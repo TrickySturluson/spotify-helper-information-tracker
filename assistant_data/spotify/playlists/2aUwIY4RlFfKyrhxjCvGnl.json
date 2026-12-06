@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-05T15:39:25.012245+00:00",
+  "captured_at": "2026-12-06T15:40:58.616234+00:00",
   "id": "2aUwIY4RlFfKyrhxjCvGnl",
   "name": "Swallow Rocks",
   "description": "Copied from your Liked Songs on 12&#x2F;2&#x2F;26",
@@ -10,8 +10,8 @@
   },
   "public": false,
   "collaborative": false,
-  "snapshot_id": "AAAADQkUBQRZIp3Xhj4if4BVgkNlv4FA",
-  "total_items_reported": 179,
+  "snapshot_id": "AAAADjOpl2Z8D7FTlIhWNqTti8uTzcQ0",
+  "total_items_reported": 180,
   "item_count_fetched": 0,
   "items_accessible": false,
   "items_error": "Spotify API returned HTTP 403 while fetching playlist items; contents are unavailable and are not treated as an empty playlist.",
