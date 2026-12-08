@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-07T19:35:28.066479+00:00",
+  "captured_at": "2026-12-08T18:28:54.129294+00:00",
   "id": "6gaTNs2hbW1kMvBSq0PGDG",
   "name": "meow mix by meowballz",
   "description": "meow merp mew meow murr meow",
@@ -12,12 +12,158 @@
   "collaborative": false,
   "snapshot_id": "AAAACFsA3bvAXdKnRf4t4lh/MlFWY9ck",
   "total_items_reported": 5,
-  "item_count_fetched": 0,
-  "items_accessible": false,
-  "items_error": "Spotify API returned HTTP 403 while fetching playlist items; contents are unavailable and are not treated as an empty playlist.",
-  "last_items_accessible_at": "2026-10-31T09:04:25.138229+00:00",
+  "item_count_fetched": 5,
+  "items_accessible": true,
+  "items_error": null,
+  "last_items_accessible_at": "2026-12-08T18:28:54.129298+00:00",
   "items_snapshot_id": "AAAACFsA3bvAXdKnRf4t4lh/MlFWY9ck",
   "playability_market": "from_token",
   "playability_market_context": "spotify_user_account_country",
-  "items": []
+  "items": [
+    {
+      "position": 0,
+      "added_at": "2024-06-04T13:49:13Z",
+      "added_by": "ilsobhl12cfanr7lwofztvsd0",
+      "type": "track",
+      "id": "5aQUpLUKJopNu8OZVvIq4p",
+      "uri": "spotify:track:5aQUpLUKJopNu8OZVvIq4p",
+      "name": "スパイラルダーハイ！ ポロリミックス",
+      "artists": [
+        "Serani Poji"
+      ],
+      "artist_ids": [
+        "6JzJhoOtjzVLZpMi3Ppz3T"
+      ],
+      "album": "ワンルームサバイバル",
+      "album_id": "2AbeJ3WRfsuNBj60drWwWi",
+      "duration_ms": 246266,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:54.129262+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPX302352410"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 1,
+      "added_at": "2024-06-04T13:49:26Z",
+      "added_by": "ilsobhl12cfanr7lwofztvsd0",
+      "type": "track",
+      "id": "0vLaZS4Ge4vKKwFeWxVqOt",
+      "uri": "spotify:track:0vLaZS4Ge4vKKwFeWxVqOt",
+      "name": "accursed bootleg",
+      "artists": [
+        "Casper Mcfadden"
+      ],
+      "artist_ids": [
+        "5uh0sOdYjYSqXqSQqLA5cT"
+      ],
+      "album": "medicalmechanica",
+      "album_id": "3ihSc2EpsrntTgQfDtV5qp",
+      "duration_ms": 131142,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:54.129279+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZRP42121579"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 2,
+      "added_at": "2024-06-04T13:49:36Z",
+      "added_by": "ilsobhl12cfanr7lwofztvsd0",
+      "type": "track",
+      "id": "2oRXX8q0VDJWBuaa5sKW2F",
+      "uri": "spotify:track:2oRXX8q0VDJWBuaa5sKW2F",
+      "name": "Landi Burst 3",
+      "artists": [
+        "Machine Girl"
+      ],
+      "artist_ids": [
+        "17Vw9uuOYB7XYjPt0LNFN0"
+      ],
+      "album": "Gemini",
+      "album_id": "4vdHY7cdRkKTebKoEM6yaE",
+      "duration_ms": 243670,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:54.129284+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USLZJ1541003"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 3,
+      "added_at": "2024-06-04T13:49:48Z",
+      "added_by": "ilsobhl12cfanr7lwofztvsd0",
+      "type": "track",
+      "id": "4SN39CfNgrxhgjPEyD8ZK1",
+      "uri": "spotify:track:4SN39CfNgrxhgjPEyD8ZK1",
+      "name": "Dial Note",
+      "artists": [
+        "Crim Nanakusa"
+      ],
+      "artist_ids": [
+        "7Md46zAmCW5jblxvoh4stb"
+      ],
+      "album": "Dial Note",
+      "album_id": "7D8o3xl1xKhiH4qOXB75dl",
+      "duration_ms": 120000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:54.129288+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCJPL2076266"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 4,
+      "added_at": "2024-06-04T13:50:05Z",
+      "added_by": "ilsobhl12cfanr7lwofztvsd0",
+      "type": "track",
+      "id": "0ArJ2ROa0g7mq6KVjULJL1",
+      "uri": "spotify:track:0ArJ2ROa0g7mq6KVjULJL1",
+      "name": "The Body of Earthling - the next stage mix",
+      "artists": [
+        "Serani Poji"
+      ],
+      "artist_ids": [
+        "6JzJhoOtjzVLZpMi3Ppz3T"
+      ],
+      "album": "MERRY GO ROUND JAILHOUSE",
+      "album_id": "0wrZPBMrENaG2GUTL7LwCX",
+      "duration_ms": 288693,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:54.129291+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPX301055280"
+      },
+      "available_markets_count": 0
+    }
+  ]
 }

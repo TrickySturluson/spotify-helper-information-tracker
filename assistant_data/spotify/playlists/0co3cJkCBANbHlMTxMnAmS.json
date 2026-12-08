@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-07T19:35:27.586891+00:00",
+  "captured_at": "2026-12-08T18:28:53.640863+00:00",
   "id": "0co3cJkCBANbHlMTxMnAmS",
   "name": "Vibing",
   "description": "",
@@ -12,12 +12,2308 @@
   "collaborative": false,
   "snapshot_id": "AAAAV9mIsqgoYyrr8ZhqILdzicuWVI0S",
   "total_items_reported": 79,
-  "item_count_fetched": 0,
-  "items_accessible": false,
-  "items_error": "Spotify API returned HTTP 403 while fetching playlist items; contents are unavailable and are not treated as an empty playlist.",
-  "last_items_accessible_at": "2026-10-31T09:04:21.887768+00:00",
+  "item_count_fetched": 79,
+  "items_accessible": true,
+  "items_error": null,
+  "last_items_accessible_at": "2026-12-08T18:28:53.640868+00:00",
   "items_snapshot_id": "AAAAV9mIsqgoYyrr8ZhqILdzicuWVI0S",
   "playability_market": "from_token",
   "playability_market_context": "spotify_user_account_country",
-  "items": []
+  "items": [
+    {
+      "position": 0,
+      "added_at": "2026-01-27T00:18:44Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "5RkSdYc8PRqXd91Rf6uFLk",
+      "uri": "spotify:track:5RkSdYc8PRqXd91Rf6uFLk",
+      "name": "Blunders",
+      "artists": [
+        "The Polar Boys"
+      ],
+      "artist_ids": [
+        "57Wc6hKk68L1KrjdA3Z8cd"
+      ],
+      "album": "Blunders",
+      "album_id": "0sWU9bfn5eGVjNRuO2BT64",
+      "duration_ms": 204647,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640544+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "CA5KR2242185"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 1,
+      "added_at": "2026-01-27T00:19:06Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "7k2yisx1qyJ83ZDbkKE51B",
+      "uri": "spotify:track:7k2yisx1qyJ83ZDbkKE51B",
+      "name": "Mako",
+      "artists": [
+        "Ax and the Hatchetmen"
+      ],
+      "artist_ids": [
+        "5WJCUSIw2Td5IEfa3LXCo9"
+      ],
+      "album": "Mako",
+      "album_id": "7vs28owB7MX72cXpJTZIcw",
+      "duration_ms": 104105,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640565+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USHM82138226"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 2,
+      "added_at": "2026-01-27T00:19:17Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "6YVajR33kCWLhWpMVD8AGD",
+      "uri": "spotify:track:6YVajR33kCWLhWpMVD8AGD",
+      "name": "Calling After Me",
+      "artists": [
+        "Wallows"
+      ],
+      "artist_ids": [
+        "0NIPkIjTV8mB795yEIiPYL"
+      ],
+      "album": "Model",
+      "album_id": "64SX9Efb2JGW3rJFE1ZddJ",
+      "duration_ms": 187692,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640574+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAT22400290"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 3,
+      "added_at": "2026-01-27T00:23:00Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "60CP3BRbRNynkh4i1I7rEG",
+      "uri": "spotify:track:60CP3BRbRNynkh4i1I7rEG",
+      "name": "Pitbull Goes To The Club",
+      "artists": [
+        "Buddha Trixie"
+      ],
+      "artist_ids": [
+        "4VVh7MQx2qRX5YWmokQ8hT"
+      ],
+      "album": "Pitbull Goes To The Club",
+      "album_id": "0fFfUdrvMKgczkaWOpqHWU",
+      "duration_ms": 114615,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640582+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZFYY2245904"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 4,
+      "added_at": "2026-01-27T00:23:19Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "4Z7i8q6y2B5SooNiEKgT8s",
+      "uri": "spotify:track:4Z7i8q6y2B5SooNiEKgT8s",
+      "name": "Shmoopie",
+      "artists": [
+        "Buddha Trixie"
+      ],
+      "artist_ids": [
+        "4VVh7MQx2qRX5YWmokQ8hT"
+      ],
+      "album": "Shmoopie",
+      "album_id": "0xaz7LHsbeUWOXeLBr3cFO",
+      "duration_ms": 247717,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640587+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZNWS2211906"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 5,
+      "added_at": "2026-01-27T00:24:08Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "1RbdVGt8TF9ovqhTOUO6MG",
+      "uri": "spotify:track:1RbdVGt8TF9ovqhTOUO6MG",
+      "name": "Troubled Mind",
+      "artists": [
+        "Cannibal Kids"
+      ],
+      "artist_ids": [
+        "44Bvhjv0vxK3kGsHb2EoZT"
+      ],
+      "album": "Bloom",
+      "album_id": "1Zt4WpIOKOqOpMjWFtXaQt",
+      "duration_ms": 213261,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640593+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCADH1724829"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 6,
+      "added_at": "2026-01-27T00:26:18Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "3uqt1ZEFxhCEtqOda77tjK",
+      "uri": "spotify:track:3uqt1ZEFxhCEtqOda77tjK",
+      "name": "7-ELEVEn",
+      "artists": [
+        "Buddha Trixie"
+      ],
+      "artist_ids": [
+        "4VVh7MQx2qRX5YWmokQ8hT"
+      ],
+      "album": "7-ELEVEn",
+      "album_id": "45eR7ianPKFd5GxcOk4Mog",
+      "duration_ms": 207653,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640597+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZNWZ2368486"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 7,
+      "added_at": "2026-01-27T00:28:40Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "4oA9DmVJWDiVpx3dW1wReb",
+      "uri": "spotify:track:4oA9DmVJWDiVpx3dW1wReb",
+      "name": "After Breakfast",
+      "artists": [
+        "The Polar Boys"
+      ],
+      "artist_ids": [
+        "57Wc6hKk68L1KrjdA3Z8cd"
+      ],
+      "album": "Now That's What I Call Polar Boys",
+      "album_id": "6oZiu4k8Q9inc8OCSQmq99",
+      "duration_ms": 168438,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640603+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USCGJ1910871"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 8,
+      "added_at": "2026-01-27T00:29:14Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "5yuHkZRrMdMUPLzbiFKeir",
+      "uri": "spotify:track:5yuHkZRrMdMUPLzbiFKeir",
+      "name": "Meet Me in the Middle",
+      "artists": [
+        "Kevin Walkman"
+      ],
+      "artist_ids": [
+        "0Q1Xt8JEFDwfiuNBIM60E4"
+      ],
+      "album": "Meet Me in the Middle",
+      "album_id": "6fd3VBJK7o2wzc7lbMwNOk",
+      "duration_ms": 146200,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640607+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZPEW2563916"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 9,
+      "added_at": "2026-01-27T00:29:49Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "2lrH9gdXJ6T1nIwktMzsFE",
+      "uri": "spotify:track:2lrH9gdXJ6T1nIwktMzsFE",
+      "name": "Kendall Drive",
+      "artists": [
+        "The Polar Boys"
+      ],
+      "artist_ids": [
+        "57Wc6hKk68L1KrjdA3Z8cd"
+      ],
+      "album": "Now That's What I Call Polar Boys",
+      "album_id": "6oZiu4k8Q9inc8OCSQmq99",
+      "duration_ms": 164676,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640612+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USCGH1824804"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 10,
+      "added_at": "2026-01-27T18:32:06Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "57gVcr1DWgeTGfAyALnHuq",
+      "uri": "spotify:track:57gVcr1DWgeTGfAyALnHuq",
+      "name": "GESHUOU",
+      "artists": [
+        "INOHA"
+      ],
+      "artist_ids": [
+        "0uoN6ea8SXzhV7WxyrvT1h"
+      ],
+      "album": "ALOHA INOHA",
+      "album_id": "2Dgurk3jtpEwyczDSCifAP",
+      "duration_ms": 199830,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640617+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QT3F52588491"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 11,
+      "added_at": "2026-01-27T19:26:45Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "00Um2VtJirucvoG4Wq5h0v",
+      "uri": "spotify:track:00Um2VtJirucvoG4Wq5h0v",
+      "name": "Expert",
+      "artists": [
+        "Pretoria"
+      ],
+      "artist_ids": [
+        "3dK49BK2fasxOmbCkUXhGc"
+      ],
+      "album": "Expert",
+      "album_id": "20dLGKCp6nzVlp98jYvslN",
+      "duration_ms": 163050,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640623+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USL4Q2037891"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 12,
+      "added_at": "2026-01-27T19:30:17Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "690jJp4KjxAlwpSRgAF5hi",
+      "uri": "spotify:track:690jJp4KjxAlwpSRgAF5hi",
+      "name": "As If",
+      "artists": [
+        "Pretoria"
+      ],
+      "artist_ids": [
+        "3dK49BK2fasxOmbCkUXhGc"
+      ],
+      "album": "Where Will the Night Take Us?",
+      "album_id": "1ReMqSkk2eCpr9sYlEoRZg",
+      "duration_ms": 211586,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640628+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USHM82327329"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 13,
+      "added_at": "2026-01-27T19:39:30Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "3Ngttboq14pd3KAHEftG69",
+      "uri": "spotify:track:3Ngttboq14pd3KAHEftG69",
+      "name": "Postmodern Romance",
+      "artists": [
+        "Muo Duo"
+      ],
+      "artist_ids": [
+        "2bpdb2V3w0oIYcMlUCp8cw"
+      ],
+      "album": "Grammy Bait",
+      "album_id": "7heKfKPkTcJfC2PtWKZRLo",
+      "duration_ms": 212691,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640633+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZDA42516376"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 14,
+      "added_at": "2026-01-27T19:39:51Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "2iBcJURbeEdeiRRoI3cRWQ",
+      "uri": "spotify:track:2iBcJURbeEdeiRRoI3cRWQ",
+      "name": "Wind",
+      "artists": [
+        "Aurora Ave."
+      ],
+      "artist_ids": [
+        "7wcTyq5nzKqF2kwn9xeA7N"
+      ],
+      "album": "Aurora Avenue",
+      "album_id": "3H2FdX48wcN02ug3bveHz9",
+      "duration_ms": 219264,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640638+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZRP42142126"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 15,
+      "added_at": "2026-01-30T14:34:08Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "51xBj4q5DHdS27PyeplUwu",
+      "uri": "spotify:track:51xBj4q5DHdS27PyeplUwu",
+      "name": "Make it tessellate",
+      "artists": [
+        "The Doozers"
+      ],
+      "artist_ids": [
+        "7wVuZwAlAYSuSs0LbFOZRT"
+      ],
+      "album": "Becoming An Entity",
+      "album_id": "052pLINkon37Too6354QP1",
+      "duration_ms": 217600,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640643+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZRP42465010"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 16,
+      "added_at": "2026-01-30T15:58:32Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "4QyeOB2NMflew0vMsrM603",
+      "uri": "spotify:track:4QyeOB2NMflew0vMsrM603",
+      "name": "Wild in Love",
+      "artists": [
+        "The Happy Fits"
+      ],
+      "artist_ids": [
+        "73rPcaYEhBd0UuVZBqqyQJ"
+      ],
+      "album": "Lovesick",
+      "album_id": "3QcFF0Ax2J7IttF4Os0ep1",
+      "duration_ms": 168573,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640647+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZNWP2551761"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 17,
+      "added_at": "2026-02-03T17:36:12Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "1OpxTbnai4BFOYKS3yvMfe",
+      "uri": "spotify:track:1OpxTbnai4BFOYKS3yvMfe",
+      "name": "Seven",
+      "artists": [
+        "Pretoria"
+      ],
+      "artist_ids": [
+        "3dK49BK2fasxOmbCkUXhGc"
+      ],
+      "album": "Seven",
+      "album_id": "3xgSsOAWDWgJwIARewYyQp",
+      "duration_ms": 203215,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640653+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZWFL2391049"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 18,
+      "added_at": "2026-02-03T17:37:42Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "3eYFm9bTzQZJsWil4Mk9oh",
+      "uri": "spotify:track:3eYFm9bTzQZJsWil4Mk9oh",
+      "name": "D Major Teenager",
+      "artists": [
+        "The Doozers"
+      ],
+      "artist_ids": [
+        "7wVuZwAlAYSuSs0LbFOZRT"
+      ],
+      "album": "D Major Teenager",
+      "album_id": "5YgnRH5hlS9B7v6N1PVgpV",
+      "duration_ms": 204440,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640657+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTB32266153"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 19,
+      "added_at": "2026-02-03T17:38:08Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "6PrpOFLpGFv9vaGvx8FUNk",
+      "uri": "spotify:track:6PrpOFLpGFv9vaGvx8FUNk",
+      "name": "Save Me the Time",
+      "artists": [
+        "Cannibal Kids"
+      ],
+      "artist_ids": [
+        "44Bvhjv0vxK3kGsHb2EoZT"
+      ],
+      "album": "deadheads",
+      "album_id": "3gPdKzgnSWMUiBcSJc1s1J",
+      "duration_ms": 233268,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640661+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZFYX2087123"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 20,
+      "added_at": "2026-02-03T17:38:51Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "6CgakQw7oHxpPg5zdqj4ft",
+      "uri": "spotify:track:6CgakQw7oHxpPg5zdqj4ft",
+      "name": "Roses",
+      "artists": [
+        "Phoneboy"
+      ],
+      "artist_ids": [
+        "5vh3TBzvI4nASt2A1KfgcR"
+      ],
+      "album": "Phoneboy",
+      "album_id": "16pB7hpl8BrrRNnlqUF6u9",
+      "duration_ms": 186000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640666+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM4TW2167428"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 21,
+      "added_at": "2026-02-03T17:39:02Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "7DAcCrvrtdhwlnDnY3LOoa",
+      "uri": "spotify:track:7DAcCrvrtdhwlnDnY3LOoa",
+      "name": "Something-Anything",
+      "artists": [
+        "Pretoria"
+      ],
+      "artist_ids": [
+        "3dK49BK2fasxOmbCkUXhGc"
+      ],
+      "album": "Where Will the Night Take Us?",
+      "album_id": "1ReMqSkk2eCpr9sYlEoRZg",
+      "duration_ms": 150120,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640670+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USL4Q2312429"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 22,
+      "added_at": "2026-02-03T19:48:04Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "1k7nSdg4pj0ynMkDkMZIQn",
+      "uri": "spotify:track:1k7nSdg4pj0ynMkDkMZIQn",
+      "name": "summer love",
+      "artists": [
+        "Keanu Bicol"
+      ],
+      "artist_ids": [
+        "24kKjYHpxr9bHyAJqChG68"
+      ],
+      "album": "summer love",
+      "album_id": "5beeS219biNM0YOoUVlYa1",
+      "duration_ms": 232815,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640674+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTAT2316423"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 23,
+      "added_at": "2026-02-03T19:55:02Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "444XGcyVr73bVPs66xXs6B",
+      "uri": "spotify:track:444XGcyVr73bVPs66xXs6B",
+      "name": "Together Above",
+      "artists": [
+        "Hot Freaks"
+      ],
+      "artist_ids": [
+        "0wGzciem2JUvglxX6Hr3E9"
+      ],
+      "album": "Hot Freaks Forever",
+      "album_id": "4D7dYPMpxbMcyN16qUHvlL",
+      "duration_ms": 178546,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640679+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZNWP2350445"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 24,
+      "added_at": "2026-02-11T14:05:59Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "4Fi4b8Sobv4rLe6L90BSQ2",
+      "uri": "spotify:track:4Fi4b8Sobv4rLe6L90BSQ2",
+      "name": "Feel Inside",
+      "artists": [
+        "Orange Dog Club"
+      ],
+      "artist_ids": [
+        "7bU64wIvBElELVsQabM3VG"
+      ],
+      "album": "Feel Inside",
+      "album_id": "2qwkoEQa4j2zoX6ALYBo0j",
+      "duration_ms": 203700,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640682+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZMEM2208772"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 25,
+      "added_at": "2026-02-11T14:06:38Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "6v1YAvqoysAmUAxtLvp69r",
+      "uri": "spotify:track:6v1YAvqoysAmUAxtLvp69r",
+      "name": "Pontiac",
+      "artists": [
+        "Rec Hall"
+      ],
+      "artist_ids": [
+        "7n0i6RECXvCkOElGs6IP97"
+      ],
+      "album": "Pontiac",
+      "album_id": "5n8a6L0rODiSETCLRGeo30",
+      "duration_ms": 168406,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640686+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAR12300242"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 26,
+      "added_at": "2026-02-13T15:33:39Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "2qnRlwzgRCpzA1lCqpPAnV",
+      "uri": "spotify:track:2qnRlwzgRCpzA1lCqpPAnV",
+      "name": "City Slicker",
+      "artists": [
+        "Ginger Root"
+      ],
+      "artist_ids": [
+        "4UAW69682T7N0wrABUhqx0"
+      ],
+      "album": "City Slicker",
+      "album_id": "53btThSv2FM7j45Bp9VmC2",
+      "duration_ms": 127038,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640689+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "FRIDO2110992"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 27,
+      "added_at": "2026-02-13T15:34:46Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "379uQwJnT2lLZAV33ld5F9",
+      "uri": "spotify:track:379uQwJnT2lLZAV33ld5F9",
+      "name": "Careless",
+      "artists": [
+        "Atwood"
+      ],
+      "artist_ids": [
+        "1dtZllLT0EINXgSftEnOjv"
+      ],
+      "album": "Careless",
+      "album_id": "2LArCYuSPohb2WvlFQubWj",
+      "duration_ms": 176103,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640692+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZFZ31977413"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 28,
+      "added_at": "2026-02-13T19:19:37Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "3MRc1ubY6Gim3x0uVrPvBF",
+      "uri": "spotify:track:3MRc1ubY6Gim3x0uVrPvBF",
+      "name": "Mamma Mia",
+      "artists": [
+        "Austin Weber"
+      ],
+      "artist_ids": [
+        "05bnFEwruBiBgJH8uW4vo6"
+      ],
+      "album": "Mamma Mia",
+      "album_id": "5SCT288RdMFoss7v8c29Pp",
+      "duration_ms": 209560,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640695+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM2PV1812671"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 29,
+      "added_at": "2026-02-13T19:24:06Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "7tITkd2OToE32ELyKO7OQM",
+      "uri": "spotify:track:7tITkd2OToE32ELyKO7OQM",
+      "name": "Breezy Slide",
+      "artists": [
+        "Louie Zong",
+        "Brian David Gilbert"
+      ],
+      "artist_ids": [
+        "7jOY91ZU7kn86slH3fBbaD",
+        "2kHRbJk5oBq8T5fWYLFzpm"
+      ],
+      "album": "Breezy Slide",
+      "album_id": "5Tg0R5WPRr4yM0EijujXxT",
+      "duration_ms": 181134,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640699+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZDA42226509"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 30,
+      "added_at": "2026-02-13T19:27:04Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "3np56cOAYtjT26G7lHNjum",
+      "uri": "spotify:track:3np56cOAYtjT26G7lHNjum",
+      "name": "Using the Internet for French",
+      "artists": [
+        "Austin Weber"
+      ],
+      "artist_ids": [
+        "05bnFEwruBiBgJH8uW4vo6"
+      ],
+      "album": "Love Songs for No One",
+      "album_id": "4yP2Ecu5mCUIY67MEGPJn4",
+      "duration_ms": 165786,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640703+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZES61818059"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 31,
+      "added_at": "2026-02-13T19:43:23Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "1BnQsuVAqdQSorYqCNwTvs",
+      "uri": "spotify:track:1BnQsuVAqdQSorYqCNwTvs",
+      "name": "Pleasantries (With Your Lover)",
+      "artists": [
+        "Mustard Service"
+      ],
+      "artist_ids": [
+        "7kAZYW5e5hQHYGQ0XHYhns"
+      ],
+      "album": "C'est la Vie",
+      "album_id": "6Dms2f0cxv9GB5qh2q607A",
+      "duration_ms": 203663,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640706+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZDA51925014"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 32,
+      "added_at": "2026-02-13T20:00:18Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "3O5BLWLpt4PVco5ofu3WtF",
+      "uri": "spotify:track:3O5BLWLpt4PVco5ofu3WtF",
+      "name": "I Don't Want to Miss You (Like I Do)",
+      "artists": [
+        "Austin Weber"
+      ],
+      "artist_ids": [
+        "05bnFEwruBiBgJH8uW4vo6"
+      ],
+      "album": "Love Songs for No One",
+      "album_id": "4yP2Ecu5mCUIY67MEGPJn4",
+      "duration_ms": 212506,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640709+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "SE5VF1902847"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 33,
+      "added_at": "2026-02-16T23:16:04Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "0cfkwK7SuST5PbsHRfO9Kd",
+      "uri": "spotify:track:0cfkwK7SuST5PbsHRfO9Kd",
+      "name": "Love Songs for No One",
+      "artists": [
+        "Austin Weber"
+      ],
+      "artist_ids": [
+        "05bnFEwruBiBgJH8uW4vo6"
+      ],
+      "album": "Love Songs for No One",
+      "album_id": "4yP2Ecu5mCUIY67MEGPJn4",
+      "duration_ms": 181093,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640712+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "SE5VF1902848"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 34,
+      "added_at": "2026-02-18T14:56:56Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "2C2PZIe6R18PFN1hhtCa9D",
+      "uri": "spotify:track:2C2PZIe6R18PFN1hhtCa9D",
+      "name": "Roller Derby",
+      "artists": [
+        "Pretoria"
+      ],
+      "artist_ids": [
+        "3dK49BK2fasxOmbCkUXhGc"
+      ],
+      "album": "I Blew It / Roller Derby",
+      "album_id": "1kJGcPldY5jApLfbYSSmBA",
+      "duration_ms": 144053,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640715+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USHM82212511"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 35,
+      "added_at": "2026-02-18T15:02:34Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "1POovmtaCXE9cmwUc68kec",
+      "uri": "spotify:track:1POovmtaCXE9cmwUc68kec",
+      "name": "Sweater Song",
+      "artists": [
+        "Phoneboy"
+      ],
+      "artist_ids": [
+        "5vh3TBzvI4nASt2A1KfgcR"
+      ],
+      "album": "Phoneboy",
+      "album_id": "16pB7hpl8BrrRNnlqUF6u9",
+      "duration_ms": 239462,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640719+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZES71926627"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 36,
+      "added_at": "2026-02-18T15:42:37Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "4fO7d2FuUIb9YNhNh2HW2A",
+      "uri": "spotify:track:4fO7d2FuUIb9YNhNh2HW2A",
+      "name": "Amoeba",
+      "artists": [
+        "The Doozers"
+      ],
+      "artist_ids": [
+        "7wVuZwAlAYSuSs0LbFOZRT"
+      ],
+      "album": "Full Length Album",
+      "album_id": "5hB8Ev5a6VpGQ32arUt7fn",
+      "duration_ms": 199165,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640722+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZFZ31973581"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 37,
+      "added_at": "2026-02-18T15:51:40Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "0TZUaRjZn1CxKy3ZkCi9yH",
+      "uri": "spotify:track:0TZUaRjZn1CxKy3ZkCi9yH",
+      "name": "Hey, Kid!",
+      "artists": [
+        "Phoneboy"
+      ],
+      "artist_ids": [
+        "5vh3TBzvI4nASt2A1KfgcR"
+      ],
+      "album": "Phoneboy",
+      "album_id": "16pB7hpl8BrrRNnlqUF6u9",
+      "duration_ms": 212874,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640725+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZK6K2033725"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 38,
+      "added_at": "2026-02-18T15:57:03Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "5yglaDYUrND2nY7wbGTDDM",
+      "uri": "spotify:track:5yglaDYUrND2nY7wbGTDDM",
+      "name": "Getting There",
+      "artists": [
+        "Mustard Service"
+      ],
+      "artist_ids": [
+        "7kAZYW5e5hQHYGQ0XHYhns"
+      ],
+      "album": "C'est la Vie",
+      "album_id": "6Dms2f0cxv9GB5qh2q607A",
+      "duration_ms": 191586,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640727+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZFZ62009839"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 39,
+      "added_at": "2026-02-19T15:22:52Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "7KO4XNfwEKhTbSGo3O6qX5",
+      "uri": "spotify:track:7KO4XNfwEKhTbSGo3O6qX5",
+      "name": "If You Know What's Right",
+      "artists": [
+        "Her's"
+      ],
+      "artist_ids": [
+        "77mJc3M7ZT5oOVM7gNdXim"
+      ],
+      "album": "Invitation to Her's",
+      "album_id": "3w5PWzbOdhuHd2oTynfBJw",
+      "duration_ms": 200455,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640730+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBYEJ1800005"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 40,
+      "added_at": "2026-02-19T19:49:16Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "0Ut2VwYD6dt24rS6umx3oB",
+      "uri": "spotify:track:0Ut2VwYD6dt24rS6umx3oB",
+      "name": "Boy Friday",
+      "artists": [
+        "Rebounder"
+      ],
+      "artist_ids": [
+        "2g2HWripkxzRZDZJ4KTBSB"
+      ],
+      "album": "Summer Songs",
+      "album_id": "7cNF6HssOnuEPPJTQnMaLB",
+      "duration_ms": 183170,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640733+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZNB82229822"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 41,
+      "added_at": "2026-02-19T21:12:44Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "4PLNS8DMiEBh63holSaFW0",
+      "uri": "spotify:track:4PLNS8DMiEBh63holSaFW0",
+      "name": "Graphing",
+      "artists": [
+        "Cannibal Kids"
+      ],
+      "artist_ids": [
+        "44Bvhjv0vxK3kGsHb2EoZT"
+      ],
+      "album": "Bloom",
+      "album_id": "1Zt4WpIOKOqOpMjWFtXaQt",
+      "duration_ms": 236000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640736+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCADH1724856"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 42,
+      "added_at": "2026-02-20T15:38:05Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "6ycJ7XvMjnS0DoKsS1hycS",
+      "uri": "spotify:track:6ycJ7XvMjnS0DoKsS1hycS",
+      "name": "havaianas",
+      "artists": [
+        "adan diaz"
+      ],
+      "artist_ids": [
+        "6ktN7KRUuaLMHyKOog3tGP"
+      ],
+      "album": "legroom ep",
+      "album_id": "4eriLSfjWqyorC9UYlffz6",
+      "duration_ms": 110666,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640739+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM38F2100071"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 43,
+      "added_at": "2026-02-20T15:46:52Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "52kKlXbkki2QO0FhgiQj60",
+      "uri": "spotify:track:52kKlXbkki2QO0FhgiQj60",
+      "name": "Ukulele",
+      "artists": [
+        "Colin's Music"
+      ],
+      "artist_ids": [
+        "5YjVu4NZ1Gigua36jS01KW"
+      ],
+      "album": "Ukulele",
+      "album_id": "0vJLC5vqLwTAE2NkpdNeAf",
+      "duration_ms": 170000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640742+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZK6J2254327"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 44,
+      "added_at": "2026-02-22T03:58:40Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "46jqWBEi2oEbDPaJ13gwdj",
+      "uri": "spotify:track:46jqWBEi2oEbDPaJ13gwdj",
+      "name": "All Strings Attached",
+      "artists": [
+        "Rebounder"
+      ],
+      "artist_ids": [
+        "2g2HWripkxzRZDZJ4KTBSB"
+      ],
+      "album": "Sidewalk Songs",
+      "album_id": "40qZ4Lo3i9Bqfob9VakZRA",
+      "duration_ms": 175664,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640745+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTAX2401746"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 45,
+      "added_at": "2026-02-22T04:08:49Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "3PYZg8xR7gKwNaa7d3BuVu",
+      "uri": "spotify:track:3PYZg8xR7gKwNaa7d3BuVu",
+      "name": "never enough",
+      "artists": [
+        "almost monday"
+      ],
+      "artist_ids": [
+        "42FzVuyJH8YbkhzWSR2n8E"
+      ],
+      "album": "DIVE",
+      "album_id": "0jfgGNDWmjcBLPKMyIMLYP",
+      "duration_ms": 160896,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640748+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USHR12448521"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 46,
+      "added_at": "2026-02-23T16:05:58Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "2X9qCDkpmLTONcPTVFw394",
+      "uri": "spotify:track:2X9qCDkpmLTONcPTVFw394",
+      "name": "Immaculate Taste",
+      "artists": [
+        "Engelwood"
+      ],
+      "artist_ids": [
+        "7rgCh0Go1ezmcV75kXQM2T"
+      ],
+      "album": "Yacht World",
+      "album_id": "4Lzf3MQuKBkG9goRNZ0XtX",
+      "duration_ms": 105801,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640751+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCAES2002102"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 47,
+      "added_at": "2026-02-24T18:59:08Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "7boAqX1szVF7L8V4iBzXz6",
+      "uri": "spotify:track:7boAqX1szVF7L8V4iBzXz6",
+      "name": "Sunscreen",
+      "artists": [
+        "Ax and the Hatchetmen"
+      ],
+      "artist_ids": [
+        "5WJCUSIw2Td5IEfa3LXCo9"
+      ],
+      "album": "So Much To Tell You",
+      "album_id": "28JEdFG4Mk0D0QGkL5vUxG",
+      "duration_ms": 174307,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640754+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAR12400182"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 48,
+      "added_at": "2026-02-25T02:35:41Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "6DKSK32WwzBMZ0qAq28Zon",
+      "uri": "spotify:track:6DKSK32WwzBMZ0qAq28Zon",
+      "name": "Hotel Room",
+      "artists": [
+        "Ax and the Hatchetmen"
+      ],
+      "artist_ids": [
+        "5WJCUSIw2Td5IEfa3LXCo9"
+      ],
+      "album": "So Much To Tell You",
+      "album_id": "28JEdFG4Mk0D0QGkL5vUxG",
+      "duration_ms": 148887,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640757+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAR12500141"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 49,
+      "added_at": "2026-02-25T16:34:08Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "2R9tRDrSrKgfO3UgicExI4",
+      "uri": "spotify:track:2R9tRDrSrKgfO3UgicExI4",
+      "name": "jupiter",
+      "artists": [
+        "almost monday",
+        "Jordana"
+      ],
+      "artist_ids": [
+        "42FzVuyJH8YbkhzWSR2n8E",
+        "5Bw9kFNhy019e4IBCJZlzw"
+      ],
+      "album": "DIVE (deluxe)",
+      "album_id": "7rte7WibgnQAyx25NhYJp6",
+      "duration_ms": 182386,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640760+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USHR12449906"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 50,
+      "added_at": "2026-02-26T14:55:05Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "66nBMj6cwE9V6LxcpQQpFs",
+      "uri": "spotify:track:66nBMj6cwE9V6LxcpQQpFs",
+      "name": "its alright :)",
+      "artists": [
+        "Kevin Walkman"
+      ],
+      "artist_ids": [
+        "0Q1Xt8JEFDwfiuNBIM60E4"
+      ],
+      "album": "its alright :)",
+      "album_id": "6r8xvFmJ6SS7XU5dSfvdWB",
+      "duration_ms": 202048,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640763+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZK6K2126777"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 51,
+      "added_at": "2026-02-28T19:33:39Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "0QSnJFdbTvlCTNjsac4JPm",
+      "uri": "spotify:track:0QSnJFdbTvlCTNjsac4JPm",
+      "name": "Larkin's Parkin'",
+      "artists": [
+        "Mustard Service"
+      ],
+      "artist_ids": [
+        "7kAZYW5e5hQHYGQ0XHYhns"
+      ],
+      "album": "Variety Pack",
+      "album_id": "3pmNLRyXB6nnXYditvGTZD",
+      "duration_ms": 183000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640766+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZNJV2327604"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 52,
+      "added_at": "2026-03-02T17:49:16Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "3BYjtiXp1m4nXOeZGd3UNf",
+      "uri": "spotify:track:3BYjtiXp1m4nXOeZGd3UNf",
+      "name": "School Girls",
+      "artists": [
+        "Black Pontiac"
+      ],
+      "artist_ids": [
+        "7p24SkpCc94fUK8rPK3JHm"
+      ],
+      "album": "Ponyboy",
+      "album_id": "1sIPMVCxWaV1BpA97rpzPO",
+      "duration_ms": 222493,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640769+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZFYY2079276"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 53,
+      "added_at": "2026-03-02T20:15:26Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "6lSSyjHsREuTaa8WzxSpTV",
+      "uri": "spotify:track:6lSSyjHsREuTaa8WzxSpTV",
+      "name": "Boil Water Notice",
+      "artists": [
+        "Pretoria"
+      ],
+      "artist_ids": [
+        "3dK49BK2fasxOmbCkUXhGc"
+      ],
+      "album": "If We're Pretending",
+      "album_id": "4vk6UjPyCURdL1avljSYSO",
+      "duration_ms": 202978,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640773+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZAKB2508705"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 54,
+      "added_at": "2026-03-02T22:13:50Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "3UKYTljIXlBUdcg0rPS98X",
+      "uri": "spotify:track:3UKYTljIXlBUdcg0rPS98X",
+      "name": "Troublemaker",
+      "artists": [
+        "Black Pontiac"
+      ],
+      "artist_ids": [
+        "7p24SkpCc94fUK8rPK3JHm"
+      ],
+      "album": "From Bad to Worse (And Back Again)",
+      "album_id": "0ixsh7TOHzZAqjsFtdeMtL",
+      "duration_ms": 204760,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640776+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QMBZ92253001"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 55,
+      "added_at": "2026-03-03T19:31:37Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "5ti8f8mENmRdVqfJ8NLlF5",
+      "uri": "spotify:track:5ti8f8mENmRdVqfJ8NLlF5",
+      "name": "Friendzone",
+      "artists": [
+        "Ear Ringers"
+      ],
+      "artist_ids": [
+        "0EqytrEgED4xtNwEj6KLWM"
+      ],
+      "album": "Friendzone",
+      "album_id": "3T3HhApeiGg2uRn8JBMtgx",
+      "duration_ms": 151272,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640778+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZWFR2349625"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 56,
+      "added_at": "2026-03-03T20:38:33Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "5yBXhB1PPg7Fu7xB5xg4eQ",
+      "uri": "spotify:track:5yBXhB1PPg7Fu7xB5xg4eQ",
+      "name": "Bloody Madness",
+      "artists": [
+        "YES AND MAYBE"
+      ],
+      "artist_ids": [
+        "3eeGgUP0pVi7bxVdNUbzc7"
+      ],
+      "album": "Bloody Madness",
+      "album_id": "2giVmc7UftC9mIZExUvTx5",
+      "duration_ms": 210806,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640781+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US38Y2546132"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 57,
+      "added_at": "2026-03-03T20:40:43Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "4MW6rvk1kUkIfQPQtjQkcZ",
+      "uri": "spotify:track:4MW6rvk1kUkIfQPQtjQkcZ",
+      "name": "drew",
+      "artists": [
+        "HOAX"
+      ],
+      "artist_ids": [
+        "2B2EixNjepQtd6N3mDcNnh"
+      ],
+      "album": "b?",
+      "album_id": "4v7pS9Y4gWzNKam3j21zhN",
+      "duration_ms": 173933,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640796+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZK6F2249299"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 58,
+      "added_at": "2026-03-04T19:15:06Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "4VOXLVxH6UCvjBWyDbgENk",
+      "uri": "spotify:track:4VOXLVxH6UCvjBWyDbgENk",
+      "name": "Tequila Cream",
+      "artists": [
+        "Black Pontiac"
+      ],
+      "artist_ids": [
+        "7p24SkpCc94fUK8rPK3JHm"
+      ],
+      "album": "Ponyboy",
+      "album_id": "1sIPMVCxWaV1BpA97rpzPO",
+      "duration_ms": 125400,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640799+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZFYY2079275"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 59,
+      "added_at": "2026-03-04T19:15:12Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "61ysfwY1qc8LNIFa7KHQQS",
+      "uri": "spotify:track:61ysfwY1qc8LNIFa7KHQQS",
+      "name": "track 02",
+      "artists": [
+        "Flight by Nothing"
+      ],
+      "artist_ids": [
+        "5XwjzW8s0SN5OxWYwP8eXj"
+      ],
+      "album": "BACK FOR MORE",
+      "album_id": "6VLZfUh2C3F59z1gsjRPep",
+      "duration_ms": 162293,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640802+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZNWQ2357254"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 60,
+      "added_at": "2026-03-05T14:43:17Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "0rHYRrRAOh84lo8MSMugaD",
+      "uri": "spotify:track:0rHYRrRAOh84lo8MSMugaD",
+      "name": "Let Me In",
+      "artists": [
+        "Ear Ringers"
+      ],
+      "artist_ids": [
+        "0EqytrEgED4xtNwEj6KLWM"
+      ],
+      "album": "Let Me In",
+      "album_id": "4PkNAP9LcZcNZdhvw4BvUC",
+      "duration_ms": 196346,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640805+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZ7361900577"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 61,
+      "added_at": "2026-03-06T16:14:59Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "0QHQxQF4aREC8xZ2niGij6",
+      "uri": "spotify:track:0QHQxQF4aREC8xZ2niGij6",
+      "name": "Comedown",
+      "artists": [
+        "Pleaser"
+      ],
+      "artist_ids": [
+        "6TevzTSpberEyJx9V2XLF5"
+      ],
+      "album": "Comedown",
+      "album_id": "4CPU1KWl61znSh8Jr48cgD",
+      "duration_ms": 228757,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640809+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBRKQ2551303"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 62,
+      "added_at": "2026-03-06T16:21:02Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "374ftODVg14n4lTr5hUYHn",
+      "uri": "spotify:track:374ftODVg14n4lTr5hUYHn",
+      "name": "I know we're just friends, but",
+      "artists": [
+        "Gus Glasser"
+      ],
+      "artist_ids": [
+        "6gBvpdkTiBkS5cGQgM68gr"
+      ],
+      "album": "Ever Since I Fell in Love...",
+      "album_id": "7DoUzg5u6WTzujDM7ngnCe",
+      "duration_ms": 231219,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640812+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZHNC2519574"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 63,
+      "added_at": "2026-03-06T16:36:18Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "19ZX1IeeVGicj92GTHWKeE",
+      "uri": "spotify:track:19ZX1IeeVGicj92GTHWKeE",
+      "name": "Better Than You",
+      "artists": [
+        "Phoneboy"
+      ],
+      "artist_ids": [
+        "5vh3TBzvI4nASt2A1KfgcR"
+      ],
+      "album": "Heartbreak Designer",
+      "album_id": "1hBa8SkecJxe6wPXDu6CoL",
+      "duration_ms": 149680,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640816+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM4TW2505716"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 64,
+      "added_at": "2026-03-06T16:43:03Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "0c4vUnQFDwZ7ryrnQbvAqz",
+      "uri": "spotify:track:0c4vUnQFDwZ7ryrnQbvAqz",
+      "name": "Love Songs",
+      "artists": [
+        "Ax and the Hatchetmen"
+      ],
+      "artist_ids": [
+        "5WJCUSIw2Td5IEfa3LXCo9"
+      ],
+      "album": "So Much To Tell You",
+      "album_id": "28JEdFG4Mk0D0QGkL5vUxG",
+      "duration_ms": 191729,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640819+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAR12400203"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 65,
+      "added_at": "2026-03-06T16:55:24Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "3IgPJFGrhjzwlQTSMDAH88",
+      "uri": "spotify:track:3IgPJFGrhjzwlQTSMDAH88",
+      "name": "Marty",
+      "artists": [
+        "Rec Hall"
+      ],
+      "artist_ids": [
+        "7n0i6RECXvCkOElGs6IP97"
+      ],
+      "album": "Localism",
+      "album_id": "0KcIPqLPdnBbchvv8zWhBH",
+      "duration_ms": 190406,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640822+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAR12300445"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 66,
+      "added_at": "2026-03-06T19:50:53Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "2rd4FH1cSaWGc0ZiUaMbX9",
+      "uri": "spotify:track:2rd4FH1cSaWGc0ZiUaMbX9",
+      "name": "Lover Boy",
+      "artists": [
+        "Phum Viphurit"
+      ],
+      "artist_ids": [
+        "5mqguTgtaoCMNMZD6txCh6"
+      ],
+      "album": "Lover Boy",
+      "album_id": "6q6pANmFQbMk7KzlzNeBep",
+      "duration_ms": 236727,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640825+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "FR10S1894031"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 67,
+      "added_at": "2026-03-10T15:52:32Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "0DtBLzMEDG3xWgr516VOM3",
+      "uri": "spotify:track:0DtBLzMEDG3xWgr516VOM3",
+      "name": "come on come on",
+      "artists": [
+        "almost monday"
+      ],
+      "artist_ids": [
+        "42FzVuyJH8YbkhzWSR2n8E"
+      ],
+      "album": "come on come on",
+      "album_id": "56zGeV8gCqo1RXNiOx6JJo",
+      "duration_ms": 167032,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640828+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USHR12039721"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 68,
+      "added_at": "2026-03-11T21:52:04Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "5KlOPUMoHshfX0qgquCGl6",
+      "uri": "spotify:track:5KlOPUMoHshfX0qgquCGl6",
+      "name": "Heard You Called",
+      "artists": [
+        "Andre Flores"
+      ],
+      "artist_ids": [
+        "4ZOuikF3D6KJ41Wgd377Qb"
+      ],
+      "album": "Heard You Called",
+      "album_id": "2sWVMqJrOEDpKmvxqNMJnK",
+      "duration_ms": 129356,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640831+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZZ7Q2562743"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 69,
+      "added_at": "2026-03-17T19:51:34Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "42R0dFZpHME8MdP7VVFsAG",
+      "uri": "spotify:track:42R0dFZpHME8MdP7VVFsAG",
+      "name": "fool",
+      "artists": [
+        "diet lemon"
+      ],
+      "artist_ids": [
+        "4w4tyhOTLrFjXwPzuUmT3U"
+      ],
+      "album": "juno",
+      "album_id": "57Q0bfVvpxM4rZiulDEN4X",
+      "duration_ms": 176000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640834+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZZ8A2506201"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 70,
+      "added_at": "2026-03-20T12:25:27Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "35VTQkDoXdSugJQUTreefn",
+      "uri": "spotify:track:35VTQkDoXdSugJQUTreefn",
+      "name": "2:51 A.M.",
+      "artists": [
+        "Dinner Time"
+      ],
+      "artist_ids": [
+        "4wlyzfgVJHCbF3LXiQAjCm"
+      ],
+      "album": "Halfway Down",
+      "album_id": "1UF2sqWtaCuJpsYSxim6VY",
+      "duration_ms": 155506,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640837+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USA2B2103320"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 71,
+      "added_at": "2026-03-29T03:16:29Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "21ekT2xc27flYgcKm7Pce4",
+      "uri": "spotify:track:21ekT2xc27flYgcKm7Pce4",
+      "name": "Trendsetter",
+      "artists": [
+        "Colin's Music"
+      ],
+      "artist_ids": [
+        "5YjVu4NZ1Gigua36jS01KW"
+      ],
+      "album": "Trendsetter",
+      "album_id": "4h93TeDuXDFOU4Uy7CQ151",
+      "duration_ms": 141000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640840+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZDA62267204"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 72,
+      "added_at": "2026-04-04T17:39:42Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "64SO9NUOOBk7ACBWpefLMk",
+      "uri": "spotify:track:64SO9NUOOBk7ACBWpefLMk",
+      "name": "outtasight",
+      "artists": [
+        "Flight by Nothing"
+      ],
+      "artist_ids": [
+        "5XwjzW8s0SN5OxWYwP8eXj"
+      ],
+      "album": "outtasight",
+      "album_id": "77dFSB68vAtk8466MFsNla",
+      "duration_ms": 219179,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640842+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZHN82252383"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 73,
+      "added_at": "2026-04-06T16:52:45Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "6yDhTHXGvVOhKXC8ugcPQu",
+      "uri": "spotify:track:6yDhTHXGvVOhKXC8ugcPQu",
+      "name": "Punch Drunk",
+      "artists": [
+        "Couch Dog"
+      ],
+      "artist_ids": [
+        "62HP0MjTAtQD1PSvhulYFY"
+      ],
+      "album": "How To Ruin Your Life Fast",
+      "album_id": "1wgAdDMKwmV4t4S6BbRG2R",
+      "duration_ms": 196930,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640845+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZFYY2388259"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 74,
+      "added_at": "2026-04-08T11:34:08Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "2WC7NFkraD7sZ4tCz9hRGW",
+      "uri": "spotify:track:2WC7NFkraD7sZ4tCz9hRGW",
+      "name": "Are We Keeping Score",
+      "artists": [
+        "Pleaser"
+      ],
+      "artist_ids": [
+        "6TevzTSpberEyJx9V2XLF5"
+      ],
+      "album": "Why Aren't You Any Fun?",
+      "album_id": "6kcHaDhtC0kfuVmWmzbTJ2",
+      "duration_ms": 168041,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640848+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USGAC2100023"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 75,
+      "added_at": "2026-04-12T21:53:42Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "6CkoHW0qIq4AGkQbT1z9IF",
+      "uri": "spotify:track:6CkoHW0qIq4AGkQbT1z9IF",
+      "name": "Stay the Night",
+      "artists": [
+        "Flight by Nothing"
+      ],
+      "artist_ids": [
+        "5XwjzW8s0SN5OxWYwP8eXj"
+      ],
+      "album": "Stay the Night",
+      "album_id": "5s4ZJD3QVO0MaXGOJpJTSx",
+      "duration_ms": 232640,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640851+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZSYP2644376"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 76,
+      "added_at": "2026-05-01T00:12:33Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "08IniXo333YvMngspFVxq6",
+      "uri": "spotify:track:08IniXo333YvMngspFVxq6",
+      "name": "Away from You",
+      "artists": [
+        "Pleaser"
+      ],
+      "artist_ids": [
+        "6TevzTSpberEyJx9V2XLF5"
+      ],
+      "album": "Away from You",
+      "album_id": "0PR18gpPgey48jPtp3KgdE",
+      "duration_ms": 224512,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640853+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USGAC2100021"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 77,
+      "added_at": "2026-09-04T15:36:45Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "2G3V32hAcVuXaabx4thK0x",
+      "uri": "spotify:track:2G3V32hAcVuXaabx4thK0x",
+      "name": "Have A Nap",
+      "artists": [
+        "Pleaser"
+      ],
+      "artist_ids": [
+        "6TevzTSpberEyJx9V2XLF5"
+      ],
+      "album": "Have A Nap",
+      "album_id": "2ppfcdWzTkcheP0MB2rUCC",
+      "duration_ms": 159528,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640856+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZWDE2327894"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 78,
+      "added_at": "2026-09-04T22:35:30Z",
+      "added_by": "logandevgames",
+      "type": "track",
+      "id": "1Aj3RxalBzC99i3iVZvAmL",
+      "uri": "spotify:track:1Aj3RxalBzC99i3iVZvAmL",
+      "name": "Flub",
+      "artists": [
+        "Buddha Trixie"
+      ],
+      "artist_ids": [
+        "4VVh7MQx2qRX5YWmokQ8hT"
+      ],
+      "album": "Flub",
+      "album_id": "6W62cN7Ekm4zOpPdDT6xH1",
+      "duration_ms": 209088,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.640860+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTAX2210154"
+      },
+      "available_markets_count": 0
+    }
+  ]
 }

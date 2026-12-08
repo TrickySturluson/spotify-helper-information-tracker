@@ -1,0 +1,3545 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-08T18:29:02.334023+00:00",
+  "id": "24DRwQJlzcXYm6fKH770Ty",
+  "name": "This.",
+  "description": "",
+  "owner": {
+    "id": "pwve15qncbs18wqsauomqczhm",
+    "display_name": "𝐌𝐞𝐨𝐰 ♡."
+  },
+  "public": true,
+  "collaborative": false,
+  "snapshot_id": "AAABu432sRyPYFMQKHJu3aY1qx6UilnW",
+  "total_items_reported": 119,
+  "item_count_fetched": 119,
+  "items_accessible": true,
+  "items_error": null,
+  "last_items_accessible_at": "2026-12-08T18:29:02.334027+00:00",
+  "items_snapshot_id": "AAABu432sRyPYFMQKHJu3aY1qx6UilnW",
+  "playability_market": "from_token",
+  "playability_market_context": "spotify_user_account_country",
+  "items": [
+    {
+      "position": 0,
+      "added_at": "2023-06-06T23:40:39Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5NsAz9o3rGgPoTobZaeySo",
+      "uri": "spotify:track:5NsAz9o3rGgPoTobZaeySo",
+      "name": "Only you my girl",
+      "artists": [
+        "Yonusa"
+      ],
+      "artist_ids": [
+        "45WpLYN4jU4yxWZETz3gLK"
+      ],
+      "album": "Only you my girl",
+      "album_id": "3yF7df3UlVWwL6909yRLNg",
+      "duration_ms": 143069,
+      "is_local": false,
+      "is_playable": false,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333385+00:00",
+      "playability_market": "from_token",
+      "restrictions": {
+        "reason": "market"
+      },
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZHNC2314590"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 1,
+      "added_at": "2023-06-06T23:43:30Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "4FyesJzVpA39hbYvcseO2d",
+      "uri": "spotify:track:4FyesJzVpA39hbYvcseO2d",
+      "name": "Just Wanna Rock",
+      "artists": [
+        "Lil Uzi Vert"
+      ],
+      "artist_ids": [
+        "4O15NlyKLIASxsJ0PrXPfz"
+      ],
+      "album": "Just Wanna Rock",
+      "album_id": "2FD6g8bXEn2uQMYbeqqoCg",
+      "duration_ms": 123890,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333403+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAT22219211"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 2,
+      "added_at": "2023-06-06T23:44:29Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2LBqCSwhJGcFQeTHMVGwy3",
+      "uri": "spotify:track:2LBqCSwhJGcFQeTHMVGwy3",
+      "name": "Die For You",
+      "artists": [
+        "The Weeknd"
+      ],
+      "artist_ids": [
+        "1Xyo4u8uXC1ZmMpatF05PJ"
+      ],
+      "album": "Starboy",
+      "album_id": "4AdZV63ycxFLF6Hcol0QnB",
+      "duration_ms": 260253,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333410+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUG11600995"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 3,
+      "added_at": "2023-06-06T23:44:30Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0HYAsQwJIO6FLqpyTeD3l6",
+      "uri": "spotify:track:0HYAsQwJIO6FLqpyTeD3l6",
+      "name": "死ぬのがいいわ",
+      "artists": [
+        "Fujii Kaze"
+      ],
+      "artist_ids": [
+        "6bDWAcdtVR3WHz2xtiIPUi"
+      ],
+      "album": "HELP EVER HURT NEVER",
+      "album_id": "03QiFOKDh6xMiSTkOnsmMG",
+      "duration_ms": 185573,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333416+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPPO02000610"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 4,
+      "added_at": "2023-06-06T23:44:40Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2SabxRgV7VMc1LRHgw0HIo",
+      "uri": "spotify:track:2SabxRgV7VMc1LRHgw0HIo",
+      "name": "nuts (feat. rainy bear)",
+      "artists": [
+        "Lil Peep",
+        "rainy bear"
+      ],
+      "artist_ids": [
+        "2kCcBybjl3SAtIcwdWpUe3",
+        "080kPbQFzomkrfHW8U4XkZ"
+      ],
+      "album": "nuts (feat. rainy bear)",
+      "album_id": "6BLWg8PQC0yCeCeWSddKaI",
+      "duration_ms": 85360,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333423+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "UKELY2100069"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 5,
+      "added_at": "2023-06-06T23:45:33Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3LTwMQ9kkn5VVhP3jipBlR",
+      "uri": "spotify:track:3LTwMQ9kkn5VVhP3jipBlR",
+      "name": "Stigma",
+      "artists": [
+        "BTS"
+      ],
+      "artist_ids": [
+        "3Nrfpe0tUJi4K4DXYWgMUX"
+      ],
+      "album": "Wings",
+      "album_id": "1vhNGBTFoaSTLbHjPGFIlF",
+      "duration_ms": 216063,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333429+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "KRA381601895"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 6,
+      "added_at": "2023-06-06T23:45:37Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2bId06MUsxJqO7LoeLZoq5",
+      "uri": "spotify:track:2bId06MUsxJqO7LoeLZoq5",
+      "name": "Vegas (I Wanna Ride)",
+      "artists": [
+        "Joseline Hernandez"
+      ],
+      "artist_ids": [
+        "2PRMdXcZ3cQu57agSO2zDn"
+      ],
+      "album": "Vegas (I Wanna Ride)",
+      "album_id": "0Jjnv5tSd8p8HW7PCwSiHa",
+      "duration_ms": 220551,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333435+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QMVHD2100009"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 7,
+      "added_at": "2023-06-06T23:47:00Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5xrsb0itcY7WiEKBdnBhBQ",
+      "uri": "spotify:track:5xrsb0itcY7WiEKBdnBhBQ",
+      "name": "Yo Voy (Remix)",
+      "artists": [
+        "Thombs",
+        "B R O S S"
+      ],
+      "artist_ids": [
+        "4bGR05FEl1Y00iSlRPhoPM",
+        "0BpzGnPHUYcTcIdrOzJyy5"
+      ],
+      "album": "Yo Voy (Remix)",
+      "album_id": "1NbQB1TFn3puZrjYFGN1W8",
+      "duration_ms": 198332,
+      "is_local": false,
+      "is_playable": false,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333441+00:00",
+      "playability_market": "from_token",
+      "restrictions": {
+        "reason": "market"
+      },
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCAFO2136361"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 8,
+      "added_at": "2023-06-06T23:47:55Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0Xm8tw6qikotb8FAOZ2ks7",
+      "uri": "spotify:track:0Xm8tw6qikotb8FAOZ2ks7",
+      "name": "Guys My Age",
+      "artists": [
+        "Hey Violet"
+      ],
+      "artist_ids": [
+        "4JNfz6aO9ZFz0gp5GY88am"
+      ],
+      "album": "From The Outside",
+      "album_id": "6ZZbMKUghvClcRLF5pZT6Y",
+      "duration_ms": 213694,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333446+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUG11600812"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 9,
+      "added_at": "2023-06-06T23:48:20Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0fBSs3fRoh1yJcne77fdu9",
+      "uri": "spotify:track:0fBSs3fRoh1yJcne77fdu9",
+      "name": "Video Games",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "artist_ids": [
+        "00FQb4jTyendYWaN8pK0wa"
+      ],
+      "album": "Born To Die - The Paradise Edition",
+      "album_id": "5VoeRuTrGhTbKelUfwymwu",
+      "duration_ms": 281960,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333451+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBUM71111621"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 10,
+      "added_at": "2023-06-06T23:49:08Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "7zwn1eykZtZ5LODrf7c0tS",
+      "uri": "spotify:track:7zwn1eykZtZ5LODrf7c0tS",
+      "name": "You Get Me So High",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "artist_ids": [
+        "77SW9BnxLY8rJ0RciFqkHh"
+      ],
+      "album": "Hard To Imagine The Neighbourhood Ever Changing",
+      "album_id": "0ODLCdHBFVvKwJGeSfd1jy",
+      "duration_ms": 153000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333457+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USSM11707131"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 11,
+      "added_at": "2023-06-06T23:49:23Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5gDWsRxpJ2lZAffh5p7K0w",
+      "uri": "spotify:track:5gDWsRxpJ2lZAffh5p7K0w",
+      "name": "Stargirl Interlude",
+      "artists": [
+        "The Weeknd",
+        "Lana Del Rey"
+      ],
+      "artist_ids": [
+        "1Xyo4u8uXC1ZmMpatF05PJ",
+        "00FQb4jTyendYWaN8pK0wa"
+      ],
+      "album": "Starboy",
+      "album_id": "4AdZV63ycxFLF6Hcol0QnB",
+      "duration_ms": 111626,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333463+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUG11600986"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 12,
+      "added_at": "2023-06-06T23:57:23Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "14iN3o8ptQ8cFVZTEmyQRV",
+      "uri": "spotify:track:14iN3o8ptQ8cFVZTEmyQRV",
+      "name": "I Kissed A Girl",
+      "artists": [
+        "Katy Perry"
+      ],
+      "artist_ids": [
+        "6jJ0s89eD6GaHleKKya26X"
+      ],
+      "album": "One Of The Boys",
+      "album_id": "3OALgjCs6Lqw41853v4wEQ",
+      "duration_ms": 179640,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333469+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USCA20801738"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 13,
+      "added_at": "2023-06-06T23:58:35Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3b1635xagibchjaavUiuVZ",
+      "uri": "spotify:track:3b1635xagibchjaavUiuVZ",
+      "name": "I WANNA BE SAVED - REMIX",
+      "artists": [
+        "ENDarchive"
+      ],
+      "artist_ids": [
+        "7imGSQjHembdkWoB4iGOMG"
+      ],
+      "album": "I WANNA BE SAVED (REMIX)",
+      "album_id": "4CSEOyxJQY7W0U2pa3OE8K",
+      "duration_ms": 242163,
+      "is_local": false,
+      "is_playable": false,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333474+00:00",
+      "playability_market": "from_token",
+      "restrictions": {
+        "reason": "market"
+      },
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZK6P2362338"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 14,
+      "added_at": "2023-06-07T00:16:52Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2K7xn816oNHJZ0aVqdQsha",
+      "uri": "spotify:track:2K7xn816oNHJZ0aVqdQsha",
+      "name": "Softcore",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "artist_ids": [
+        "77SW9BnxLY8rJ0RciFqkHh"
+      ],
+      "album": "Hard To Imagine The Neighbourhood Ever Changing",
+      "album_id": "0ODLCdHBFVvKwJGeSfd1jy",
+      "duration_ms": 206280,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333480+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USSM11800523"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 15,
+      "added_at": "2023-06-07T00:18:38Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3uKqnQ0dGBcpovf9lV2nqg",
+      "uri": "spotify:track:3uKqnQ0dGBcpovf9lV2nqg",
+      "name": "I'm so crazy for youuu </3",
+      "artists": [
+        "Rebzyyx"
+      ],
+      "artist_ids": [
+        "6FfFBKjNgYYhHBiot04z1I"
+      ],
+      "album": "I'm so crazy for youuu </3",
+      "album_id": "3uW306euM0l6tAJpae90LS",
+      "duration_ms": 110133,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333486+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZES92129250"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 16,
+      "added_at": "2023-06-07T00:26:59Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "1QxcWlk8PivolUaWcpAoNq",
+      "uri": "spotify:track:1QxcWlk8PivolUaWcpAoNq",
+      "name": "Who Is She ?",
+      "artists": [
+        "I Monster"
+      ],
+      "artist_ids": [
+        "1CcPlAmcnJjC4FnaPVzv2v"
+      ],
+      "album": "Neveroddoreven",
+      "album_id": "0MNY21WYhxGWfT9WQzrZe5",
+      "duration_ms": 213373,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333490+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBDKA0300194"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 17,
+      "added_at": "2023-06-07T00:27:31Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2sCUDVNDIlZPDk8YUnvRHe",
+      "uri": "spotify:track:2sCUDVNDIlZPDk8YUnvRHe",
+      "name": "Pretty",
+      "artists": [
+        "Coco & Clair Clair",
+        "Okthxbb"
+      ],
+      "artist_ids": [
+        "5FkMS3KgG0cjiRm250NFTJ",
+        "2KexnW3KsCks2O8cXonjG6"
+      ],
+      "album": "Pretty",
+      "album_id": "3SwkEbseZlPzgN5PIJqYV4",
+      "duration_ms": 224343,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333496+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZANL1753729"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 18,
+      "added_at": "2023-06-07T00:28:29Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "06tNJ27nVxbDwhiQMChWyr",
+      "uri": "spotify:track:06tNJ27nVxbDwhiQMChWyr",
+      "name": "GOOD LOYAL THOTS",
+      "artists": [
+        "Odetari"
+      ],
+      "artist_ids": [
+        "7ITMCzIU9uII8gwRg8JAhc"
+      ],
+      "album": "GOOD LOYAL THOTS",
+      "album_id": "0uj4fkv8FHhc7sZyxMnAAw",
+      "duration_ms": 102556,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333502+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZES92330937"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 19,
+      "added_at": "2023-06-30T16:28:33Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "7E9kejvFw8NDfuu4y3hqkp",
+      "uri": "spotify:track:7E9kejvFw8NDfuu4y3hqkp",
+      "name": "LOOK DON’T TOUCH (w/ cade clair)",
+      "artists": [
+        "Odetari",
+        "cade clair"
+      ],
+      "artist_ids": [
+        "7ITMCzIU9uII8gwRg8JAhc",
+        "0647ep4AirMtU3Iq9YcBXm"
+      ],
+      "album": "LOOK DON’T TOUCH (w/ cade clair)",
+      "album_id": "5MkgYSsxCsItpmkgkhDl0P",
+      "duration_ms": 138240,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333508+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZVFR2301356"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 20,
+      "added_at": "2023-08-08T03:19:02Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5dPy1CCYQ04xaQHpajf5CY",
+      "uri": "spotify:track:5dPy1CCYQ04xaQHpajf5CY",
+      "name": "The Lost Soul Down",
+      "artists": [
+        "NBSPLV"
+      ],
+      "artist_ids": [
+        "61TQfpvTjHYQjPrvtJPwVa"
+      ],
+      "album": "The Lost Soul Down",
+      "album_id": "733oNIsRbdeXYvZNoFCHmh",
+      "duration_ms": 192940,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333514+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "FRX452396093"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 21,
+      "added_at": "2023-08-17T13:50:19Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0NaUT74rJ0NHS62fewzatU",
+      "uri": "spotify:track:0NaUT74rJ0NHS62fewzatU",
+      "name": "I LOVE YOU HOE (w/ 9lives)",
+      "artists": [
+        "Odetari",
+        "9lives"
+      ],
+      "artist_ids": [
+        "7ITMCzIU9uII8gwRg8JAhc",
+        "2MQN1o9W3ULxdT38vj8g4Q"
+      ],
+      "album": "3x3",
+      "album_id": "32BvlHf3nCW7cOTH970V7t",
+      "duration_ms": 126600,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333520+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZVFR2301453"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 22,
+      "added_at": "2023-09-18T00:40:04Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3SpRtNO7GKWaFyWydXArvn",
+      "uri": "spotify:track:3SpRtNO7GKWaFyWydXArvn",
+      "name": "astrid",
+      "artists": [
+        "glaive"
+      ],
+      "artist_ids": [
+        "4cJKDGSv4Dz9QycXYmo565"
+      ],
+      "album": "cypress grove",
+      "album_id": "0cF9M8eWDJfgbf0XtyrTL9",
+      "duration_ms": 101938,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333525+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZHN92050250"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 23,
+      "added_at": "2023-09-18T00:40:36Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3dYD57lRAUcMHufyqn9GcI",
+      "uri": "spotify:track:3dYD57lRAUcMHufyqn9GcI",
+      "name": "Take Me To Church",
+      "artists": [
+        "Hozier"
+      ],
+      "artist_ids": [
+        "2FXC3k01G6Gw61bmprjgqS"
+      ],
+      "album": "Hozier",
+      "album_id": "0Uv83rRhY5QvHKkQoULRKk",
+      "duration_ms": 241688,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333530+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "IEACJ1300031"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 24,
+      "added_at": "2023-09-18T00:41:28Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "55GBAYnFVVWFrlsepfCH1V",
+      "uri": "spotify:track:55GBAYnFVVWFrlsepfCH1V",
+      "name": "My Girl",
+      "artists": [
+        "TOMÓRROW",
+        "Shiloh Dynasty"
+      ],
+      "artist_ids": [
+        "0mmG7ASfGRWIZVC492wpjs",
+        "1wxPItEzr7U7rGSMPqZ25r"
+      ],
+      "album": "Last Love 5",
+      "album_id": "4HXZT7NlGTdQjWxkxyaQw8",
+      "duration_ms": 241115,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333536+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "FRX201985623"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 25,
+      "added_at": "2023-09-18T00:42:44Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2Lhdl74nwwVGOE2Gv35QuK",
+      "uri": "spotify:track:2Lhdl74nwwVGOE2Gv35QuK",
+      "name": "Cupid's Chokehold / Breakfast in America",
+      "artists": [
+        "Gym Class Heroes"
+      ],
+      "artist_ids": [
+        "4IJczjB0fJ04gs4uvP0Fli"
+      ],
+      "album": "The Papercut Chronicles",
+      "album_id": "4Ug3M4a8wAEebndVIF65fX",
+      "duration_ms": 243773,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333541+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US56V0407211"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 26,
+      "added_at": "2023-09-18T00:45:03Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2aWVaW1p2kUc5yuKwBmRJi",
+      "uri": "spotify:track:2aWVaW1p2kUc5yuKwBmRJi",
+      "name": "I WANNA SEE SOME ASS (feat. jetsonmade)",
+      "artists": [
+        "Jack Harlow",
+        "jetsonmade"
+      ],
+      "artist_ids": [
+        "2LIk90788K0zvyj2JJVwkJ",
+        "0UcXjTpzt0DmIwPSNwlJfF"
+      ],
+      "album": "Sweet Action",
+      "album_id": "7AaqMMiYMvnMB3RcS8u3EY",
+      "duration_ms": 125302,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333547+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAT22001019"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 27,
+      "added_at": "2023-12-30T22:33:47Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5EcejFT18sRlINSUm9UrN2",
+      "uri": "spotify:track:5EcejFT18sRlINSUm9UrN2",
+      "name": "CHIPI CHIPI CHAPA CHAPA PHONK",
+      "artists": [
+        "Lyamev"
+      ],
+      "artist_ids": [
+        "66JRvwn4ZWl96JJauc7xXa"
+      ],
+      "album": "CHIPI CHIPI CHAPA CHAPA PHONK",
+      "album_id": "3DBq5ATRCN44y57HL3HCzl",
+      "duration_ms": 81600,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333552+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QMFMG2362045"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 28,
+      "added_at": "2024-01-06T04:31:57Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3NqBxTOMCJ3zW9CIP51td4",
+      "uri": "spotify:track:3NqBxTOMCJ3zW9CIP51td4",
+      "name": "Jugaste y Sufrí",
+      "artists": [
+        "Eslabon Armado",
+        "DannyLux"
+      ],
+      "artist_ids": [
+        "0XeEobZplHxzM9QzFQWLiR",
+        "6ElqtIfQsAkEYypgfJIjeK"
+      ],
+      "album": "Corta Venas",
+      "album_id": "7C8Wi2KmO6MqPYZqNuhZ1W",
+      "duration_ms": 275194,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333557+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USE7D2000268"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 29,
+      "added_at": "2024-01-06T04:32:19Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "6G2xXQRSZlEzYsUEb3uvuR",
+      "uri": "spotify:track:6G2xXQRSZlEzYsUEb3uvuR",
+      "name": "Está Dañada",
+      "artists": [
+        "Ivan Cornejo"
+      ],
+      "artist_ids": [
+        "6PH3FLQAxtqYy46Zv08bpV"
+      ],
+      "album": "Alma Vacía",
+      "album_id": "4DmITPOATTsiWEWtJrPqkk",
+      "duration_ms": 214148,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333562+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZMFV2000188"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 30,
+      "added_at": "2024-01-06T04:32:45Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3dnP0JxCgygwQH9Gm7q7nb",
+      "uri": "spotify:track:3dnP0JxCgygwQH9Gm7q7nb",
+      "name": "Ella Baila Sola",
+      "artists": [
+        "Eslabon Armado",
+        "Peso Pluma"
+      ],
+      "artist_ids": [
+        "0XeEobZplHxzM9QzFQWLiR",
+        "12GqGscKJx3aE4t07u7eVZ"
+      ],
+      "album": "Ella Baila Sola",
+      "album_id": "3Mm1P5CEEAiuJqBclr2EyU",
+      "duration_ms": 165671,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333568+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USE7D2300007"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 31,
+      "added_at": "2024-01-06T04:33:19Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5izX3yhDZHqQFi8p2m6RHi",
+      "uri": "spotify:track:5izX3yhDZHqQFi8p2m6RHi",
+      "name": "Don't Go Insane",
+      "artists": [
+        "DPR IAN"
+      ],
+      "artist_ids": [
+        "2o8gT0fQmFxGNbowbdgeZe"
+      ],
+      "album": "Don't Go Insane",
+      "album_id": "4GLbvgylMSGQ87JZL0TER1",
+      "duration_ms": 204880,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333574+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QMBZ92331724"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 32,
+      "added_at": "2024-02-05T19:39:23Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "7bPWdJgx8vek7S5i5yAtvG",
+      "uri": "spotify:track:7bPWdJgx8vek7S5i5yAtvG",
+      "name": "Chemtrails Over The Country Club",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "artist_ids": [
+        "00FQb4jTyendYWaN8pK0wa"
+      ],
+      "album": "Chemtrails Over The Country Club",
+      "album_id": "6QeosPQpJckkW0Obir5RT8",
+      "duration_ms": 271176,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333579+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBUM72006081"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 33,
+      "added_at": "2024-02-05T19:40:04Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0Ot6e3wYVQQ1Us9PM977jE",
+      "uri": "spotify:track:0Ot6e3wYVQQ1Us9PM977jE",
+      "name": "A Little Death",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "artist_ids": [
+        "77SW9BnxLY8rJ0RciFqkHh"
+      ],
+      "album": "Thank You,",
+      "album_id": "5MOCeDoizSpQ4FnpX8VFky",
+      "duration_ms": 209706,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333584+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USSM11206332"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 34,
+      "added_at": "2024-02-05T19:40:23Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "09riz9pAPJyYYDVynE5xxY",
+      "uri": "spotify:track:09riz9pAPJyYYDVynE5xxY",
+      "name": "1000 Blunts",
+      "artists": [
+        "$uicideboy$"
+      ],
+      "artist_ids": [
+        "1VPmR4DJC1PlOtd0IADAO0"
+      ],
+      "album": "Sing Me a Lullaby, My Sweet Temptation",
+      "album_id": "3elJRIffdqvypuxoDND2Q3",
+      "duration_ms": 175476,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333589+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZAPK2000271"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 35,
+      "added_at": "2024-02-05T19:40:29Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "240audWazVjwvwh7XwfSZE",
+      "uri": "spotify:track:240audWazVjwvwh7XwfSZE",
+      "name": "For the Last Time",
+      "artists": [
+        "$uicideboy$"
+      ],
+      "artist_ids": [
+        "1VPmR4DJC1PlOtd0IADAO0"
+      ],
+      "album": "For the Last Time",
+      "album_id": "4CcyRnFW6Vgf372ca3xFGR",
+      "duration_ms": 156081,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333595+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM8DG1703420"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 36,
+      "added_at": "2024-02-05T19:41:14Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "62PTSIy3Y23c4TNeLRnm21",
+      "uri": "spotify:track:62PTSIy3Y23c4TNeLRnm21",
+      "name": "Trash Magic",
+      "artists": [
+        "For K"
+      ],
+      "artist_ids": [
+        "2nKo6tfo9O3YUxC1hBxfjZ"
+      ],
+      "album": "Cherry Cola",
+      "album_id": "1Yqj2LJOnn9fjSq8pZCbs3",
+      "duration_ms": 315334,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333600+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZXLZ2365385"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 37,
+      "added_at": "2024-02-05T19:41:34Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2YSzYUF3jWqb9YP9VXmpjE",
+      "uri": "spotify:track:2YSzYUF3jWqb9YP9VXmpjE",
+      "name": "IDGAF (feat. Yeat)",
+      "artists": [
+        "Drake",
+        "Yeat"
+      ],
+      "artist_ids": [
+        "3TVXtAsR1Inumwj472S9r4",
+        "3qiHUAX7zY4Qnjx8TNUzVx"
+      ],
+      "album": "For All The Dogs",
+      "album_id": "4czdORdCWP9umpbhFXK2fW",
+      "duration_ms": 260111,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333605+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUG12306072"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 38,
+      "added_at": "2024-02-05T19:41:53Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2KnuaZYoGzDoHiBTNYOTXG",
+      "uri": "spotify:track:2KnuaZYoGzDoHiBTNYOTXG",
+      "name": "Billie Bossa Nova",
+      "artists": [
+        "Billie Eilish"
+      ],
+      "artist_ids": [
+        "6qqNVTkY8uBg9cP3Jd7DAH"
+      ],
+      "album": "Happier Than Ever",
+      "album_id": "0JGOiO34nwfUdDrD612dOp",
+      "duration_ms": 196730,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333610+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM72105927"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 39,
+      "added_at": "2024-02-05T19:42:07Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5RQZkuAuJ9rdkvGBnEPGdE",
+      "uri": "spotify:track:5RQZkuAuJ9rdkvGBnEPGdE",
+      "name": "i loved (mio)",
+      "artists": [
+        "korwi"
+      ],
+      "artist_ids": [
+        "2SRjE14TpAbHHNe7zaS1XW"
+      ],
+      "album": "i loved (mio)",
+      "album_id": "7FXonuhDqiBhO31HpvqLUz",
+      "duration_ms": 143487,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333614+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZWFE2381104"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 40,
+      "added_at": "2024-02-05T19:42:33Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "7iqQz931tn59mK6IZ3knRx",
+      "uri": "spotify:track:7iqQz931tn59mK6IZ3knRx",
+      "name": "Dealer",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "artist_ids": [
+        "00FQb4jTyendYWaN8pK0wa"
+      ],
+      "album": "Blue Banisters",
+      "album_id": "2wwCc6fcyhp1tfY3J6Javr",
+      "duration_ms": 274293,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333619+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBUM72104279"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 41,
+      "added_at": "2024-02-05T19:42:52Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3Fj47GNK2kUF0uaEDgXLaD",
+      "uri": "spotify:track:3Fj47GNK2kUF0uaEDgXLaD",
+      "name": "wish you were gay",
+      "artists": [
+        "Billie Eilish"
+      ],
+      "artist_ids": [
+        "6qqNVTkY8uBg9cP3Jd7DAH"
+      ],
+      "album": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+      "album_id": "0S0KGZnfBGSIssfF54WSJh",
+      "duration_ms": 221543,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333625+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM71900767"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 42,
+      "added_at": "2024-02-05T19:43:09Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "7CyPwkp0oE8Ro9Dd5CUDjW",
+      "uri": "spotify:track:7CyPwkp0oE8Ro9Dd5CUDjW",
+      "name": "One Of The Girls (with JENNIE, Lily Rose Depp)",
+      "artists": [
+        "The Weeknd",
+        "JENNIE",
+        "Lily-Rose Depp"
+      ],
+      "artist_ids": [
+        "1Xyo4u8uXC1ZmMpatF05PJ",
+        "250b0Wlc5Vk0CoUsaCY84M",
+        "1pBLC0qVRTB5zVMuteQ9jJ"
+      ],
+      "album": "The Idol Episode 4 (Music from the HBO Original Series)",
+      "album_id": "7tzVd1fwkxsorytCBjEJkU",
+      "duration_ms": 244684,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333630+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUG12303881"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 43,
+      "added_at": "2024-02-05T19:43:20Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "34Yl756FwYuZldE9xnshj5",
+      "uri": "spotify:track:34Yl756FwYuZldE9xnshj5",
+      "name": "if u think i'm pretty",
+      "artists": [
+        "Artemas"
+      ],
+      "artist_ids": [
+        "0PCCGZ0wGLizHt2KZ7hhA2"
+      ],
+      "album": "if u think i'm pretty",
+      "album_id": "4bH2fufFWKIdtVbOI8em1u",
+      "duration_ms": 128205,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333635+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTB92397158"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 44,
+      "added_at": "2024-02-05T19:43:29Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0YsGMHid6sFq5PcToe3JZE",
+      "uri": "spotify:track:0YsGMHid6sFq5PcToe3JZE",
+      "name": "Les",
+      "artists": [
+        "Childish Gambino"
+      ],
+      "artist_ids": [
+        "73sIBHcqh3Z3NyqHKZ7FOL"
+      ],
+      "album": "Camp",
+      "album_id": "2nkHPk6e7TgemWh07yFHxh",
+      "duration_ms": 317293,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333641+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USYAH1100353"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 45,
+      "added_at": "2024-02-05T19:43:49Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "6uTPdRrEDeH8Fyg5L5qmeU",
+      "uri": "spotify:track:6uTPdRrEDeH8Fyg5L5qmeU",
+      "name": "Never Lose Me",
+      "artists": [
+        "Flo Milli"
+      ],
+      "artist_ids": [
+        "08PvCOlef4xdOr20jFSTPd"
+      ],
+      "album": "Never Lose Me",
+      "album_id": "4K5YnziH8o3NoEsxv8zviL",
+      "duration_ms": 125901,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333647+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRC12303379"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 46,
+      "added_at": "2024-02-05T19:44:53Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3ZaEs1O8BG581qYPHpQ8d6",
+      "uri": "spotify:track:3ZaEs1O8BG581qYPHpQ8d6",
+      "name": "I Smoked Away My Brain (I'm God x Demons Mashup) (feat. Imogen Heap & Clams Casino)",
+      "artists": [
+        "A$AP Rocky",
+        "Imogen Heap",
+        "Clams Casino"
+      ],
+      "artist_ids": [
+        "13ubrt8QOOCPljQ2FL1Kca",
+        "6Xb4ezwoAQC4516kI89nWz",
+        "5vSQUyT33qxr1xAX2Tkf3A"
+      ],
+      "album": "I Smoked Away My Brain (I'm God x Demons Mashup) (feat. Imogen Heap & Clams Casino)",
+      "album_id": "3eb4GbFzAMjgoRAuuSkoLo",
+      "duration_ms": 190285,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333654+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRC12302098"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 47,
+      "added_at": "2024-02-05T19:45:56Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2xql0pid3EUwW38AsywxhV",
+      "uri": "spotify:track:2xql0pid3EUwW38AsywxhV",
+      "name": "Reflections",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "artist_ids": [
+        "77SW9BnxLY8rJ0RciFqkHh"
+      ],
+      "album": "Hard To Imagine The Neighbourhood Ever Changing",
+      "album_id": "0ODLCdHBFVvKwJGeSfd1jy",
+      "duration_ms": 244013,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333659+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USSM11800527"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 48,
+      "added_at": "2024-02-05T19:46:11Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0zo4aX57COch7Wh3NRImTM",
+      "uri": "spotify:track:0zo4aX57COch7Wh3NRImTM",
+      "name": "Heartbeat",
+      "artists": [
+        "Childish Gambino"
+      ],
+      "artist_ids": [
+        "73sIBHcqh3Z3NyqHKZ7FOL"
+      ],
+      "album": "Camp",
+      "album_id": "2nkHPk6e7TgemWh07yFHxh",
+      "duration_ms": 269840,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333664+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USYAH1100351"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 49,
+      "added_at": "2024-02-05T19:46:20Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5TRPicyLGbAF2LGBFbHGvO",
+      "uri": "spotify:track:5TRPicyLGbAF2LGBFbHGvO",
+      "name": "Flashing Lights",
+      "artists": [
+        "Kanye West",
+        "Dwele"
+      ],
+      "artist_ids": [
+        "5K4W6rqBFWDnAN6FQUkS6x",
+        "7u6LfVyYpEzMpHLL7jTyvU"
+      ],
+      "album": "Graduation",
+      "album_id": "4SZko61aMnmgvNhfhgTuD3",
+      "duration_ms": 237506,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333670+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM70749095"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 50,
+      "added_at": "2024-02-05T19:48:39Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3sLTYBYs6lJsFK84t2X7wt",
+      "uri": "spotify:track:3sLTYBYs6lJsFK84t2X7wt",
+      "name": "Bathroom",
+      "artists": [
+        "Montell Fish"
+      ],
+      "artist_ids": [
+        "5nvWOyAkfNgVLKESq4fOj2"
+      ],
+      "album": "Her Love Still Haunts Me Like a Ghost",
+      "album_id": "3q6BNwqgHKVzXzAv2ZV6tD",
+      "duration_ms": 208000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333675+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZVBE2200015"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 51,
+      "added_at": "2024-02-05T19:49:30Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "4YQgOgIElFtEvwJQ9ArWL7",
+      "uri": "spotify:track:4YQgOgIElFtEvwJQ9ArWL7",
+      "name": "FΛSHION",
+      "artists": [
+        "Britney Manson"
+      ],
+      "artist_ids": [
+        "7GtPtPbDC5CLNzSNxVpqaf"
+      ],
+      "album": "FΛSHION",
+      "album_id": "7umRaDZ9FqTaL2EWZvGMEX",
+      "duration_ms": 146531,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333680+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "RUB862300027"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 52,
+      "added_at": "2024-02-05T19:49:35Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "26wxtmoH4uPUF1n5VlPxMc",
+      "uri": "spotify:track:26wxtmoH4uPUF1n5VlPxMc",
+      "name": "HYPNOTIC DATA",
+      "artists": [
+        "Odetari"
+      ],
+      "artist_ids": [
+        "7ITMCzIU9uII8gwRg8JAhc"
+      ],
+      "album": "XIII SORROWS",
+      "album_id": "7dfODAnexuCQljq6ewTjtB",
+      "duration_ms": 128738,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333686+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZVFR2301571"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 53,
+      "added_at": "2024-02-05T19:49:36Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "4D1k6x4MXTaSnljSvAXhaf",
+      "uri": "spotify:track:4D1k6x4MXTaSnljSvAXhaf",
+      "name": "GMFU (w/ 6arelyhuman)",
+      "artists": [
+        "Odetari",
+        "6arelyhuman"
+      ],
+      "artist_ids": [
+        "7ITMCzIU9uII8gwRg8JAhc",
+        "1oYXEVbGh1L7EWGm9C68cN"
+      ],
+      "album": "GMFU (w/ 6arelyhuman)",
+      "album_id": "0BkF8h20ihtHhQrvhg7b4E",
+      "duration_ms": 127741,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333692+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZVFR2301503"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 54,
+      "added_at": "2024-02-05T19:49:45Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "6Ql2mpc1EbGp0GI6CbaGT4",
+      "uri": "spotify:track:6Ql2mpc1EbGp0GI6CbaGT4",
+      "name": "vampire heart",
+      "artists": [
+        "Isak Roen",
+        "Key Kelly"
+      ],
+      "artist_ids": [
+        "5QMXdarD6sqSoapAEX51x8",
+        "7tlCdVZ037kAOuupObsQss"
+      ],
+      "album": "vampire heart",
+      "album_id": "778RLWDdeeU7mudGxRLyQV",
+      "duration_ms": 144000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333698+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZDA82339573"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 55,
+      "added_at": "2024-02-05T19:49:50Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5wXLg0zTYulEeNZ8wSZn6U",
+      "uri": "spotify:track:5wXLg0zTYulEeNZ8wSZn6U",
+      "name": "Sun Down, I'm Up - Sped Up & Pitched",
+      "artists": [
+        "Lil Yawh",
+        "Cryjng"
+      ],
+      "artist_ids": [
+        "50vMVpuLqxVjxvO84cgKRW",
+        "7JTq755rsKBR5quNKYD4Ku"
+      ],
+      "album": "Sun Down, I'm Up (Sped Up & Pitched)",
+      "album_id": "7vaREwP3zsWPRNxnFyzhQv",
+      "duration_ms": 95971,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333704+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZK6P2246065"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 56,
+      "added_at": "2024-02-05T19:50:18Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "55n5kEar6hN5QOv1xbb8f7",
+      "uri": "spotify:track:55n5kEar6hN5QOv1xbb8f7",
+      "name": "XOXO (Kisses Hugs)",
+      "artists": [
+        "6arelyhuman",
+        "horrormovies",
+        "Pixel Hood"
+      ],
+      "artist_ids": [
+        "1oYXEVbGh1L7EWGm9C68cN",
+        "3FUMIWMYKoR9VlmLxrzIjA",
+        "5sOZjYVTlB5DnPULR6NMMh"
+      ],
+      "album": "Myspace Addiction",
+      "album_id": "2Q2ZtKYsGAtTdnqSPWaA1S",
+      "duration_ms": 130785,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333711+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "SE6XW2283148"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 57,
+      "added_at": "2024-02-05T19:50:58Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "1FKqhy26Yyu6jeCgbVJraj",
+      "uri": "spotify:track:1FKqhy26Yyu6jeCgbVJraj",
+      "name": "MOVE YO BODY",
+      "artists": [
+        "Bryansanon"
+      ],
+      "artist_ids": [
+        "4Gi918o3VYKKgw6WWWs36s"
+      ],
+      "album": "MOVE YO BODY",
+      "album_id": "0PiWi303xIJnEx5FxBmx0f",
+      "duration_ms": 128182,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333716+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZWFJ2327649"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 58,
+      "added_at": "2024-02-05T19:51:03Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0b6xZk9f96N77BfmYWnQNC",
+      "uri": "spotify:track:0b6xZk9f96N77BfmYWnQNC",
+      "name": "Mama's Boy",
+      "artists": [
+        "Dominic Fike"
+      ],
+      "artist_ids": [
+        "6USv9qhCn6zfxlBQIYJ9qs"
+      ],
+      "album": "Sunburn",
+      "album_id": "2T7LuxZRr6SQMgABLtoYTH",
+      "duration_ms": 155721,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333722+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USQX92301820"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 59,
+      "added_at": "2024-02-05T19:51:06Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3dtzk6pwRzb9OTlInQGEdo",
+      "uri": "spotify:track:3dtzk6pwRzb9OTlInQGEdo",
+      "name": "IT GIRL - Sped up Version",
+      "artists": [
+        "Aliyah's Interlude"
+      ],
+      "artist_ids": [
+        "7maQENQfaF8xDdEJp4i545"
+      ],
+      "album": "IT GIRL (Sped up Version)",
+      "album_id": "6Vo7CAjDxSElpcVrAklmMp",
+      "duration_ms": 155538,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333726+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTB22394231"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 60,
+      "added_at": "2024-02-05T19:52:24Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5t3Vk8bRKylx4fjj7qlbib",
+      "uri": "spotify:track:5t3Vk8bRKylx4fjj7qlbib",
+      "name": "bitches broken hearts",
+      "artists": [
+        "Billie Eilish"
+      ],
+      "artist_ids": [
+        "6qqNVTkY8uBg9cP3Jd7DAH"
+      ],
+      "album": "bitches broken hearts",
+      "album_id": "1Z0XtKcevvITZ5ydimkYcx",
+      "duration_ms": 176471,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333732+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM71803745"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 61,
+      "added_at": "2024-02-05T19:52:32Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0kEZlJh4mK1QRfb3CT5LPk",
+      "uri": "spotify:track:0kEZlJh4mK1QRfb3CT5LPk",
+      "name": "Kill Yourself (Part III)",
+      "artists": [
+        "$uicideboy$"
+      ],
+      "artist_ids": [
+        "1VPmR4DJC1PlOtd0IADAO0"
+      ],
+      "album": "My Liver Will Handle What My Heart Can't",
+      "album_id": "2VrpzWjnsiELWKXOJAFhme",
+      "duration_ms": 145078,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333737+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM8DG1600552"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 62,
+      "added_at": "2024-02-05T19:52:43Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "4EDijkJdHBZZ0GwJ12iTAj",
+      "uri": "spotify:track:4EDijkJdHBZZ0GwJ12iTAj",
+      "name": "Stargirl Interlude",
+      "artists": [
+        "The Weeknd",
+        "Lana Del Rey"
+      ],
+      "artist_ids": [
+        "1Xyo4u8uXC1ZmMpatF05PJ",
+        "00FQb4jTyendYWaN8pK0wa"
+      ],
+      "album": "Starboy",
+      "album_id": "2ODvWsOgouMbaA5xf0RkJe",
+      "duration_ms": 111640,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333777+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUG11601002"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 63,
+      "added_at": "2024-02-05T19:52:47Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5XeFesFbtLpXzIVDNQP22n",
+      "uri": "spotify:track:5XeFesFbtLpXzIVDNQP22n",
+      "name": "I Wanna Be Yours",
+      "artists": [
+        "Arctic Monkeys"
+      ],
+      "artist_ids": [
+        "7Ln80lUS6He07XvHI8qqHH"
+      ],
+      "album": "AM",
+      "album_id": "78bpIziExqiI9qztvNFlQu",
+      "duration_ms": 183956,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333782+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBCEL1300373"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 64,
+      "added_at": "2024-02-05T19:52:53Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0SpkyS1Q4MD8GaVcP5YjT4",
+      "uri": "spotify:track:0SpkyS1Q4MD8GaVcP5YjT4",
+      "name": "Sunsetz",
+      "artists": [
+        "Cigarettes After Sex"
+      ],
+      "artist_ids": [
+        "1QAJqy2dA3ihHBFIHRphZj"
+      ],
+      "album": "Cigarettes After Sex",
+      "album_id": "2mxFsS5yylSTHNivV53HoA",
+      "duration_ms": 215150,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333800+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USBQU1700033"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 65,
+      "added_at": "2024-02-05T19:52:57Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0bmVH05tjN9jVh3kB1TfpR",
+      "uri": "spotify:track:0bmVH05tjN9jVh3kB1TfpR",
+      "name": "In This Darkness",
+      "artists": [
+        "Clara La San"
+      ],
+      "artist_ids": [
+        "3u65Tx20y4WqxO7W7khEhj"
+      ],
+      "album": "In This Darkness",
+      "album_id": "1mDPBagNyFaAuiTT7kUJBQ",
+      "duration_ms": 197000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333804+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZFZ62368273"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 66,
+      "added_at": "2024-02-05T19:53:02Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0RP3Qjp1QhIjhtG7gYoBqn",
+      "uri": "spotify:track:0RP3Qjp1QhIjhtG7gYoBqn",
+      "name": "Trouble Maker",
+      "artists": [
+        "Trouble Maker"
+      ],
+      "artist_ids": [
+        "0ztjVBmFk6OuHq6XBBwMI9"
+      ],
+      "album": "Trouble Maker",
+      "album_id": "130MEXfaPjOmSkE18F9rJm",
+      "duration_ms": 219637,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333810+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "KRA391100418"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 67,
+      "added_at": "2024-02-05T19:53:09Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0eFMbKCRw8KByXyWBw8WO7",
+      "uri": "spotify:track:0eFMbKCRw8KByXyWBw8WO7",
+      "name": "Still With You",
+      "artists": [
+        "Jung Kook"
+      ],
+      "artist_ids": [
+        "6HaGTQPmzraVmaVxvz6EUc"
+      ],
+      "album": "Still With You",
+      "album_id": "0i3baFZqWSrjjgTWrhKunB",
+      "duration_ms": 239905,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333815+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM6N22094716"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 68,
+      "added_at": "2024-02-05T19:53:25Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5dntGTbUtmUO239wQ0k3yM",
+      "uri": "spotify:track:5dntGTbUtmUO239wQ0k3yM",
+      "name": "Mmmh",
+      "artists": [
+        "KAI"
+      ],
+      "artist_ids": [
+        "6iVo62B0bdTknRcrktCmak"
+      ],
+      "album": "KAI - The 1st Mini Album",
+      "album_id": "6xpxMAUhk8hiDTa5zT7F86",
+      "duration_ms": 192346,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333820+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "KRA302000602"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 69,
+      "added_at": "2024-02-05T19:53:38Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "6ArK3RtQGmvDV63sUnPHRN",
+      "uri": "spotify:track:6ArK3RtQGmvDV63sUnPHRN",
+      "name": "your favorite dress",
+      "artists": [
+        "Lil Peep",
+        "Lil Tracy"
+      ],
+      "artist_ids": [
+        "2kCcBybjl3SAtIcwdWpUe3",
+        "5g63iWaMJ2UrkZMkCC8dMi"
+      ],
+      "album": "CASTLES II",
+      "album_id": "3XoCzKMQ3rOk06y6u0GWCZ",
+      "duration_ms": 177386,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333825+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "UKELY2100034"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 70,
+      "added_at": "2024-02-05T19:53:54Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "6b37xrsNCWYIUphFBazqD6",
+      "uri": "spotify:track:6b37xrsNCWYIUphFBazqD6",
+      "name": "Me Gustas Tu",
+      "artists": [
+        "Manu Chao"
+      ],
+      "artist_ids": [
+        "6wH6iStAh4KIaWfuhf0NYM"
+      ],
+      "album": "Próxima Estación: Esperanza",
+      "album_id": "4t1LLdXiWTfoywqricztFo",
+      "duration_ms": 239986,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333830+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "FR84R0000004"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 71,
+      "added_at": "2024-02-05T19:54:54Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "68Dni7IE4VyPkTOH9mRWHr",
+      "uri": "spotify:track:68Dni7IE4VyPkTOH9mRWHr",
+      "name": "No Role Modelz",
+      "artists": [
+        "J. Cole"
+      ],
+      "artist_ids": [
+        "6l3HvQ5sa6mXTsMTB19rO5"
+      ],
+      "album": "2014 Forest Hills Drive",
+      "album_id": "0UMMIkurRUmkruZ3KGBLtG",
+      "duration_ms": 292799,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333836+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USQX91402598"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 72,
+      "added_at": "2024-02-05T19:54:57Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "03f7xZmt2wHCIDJBFPK8G4",
+      "uri": "spotify:track:03f7xZmt2wHCIDJBFPK8G4",
+      "name": "Soap",
+      "artists": [
+        "Melanie Martinez"
+      ],
+      "artist_ids": [
+        "63yrD80RY3RNEM2YDpUpO8"
+      ],
+      "album": "Cry Baby (Deluxe Edition)",
+      "album_id": "5JpH5T1sCYnUyZD6TM0QaY",
+      "duration_ms": 209426,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333840+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAT21501777"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 73,
+      "added_at": "2024-02-05T19:55:00Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "25FTMokYEbEWHEdss5JLZS",
+      "uri": "spotify:track:25FTMokYEbEWHEdss5JLZS",
+      "name": "Teenage Dirtbag",
+      "artists": [
+        "Wheatus"
+      ],
+      "artist_ids": [
+        "4mYFgEjpQT4IKOrjOUKyXu"
+      ],
+      "album": "Wheatus",
+      "album_id": "3xmKWmqJFoXS22tePO3mgd",
+      "duration_ms": 241666,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333845+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USSM10008431"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 74,
+      "added_at": "2024-02-05T19:55:26Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5mjYQaktjmjcMKcUIcqz4s",
+      "uri": "spotify:track:5mjYQaktjmjcMKcUIcqz4s",
+      "name": "Strangers",
+      "artists": [
+        "Kenya Grace"
+      ],
+      "artist_ids": [
+        "7uMDnSZyUYNBPLhPMNuaM2"
+      ],
+      "album": "Strangers",
+      "album_id": "18ogtNq9F7DmMkNYO6Xb4k",
+      "duration_ms": 172964,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333850+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USWB12305048"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 75,
+      "added_at": "2024-02-05T19:55:41Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "37vVp2sWHuuIBOSl1NswP6",
+      "uri": "spotify:track:37vVp2sWHuuIBOSl1NswP6",
+      "name": "i'm yours",
+      "artists": [
+        "Isabel LaRosa"
+      ],
+      "artist_ids": [
+        "5arKwJZEvT5uKq4o0JfqR4"
+      ],
+      "album": "i'm yours",
+      "album_id": "3Q25UtV9pHu7onNcKwmmZ3",
+      "duration_ms": 145667,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333856+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRC12203917"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 76,
+      "added_at": "2024-02-05T19:56:07Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2pEPPPRq63JuRyxkrgxc3y",
+      "uri": "spotify:track:2pEPPPRq63JuRyxkrgxc3y",
+      "name": "Jealous Girl",
+      "artists": [
+        "Lukas Ruth"
+      ],
+      "artist_ids": [
+        "4FxLqKObOwYdiGJ2Ya0N5S"
+      ],
+      "album": "Jealous Girl",
+      "album_id": "0Jm38BxsS3vs7ErT0E3XL7",
+      "duration_ms": 169280,
+      "is_local": false,
+      "is_playable": false,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333861+00:00",
+      "playability_market": "from_token",
+      "restrictions": {
+        "reason": "market"
+      },
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBWUL2359510"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 77,
+      "added_at": "2024-02-05T19:59:45Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2r7BPog74oaTG5shNYiUnV",
+      "uri": "spotify:track:2r7BPog74oaTG5shNYiUnV",
+      "name": "House Of Balloons / Glass Table Girls",
+      "artists": [
+        "The Weeknd"
+      ],
+      "artist_ids": [
+        "1Xyo4u8uXC1ZmMpatF05PJ"
+      ],
+      "album": "House Of Balloons (Original)",
+      "album_id": "7zCODUHkfuRxsUjtuzNqbd",
+      "duration_ms": 407315,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333866+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM72104130"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 78,
+      "added_at": "2024-03-25T22:07:30Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "4qN3IoLnHTzYCQIKkAbAgL",
+      "uri": "spotify:track:4qN3IoLnHTzYCQIKkAbAgL",
+      "name": "Big Boy (SZA) - Sped Up Remix",
+      "artists": [
+        "ViralityX",
+        "nightcore sped up"
+      ],
+      "artist_ids": [
+        "5n2IZhkRm8Rdh5aQXIp4Z2",
+        "0LELfy1CcznMEcJUkt4H2B"
+      ],
+      "album": "Big Boy (SZA)",
+      "album_id": "3msD1PdCXf4QwTM9IBXbNY",
+      "duration_ms": 77425,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333872+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "FRDKW2208801"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 79,
+      "added_at": "2024-03-25T22:07:50Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "75c2zaSdDBSX0A8Jyvm4fO",
+      "uri": "spotify:track:75c2zaSdDBSX0A8Jyvm4fO",
+      "name": "older",
+      "artists": [
+        "Isabel LaRosa"
+      ],
+      "artist_ids": [
+        "5arKwJZEvT5uKq4o0JfqR4"
+      ],
+      "album": "older",
+      "album_id": "1CRkQ0NwUlzM4052uaZbtn",
+      "duration_ms": 137778,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333877+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRC12302056"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 80,
+      "added_at": "2024-03-25T22:07:55Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "6s0mCmiQV9HzfTfKvG14a1",
+      "uri": "spotify:track:6s0mCmiQV9HzfTfKvG14a1",
+      "name": "eyes don't lie sped up",
+      "artists": [
+        "Isabel LaRosa"
+      ],
+      "artist_ids": [
+        "5arKwJZEvT5uKq4o0JfqR4"
+      ],
+      "album": "eyes don't lie",
+      "album_id": "55XQzGrXvQgpVWAn7mL7CT",
+      "duration_ms": 129931,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333882+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRC12301708"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 81,
+      "added_at": "2024-03-25T22:08:16Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2LtCEKs68u3RpNh4wybCF8",
+      "uri": "spotify:track:2LtCEKs68u3RpNh4wybCF8",
+      "name": "Hotel",
+      "artists": [
+        "Montell Fish"
+      ],
+      "artist_ids": [
+        "5nvWOyAkfNgVLKESq4fOj2"
+      ],
+      "album": "Her Love Still Haunts Me Like a Ghost",
+      "album_id": "3q6BNwqgHKVzXzAv2ZV6tD",
+      "duration_ms": 197333,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333886+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZVBE2200009"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 82,
+      "added_at": "2024-03-25T22:08:45Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "6PvW0FgHjEi7GG34j1SbY3",
+      "uri": "spotify:track:6PvW0FgHjEi7GG34j1SbY3",
+      "name": "i loved",
+      "artists": [
+        "Mio Archive"
+      ],
+      "artist_ids": [
+        "0flK4rR37eEto5ti6yUlwE"
+      ],
+      "album": "i loved",
+      "album_id": "7hd6IhbqqUQjawD93BRDc2",
+      "duration_ms": 161284,
+      "is_local": false,
+      "is_playable": false,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333891+00:00",
+      "playability_market": "from_token",
+      "restrictions": {
+        "reason": "market"
+      },
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZWFF2385135"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 83,
+      "added_at": "2024-03-25T22:08:56Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "08PdFBcXzpkn1cWNgmKqhn",
+      "uri": "spotify:track:08PdFBcXzpkn1cWNgmKqhn",
+      "name": "Promise",
+      "artists": [
+        "Laufey"
+      ],
+      "artist_ids": [
+        "7gW0r5CkdEUMm42w9XpyZO"
+      ],
+      "album": "Bewitched",
+      "album_id": "1rpCHilZQkw84A3Y9czvMO",
+      "duration_ms": 234266,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333896+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QMDA62312092"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 84,
+      "added_at": "2024-05-07T17:46:12Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "4Rsv5fRmgTH88RLp7xN5sz",
+      "uri": "spotify:track:4Rsv5fRmgTH88RLp7xN5sz",
+      "name": "Break",
+      "artists": [
+        "alex_g_offline"
+      ],
+      "artist_ids": [
+        "0bC6e2YtIRLbKx2txHFmEo"
+      ],
+      "album": "1234",
+      "album_id": "5pbJgYTbGKbZiAkdOuNzam",
+      "duration_ms": 177028,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333901+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTAY2207498"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 85,
+      "added_at": "2024-05-09T07:01:08Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3QJsSWa0Xo8MfaRn1gr4Be",
+      "uri": "spotify:track:3QJsSWa0Xo8MfaRn1gr4Be",
+      "name": "Favorite",
+      "artists": [
+        "Isabel LaRosa"
+      ],
+      "artist_ids": [
+        "5arKwJZEvT5uKq4o0JfqR4"
+      ],
+      "album": "Favorite",
+      "album_id": "6pngQ1BGnsddTXtAJQUkF7",
+      "duration_ms": 133608,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333907+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRC12400507"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 86,
+      "added_at": "2024-05-09T07:01:16Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2GWCZJWundoYi5IloWIgTX",
+      "uri": "spotify:track:2GWCZJWundoYi5IloWIgTX",
+      "name": "eyes don't lie",
+      "artists": [
+        "Isabel LaRosa"
+      ],
+      "artist_ids": [
+        "5arKwJZEvT5uKq4o0JfqR4"
+      ],
+      "album": "eyes don't lie",
+      "album_id": "55XQzGrXvQgpVWAn7mL7CT",
+      "duration_ms": 150720,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333912+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRC12301495"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 87,
+      "added_at": "2024-05-09T07:02:02Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5fVl28RgREvxVtGSf9OsbK",
+      "uri": "spotify:track:5fVl28RgREvxVtGSf9OsbK",
+      "name": "Meddle About",
+      "artists": [
+        "Chase Atlantic"
+      ],
+      "artist_ids": [
+        "7cYEt1pqMgXJdq00hAwVpT"
+      ],
+      "album": "Meddle About",
+      "album_id": "0EziSyfFiXUxfnfqwCCHD3",
+      "duration_ms": 203886,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333916+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBMA21404437"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 88,
+      "added_at": "2024-05-09T07:02:50Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5zFEJ5R9FvqzlY3ayWCfPq",
+      "uri": "spotify:track:5zFEJ5R9FvqzlY3ayWCfPq",
+      "name": "New Friends",
+      "artists": [
+        "Maty Noyes"
+      ],
+      "artist_ids": [
+        "5JSXWmQO8csVUy6hSRu8TA"
+      ],
+      "album": "Love Songs From A Lolita",
+      "album_id": "3O9x3cMOCtPX2cbdGSaNEi",
+      "duration_ms": 190546,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333921+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM71811234"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 89,
+      "added_at": "2024-05-09T07:03:17Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "04OzTY1aR3ddOvyzHORSIh",
+      "uri": "spotify:track:04OzTY1aR3ddOvyzHORSIh",
+      "name": "Guys Dont Like Me",
+      "artists": [
+        "It Boys!"
+      ],
+      "artist_ids": [
+        "33qEPyJzzczQ2a8BSiCeww"
+      ],
+      "album": "Introduction",
+      "album_id": "5B9X7rNPTZyiLdPHvHWkbq",
+      "duration_ms": 172733,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333926+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US4E41291103"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 90,
+      "added_at": "2024-05-09T07:03:44Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "7wOqBOryVGD3nqDUihDSwL",
+      "uri": "spotify:track:7wOqBOryVGD3nqDUihDSwL",
+      "name": "Rumors",
+      "artists": [
+        "NEFFEX"
+      ],
+      "artist_ids": [
+        "3z97WMRi731dCvKklIf2X6"
+      ],
+      "album": "Rumors",
+      "album_id": "7IOiagLHQmBE6XPpYPSQMF",
+      "duration_ms": 247607,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333932+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCADA1762534"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 91,
+      "added_at": "2024-05-09T07:05:16Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5Ti3fqGTfjUsSdylFNy0Ng",
+      "uri": "spotify:track:5Ti3fqGTfjUsSdylFNy0Ng",
+      "name": "Tomboy",
+      "artists": [
+        "Destiny Rogers"
+      ],
+      "artist_ids": [
+        "6gezkje7GoJlQbHBgLXHuu"
+      ],
+      "album": "Tomboy",
+      "album_id": "2uDZBeyyQ7mfwF9mUJeYUG",
+      "duration_ms": 203445,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333937+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRC11900090"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 92,
+      "added_at": "2024-05-09T22:11:22Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "6nH7G7zImTcBpqRMIPeHLK",
+      "uri": "spotify:track:6nH7G7zImTcBpqRMIPeHLK",
+      "name": "Hands up!",
+      "artists": [
+        "6arelyhuman",
+        "kets4eki",
+        "Pixel Hood"
+      ],
+      "artist_ids": [
+        "1oYXEVbGh1L7EWGm9C68cN",
+        "4waORdvuFnffJPrj784KeG",
+        "5sOZjYVTlB5DnPULR6NMMh"
+      ],
+      "album": "Sassy Scene",
+      "album_id": "5kFLrTEOfgL2rMYMTxRrNC",
+      "duration_ms": 135160,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333941+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTB32254226"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 93,
+      "added_at": "2024-05-09T22:11:44Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5E30LdtzQTGqRvNd7l6kG5",
+      "uri": "spotify:track:5E30LdtzQTGqRvNd7l6kG5",
+      "name": "Daddy Issues",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "artist_ids": [
+        "77SW9BnxLY8rJ0RciFqkHh"
+      ],
+      "album": "Wiped Out!",
+      "album_id": "18iFxjZugvKhuNNMbLjZJF",
+      "duration_ms": 260163,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333945+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USSM11506747"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 94,
+      "added_at": "2024-05-09T22:16:16Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3EaJDYHA0KnX88JvDhL9oa",
+      "uri": "spotify:track:3EaJDYHA0KnX88JvDhL9oa",
+      "name": "Dark Red",
+      "artists": [
+        "Steve Lacy"
+      ],
+      "artist_ids": [
+        "57vWImR43h4CaDao012Ofp"
+      ],
+      "album": "Dark Red",
+      "album_id": "7vrsFZNVhrriKh0SZKJW41",
+      "duration_ms": 173104,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333950+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBKPL1778015"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 95,
+      "added_at": "2024-05-09T22:16:19Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "6lDJ0CkQ6LdQv5EUQ39rpg",
+      "uri": "spotify:track:6lDJ0CkQ6LdQv5EUQ39rpg",
+      "name": "NARCISSISTIC PERSONALITY DISORDER",
+      "artists": [
+        "Odetari"
+      ],
+      "artist_ids": [
+        "7ITMCzIU9uII8gwRg8JAhc"
+      ],
+      "album": "NARCISSISTIC PERSONALITY DISORDER",
+      "album_id": "10o52EY3moL562KKhd3Cet",
+      "duration_ms": 110416,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333954+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZHN62339350"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 96,
+      "added_at": "2024-05-17T16:45:00Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "629DixmZGHc7ILtEntuiWE",
+      "uri": "spotify:track:629DixmZGHc7ILtEntuiWE",
+      "name": "LUNCH",
+      "artists": [
+        "Billie Eilish"
+      ],
+      "artist_ids": [
+        "6qqNVTkY8uBg9cP3Jd7DAH"
+      ],
+      "album": "HIT ME HARD AND SOFT",
+      "album_id": "7aJuG4TFXa2hmE4z1yxc3n",
+      "duration_ms": 179586,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333957+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM72401991"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 97,
+      "added_at": "2024-05-23T19:25:23Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "7BRD7x5pt8Lqa1eGYC4dzj",
+      "uri": "spotify:track:7BRD7x5pt8Lqa1eGYC4dzj",
+      "name": "CHIHIRO",
+      "artists": [
+        "Billie Eilish"
+      ],
+      "artist_ids": [
+        "6qqNVTkY8uBg9cP3Jd7DAH"
+      ],
+      "album": "HIT ME HARD AND SOFT",
+      "album_id": "7aJuG4TFXa2hmE4z1yxc3n",
+      "duration_ms": 303440,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333960+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM72401988"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 98,
+      "added_at": "2024-05-23T19:25:45Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2prqm9sPLj10B4Wg0wE5x9",
+      "uri": "spotify:track:2prqm9sPLj10B4Wg0wE5x9",
+      "name": "BLUE",
+      "artists": [
+        "Billie Eilish"
+      ],
+      "artist_ids": [
+        "6qqNVTkY8uBg9cP3Jd7DAH"
+      ],
+      "album": "HIT ME HARD AND SOFT",
+      "album_id": "7aJuG4TFXa2hmE4z1yxc3n",
+      "duration_ms": 343120,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333963+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM72401996"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 99,
+      "added_at": "2024-05-25T13:00:24Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3HMY0r2BAdpasXMY8rseR0",
+      "uri": "spotify:track:3HMY0r2BAdpasXMY8rseR0",
+      "name": "Too Sweet",
+      "artists": [
+        "Hozier"
+      ],
+      "artist_ids": [
+        "2FXC3k01G6Gw61bmprjgqS"
+      ],
+      "album": "Unheard",
+      "album_id": "6rjpYHZwFktbc0RCiTfEG6",
+      "duration_ms": 251424,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333966+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "IEACJ2300335"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 100,
+      "added_at": "2024-05-31T20:26:16Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "1LNlfvPQmB0cqYJQQskZ8x",
+      "uri": "spotify:track:1LNlfvPQmB0cqYJQQskZ8x",
+      "name": "MOMMAE (Feat. Ugly Duck)",
+      "artists": [
+        "Jay Park",
+        "Ugly Duck"
+      ],
+      "artist_ids": [
+        "4XDi67ZENZcbfKnvMnTYsI",
+        "0Qr4St9aCOLu41Nt5QZIz1"
+      ],
+      "album": "WORLDWIDE",
+      "album_id": "5vESroqrGYDxDPAwUceQxf",
+      "duration_ms": 204991,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333968+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "KRA351505941"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 101,
+      "added_at": "2024-05-31T20:32:16Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0j3mqDTK4Z6lvrLzFCUUz6",
+      "uri": "spotify:track:0j3mqDTK4Z6lvrLzFCUUz6",
+      "name": "Good Looking",
+      "artists": [
+        "Suki Waterhouse"
+      ],
+      "artist_ids": [
+        "5GGJosGMs08YEmKTZJe1fL"
+      ],
+      "album": "Good Looking",
+      "album_id": "78rO0EfpVs1RPfpxzF6kUz",
+      "duration_ms": 214800,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333971+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZ9Y21712533"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 102,
+      "added_at": "2024-06-01T00:25:04Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "7IL8PSVwLOJxqYne6azxQv",
+      "uri": "spotify:track:7IL8PSVwLOJxqYne6azxQv",
+      "name": "Pretty Boy",
+      "artists": [
+        "The Neighbourhood"
+      ],
+      "artist_ids": [
+        "77SW9BnxLY8rJ0RciFqkHh"
+      ],
+      "album": "Chip Chrome & The Mono-Tones",
+      "album_id": "4uNgt1uQs6wZRm4giB3shX",
+      "duration_ms": 234093,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333974+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USSM12003780"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 103,
+      "added_at": "2024-06-17T12:39:41Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5FXn5JHL50tDPMITGun9zh",
+      "uri": "spotify:track:5FXn5JHL50tDPMITGun9zh",
+      "name": "Girls In Bikinis",
+      "artists": [
+        "Poppy"
+      ],
+      "artist_ids": [
+        "5mlbvTfWUOfDrUIK6dkNzv"
+      ],
+      "album": "Am I A Girl?",
+      "album_id": "5QCXxPUwoOtxeZQmve6w2u",
+      "duration_ms": 145272,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333977+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USZ4V1800203"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 104,
+      "added_at": "2024-06-17T12:53:50Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3qaMprRWLGggArD14diXYz",
+      "uri": "spotify:track:3qaMprRWLGggArD14diXYz",
+      "name": "Faster n Harder",
+      "artists": [
+        "6arelyhuman"
+      ],
+      "artist_ids": [
+        "1oYXEVbGh1L7EWGm9C68cN"
+      ],
+      "album": "Faster n Harder",
+      "album_id": "60Ip03ili2ml9zed9hmQ9W",
+      "duration_ms": 123428,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333980+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZZ4J2400085"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 105,
+      "added_at": "2024-06-17T15:24:02Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5Z0UnEtpLDQyYlWwgi8m9C",
+      "uri": "spotify:track:5Z0UnEtpLDQyYlWwgi8m9C",
+      "name": "Too Sweet",
+      "artists": [
+        "Hozier"
+      ],
+      "artist_ids": [
+        "2FXC3k01G6Gw61bmprjgqS"
+      ],
+      "album": "Unreal Unearth: Unheard",
+      "album_id": "3P4SQqMMgjqfqVxgLwtYRk",
+      "duration_ms": 251424,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333982+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "IEACJ2300335"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 106,
+      "added_at": "2024-06-27T12:45:25Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "1De425SCFJULIHbcmeebUw",
+      "uri": "spotify:track:1De425SCFJULIHbcmeebUw",
+      "name": "LET THE WORLD BURN",
+      "artists": [
+        "Chris Grey"
+      ],
+      "artist_ids": [
+        "0F3maSKfGGVtfATaAyeyPG"
+      ],
+      "album": "LET THE WORLD BURN",
+      "album_id": "5QytORVSwlSBhDtikzvcV5",
+      "duration_ms": 163290,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333985+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZZ662445642"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 107,
+      "added_at": "2024-06-28T19:22:10Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "351CSUM0YDA0GCbHCSKoL1",
+      "uri": "spotify:track:351CSUM0YDA0GCbHCSKoL1",
+      "name": "Bow Bow Bow (F My Baby Dad)",
+      "artists": [
+        "Sexyy Red"
+      ],
+      "artist_ids": [
+        "3DbwFQlvLxRSi2uX8mf81A"
+      ],
+      "album": "Hood Hottest Princess (Deluxe)",
+      "album_id": "7eJUwUbX2BGnNkLBoOvIlr",
+      "duration_ms": 140400,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333987+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZS7J2392099"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 108,
+      "added_at": "2024-06-28T19:22:18Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2MjXWroB9wlTG2kqv3avfS",
+      "uri": "spotify:track:2MjXWroB9wlTG2kqv3avfS",
+      "name": "Get It Sexyy",
+      "artists": [
+        "Sexyy Red"
+      ],
+      "artist_ids": [
+        "3DbwFQlvLxRSi2uX8mf81A"
+      ],
+      "album": "Get It Sexyy",
+      "album_id": "3ahxhuhmGJiN0CWLOff9Sw",
+      "duration_ms": 148551,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333990+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZSYP2454435"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 109,
+      "added_at": "2024-07-13T13:59:07Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "6Uj1ctrBOjOas8xZXGqKk4",
+      "uri": "spotify:track:6Uj1ctrBOjOas8xZXGqKk4",
+      "name": "Woman",
+      "artists": [
+        "Doja Cat"
+      ],
+      "artist_ids": [
+        "5cj0lLjcoR7YOSnhnX0Po5"
+      ],
+      "album": "Planet Her",
+      "album_id": "1nAQbHeOWTfQzbOoFrvndW",
+      "duration_ms": 172626,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333993+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRC12101532"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 110,
+      "added_at": "2024-07-13T13:59:59Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3CboywxfJIgvHqi2FF4exb",
+      "uri": "spotify:track:3CboywxfJIgvHqi2FF4exb",
+      "name": "Loverboy",
+      "artists": [
+        "A-Wall"
+      ],
+      "artist_ids": [
+        "56OjNTX2bkrdGcB0staUOV"
+      ],
+      "album": "Loverboy",
+      "album_id": "1K1loWZRyk1Dtk5zIy4qjx",
+      "duration_ms": 224520,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333995+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZFZ41979172"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 111,
+      "added_at": "2024-07-16T13:21:56Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5496lks6V3fh1mZAB6IAap",
+      "uri": "spotify:track:5496lks6V3fh1mZAB6IAap",
+      "name": "Alibi (with Pabllo Vittar & Yseult)",
+      "artists": [
+        "Sevdaliza",
+        "Pabllo Vittar",
+        "Yseult"
+      ],
+      "artist_ids": [
+        "5MraexJKZDrQYzS98kNwie",
+        "6tzRZ39aZlNqlUzQlkuhDV",
+        "1QsdzIKkTT5gDFj8GB1cIX"
+      ],
+      "album": "Alibi (with Pabllo Vittar & Yseult)",
+      "album_id": "2m0euKZUDcoyEXHIS5MFCq",
+      "duration_ms": 161655,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.333999+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "NL47E2400004"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 112,
+      "added_at": "2024-07-30T17:21:40Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "1LzNfuep1bnAUR9skqdHCK",
+      "uri": "spotify:track:1LzNfuep1bnAUR9skqdHCK",
+      "name": "Fade Into You",
+      "artists": [
+        "Mazzy Star"
+      ],
+      "artist_ids": [
+        "37w38cCSGgKLdayTRjna4W"
+      ],
+      "album": "So Tonight That I Might See",
+      "album_id": "5K18gTgac0q6Jma5HkV1vA",
+      "duration_ms": 295600,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.334003+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USCA29300105"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 113,
+      "added_at": "2024-08-31T03:28:36Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "2plbrEY59IikOBgBGLjaoe",
+      "uri": "spotify:track:2plbrEY59IikOBgBGLjaoe",
+      "name": "Die With A Smile",
+      "artists": [
+        "Lady Gaga",
+        "Bruno Mars"
+      ],
+      "artist_ids": [
+        "1HY2Jd0NmPuamShAr6KMms",
+        "0du5cEVh5yTK9QJze8zA0C"
+      ],
+      "album": "Die With A Smile",
+      "album_id": "10FLjwfpbxLmW8c25Xyc2N",
+      "duration_ms": 251667,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.334006+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM72409273"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 114,
+      "added_at": "2024-10-05T02:21:39Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "0Lmbke3KNVFXtoH2mMSHCw",
+      "uri": "spotify:track:0Lmbke3KNVFXtoH2mMSHCw",
+      "name": "the boy is mine",
+      "artists": [
+        "Ariana Grande"
+      ],
+      "artist_ids": [
+        "66CXWjxzNUsdJxJ2JdwvnR"
+      ],
+      "album": "eternal sunshine",
+      "album_id": "5EYKrEDnKhhcNxGedaRQeK",
+      "duration_ms": 173639,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.334009+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM72317268"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 115,
+      "added_at": "2024-10-05T09:51:21Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "5ATQf5CDSo52OedbkiBmsf",
+      "uri": "spotify:track:5ATQf5CDSo52OedbkiBmsf",
+      "name": "I can't do this",
+      "artists": [
+        "K3NT4!"
+      ],
+      "artist_ids": [
+        "5chF6eWietLUxodwje2c4M"
+      ],
+      "album": "I can't do this",
+      "album_id": "5ndOXdRSPRcYDSl1yREwNA",
+      "duration_ms": 176255,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.334012+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTAX2320046"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 116,
+      "added_at": "2024-11-07T18:07:26Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "46aZJc0z1HHHSFxaIRxYSP",
+      "uri": "spotify:track:46aZJc0z1HHHSFxaIRxYSP",
+      "name": "Breakin' Dishes",
+      "artists": [
+        "Rihanna"
+      ],
+      "artist_ids": [
+        "5pKCCKE2ajJHZ9KAiaK11H"
+      ],
+      "album": "Good Girl Gone Bad: Reloaded",
+      "album_id": "3JSWZWeTHF4HDGt5Eozdy7",
+      "duration_ms": 200573,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.334015+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM70734702"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 117,
+      "added_at": "2025-02-28T12:12:47Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "65zIby9Z03d1bhGvLNJNrA",
+      "uri": "spotify:track:65zIby9Z03d1bhGvLNJNrA",
+      "name": "Soaked",
+      "artists": [
+        "Shy Smith"
+      ],
+      "artist_ids": [
+        "4iIRGaMoqtdigrpCvLMKGb"
+      ],
+      "album": "Soaked",
+      "album_id": "6cd80qsoUsGCmHasCswGhW",
+      "duration_ms": 179449,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.334018+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZPLR2123812"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 118,
+      "added_at": "2025-09-16T10:30:43Z",
+      "added_by": "pwve15qncbs18wqsauomqczhm",
+      "type": "track",
+      "id": "3Ty7OTBNSigGEpeW2PqcsC",
+      "uri": "spotify:track:3Ty7OTBNSigGEpeW2PqcsC",
+      "name": "Glory Box",
+      "artists": [
+        "Portishead"
+      ],
+      "artist_ids": [
+        "6liAMWkVf5LH7YR9yfFy1Y"
+      ],
+      "album": "Dummy",
+      "album_id": "3539EbNgIdEDGBKkUf4wno",
+      "duration_ms": 308626,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:02.334020+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBAQT9400066"
+      },
+      "available_markets_count": 0
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-07T19:35:31.016925+00:00",
+  "captured_at": "2026-12-08T18:29:28.522128+00:00",
   "id": "3VCP3OvTTY4tCE8cR7SXYZ",
   "name": "winter",
   "description": "",
@@ -12,12 +12,688 @@
   "collaborative": false,
   "snapshot_id": "AAABp7G2EZe4ZwSBsY7LziJg72kXTy7W",
   "total_items_reported": 23,
-  "item_count_fetched": 0,
-  "items_accessible": false,
-  "items_error": "Spotify API returned HTTP 403 while fetching playlist items; contents are unavailable and are not treated as an empty playlist.",
-  "last_items_accessible_at": "2026-10-31T09:04:34.927845+00:00",
+  "item_count_fetched": 23,
+  "items_accessible": true,
+  "items_error": null,
+  "last_items_accessible_at": "2026-12-08T18:29:28.522133+00:00",
   "items_snapshot_id": "AAABp7G2EZe4ZwSBsY7LziJg72kXTy7W",
   "playability_market": "from_token",
   "playability_market_context": "spotify_user_account_country",
-  "items": []
+  "items": [
+    {
+      "position": 0,
+      "added_at": "2023-09-02T16:39:10Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "4b9IFxLkD10d3oYi6CzORf",
+      "uri": "spotify:track:4b9IFxLkD10d3oYi6CzORf",
+      "name": "The Cliftlands",
+      "artists": [
+        "Yasunori Nishiki"
+      ],
+      "artist_ids": [
+        "0Ph31fnwwrbxz5d7mEE1Zv"
+      ],
+      "album": "OCTOPATH TRAVELER Original Soundtrack",
+      "album_id": "7CY5mNBTBbHs1a4apdKCq6",
+      "duration_ms": 183360,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522002+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPA841700997"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 1,
+      "added_at": "2024-03-29T14:03:24Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "45zyZc0YkRTobfoK8tYCch",
+      "uri": "spotify:track:45zyZc0YkRTobfoK8tYCch",
+      "name": "Castti, the Apothecary",
+      "artists": [
+        "Yasunori Nishiki"
+      ],
+      "artist_ids": [
+        "0Ph31fnwwrbxz5d7mEE1Zv"
+      ],
+      "album": "OCTOPATH TRAVELER II Original Soundtrack",
+      "album_id": "1A7aVkSR8sgpgDqcPBEk9f",
+      "duration_ms": 223840,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522020+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPA842201393"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 2,
+      "added_at": "2024-03-04T06:52:28Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "0lkhDm2M1BUCs0vmn3VMso",
+      "uri": "spotify:track:0lkhDm2M1BUCs0vmn3VMso",
+      "name": "The Crestlands",
+      "artists": [
+        "Yasunori Nishiki"
+      ],
+      "artist_ids": [
+        "0Ph31fnwwrbxz5d7mEE1Zv"
+      ],
+      "album": "OCTOPATH TRAVELER II Original Soundtrack",
+      "album_id": "1A7aVkSR8sgpgDqcPBEk9f",
+      "duration_ms": 234560,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522025+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPA842201412"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 3,
+      "added_at": "2024-03-29T14:04:01Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "0gWoGMfgNdzquUHrcMkbI2",
+      "uri": "spotify:track:0gWoGMfgNdzquUHrcMkbI2",
+      "name": "Ku, Land of the Scarlet Sunset",
+      "artists": [
+        "Yasunori Nishiki"
+      ],
+      "artist_ids": [
+        "0Ph31fnwwrbxz5d7mEE1Zv"
+      ],
+      "album": "OCTOPATH TRAVELER II Original Soundtrack",
+      "album_id": "1A7aVkSR8sgpgDqcPBEk9f",
+      "duration_ms": 212666,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522028+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPA842201449"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 4,
+      "added_at": "2024-04-25T15:38:33Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "06r2yQOiQYB1Ra4KYEdskL",
+      "uri": "spotify:track:06r2yQOiQYB1Ra4KYEdskL",
+      "name": "By Your Side.",
+      "artists": [
+        "Omori"
+      ],
+      "artist_ids": [
+        "6V5j8RQJOFYiD6Pp1SFx85"
+      ],
+      "album": "Omori (Original Game Soundtrack), Pt.1",
+      "album_id": "3SDU0tsnoMO841qeOHlP8B",
+      "duration_ms": 96949,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522032+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCAFJ2138523"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 5,
+      "added_at": "2023-11-06T00:45:10Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "5RzB3KcfvZgvsWcsETVsqG",
+      "uri": "spotify:track:5RzB3KcfvZgvsWcsETVsqG",
+      "name": "Duet",
+      "artists": [
+        "Omori"
+      ],
+      "artist_ids": [
+        "6V5j8RQJOFYiD6Pp1SFx85"
+      ],
+      "album": "Omori (Original Game Soundtrack), Pt.3",
+      "album_id": "0ZBx5R4ABubjsJ6yovFJXp",
+      "duration_ms": 132468,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522035+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCAFL2165663"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 6,
+      "added_at": "2023-09-02T16:46:03Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "2N2lDDaucbMUw1I1GxBrbc",
+      "uri": "spotify:track:2N2lDDaucbMUw1I1GxBrbc",
+      "name": "Waterfall",
+      "artists": [
+        "Toby Fox"
+      ],
+      "artist_ids": [
+        "57DlMWmbVIf2ssJ8QBpBau"
+      ],
+      "album": "UNDERTALE Soundtrack",
+      "album_id": "2M2Ae2SvZe3fmzUtlVOV5Z",
+      "duration_ms": 126857,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522038+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USE831569629"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 7,
+      "added_at": "2024-04-25T15:10:36Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "1YPIr3NCQykqUtjdlZj7Jg",
+      "uri": "spotify:track:1YPIr3NCQykqUtjdlZj7Jg",
+      "name": "Rainbow Warrior",
+      "artists": [
+        "The Daniel Pemberton TV Orchestra"
+      ],
+      "artist_ids": [
+        "545GoPyuY6bF37QY9BXDZc"
+      ],
+      "album": "Little BIG Music: Musical Oddities From And Inspired By Little Big Planet",
+      "album_id": "63XHHwjqDPhXrDlbRMvGjc",
+      "duration_ms": 132480,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522041+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBQZW0800008"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 8,
+      "added_at": "2024-04-25T15:10:57Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "1TGEDT5SKbt8Vfgul3VCPA",
+      "uri": "spotify:track:1TGEDT5SKbt8Vfgul3VCPA",
+      "name": "Cries In The Wind",
+      "artists": [
+        "The Daniel Pemberton TV Orchestra"
+      ],
+      "artist_ids": [
+        "545GoPyuY6bF37QY9BXDZc"
+      ],
+      "album": "Little BIG Music: Musical Oddities From And Inspired By Little Big Planet",
+      "album_id": "63XHHwjqDPhXrDlbRMvGjc",
+      "duration_ms": 126600,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522044+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBQZW0800012"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 9,
+      "added_at": "2024-04-25T15:22:23Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "7rUoMKOWfNa7A4DbCmvR98",
+      "uri": "spotify:track:7rUoMKOWfNa7A4DbCmvR98",
+      "name": "My Advice - Part 2",
+      "artists": [
+        "The Daniel Pemberton TV Orchestra"
+      ],
+      "artist_ids": [
+        "545GoPyuY6bF37QY9BXDZc"
+      ],
+      "album": "Little BIG Music: Musical Oddities From And Inspired By Little Big Planet",
+      "album_id": "63XHHwjqDPhXrDlbRMvGjc",
+      "duration_ms": 211506,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522047+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBQZW0800018"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 10,
+      "added_at": "2024-04-25T15:10:23Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "6gJn2GouSKBuU1z1ydwDS8",
+      "uri": "spotify:track:6gJn2GouSKBuU1z1ydwDS8",
+      "name": "Song 2",
+      "artists": [
+        "DJ KRUSH"
+      ],
+      "artist_ids": [
+        "00G1NTDAoU7rBpjG4KoYAM"
+      ],
+      "album": "Jaku",
+      "album_id": "3CwU0SFLys2d9BKbzX42cH",
+      "duration_ms": 299240,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522050+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPX400400135"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 11,
+      "added_at": "2024-04-25T15:13:56Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "23W8vK2rHjSRfUpPSaGZ2F",
+      "uri": "spotify:track:23W8vK2rHjSRfUpPSaGZ2F",
+      "name": "Brassic",
+      "artists": [
+        "Laroca"
+      ],
+      "artist_ids": [
+        "3hSYGicp2uNYoN4l1aK7Fy"
+      ],
+      "album": "Valley Of The Bears",
+      "album_id": "0eaj0fSz8YczU4CXijDVLP",
+      "duration_ms": 302120,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522054+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBDDN0900352"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 12,
+      "added_at": "2024-04-25T15:42:30Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "1mea3bSkSGXuIRvnydlB5b",
+      "uri": "spotify:track:1mea3bSkSGXuIRvnydlB5b",
+      "name": "Viva La Vida",
+      "artists": [
+        "Coldplay"
+      ],
+      "artist_ids": [
+        "4gzpq5DPGxSnKTe4SA8HAU"
+      ],
+      "album": "Viva La Vida or Death and All His Friends",
+      "album_id": "1CEODgTmTwLyabvwd7HBty",
+      "duration_ms": 242373,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522057+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBAYE0800265"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 13,
+      "added_at": "2024-04-25T15:42:36Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "0d28khcov6AiegSCpG5TuT",
+      "uri": "spotify:track:0d28khcov6AiegSCpG5TuT",
+      "name": "Feel Good Inc.",
+      "artists": [
+        "Gorillaz",
+        "De La Soul"
+      ],
+      "artist_ids": [
+        "3AA28KZvwAUcZuOKwyblJQ",
+        "1Z8ODXyhEBi3WynYw0Rya6"
+      ],
+      "album": "Demon Days",
+      "album_id": "0bUTHlWbkSQysoM3VsWldT",
+      "duration_ms": 222640,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522060+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBAYE0500172"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 14,
+      "added_at": "2024-04-25T15:46:57Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "5FVd6KXrgO9B3JPmC8OPst",
+      "uri": "spotify:track:5FVd6KXrgO9B3JPmC8OPst",
+      "name": "Do I Wanna Know?",
+      "artists": [
+        "Arctic Monkeys"
+      ],
+      "artist_ids": [
+        "7Ln80lUS6He07XvHI8qqHH"
+      ],
+      "album": "AM",
+      "album_id": "78bpIziExqiI9qztvNFlQu",
+      "duration_ms": 272394,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522063+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBCEL1300362"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 15,
+      "added_at": "2024-05-02T16:31:25Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "161DnLWsx1i3u1JT05lzqU",
+      "uri": "spotify:track:161DnLWsx1i3u1JT05lzqU",
+      "name": "Talking to the Moon",
+      "artists": [
+        "Bruno Mars"
+      ],
+      "artist_ids": [
+        "0du5cEVh5yTK9QJze8zA0C"
+      ],
+      "album": "Doo-Wops & Hooligans",
+      "album_id": "1uyf3l2d4XYwiEqAb7t7fX",
+      "duration_ms": 217866,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522066+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAT21001985"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 16,
+      "added_at": "2024-05-29T20:01:02Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "4KykoaJQ5UxjCpp3lYkvTE",
+      "uri": "spotify:track:4KykoaJQ5UxjCpp3lYkvTE",
+      "name": "Liquor Store Blues (feat. Damian Marley)",
+      "artists": [
+        "Bruno Mars",
+        "Damian Marley"
+      ],
+      "artist_ids": [
+        "0du5cEVh5yTK9QJze8zA0C",
+        "3QJzdZJYIAcoET1GcfpNGi"
+      ],
+      "album": "Doo-Wops & Hooligans",
+      "album_id": "1uyf3l2d4XYwiEqAb7t7fX",
+      "duration_ms": 229383,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522069+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAT21001881"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 17,
+      "added_at": "2024-05-31T17:42:26Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "3RiPr603aXAoi4GHyXx0uy",
+      "uri": "spotify:track:3RiPr603aXAoi4GHyXx0uy",
+      "name": "Hymn for the Weekend",
+      "artists": [
+        "Coldplay"
+      ],
+      "artist_ids": [
+        "4gzpq5DPGxSnKTe4SA8HAU"
+      ],
+      "album": "A Head Full of Dreams",
+      "album_id": "3cfAM8b8KqJRoIzt3zLKqw",
+      "duration_ms": 258266,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522072+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBAYE1500979"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 18,
+      "added_at": "2024-06-07T19:07:58Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "2FZ99j224ohiGLavqjijza",
+      "uri": "spotify:track:2FZ99j224ohiGLavqjijza",
+      "name": "Undertale",
+      "artists": [
+        "Toby Fox"
+      ],
+      "artist_ids": [
+        "57DlMWmbVIf2ssJ8QBpBau"
+      ],
+      "album": "UNDERTALE Soundtrack",
+      "album_id": "2M2Ae2SvZe3fmzUtlVOV5Z",
+      "duration_ms": 381535,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522075+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USE831569669"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 19,
+      "added_at": "2024-06-07T19:08:06Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "6g0y8cpi8c9eCPfz5XvW5T",
+      "uri": "spotify:track:6g0y8cpi8c9eCPfz5XvW5T",
+      "name": "My Castle Town",
+      "artists": [
+        "Toby Fox"
+      ],
+      "artist_ids": [
+        "57DlMWmbVIf2ssJ8QBpBau"
+      ],
+      "album": "DELTARUNE Chapter 2 (Original Game Soundtrack)",
+      "album_id": "7DAiPXN3HdbktwwFzQXqrZ",
+      "duration_ms": 127554,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522078+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZ6K42100437"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 20,
+      "added_at": "2024-07-05T09:11:48Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "7leSzVoqC7jn063arNWF5M",
+      "uri": "spotify:track:7leSzVoqC7jn063arNWF5M",
+      "name": "My Quiet Forest Home",
+      "artists": [
+        "Yasunori Nishiki"
+      ],
+      "artist_ids": [
+        "0Ph31fnwwrbxz5d7mEE1Zv"
+      ],
+      "album": "OCTOPATH TRAVELER Original Soundtrack",
+      "album_id": "7CY5mNBTBbHs1a4apdKCq6",
+      "duration_ms": 201906,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522081+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPA841701018"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 21,
+      "added_at": "2024-07-05T09:19:25Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "05YBHiJwuq4vLMKDdbtftD",
+      "uri": "spotify:track:05YBHiJwuq4vLMKDdbtftD",
+      "name": "The City in the Sea",
+      "artists": [
+        "HOYO-MiX"
+      ],
+      "artist_ids": [
+        "2YvlK6lKiKVjXxsjvNbnqg"
+      ],
+      "album": "Honkai: Star Rail - The Flapper Sinthome (Part 2) [Original Game Soundtrack]",
+      "album_id": "79MWIC3te7wmBeiLs5DM75",
+      "duration_ms": 102421,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522122+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM6P42459755"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 22,
+      "added_at": "2024-07-09T21:02:39Z",
+      "added_by": "31rwaawurduphtuirdlvzgq5fanu",
+      "type": "track",
+      "id": "59oOaUav2cqt9zkhpQgmru",
+      "uri": "spotify:track:59oOaUav2cqt9zkhpQgmru",
+      "name": "Had I Not Seen the Sun",
+      "artists": [
+        "HOYO-MiX",
+        "Robin",
+        "Chevy"
+      ],
+      "artist_ids": [
+        "2YvlK6lKiKVjXxsjvNbnqg",
+        "55NononxYKjAdaLpphQ4JD",
+        "0lhcAgqzhRZuhHTXJsilSc"
+      ],
+      "album": "Had I Not Seen the Sun",
+      "album_id": "2ffyKF0sGtbOTUsoEm7opF",
+      "duration_ms": 145132,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:28.522125+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM6P42448717"
+      },
+      "available_markets_count": 0
+    }
+  ]
 }

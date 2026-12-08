@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-07T19:35:30.475849+00:00",
+  "captured_at": "2026-12-08T18:29:04.268776+00:00",
   "id": "43OGTiXjftiA4Rfjpd4WKz",
   "name": "calcifer? you’re being so obedient",
   "description": "not on purpose! she bullied me!",
@@ -12,12 +12,1529 @@
   "collaborative": false,
   "snapshot_id": "AAAAQ0cYoNboJauVdR3bwYzC9c99VPEm",
   "total_items_reported": 52,
-  "item_count_fetched": 0,
-  "items_accessible": false,
-  "items_error": "Spotify API returned HTTP 403 while fetching playlist items; contents are unavailable and are not treated as an empty playlist.",
-  "last_items_accessible_at": "2026-10-31T09:04:33.875770+00:00",
+  "item_count_fetched": 52,
+  "items_accessible": true,
+  "items_error": null,
+  "last_items_accessible_at": "2026-12-08T18:29:04.268781+00:00",
   "items_snapshot_id": "AAAAQ0cYoNboJauVdR3bwYzC9c99VPEm",
   "playability_market": "from_token",
   "playability_market_context": "spotify_user_account_country",
-  "items": []
+  "items": [
+    {
+      "position": 0,
+      "added_at": "2023-05-20T13:53:06Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "5eNyX8V5dmxVNQBaXT5RsZ",
+      "uri": "spotify:track:5eNyX8V5dmxVNQBaXT5RsZ",
+      "name": "Aruarian Dance",
+      "artists": [
+        "H1gh"
+      ],
+      "artist_ids": [
+        "2cevg7FGR586rfIZ0zxxm1"
+      ],
+      "album": "Aruarian Dance",
+      "album_id": "1dsDfWjdjVHK5FxupKNmN5",
+      "duration_ms": 274572,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268505+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZS642310332"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 1,
+      "added_at": "2023-05-20T13:53:19Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "5nhvIcNFeFkNGwhDiOrfrM",
+      "uri": "spotify:track:5nhvIcNFeFkNGwhDiOrfrM",
+      "name": "Kimiga Nakunara",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "Tokyo Utopia Tsushin",
+      "album_id": "3IEjje6Km1ZQBw94VQgqAK",
+      "duration_ms": 297346,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268523+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPS801190178"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 2,
+      "added_at": "2023-05-20T13:56:10Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "2ND8SkQ3Rav1x4zpmTwA3E",
+      "uri": "spotify:track:2ND8SkQ3Rav1x4zpmTwA3E",
+      "name": "going home",
+      "artists": [
+        "Shiro SAGISU"
+      ],
+      "artist_ids": [
+        "5k3NfhEeZHpouIGDpjKOPo"
+      ],
+      "album": "TV Animation BLEACH Original Soundtrack 1",
+      "album_id": "7Bm7S7pnSetysRgACOpWtD",
+      "duration_ms": 153826,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268530+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPE300500482"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 3,
+      "added_at": "2023-05-20T13:56:24Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "1GTC0DN9LGOdP0NdvoHyX7",
+      "uri": "spotify:track:1GTC0DN9LGOdP0NdvoHyX7",
+      "name": "ゆめうつつ",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "ランプ幻想",
+      "album_id": "7b55VfUk2Vpuqnac9NDREc",
+      "duration_ms": 315640,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268535+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100800130"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 4,
+      "added_at": "2023-05-20T13:56:34Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "3VPBPBZKxQu3bqeuzz8gRm",
+      "uri": "spotify:track:3VPBPBZKxQu3bqeuzz8gRm",
+      "name": "Last Train At 25 O'clock",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "For Lovers",
+      "album_id": "0gwS2D9sukMLXNvleEnYr2",
+      "duration_ms": 263840,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268541+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100400503"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 5,
+      "added_at": "2023-05-20T13:56:41Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "2QmfEczZyFTRhXJ9F81EP2",
+      "uri": "spotify:track:2QmfEczZyFTRhXJ9F81EP2",
+      "name": "A Toshi no Aki",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "Yume",
+      "album_id": "0snrpSOntTb03Sd8XDPn78",
+      "duration_ms": 248341,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268546+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPPS01300710"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 6,
+      "added_at": "2023-05-20T13:57:22Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "1yycinn2WICj4UKGQ9xPjD",
+      "uri": "spotify:track:1yycinn2WICj4UKGQ9xPjD",
+      "name": "太陽さん",
+      "artists": [
+        "Ichiko Aoba"
+      ],
+      "artist_ids": [
+        "6ignRjbPmLvKdtMLj9a5Xs"
+      ],
+      "album": "マホロボシヤ",
+      "album_id": "0UtJv0rHwQpBDFu2HAeLwd",
+      "duration_ms": 144653,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268552+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPVI01625630"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 7,
+      "added_at": "2023-05-20T13:58:33Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "2abYhL2SxH7u6OMQb6whVk",
+      "uri": "spotify:track:2abYhL2SxH7u6OMQb6whVk",
+      "name": "Glass no Sougen",
+      "artists": [
+        "Momoko Kikuchi"
+      ],
+      "artist_ids": [
+        "0gT302jqzDIhNWY8YpzDCs"
+      ],
+      "album": "Glass no Sougen",
+      "album_id": "5fTebKflXL1zr2OMqCTnQe",
+      "duration_ms": 286600,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268557+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPVP08702001"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 8,
+      "added_at": "2023-05-20T13:58:49Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "1EA40FX9aBaKIXwIp83WzL",
+      "uri": "spotify:track:1EA40FX9aBaKIXwIp83WzL",
+      "name": "二十歳の恋",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "ランプ幻想",
+      "album_id": "7b55VfUk2Vpuqnac9NDREc",
+      "duration_ms": 193466,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268562+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100800133"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 9,
+      "added_at": "2023-05-20T13:59:56Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "4CNEDC1YC4ghwfXJmMIFqa",
+      "uri": "spotify:track:4CNEDC1YC4ghwfXJmMIFqa",
+      "name": "希望の泉　（Source d'espoir）",
+      "artists": [
+        "Miharu Koshi"
+      ],
+      "artist_ids": [
+        "30CYXpJrFdQp3RT7IW34ff"
+      ],
+      "album": "Madame Crooner",
+      "album_id": "7b3Z64lKHNxXcMqE3fJAmA",
+      "duration_ms": 267273,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268566+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPVI01308140"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 10,
+      "added_at": "2023-05-20T14:00:40Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "4dPnyaHuSuazWDvIXRBRZo",
+      "uri": "spotify:track:4dPnyaHuSuazWDvIXRBRZo",
+      "name": "L'amore dice Ciao (Slow Take) - Remastered",
+      "artists": [
+        "Armando Trovajoli",
+        "Andee Silver"
+      ],
+      "artist_ids": [
+        "5PHOUKyz1tjA3vaDPIIVE0",
+        "5GeZGIJdos3smbhMJKvyHr"
+      ],
+      "album": "La Matriarca - The Libertine (Original Motion Picture Soundtrack)",
+      "album_id": "2lDkAePwaZMQ6wmNQYLPBJ",
+      "duration_ms": 258105,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268572+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "ITD061303532"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 11,
+      "added_at": "2023-05-20T14:02:56Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "2IvnDjlgH8yy70Nz99UdcJ",
+      "uri": "spotify:track:2IvnDjlgH8yy70Nz99UdcJ",
+      "name": "Agape",
+      "artists": [
+        "Nicholas Britell"
+      ],
+      "artist_ids": [
+        "18oYqNtcLUHrqO7LfX7qni"
+      ],
+      "album": "If Beale Street Could Talk (Original Motion Picture Score)",
+      "album_id": "0fJDCdcog8975mFnYSCKZT",
+      "duration_ms": 175752,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268577+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USLS51832403"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 12,
+      "added_at": "2023-05-20T14:03:31Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "3rv9CRv3T4sz3u4JMooWY4",
+      "uri": "spotify:track:3rv9CRv3T4sz3u4JMooWY4",
+      "name": "HIROGARU-NAMIDA",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "For Lovers",
+      "album_id": "0gwS2D9sukMLXNvleEnYr2",
+      "duration_ms": 274200,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268582+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100400502"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 13,
+      "added_at": "2023-05-20T14:03:51Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "3INsIMe6Ap6EJ2xXgt9NB8",
+      "uri": "spotify:track:3INsIMe6Ap6EJ2xXgt9NB8",
+      "name": "Rainy Tapestry",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "For Lovers",
+      "album_id": "0gwS2D9sukMLXNvleEnYr2",
+      "duration_ms": 326546,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268587+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100400506"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 14,
+      "added_at": "2023-05-20T14:04:00Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "77zsHdb523rUQnOYUSG3qb",
+      "uri": "spotify:track:77zsHdb523rUQnOYUSG3qb",
+      "name": "Behind The Moon Shadow",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "For Lovers",
+      "album_id": "0gwS2D9sukMLXNvleEnYr2",
+      "duration_ms": 309720,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268592+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100400508"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 15,
+      "added_at": "2023-05-20T22:38:40Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "55DyBUkjebkcYhDGfEXitR",
+      "uri": "spotify:track:55DyBUkjebkcYhDGfEXitR",
+      "name": "Cariño",
+      "artists": [
+        "The Marías"
+      ],
+      "artist_ids": [
+        "2sSGPbdZJkaSE2AbcGOACx"
+      ],
+      "album": "Cariño",
+      "album_id": "2VFNH1CUpSOnRKBBjjEDe6",
+      "duration_ms": 258713,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268597+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZDA71858168"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 16,
+      "added_at": "2023-05-21T04:28:28Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "0cqwpVLiKTRWecKyagAu6P",
+      "uri": "spotify:track:0cqwpVLiKTRWecKyagAu6P",
+      "name": "Everything Stays (Instrumental)",
+      "artists": [
+        "Daniel Parses"
+      ],
+      "artist_ids": [
+        "7FScXHdA4kwP3AmVFAD5Et"
+      ],
+      "album": "Time for the Adventure",
+      "album_id": "7Ax9Y1XHU3KFv97sG1Mjxi",
+      "duration_ms": 174220,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268604+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "AEA0D2217336"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 17,
+      "added_at": "2023-05-21T10:00:54Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "7HKdlEg7UdV2gVcRgZquda",
+      "uri": "spotify:track:7HKdlEg7UdV2gVcRgZquda",
+      "name": "2pm (From \"Animal Crossing, City Folk\")",
+      "artists": [
+        "Arcade Player"
+      ],
+      "artist_ids": [
+        "1v4YnufenjE9BLAfP90qvt"
+      ],
+      "album": "The Themes of Animal Crossing, City Folk",
+      "album_id": "4sXoLuLmwucMevSwGQ8KjM",
+      "duration_ms": 46881,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268609+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "AUXN22065825"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 18,
+      "added_at": "2023-05-24T09:01:17Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "6ecnv2jSOOKlxY6d9KqQuq",
+      "uri": "spotify:track:6ecnv2jSOOKlxY6d9KqQuq",
+      "name": "儚き春の一幕",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "ランプ幻想",
+      "album_id": "7b55VfUk2Vpuqnac9NDREc",
+      "duration_ms": 326786,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268614+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100800126"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 19,
+      "added_at": "2023-05-24T09:01:18Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "6BGNjTZ8zp9MlsIydBa7A9",
+      "uri": "spotify:track:6BGNjTZ8zp9MlsIydBa7A9",
+      "name": "For Lovers",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "For Lovers",
+      "album_id": "0gwS2D9sukMLXNvleEnYr2",
+      "duration_ms": 75053,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268620+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100400501"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 20,
+      "added_at": "2023-05-25T09:18:37Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "5CzhAD9QczjC4IYwmlfDPH",
+      "uri": "spotify:track:5CzhAD9QczjC4IYwmlfDPH",
+      "name": "スウェイ・イット・フラ・ガール",
+      "artists": [
+        "Lisa Ono"
+      ],
+      "artist_ids": [
+        "4WJ4FSFiEsJbK4SpGi4w1k"
+      ],
+      "album": "Bossa Hula Nova",
+      "album_id": "6x3fHmUUkX81tBX5n6NbJV",
+      "duration_ms": 265933,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268625+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPTO00100844"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 21,
+      "added_at": "2023-05-26T01:48:34Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "7nTrgV4osUk3b5ZKgKEWlu",
+      "uri": "spotify:track:7nTrgV4osUk3b5ZKgKEWlu",
+      "name": "Bleached",
+      "artists": [
+        "Video Days"
+      ],
+      "artist_ids": [
+        "3kbxSeLvtQJkPCCh3ESKoe"
+      ],
+      "album": "sungazing",
+      "album_id": "6LhN2ibtSczdogP7IrJIhM",
+      "duration_ms": 83250,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268629+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GX5MX2263151"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 22,
+      "added_at": "2023-05-26T02:03:51Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "1R8h6rhCVAs8kEL6rkc1ZI",
+      "uri": "spotify:track:1R8h6rhCVAs8kEL6rkc1ZI",
+      "name": "Merry-Go-Round of Life (From Howl's Moving Castle Original Soundtrack) - Live (Remastered)",
+      "artists": [
+        "Nuvo Orchestra"
+      ],
+      "artist_ids": [
+        "5jxVbUhWG3pWByfLY37pfw"
+      ],
+      "album": "Studio Ghibli Meets Orchestra [Live (Remastered)]",
+      "album_id": "1J36Ubut4mHASGMyJViwhD",
+      "duration_ms": 213146,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268635+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "KRG142000200"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 23,
+      "added_at": "2023-05-26T02:03:56Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "5u5aVJKjSMJr4zesMPz7bL",
+      "uri": "spotify:track:5u5aVJKjSMJr4zesMPz7bL",
+      "name": "Clair de Lune, L. 32",
+      "artists": [
+        "Claude Debussy",
+        "Martin Jones"
+      ],
+      "artist_ids": [
+        "1Uff91EOsvd99rtAupatMP",
+        "1VzJXXVXsYbEK773GWSoND"
+      ],
+      "album": "Debussy: Clair De Lune and Other Piano Favourites",
+      "album_id": "4O5tv6jrLH80bmll46xEEe",
+      "duration_ms": 268000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268640+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBAJU8800160"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 24,
+      "added_at": "2023-05-26T02:04:01Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "5NGtFXVpXSvwunEIGeviY3",
+      "uri": "spotify:track:5NGtFXVpXSvwunEIGeviY3",
+      "name": "Gymnopédie No. 1",
+      "artists": [
+        "Erik Satie",
+        "Philippe Entremont"
+      ],
+      "artist_ids": [
+        "459INk8vcC0ebEef82WjIK",
+        "4x2fCu6MNErew0pb64yOBO"
+      ],
+      "album": "Erik Satie & Friends",
+      "album_id": "32kkHw8GnItrzLQ1qwupbJ",
+      "duration_ms": 205866,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268646+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USSM11509437"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 25,
+      "added_at": "2023-05-26T03:23:28Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "5Gqo7K8PetWf6SuXJGPGfJ",
+      "uri": "spotify:track:5Gqo7K8PetWf6SuXJGPGfJ",
+      "name": "Dewy Roses",
+      "artists": [
+        "Pitcher56"
+      ],
+      "artist_ids": [
+        "1mHGo3u4qrglh6bFtbk57W"
+      ],
+      "album": "Her Abiding Memory",
+      "album_id": "5Ce4YT4OqDJYetWlxtXpLR",
+      "duration_ms": 288506,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268651+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USCGH0926125"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 26,
+      "added_at": "2023-05-26T03:28:56Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "3TsQyTDOWk8yhLRsyOjxlb",
+      "uri": "spotify:track:3TsQyTDOWk8yhLRsyOjxlb",
+      "name": "BEAUTIFUL LOVE",
+      "artists": [
+        "naomi & goro"
+      ],
+      "artist_ids": [
+        "3pjowMqa5VQCnOTnP9C8Jc"
+      ],
+      "album": "soup , music &…",
+      "album_id": "36CpcPdfs2ZO1avU21TKZl",
+      "duration_ms": 225013,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268656+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100450403"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 27,
+      "added_at": "2023-05-26T03:35:04Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "7qv9VNBrXNg8mem2Nf29G6",
+      "uri": "spotify:track:7qv9VNBrXNg8mem2Nf29G6",
+      "name": "Take Me to the Spring",
+      "artists": [
+        "木村恵子"
+      ],
+      "artist_ids": [
+        "50cQROHEQnf78mDjKRAzTw"
+      ],
+      "album": "Style",
+      "album_id": "05hTS9YIBl1QFxR7TVazoF",
+      "duration_ms": 270480,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268661+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPCO08742840"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 28,
+      "added_at": "2023-05-28T09:27:05Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "0JTjuVPS4frbrnCfiEs4Ud",
+      "uri": "spotify:track:0JTjuVPS4frbrnCfiEs4Ud",
+      "name": "Raindrop City",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "Soyokaze Apartment Room 201",
+      "album_id": "05b7MdxKhnHe7zA3HRVw2c",
+      "duration_ms": 261519,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268666+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100300333"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 29,
+      "added_at": "2023-06-01T06:56:46Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "0W2CHYtNLuEBJCCuqOona7",
+      "uri": "spotify:track:0W2CHYtNLuEBJCCuqOona7",
+      "name": "A Devil's Touch in the Midwest",
+      "artists": [
+        "Macabre Plaza"
+      ],
+      "artist_ids": [
+        "7r8EHfxHZHU16sUV3BEH1t"
+      ],
+      "album": "An Old Smile",
+      "album_id": "6CqtWGd1BcpvH4bDTIMvua",
+      "duration_ms": 68006,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268672+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCAFK2161350"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 30,
+      "added_at": "2023-06-12T14:18:30Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "7JNRbAGTrJVjx88GvHBaUP",
+      "uri": "spotify:track:7JNRbAGTrJVjx88GvHBaUP",
+      "name": "From The Window",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "Soyokaze Apartment Room 201",
+      "album_id": "05b7MdxKhnHe7zA3HRVw2c",
+      "duration_ms": 218013,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268676+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100300337"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 31,
+      "added_at": "2023-06-12T14:18:31Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "3V0NxWbbUTa3BUAnchm11i",
+      "uri": "spotify:track:3V0NxWbbUTa3BUAnchm11i",
+      "name": "bouquet",
+      "artists": [
+        "Ichiko Aoba"
+      ],
+      "artist_ids": [
+        "6ignRjbPmLvKdtMLj9a5Xs"
+      ],
+      "album": "amuletum bouquet",
+      "album_id": "36K2oQtq6W4yhYoynuo4Zb",
+      "duration_ms": 256361,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268681+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCJPK1920107"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 32,
+      "added_at": "2023-06-12T14:18:32Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "7AKxbxzkxm2ERWrd1ggniO",
+      "uri": "spotify:track:7AKxbxzkxm2ERWrd1ggniO",
+      "name": "Asleep Among Endives",
+      "artists": [
+        "Ichiko Aoba"
+      ],
+      "artist_ids": [
+        "6ignRjbPmLvKdtMLj9a5Xs"
+      ],
+      "album": "Asleep Among Endives",
+      "album_id": "4UOBqsp4uZxpE6hsgjLz0b",
+      "duration_ms": 306243,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268686+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCJPN2174507"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 33,
+      "added_at": "2023-06-22T23:23:32Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "1vH0VkHWjdFkh0R2hhBh6n",
+      "uri": "spotify:track:1vH0VkHWjdFkh0R2hhBh6n",
+      "name": "密やかに",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "ランプ幻想",
+      "album_id": "7b55VfUk2Vpuqnac9NDREc",
+      "duration_ms": 173880,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268691+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100800127"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 34,
+      "added_at": "2023-06-22T23:23:38Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "1LBtQ5Ce1Oo3UHdfMEQ72n",
+      "uri": "spotify:track:1LBtQ5Ce1Oo3UHdfMEQ72n",
+      "name": "Parfum d'étoiles",
+      "artists": [
+        "Ichiko Aoba"
+      ],
+      "artist_ids": [
+        "6ignRjbPmLvKdtMLj9a5Xs"
+      ],
+      "album": "Windswept Adan",
+      "album_id": "1W0SccGphtGQNYqaqQ5nhA",
+      "duration_ms": 172722,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268696+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCJPM2079798"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 35,
+      "added_at": "2023-06-23T11:55:34Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "3hGgNSkBGcbdYTIcCa12pt",
+      "uri": "spotify:track:3hGgNSkBGcbdYTIcCa12pt",
+      "name": "Lujon",
+      "artists": [
+        "Henry Mancini"
+      ],
+      "artist_ids": [
+        "2EExdpjU4SK3xnJHO5paJf"
+      ],
+      "album": "Mr. Lucky + Mr. Lucky Goes Latin",
+      "album_id": "51wBh15iTsmho1Td2jRONc",
+      "duration_ms": 158360,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268701+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRC16107225"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 36,
+      "added_at": "2023-07-07T08:56:55Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "03fJjiNTn1gyzbqHl1Hskt",
+      "uri": "spotify:track:03fJjiNTn1gyzbqHl1Hskt",
+      "name": "Dawn in the Adan",
+      "artists": [
+        "Ichiko Aoba"
+      ],
+      "artist_ids": [
+        "6ignRjbPmLvKdtMLj9a5Xs"
+      ],
+      "album": "Windswept Adan",
+      "album_id": "1W0SccGphtGQNYqaqQ5nhA",
+      "duration_ms": 285500,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268705+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCJPM2079804"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 37,
+      "added_at": "2023-07-07T08:56:58Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "204t5SErksNRHRhU52g5JF",
+      "uri": "spotify:track:204t5SErksNRHRhU52g5JF",
+      "name": "Oncle Jazz",
+      "artists": [
+        "Men I Trust"
+      ],
+      "artist_ids": [
+        "3zmfs9cQwzJl575W1ZYXeT"
+      ],
+      "album": "Oncle Jazz",
+      "album_id": "4W4gNYa4tt3t8V6FmONWEK",
+      "duration_ms": 57876,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268710+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZFZ31973919"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 38,
+      "added_at": "2023-07-07T08:57:03Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "4Flr9N96SnnCBPxXyEAKHG",
+      "uri": "spotify:track:4Flr9N96SnnCBPxXyEAKHG",
+      "name": "卯月の朧唄",
+      "artists": [
+        "Ichiko Aoba"
+      ],
+      "artist_ids": [
+        "6ignRjbPmLvKdtMLj9a5Xs"
+      ],
+      "album": "ｑｐ",
+      "album_id": "60JwRRKU6wsdJex2cbq974",
+      "duration_ms": 86773,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268716+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPVI01892400"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 39,
+      "added_at": "2023-07-27T05:39:43Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "4KGGeE7RJsgLNZmnxGFlOj",
+      "uri": "spotify:track:4KGGeE7RJsgLNZmnxGFlOj",
+      "name": "Falling Behind",
+      "artists": [
+        "Laufey"
+      ],
+      "artist_ids": [
+        "7gW0r5CkdEUMm42w9XpyZO"
+      ],
+      "album": "Everything I Know About Love",
+      "album_id": "0Ydm84ftyiWRGOIFkdl30L",
+      "duration_ms": 173640,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268721+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBKPL2298396"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 40,
+      "added_at": "2023-08-01T22:31:42Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "3zeV6b2FMFsLHopzHHnS6J",
+      "uri": "spotify:track:3zeV6b2FMFsLHopzHHnS6J",
+      "name": "Sugar Boo",
+      "artists": [
+        "Serani Poji"
+      ],
+      "artist_ids": [
+        "6JzJhoOtjzVLZpMi3Ppz3T"
+      ],
+      "album": "MERRY GO ROUND JAILHOUSE",
+      "album_id": "0wrZPBMrENaG2GUTL7LwCX",
+      "duration_ms": 213333,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268726+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPX301055210"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 41,
+      "added_at": "2023-08-05T01:58:13Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "3M1RQSSxQiZs8fooz4Qo0y",
+      "uri": "spotify:track:3M1RQSSxQiZs8fooz4Qo0y",
+      "name": "TICTAC",
+      "artists": [
+        "CAPSULE"
+      ],
+      "artist_ids": [
+        "61KJdJU38zrAW4c3PI9C9N"
+      ],
+      "album": "L.D.K. Lounge Designers Killer",
+      "album_id": "2QKJQBS7ElKCcq7GoE601a",
+      "duration_ms": 150920,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268732+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPI800500080"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 42,
+      "added_at": "2024-02-09T22:29:26Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "2eXIGurWE5KVyAcDuZgf1Y",
+      "uri": "spotify:track:2eXIGurWE5KVyAcDuZgf1Y",
+      "name": "The Encounter",
+      "artists": [
+        "Joe Hisaishi"
+      ],
+      "artist_ids": [
+        "7nzSoJISlVJsn7O0yTeMOB"
+      ],
+      "album": "Princess Mononoke Soundtrack",
+      "album_id": "2ZHxPDTCRU5STetdmXeW6p",
+      "duration_ms": 52000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268737+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPTK09780806"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 43,
+      "added_at": "2024-03-04T00:56:18Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "6ad7bQ48TlqAgebCExUJVe",
+      "uri": "spotify:track:6ad7bQ48TlqAgebCExUJVe",
+      "name": "いきのこり●ぼくら",
+      "artists": [
+        "Ichiko Aoba"
+      ],
+      "artist_ids": [
+        "6ignRjbPmLvKdtMLj9a5Xs"
+      ],
+      "album": "０",
+      "album_id": "4yqm0ZLcphXs8M8cVvLKym",
+      "duration_ms": 406103,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268741+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPVI01323170"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 44,
+      "added_at": "2024-03-04T01:18:38Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "2Y5IAZBw7mSct1jpLck07h",
+      "uri": "spotify:track:2Y5IAZBw7mSct1jpLck07h",
+      "name": "Elena Elena",
+      "artists": [
+        "Gianni Ferrio"
+      ],
+      "artist_ids": [
+        "2Ia7HKF0YVV0IGkgeQWeDX"
+      ],
+      "album": "Musica e sesso",
+      "album_id": "4UHaCkletG6GgrNfaKimE7",
+      "duration_ms": 196972,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268746+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "ITC047401741"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 45,
+      "added_at": "2024-03-25T13:17:35Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "24kobKjeJdJPXnqaf5hB93",
+      "uri": "spotify:track:24kobKjeJdJPXnqaf5hB93",
+      "name": "雨降る夜の向こう",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "ランプ幻想",
+      "album_id": "7b55VfUk2Vpuqnac9NDREc",
+      "duration_ms": 311920,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268750+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100800129"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 46,
+      "added_at": "2024-03-25T13:17:37Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "3KEh7kUTfPQ7oceOyadDFZ",
+      "uri": "spotify:track:3KEh7kUTfPQ7oceOyadDFZ",
+      "name": "冬の影は哀しみ",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "ランプ幻想",
+      "album_id": "7b55VfUk2Vpuqnac9NDREc",
+      "duration_ms": 192693,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268755+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPG100800134"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 47,
+      "added_at": "2024-03-25T13:17:40Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "1kXUjeEyOBgASxve7SLbrd",
+      "uri": "spotify:track:1kXUjeEyOBgASxve7SLbrd",
+      "name": "Mood Romantica",
+      "artists": [
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "Tokyo Utopia Tsushin",
+      "album_id": "3IEjje6Km1ZQBw94VQgqAK",
+      "duration_ms": 217600,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268759+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPS801190183"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 48,
+      "added_at": "2024-03-25T13:17:43Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "77DDFdBya4JiXfMEQstxm7",
+      "uri": "spotify:track:77DDFdBya4JiXfMEQstxm7",
+      "name": "君が大人になって",
+      "artists": [
+        "Kaede",
+        "Lamp"
+      ],
+      "artist_ids": [
+        "0KZ83Y1bF24W54rmvP2qxr",
+        "0rFHElzeddB9ymDjgpBENX"
+      ],
+      "album": "秋の惑星、ハートはナイトブルー。",
+      "album_id": "2zlqGmvK44juWNX1LaJ0US",
+      "duration_ms": 188294,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268763+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPE871903752"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 49,
+      "added_at": "2024-03-25T13:17:45Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "5235t19P8jV905iuDgntnN",
+      "uri": "spotify:track:5235t19P8jV905iuDgntnN",
+      "name": "CLOUD BOSSA",
+      "artists": [
+        "フレネシ"
+      ],
+      "artist_ids": [
+        "1YoSYNmMHPZEa2WNNUS1oP"
+      ],
+      "album": "ドルフィノ",
+      "album_id": "4oyQA4JWHuHDlDMKjvqVEq",
+      "duration_ms": 208760,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268767+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM6P42002061"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 50,
+      "added_at": "2024-03-25T13:17:51Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "1Lu6XoAbnngrTMhO4PXLU0",
+      "uri": "spotify:track:1Lu6XoAbnngrTMhO4PXLU0",
+      "name": "kokoro no sekai",
+      "artists": [
+        "Ichiko Aoba"
+      ],
+      "artist_ids": [
+        "6ignRjbPmLvKdtMLj9a5Xs"
+      ],
+      "album": "Kamisori Otome",
+      "album_id": "2GatVW3cnHi3riWYrr6rQh",
+      "duration_ms": 182226,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268770+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPB430900018"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 51,
+      "added_at": "2024-03-25T13:17:55Z",
+      "added_by": "39m3jcexad7382euzzgk1t6ny",
+      "type": "track",
+      "id": "5iTyFcpX23m4R8wfux8nFf",
+      "uri": "spotify:track:5iTyFcpX23m4R8wfux8nFf",
+      "name": "アセテート - Instrumental",
+      "artists": [
+        "フレネシ"
+      ],
+      "artist_ids": [
+        "1YoSYNmMHPZEa2WNNUS1oP"
+      ],
+      "album": "キュプラ",
+      "album_id": "758SQhbduGjDqXcWrbIDuM",
+      "duration_ms": 58840,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:29:04.268773+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM6P42002028"
+      },
+      "available_markets_count": 0
+    }
+  ]
 }

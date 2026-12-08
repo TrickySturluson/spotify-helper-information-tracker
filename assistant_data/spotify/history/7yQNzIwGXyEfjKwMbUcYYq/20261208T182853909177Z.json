@@ -1,0 +1,674 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-08T18:28:53.909071+00:00",
+  "id": "7yQNzIwGXyEfjKwMbUcYYq",
+  "name": "Motion",
+  "description": "Groove forward music",
+  "owner": {
+    "id": "laydros",
+    "display_name": "Jason Hamilton"
+  },
+  "public": true,
+  "collaborative": false,
+  "snapshot_id": "AAAAOGarRl3dL+Egq1FViPlU4zAmFnIF",
+  "total_items_reported": 22,
+  "item_count_fetched": 22,
+  "items_accessible": true,
+  "items_error": null,
+  "last_items_accessible_at": "2026-12-08T18:28:53.909076+00:00",
+  "items_snapshot_id": "AAAAOGarRl3dL+Egq1FViPlU4zAmFnIF",
+  "playability_market": "from_token",
+  "playability_market_context": "spotify_user_account_country",
+  "items": [
+    {
+      "position": 0,
+      "added_at": "2026-01-22T12:41:32Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "0F0L6odb0CzhzrHN1NFzxj",
+      "uri": "spotify:track:0F0L6odb0CzhzrHN1NFzxj",
+      "name": "Take Me Out",
+      "artists": [
+        "Scissor Sisters"
+      ],
+      "artist_ids": [
+        "3Y10boYzeuFCJ4Qgp53w6o"
+      ],
+      "album": "Mary",
+      "album_id": "2ulzfesm9FoPxuc93jWvAq",
+      "duration_ms": 272386,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.908987+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBAKW0400648"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 1,
+      "added_at": "2026-01-22T12:41:54Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "2vG1yrWSMiL6egg6w4e9ma",
+      "uri": "spotify:track:2vG1yrWSMiL6egg6w4e9ma",
+      "name": "Free Your Mind",
+      "artists": [
+        "En Vogue"
+      ],
+      "artist_ids": [
+        "5fikk4h5qbEebqK2Fc6e48"
+      ],
+      "album": "Funky Divas",
+      "album_id": "7d2qNq4zap02SoWdvr0caA",
+      "duration_ms": 293106,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909004+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USEW19900116"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 2,
+      "added_at": "2026-01-22T12:42:17Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "5RIKETWpcUDMc1QNVELJzf",
+      "uri": "spotify:track:5RIKETWpcUDMc1QNVELJzf",
+      "name": "J.A.M. (Just A Minute)",
+      "artists": [
+        "Cory Wong",
+        "Chromeo"
+      ],
+      "artist_ids": [
+        "6xt9sJmmyYwWkJv8A6ssiU",
+        "2mV8aJphiSHYJf43DxL7Gt"
+      ],
+      "album": "Power Station",
+      "album_id": "5SBfou3NNkuYL0LeU004xy",
+      "duration_ms": 211582,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909009+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZES92250144"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 3,
+      "added_at": "2026-01-22T12:43:01Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "62tGzw9OJOwDcjPBnMPCuj",
+      "uri": "spotify:track:62tGzw9OJOwDcjPBnMPCuj",
+      "name": "No More Lies",
+      "artists": [
+        "Thundercat",
+        "Tame Impala"
+      ],
+      "artist_ids": [
+        "4frXpPxQQZwbCu3eTGnZEw",
+        "5INjqkS1o8h1imAzPqGZBb"
+      ],
+      "album": "No More Lies",
+      "album_id": "2M0NVS1dhyis57BJp7REZt",
+      "duration_ms": 327217,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909013+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBCFB2300163"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 4,
+      "added_at": "2026-01-22T12:44:30Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "56gyThTeNsbEGb8fPbHWKh",
+      "uri": "spotify:track:56gyThTeNsbEGb8fPbHWKh",
+      "name": "Spark",
+      "artists": [
+        "Fitz and The Tantrums"
+      ],
+      "artist_ids": [
+        "4AcHt3JxKy59IX7JNNlZn4"
+      ],
+      "album": "More Than Just a Dream",
+      "album_id": "6yhvsasMsZ1ZMuTk8qIHx0",
+      "duration_ms": 198986,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909016+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAT21300150"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 5,
+      "added_at": "2026-01-22T12:44:42Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "36MGfjOTOwx1udRX5dDnoJ",
+      "uri": "spotify:track:36MGfjOTOwx1udRX5dDnoJ",
+      "name": "Oil (feat. Stevie Nicks)",
+      "artists": [
+        "Gorillaz",
+        "Stevie Nicks"
+      ],
+      "artist_ids": [
+        "3AA28KZvwAUcZuOKwyblJQ",
+        "7crPfGd2k81ekOoSqQKWWz"
+      ],
+      "album": "Cracker Island",
+      "album_id": "4wtZQMNTC1O79kDxMBsEan",
+      "duration_ms": 230141,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909020+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBAYE2200460"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 6,
+      "added_at": "2026-01-22T12:46:14Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "1auuYcOrua5hrsGCS7idun",
+      "uri": "spotify:track:1auuYcOrua5hrsGCS7idun",
+      "name": "Take Me to the River",
+      "artists": [
+        "Talking Heads"
+      ],
+      "artist_ids": [
+        "2x9SpqnPi8rlE9pjHBwmSC"
+      ],
+      "album": "More Songs About Buildings and Food",
+      "album_id": "39jsLMRmrTpfdq2vE4TCUe",
+      "duration_ms": 302893,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909022+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USWB19900863"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 7,
+      "added_at": "2026-01-22T12:47:09Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "1dVkXJh3lQnnybKKbKyT65",
+      "uri": "spotify:track:1dVkXJh3lQnnybKKbKyT65",
+      "name": "Blame It On The Moon",
+      "artists": [
+        "Cory Wong",
+        "Magic City Hippies"
+      ],
+      "artist_ids": [
+        "6xt9sJmmyYwWkJv8A6ssiU",
+        "1ikg4sypcURm8Vy5GP68xb"
+      ],
+      "album": "Blame It On The Moon",
+      "album_id": "2UBLrV1nUoxMq8n8pYQPRC",
+      "duration_ms": 180588,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909025+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QT6F62544551"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 8,
+      "added_at": "2026-01-22T13:46:24Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "3VSakTiD4bR5tbQgG7pENb",
+      "uri": "spotify:track:3VSakTiD4bR5tbQgG7pENb",
+      "name": "Uptown",
+      "artists": [
+        "Prince"
+      ],
+      "artist_ids": [
+        "5a2EaR3hamoenG9rDuVn8j"
+      ],
+      "album": "Dirty Mind",
+      "album_id": "4JsSbaggaprB1AfDylXnxO",
+      "duration_ms": 332240,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909028+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USWB18000119"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 9,
+      "added_at": "2026-01-22T12:47:30Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "2kBt8AO9HZn8VvtyPhWX1o",
+      "uri": "spotify:track:2kBt8AO9HZn8VvtyPhWX1o",
+      "name": "Fancy Footwork",
+      "artists": [
+        "Chromeo"
+      ],
+      "artist_ids": [
+        "2mV8aJphiSHYJf43DxL7Gt"
+      ],
+      "album": "Fancy Footwork",
+      "album_id": "3nfMATNPBENRMg1sV88nNF",
+      "duration_ms": 198093,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909031+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "CAL450794303"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 10,
+      "added_at": "2026-01-22T12:48:01Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "73mlvsfJM2qwlDUJxeaatI",
+      "uri": "spotify:track:73mlvsfJM2qwlDUJxeaatI",
+      "name": "Daft Punk Is Playing at My House",
+      "artists": [
+        "LCD Soundsystem"
+      ],
+      "artist_ids": [
+        "066X20Nz7iquqkkCW6Jxy6"
+      ],
+      "album": "LCD Soundsystem",
+      "album_id": "6aSk2vxoY3xtz7cXKuY9EL",
+      "duration_ms": 314556,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909035+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US4GE0400025"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 11,
+      "added_at": "2026-01-22T12:50:02Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "04uR2cdkgiaLIzebPcs25m",
+      "uri": "spotify:track:04uR2cdkgiaLIzebPcs25m",
+      "name": "Two Weeks",
+      "artists": [
+        "Grizzly Bear"
+      ],
+      "artist_ids": [
+        "2Jv5eshHtLycR6R8KQCdc4"
+      ],
+      "album": "Veckatimest",
+      "album_id": "3XQMgEnLQnOMkFaJA9w6sZ",
+      "duration_ms": 246213,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909037+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBBPW0900065"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 12,
+      "added_at": "2026-01-22T12:53:58Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "2X485T9Z5Ly0xyaghN73ed",
+      "uri": "spotify:track:2X485T9Z5Ly0xyaghN73ed",
+      "name": "Let It Happen",
+      "artists": [
+        "Tame Impala"
+      ],
+      "artist_ids": [
+        "5INjqkS1o8h1imAzPqGZBb"
+      ],
+      "album": "Currents",
+      "album_id": "79dL7FLiJFOO0EoehUHQBv",
+      "duration_ms": 467586,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909040+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "AUUM71500292"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 13,
+      "added_at": "2026-01-22T12:56:58Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "0v6ivHTT6dmuOtge9LeaCn",
+      "uri": "spotify:track:0v6ivHTT6dmuOtge9LeaCn",
+      "name": "Jason",
+      "artists": [
+        "The Midnight",
+        "Nikki Flores"
+      ],
+      "artist_ids": [
+        "2NFrAuh8RQdQoS7iYFbckw",
+        "21q45xu51WtV5Td6ZBJHiB"
+      ],
+      "album": "Endless Summer",
+      "album_id": "0ZbnBDVUkpegVOfgPFr1wr",
+      "duration_ms": 331743,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909044+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCACQ1690554"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 14,
+      "added_at": "2026-01-22T13:35:49Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "4iEOVEULZRvmzYSZY2ViKN",
+      "uri": "spotify:track:4iEOVEULZRvmzYSZY2ViKN",
+      "name": "Left Hand Free",
+      "artists": [
+        "alt-J"
+      ],
+      "artist_ids": [
+        "3XHO7cRUPCLOr6jwp8vsx5"
+      ],
+      "album": "This Is All Yours",
+      "album_id": "4oktVvRuO1In9B7Hz0xm0a",
+      "duration_ms": 173630,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909047+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBZUZ1400272"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 15,
+      "added_at": "2026-01-22T13:47:00Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "1ESmMKaASDxFICpa5eyqzo",
+      "uri": "spotify:track:1ESmMKaASDxFICpa5eyqzo",
+      "name": "7",
+      "artists": [
+        "Prince",
+        "The New Power Generation"
+      ],
+      "artist_ids": [
+        "5a2EaR3hamoenG9rDuVn8j",
+        "1xtGjxE9c1YmEmFPCH6Izp"
+      ],
+      "album": "[Love Symbol]",
+      "album_id": "5q8jywtY8AvpUVgzDJXyRp",
+      "duration_ms": 310466,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909051+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USWB19900599"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 16,
+      "added_at": "2026-01-22T13:47:48Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "0qgiFuYhYuwtFXEwYakddE",
+      "uri": "spotify:track:0qgiFuYhYuwtFXEwYakddE",
+      "name": "I Will Survive",
+      "artists": [
+        "CAKE"
+      ],
+      "artist_ids": [
+        "6A43Djmhbe9100UwnI7epV"
+      ],
+      "album": "Fashion Nugget",
+      "album_id": "57lJNxlrPSin9SySEnerNb",
+      "duration_ms": 310333,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909054+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USCA19686708"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 17,
+      "added_at": "2026-01-22T12:47:39Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "3R5FA1Ay1NxgtwbElR78by",
+      "uri": "spotify:track:3R5FA1Ay1NxgtwbElR78by",
+      "name": "Jealous (I Ain't With It)",
+      "artists": [
+        "Chromeo"
+      ],
+      "artist_ids": [
+        "2mV8aJphiSHYJf43DxL7Gt"
+      ],
+      "album": "White Women",
+      "album_id": "1rqJZhedmCFNbaoTRQz9Zj",
+      "duration_ms": 228026,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909057+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAT21302779"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 18,
+      "added_at": "2026-01-22T13:48:02Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "1k1Bqnv2R0uJXQN4u6LKYt",
+      "uri": "spotify:track:1k1Bqnv2R0uJXQN4u6LKYt",
+      "name": "Ain't No Sunshine",
+      "artists": [
+        "Bill Withers"
+      ],
+      "artist_ids": [
+        "1ThoqLcyIYvZn7iWbj8fsj"
+      ],
+      "album": "Just As I Am",
+      "album_id": "6N8uPmDqbgXD3ztkCCfxoo",
+      "duration_ms": 126458,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909060+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USSM10000372"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 19,
+      "added_at": "2026-01-22T13:52:30Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "7CH99b2i1TXS5P8UUyWtnM",
+      "uri": "spotify:track:7CH99b2i1TXS5P8UUyWtnM",
+      "name": "Them Changes",
+      "artists": [
+        "Thundercat"
+      ],
+      "artist_ids": [
+        "4frXpPxQQZwbCu3eTGnZEw"
+      ],
+      "album": "Drunk",
+      "album_id": "7vHBQDqwzB7uDvoE5bncMM",
+      "duration_ms": 188453,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909062+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US25X1090547"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 20,
+      "added_at": "2026-01-22T12:48:42Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "2cmRpmO04TLaKPzmAzySYZ",
+      "uri": "spotify:track:2cmRpmO04TLaKPzmAzySYZ",
+      "name": "Dance Yrself Clean",
+      "artists": [
+        "LCD Soundsystem"
+      ],
+      "artist_ids": [
+        "066X20Nz7iquqkkCW6Jxy6"
+      ],
+      "album": "This Is Happening",
+      "album_id": "4hnqM0JK4CM1phwfq1Ldyz",
+      "duration_ms": 536471,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909065+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US4GE1000019"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 21,
+      "added_at": "2026-01-22T13:55:10Z",
+      "added_by": "laydros",
+      "type": "track",
+      "id": "5YLnfy7R2kueN0BRPkjiEG",
+      "uri": "spotify:track:5YLnfy7R2kueN0BRPkjiEG",
+      "name": "I'll Take You There",
+      "artists": [
+        "The Staple Singers"
+      ],
+      "artist_ids": [
+        "7xGGqA85UIWX1GoTVM4itC"
+      ],
+      "album": "The Very Best Of The Staple Singers",
+      "album_id": "7tUOJxXojOWdWU2T2ZSge7",
+      "duration_ms": 196826,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-08T18:28:53.909068+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USFI80700331"
+      },
+      "available_markets_count": 0
+    }
+  ]
+}
