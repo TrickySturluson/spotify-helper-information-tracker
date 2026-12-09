@@ -372,7 +372,7 @@ class DailyStageRecoveryTests(unittest.TestCase):
         with patch.object(daily_cycle.sys, "argv", argv), \
              patch.dict(os.environ, {
                  "GITHUB_EVENT_NAME": "workflow_dispatch",
-                 "GITHUB_ACTOR": "not-the-owner",
+                 "GITHUB_ACTOR_ID": "999999999",
                  "GITHUB_REPOSITORY": "TrickySturluson/spotify-helper-information-tracker",
                  "SHIT_AUTH_MODE": "broker",
              }, clear=True), \
@@ -384,7 +384,7 @@ class DailyStageRecoveryTests(unittest.TestCase):
         with patch.object(daily_cycle.sys, "argv", argv), \
              patch.dict(os.environ, {
                  "GITHUB_EVENT_NAME": "workflow_dispatch",
-                 "GITHUB_ACTOR": "TrickySturluson",
+                 "GITHUB_ACTOR_ID": "337022631",
                  "GITHUB_REPOSITORY": "TrickySturluson/spotify-helper-information-tracker",
                  "SHIT_AUTH_MODE": "legacy",
              }, clear=True), \
@@ -398,7 +398,7 @@ class DailyStageRecoveryTests(unittest.TestCase):
             ROOT / ".github" / "workflows" / "spotify-daily-midnight-cycle.yml"
         ).read_text(encoding="utf-8")
         self.assertIn('options: ["none", "resume", "rollback", "discard"]', workflow)
-        self.assertIn('test "$GITHUB_ACTOR" = "TrickySturluson"', workflow)
+        self.assertIn('test "$GITHUB_ACTOR_ID" = "337022631"', workflow)
         self.assertIn('test "$RECOVERY_CONFIRMATION" = "RECOVER TRICKY DAILY"', workflow)
         self.assertIn("--recover-stage", workflow)
         self.assertIn("steps.daily-cycle.outputs.recovery_started == 'true'", workflow)
