@@ -1,14 +1,25 @@
 # SHIT Trio Coordination Protocol
 
-**Status:** Phase 1 — documented readiness checks; cross-repair is not yet enabled.  
+**Status:** Phase 2 — bounded cross-repair authorized by the project owner on 2026-12-09.  
 **Workers:** Buddy (Babel documentation), Jockey (priority engineering), Boots (general engineering).  
 **Handoff order:** Buddy → Jockey → Boots → Buddy.
 
 ## Purpose
 
-The trio must remain operational during extended periods when the user is away. A scheduled task being enabled is not proof that it can start, access the repository, select safe work, or complete its next run. Each worker therefore checks the next worker's readiness before handing off.
+The trio must remain operational during extended periods when the user is away. A scheduled task being enabled is not proof that it can start, access the repository, select safe work, or complete its next run. Each worker checks the next worker's readiness before handing off.
 
 This protocol is a coordination layer, not a fourth worker and not a replacement for the workers' existing scopes.
+
+## Active recovery targets
+
+| Worker | Exclusive remit | Active branch | Active draft PR |
+|---|---|---|---|
+| Buddy | Babel documentation and continuity | `recovery/buddy-babel-2026-12-09` | [#205](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/205) |
+| Jockey | Tricky Daily priority engineering | `recovery/jockey-daily-2026-12-09` | [#204](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/204) |
+| Boots | General engineering outside Daily and Babel | `recovery/boots-general-2026-12-09` | Create only after a substantive change exists |
+| Coordination | Shared protocol and goal workspace | `recovery/trio-coordination-2026-12-09` | [#206](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/206) |
+
+Legacy branches and PRs #200–203 remain preserved for audit. Do not write to the legacy branches. The active branches above were created from current main; exact-head CI and review are still required.
 
 ## Handoff cycle
 
@@ -18,7 +29,7 @@ This protocol is a coordination layer, not a fourth worker and not a replacement
 | Jockey | Boots | 4:30 PM daily |
 | Boots | Buddy | 9:00 AM daily |
 
-The automation service's current task configuration is authoritative for actual schedules. Times above are the intended order, not a substitute for checking the live schedule. Flexible schedules may run later than their nominal target.
+The automation service's current task configuration is authoritative for actual schedules. Times above are intended order, not a substitute for checking the live schedule. Flexible schedules may run later than their nominal target.
 
 Each outgoing worker checks the next worker's current automation record and latest result, then inspects the repository state needed by that worker. It must not infer readiness from an enabled toggle, a prior green run, or a scheduled timestamp alone.
 
@@ -28,68 +39,59 @@ For the next worker, inspect:
 
 1. **Automation:** task exists, is enabled, has a valid recurring schedule, and has a future next-run time.
 2. **Execution history:** latest run status/result; identify repeated failures, stale runs, or a run that never started. Distinguish a completed task from a successful task.
-3. **Instructions:** the saved task prompt still identifies the correct repository, role, scope, safety rules, and persistent branch/PR policy.
-4. **Environment and access:** inherited/selected execution environment is not known to be disconnected; the connected GitHub capability can read the relevant repository state. Never test access by touching secrets or performing a write.
-5. **Repository readiness:** current main, open PRs, the worker's expected branch, branch ancestry, changed files, and relevant exact-head checks are consistent with its instructions.
-6. **Dependencies:** required handoff files, roadmaps, runbooks, tests, and workflows exist and are readable. Check only what is relevant to the next worker's next run.
-7. **Scope separation:** the next worker's task does not collide with another active PR or current priority assignment.
-8. **Recovery safety:** identify any unresolved user-only gate, secret/configuration dependency, provider restriction, or production boundary before the next worker starts.
+3. **Instructions:** saved prompt identifies the correct repository, role, scope, safety rules, active recovery branch/PR, and successor mapping.
+4. **Environment and access:** selected/inherited environment is not known disconnected; GitHub can read the relevant repository state. Never test access by touching secrets or performing a write.
+5. **Repository readiness:** current main, open PRs, expected branch, ancestry, changed files, and exact-head checks are consistent with instructions.
+6. **Dependencies:** required handoff files, roadmaps, runbooks, tests, and workflows exist and are readable.
+7. **Scope separation:** next task does not collide with another active PR or priority assignment.
+8. **Recovery safety:** identify user-only gates, secret/configuration dependencies, provider restrictions, or production boundaries.
 
 Record one status:
 
-- **READY:** all required checks pass and the next run has a clear safe starting point.
-- **READY WITH WARNINGS:** the worker can proceed safely, but a non-blocking issue should be visible in its handoff.
-- **BLOCKED:** a required prerequisite is absent, the task is disabled, access is unavailable, the branch/PR state is unsafe, or the next task cannot be selected without conflicting work or crossing an authorization boundary.
+- **READY:** required checks pass and the next run has a clear safe starting point.
+- **READY WITH WARNINGS:** safe to proceed, but a bounded non-blocking issue should be visible.
+- **BLOCKED:** a required prerequisite is absent, task disabled, access unavailable, branch/PR unsafe, exact-head checks missing/failed, or task selection would conflict or cross an authorization boundary.
 
 ## Broken-chain fallback
 
-A failed worker must not silently break the monitoring chain. If the immediate successor's latest run is failed, incomplete, missing, or has not produced a report after its expected window, the outgoing worker must also perform a lightweight readiness check of the following worker in the cycle. For example, if Jockey has failed, Buddy checks both Jockey and Boots; it still reports Jockey's failure and does not assume Boots has taken over Jockey's work. This is detection redundancy, not permission to reassign work or change another task.
+If the immediate successor's latest run is failed, incomplete, missing, or has not produced a report after its expected window, also perform a lightweight readiness check of the following worker. For example, if Jockey is blocked, Buddy checks both Jockey and Boots. This is detection redundancy, not permission to transfer implementation ownership.
 
-The next worker must also perform its normal startup checks on its own branch, task scope, and dependencies. A predecessor's READY result never substitutes for the worker's own preflight.
+The next worker must also perform its own startup checks. A predecessor's READY result never substitutes for its own preflight.
 
-## Phase 1 authority: inspect and prepare
+## Phase 2 authority: bounded cross-repair
 
-Phase 1 is read-only with respect to the next worker's automation configuration and owned branch/PR.
+The project owner explicitly authorized the following bounded Phase 2 actions on 2026-12-09. This supersedes the earlier Phase-1-only restriction on cross-worker branch/prompt repair, but grants no general repository, production, or provider authority.
 
-The outgoing worker may:
-- inspect the next worker's automation record, prompt, schedule, latest result and environment status;
-- inspect the repository, current handoffs, branches, PRs, and relevant CI;
-- repair a defect inside its own existing scope and owned branch/PR when the normal worker policy permits it;
-- leave a precise, actionable readiness report for the next worker;
-- identify the smallest safe repair and the exact evidence needed to verify it.
+Allowed repairs:
 
-The outgoing worker must not:
-- enable, disable, reschedule, or rewrite another worker's automation;
-- edit another worker's prompt, environment selection, branch, or PR;
-- bypass branch ancestry or force-push/rebase another worker's branch;
-- merge, approve, mark ready, or close another worker's PR;
-- change secrets, permissions, production configuration, external account settings, deployments, or provider data;
-- take over the next worker's implementation scope.
+1. **Readiness diagnosis:** inspect another worker's live automation, saved prompt, latest run/result, environment status, branch, PR, and exact-head CI.
+2. **Branch recovery:** if a legacy branch is diverged, preserve it unchanged. Use a fresh branch based on current main and port only the affected worker's owned changes after file-level review. Exclude stale handoff snapshots, generated data, playlist state/audit, secrets, and code/docs owned by another worker. Never resolve semantic conflicts by blindly choosing one side.
+3. **Prompt pointer repair:** update another worker's prompt only to point to its approved recovered branch/PR and maintain the agreed successor mapping and this protocol. Preserve mission, safeguards, schedule, model, timezone, and environment.
+4. **Automation restoration:** re-enable a worker only if its saved schedule was previously approved and the disablement was solely a self-protective response to branch drift. If the disablement appears owner-directed or provenance is unclear, stop and report. Do not change cadence or timing.
+5. **Handoff repair:** repair non-sensitive readiness metadata only within the repairing worker's remit. If a file belongs to another worker, hand off the exact change rather than editing it.
+6. **Verification:** allow PR checks to trigger naturally and inspect exact-head results. Do not manually dispatch production workflows or claim success before checks complete.
 
-If the next worker is blocked by something outside the outgoing worker's authority, report the blocker and the owner action. Do not disguise a blocker as READY.
+Hard boundaries remain absolute:
 
-## Phase 2: bounded cross-repair (not yet enabled)
+- Never merge, approve, mark ready, close, delete, force-push, or rewrite a legacy branch.
+- Never write directly to main or bypass branch protections.
+- Never change schedules, environments, models, access, permissions, secrets, OAuth credentials, external account settings, production configuration, Cloudflare secrets, or deployments.
+- Never write to Spotify/Last.fm, modify live playlists, playlist-manager state/audit, or canonical generated Library data.
+- Never weaken tests, security scans, workflow permissions, or safeguards.
+- Never take over another worker's implementation scope. Cross-repair is operational recovery, not ownership transfer.
 
-Cross-repair will be considered only after Phase 1 has been exercised and reviewed. The following are candidate repairs for a future, explicitly authorized allowlist; none is enabled in Phase 1:
-
-- **Task enablement/schedule:** restore a task to a previously user-approved enabled state and documented schedule only when there is no evidence of an intentional user pause. If intent is ambiguous, escalate.
-- **Task prompt:** restore a damaged or stale prompt only from a versioned, previously approved snapshot. Do not invent or broaden another worker's scope. Save the before/after versions and verify the resulting task record.
-- **Persistent branch:** if the successor has no open PR and no active run, preserve the exact old head on a separate archival branch before creating a fresh worker branch from current main. Never delete or force-push the old branch. If an open PR exists, do not cross-repair its branch; leave it to the owner or ChatGPT technical lead.
-- **Repository prerequisites:** repair stale handoff links or missing non-sensitive documentation prerequisites when the fix is reversible and the repairing worker has permission to change that path.
-
-Cross-repair must never include merging, approving, marking ready, or closing another worker's PR; changing code outside the repairing worker's remit; secrets, credentials, permissions, security controls, production deployments, external accounts, provider writes, playlist/Library data, or irreversible actions.
-
-Any future allowlist must be explicitly documented, tested on harmless scenarios, and authorized before automation prompts are changed. Each repair must preserve a recoverable before-state, make at most one attempt per blocker, and verify the successor's resulting readiness.
+Each repair must preserve a recoverable before-state, make at most one attempt per blocker in a handoff cycle, and verify the successor's resulting readiness. If checks fail or conflicts are unsafe, preserve state and report BLOCKED.
 
 ## Loop and conflict prevention
 
 - One readiness pass per outgoing run.
 - At most one repair attempt for a specific blocker during a handoff cycle.
-- Do not retry an unchanged failure on every cycle; require new evidence or a changed prerequisite.
+- Do not retry an unchanged failure every cycle; require new evidence or a changed prerequisite.
 - If the same blocker appears in two consecutive handoffs, escalate it rather than attempting a third automatic repair.
 - Never let two workers edit the same branch, PR, or file concurrently.
 - Each worker continues to own its own branch and draft PR. Buddy remains documentation-only; Jockey owns the single priority implementation; Boots owns independent general engineering.
-- If the Jockey priority is unclear, Boots must not guess or overlap. It should report the conflict and choose only clearly independent work.
+- Shared handoff files are reconciled by Buddy on its own branch. Other workers must report conflicts rather than edit Buddy's files.
+- If Jockey's priority is unclear, Boots must not guess or overlap. It should report the conflict and choose only clearly independent work.
 
 ## Handoff report format
 
@@ -97,23 +99,23 @@ Every outgoing run reports:
 
 - outgoing worker and next worker;
 - next task's enabled state, schedule and next-run timestamp;
-- latest run ID, recorded status and concise failure/success evidence;
+- latest run ID, recorded status and concise evidence;
 - expected branch/PR and current head/base/ancestry;
-- exact-head CI status where relevant;
+- exact-head CI status;
 - environment/access status (connected, offline, unknown, or unavailable);
 - readiness status: READY / READY WITH WARNINGS / BLOCKED;
-- blocker, safe repair attempted (if any), verification result, and owner action;
+- blocker, safe repair attempted, verification result, and owner action;
 - next worker's safest first action.
 
-Do not include secrets, token values, OAuth codes, private keys, or sensitive account data in handoffs.
+Do not include secrets, token values, OAuth codes, private keys, or sensitive account data.
 
 ## Acceptance criteria
 
-Phase 1 is complete only when:
-- all three saved task prompts contain the same handoff protocol and correct next-worker mapping;
-- each worker can inspect its successor's automation record and repository readiness without changing the successor's configuration or branch;
-- each run reports a truthful readiness status and exact evidence;
-- a full Buddy → Jockey → Boots → Buddy cycle has been observed, with no overlapping writes or scope violations;
-- a simulated disabled-task, failed-run, stale-branch, and unavailable-environment condition is classified BLOCKED rather than silently treated as ready.
+Phase 2 is operational only when:
 
-Phase 2 is a separate milestone. Do not enable cross-repair merely because Phase 1 documentation exists.
+- all three saved task prompts contain the same bounded cross-repair policy and correct successor mapping;
+- all active worker branches are based on current main and have one matching draft PR where work exists;
+- every recovery PR has a complete changed-file review and exact-head CI;
+- a full Buddy → Jockey → Boots → Buddy cycle is observed without overlapping writes or scope violations;
+- simulated disabled-task, failed-run, stale-branch, and unavailable-environment conditions are handled truthfully and fail closed;
+- no worker merges, bypasses checks, touches production/provider state, or expands its assigned remit.
