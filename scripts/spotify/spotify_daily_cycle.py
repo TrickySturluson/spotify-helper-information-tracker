@@ -745,7 +745,7 @@ def main():
             raise manager.ManagerError("Daily recovery cannot be combined with normal cycle, force, or schedule-check options.")
         if os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch":
             raise manager.ManagerError("Daily recovery is available only through an explicit manual workflow dispatch.")
-        if os.environ.get("GITHUB_ACTOR") != "TrickySturluson":
+        if os.environ.get("GITHUB_ACTOR_ID") != "337022631":
             raise manager.ManagerError("Daily recovery is restricted to the repository owner.")
         if os.environ.get("GITHUB_REPOSITORY") != "TrickySturluson/spotify-helper-information-tracker":
             raise manager.ManagerError("Daily recovery is restricted to the canonical SHIT repository.")
