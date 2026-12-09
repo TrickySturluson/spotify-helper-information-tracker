@@ -71,7 +71,7 @@ jobs:
           RECOVERY_STAGE_PATH: ${{ inputs.recovery_stage_path }}
           RECOVERY_CONFIRMATION: ${{ inputs.recovery_confirmation }}
         run: |
-          test "$GITHUB_ACTOR" = "TrickySturluson" || { echo "::error::Daily recovery is owner-only."; exit 1; }
+          test "$GITHUB_ACTOR_ID" = "337022631" || { echo "::error::Daily recovery is owner-only."; exit 1; }
           test -n "$RECOVERY_STAGE_PATH" || { echo "::error::A committed Daily stage path is required."; exit 1; }
           test "$RECOVERY_CONFIRMATION" = "RECOVER TRICKY DAILY" || { echo "::error::Exact Daily recovery confirmation is required."; exit 1; }
       - name: Check schedule window before authentication
