@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "captured_at": "2026-12-08T18:50:02.264985+00:00",
+  "captured_at": "2026-12-09T21:01:22.520672+00:00",
   "playlist_count": 64,
   "playlists": [
     {
@@ -16,7 +16,7 @@
       "item_count": 191,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:08.699497+00:00",
-      "captured_at": "2026-12-08T18:29:28.572274+00:00",
+      "captured_at": "2026-12-09T21:00:49.566801+00:00",
       "record_path": "assistant_data/spotify/playlists/4HzqY9iy04M1EVSF5kcD64.json",
       "changed": false
     },
@@ -33,9 +33,9 @@
       "item_count": 33,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:28:52.984169+00:00",
-      "captured_at": "2026-12-08T18:28:52.984163+00:00",
+      "captured_at": "2026-12-09T21:00:49.386126+00:00",
       "record_path": "assistant_data/spotify/playlists/6GIs0muDzu8JeS1MxdZ4hz.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "6qZUFv76oSarnzMRqeMqc3",
@@ -50,7 +50,7 @@
       "item_count": 1045,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-03T07:23:25.374616+00:00",
-      "captured_at": "2026-12-08T18:28:50.647944+00:00",
+      "captured_at": "2026-12-09T21:00:49.359193+00:00",
       "record_path": "assistant_data/spotify/playlists/6qZUFv76oSarnzMRqeMqc3.json",
       "changed": false
     },
@@ -67,9 +67,9 @@
       "item_count": 106,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:28:52.696576+00:00",
-      "captured_at": "2026-12-08T18:28:52.696571+00:00",
+      "captured_at": "2026-12-09T21:00:49.384087+00:00",
       "record_path": "assistant_data/spotify/playlists/39Iv5k5sZ1CrBPjWUZzpB7.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "70s94R5XfF7EHJ7T9cF4Hz",
@@ -84,7 +84,7 @@
       "item_count": 6,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:10.759059+00:00",
-      "captured_at": "2026-12-08T18:29:28.582413+00:00",
+      "captured_at": "2026-12-09T21:00:49.574280+00:00",
       "record_path": "assistant_data/spotify/playlists/70s94R5XfF7EHJ7T9cF4Hz.json",
       "changed": false
     },
@@ -101,7 +101,7 @@
       "item_count": 60,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:09.296127+00:00",
-      "captured_at": "2026-12-08T18:29:28.578102+00:00",
+      "captured_at": "2026-12-09T21:00:49.570876+00:00",
       "record_path": "assistant_data/spotify/playlists/0O9ojSstxwa5vQy2V7pO2x.json",
       "changed": false
     },
@@ -118,7 +118,7 @@
       "item_count": 6,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-03T07:23:26.419761+00:00",
-      "captured_at": "2026-12-08T18:28:52.986343+00:00",
+      "captured_at": "2026-12-09T21:00:49.386994+00:00",
       "record_path": "assistant_data/spotify/playlists/1fbEa8ROPKZN1dkgij9M31.json",
       "changed": false
     },
@@ -135,7 +135,7 @@
       "item_count": 51,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:49.937345+00:00",
-      "captured_at": "2026-12-08T18:28:53.970735+00:00",
+      "captured_at": "2026-12-09T21:00:49.397732+00:00",
       "record_path": "assistant_data/spotify/playlists/6ZsqAs5OnRMVudhfB2QzTx.json",
       "changed": false
     },
@@ -152,7 +152,7 @@
       "item_count": 17,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:11.024918+00:00",
-      "captured_at": "2026-12-08T18:29:28.582949+00:00",
+      "captured_at": "2026-12-09T21:00:49.574705+00:00",
       "record_path": "assistant_data/spotify/playlists/0up7QOuebKfpL52Lkv57iG.json",
       "changed": false
     },
@@ -169,7 +169,7 @@
       "item_count": 9,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:09.946533+00:00",
-      "captured_at": "2026-12-08T18:29:28.580449+00:00",
+      "captured_at": "2026-12-09T21:00:49.572715+00:00",
       "record_path": "assistant_data/spotify/playlists/4tn53u9giOW4exRSHM9S2Q.json",
       "changed": false
     },
@@ -186,7 +186,7 @@
       "item_count": 10,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-09T16:21:56.423383+00:00",
-      "captured_at": "2026-12-08T18:28:52.988210+00:00",
+      "captured_at": "2026-12-09T21:00:49.388305+00:00",
       "record_path": "assistant_data/spotify/playlists/4Ccwf3QRr8HfSsK48pTuBI.json",
       "changed": false
     },
@@ -203,7 +203,7 @@
       "item_count": 92,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-03T14:16:29.223773+00:00",
-      "captured_at": "2026-12-08T18:28:52.990087+00:00",
+      "captured_at": "2026-12-09T21:00:49.389682+00:00",
       "record_path": "assistant_data/spotify/playlists/4diIlnF8BlgoJrwUfejf49.json",
       "changed": false
     },
@@ -220,9 +220,9 @@
       "item_count": 92,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:29:45.614749+00:00",
-      "captured_at": "2026-12-08T18:29:45.614744+00:00",
+      "captured_at": "2026-12-09T21:01:04.171108+00:00",
       "record_path": "assistant_data/spotify/playlists/5DjXZzcWUsRT1c7X3jNIqX.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "43OGTiXjftiA4Rfjpd4WKz",
@@ -237,9 +237,9 @@
       "item_count": 52,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:29:04.268781+00:00",
-      "captured_at": "2026-12-08T18:29:04.268776+00:00",
+      "captured_at": "2026-12-09T21:00:49.437982+00:00",
       "record_path": "assistant_data/spotify/playlists/43OGTiXjftiA4Rfjpd4WKz.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "09xTFE86ySsLDlUor57oxj",
@@ -254,7 +254,7 @@
       "item_count": 3,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:11.793211+00:00",
-      "captured_at": "2026-12-08T18:29:44.883064+00:00",
+      "captured_at": "2026-12-09T21:01:04.169417+00:00",
       "record_path": "assistant_data/spotify/playlists/09xTFE86ySsLDlUor57oxj.json",
       "changed": false
     },
@@ -267,11 +267,11 @@
       },
       "public": true,
       "collaborative": false,
-      "snapshot_id": "AABs1AHqu/CC3OzI9Y0SdIXkm/7rTJ0p",
+      "snapshot_id": "AABs1yhkIgkohYKK025P/eNbFQIc8sRp",
       "item_count": 2314,
       "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:29:44.753673+00:00",
-      "captured_at": "2026-12-08T18:29:44.753668+00:00",
+      "last_items_accessible_at": "2026-12-09T21:01:04.035969+00:00",
+      "captured_at": "2026-12-09T21:01:04.035964+00:00",
       "record_path": "assistant_data/spotify/playlists/6c6Ra1iI1JjhADV2gnT7p6.json",
       "changed": true
     },
@@ -288,7 +288,7 @@
       "item_count": 10,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-20T15:28:53.577351+00:00",
-      "captured_at": "2026-12-08T18:28:52.995913+00:00",
+      "captured_at": "2026-12-09T21:00:49.393987+00:00",
       "record_path": "assistant_data/spotify/playlists/5ldEH1DIttBpwfDHCK0cH9.json",
       "changed": false
     },
@@ -305,9 +305,9 @@
       "item_count": 92,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:28:56.266288+00:00",
-      "captured_at": "2026-12-08T18:28:56.266284+00:00",
+      "captured_at": "2026-12-09T21:00:49.410714+00:00",
       "record_path": "assistant_data/spotify/playlists/1DfldKacNIZzRc1wvUbd7a.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "6s5BBWS2DrarnwfTp0KxNx",
@@ -322,9 +322,9 @@
       "item_count": 177,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:28:55.351106+00:00",
-      "captured_at": "2026-12-08T18:28:55.351102+00:00",
+      "captured_at": "2026-12-09T21:00:49.403451+00:00",
       "record_path": "assistant_data/spotify/playlists/6s5BBWS2DrarnwfTp0KxNx.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "5oaemzgKQVvRm044eoELf8",
@@ -339,9 +339,9 @@
       "item_count": 3422,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:29:28.092169+00:00",
-      "captured_at": "2026-12-08T18:29:28.092165+00:00",
+      "captured_at": "2026-12-09T21:00:49.454342+00:00",
       "record_path": "assistant_data/spotify/playlists/5oaemzgKQVvRm044eoELf8.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "5wRSUXlFbT8EX9p1kfa6GG",
@@ -356,7 +356,7 @@
       "item_count": 21,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:56.819074+00:00",
-      "captured_at": "2026-12-08T18:29:01.516617+00:00",
+      "captured_at": "2026-12-09T21:00:49.430024+00:00",
       "record_path": "assistant_data/spotify/playlists/5wRSUXlFbT8EX9p1kfa6GG.json",
       "changed": false
     },
@@ -373,7 +373,7 @@
       "item_count": 17,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:52.661040+00:00",
-      "captured_at": "2026-12-08T18:28:55.363422+00:00",
+      "captured_at": "2026-12-09T21:00:49.409946+00:00",
       "record_path": "assistant_data/spotify/playlists/2VV3P1FkFgPloylv3FVN75.json",
       "changed": false
     },
@@ -390,7 +390,7 @@
       "item_count": 1,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:13.227279+00:00",
-      "captured_at": "2026-12-08T18:29:45.625045+00:00",
+      "captured_at": "2026-12-09T21:01:04.176917+00:00",
       "record_path": "assistant_data/spotify/playlists/2ObNqlwaAvu4VpUVydWlYW.json",
       "changed": false
     },
@@ -407,7 +407,7 @@
       "item_count": 30,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:51.705525+00:00",
-      "captured_at": "2026-12-08T18:28:55.358757+00:00",
+      "captured_at": "2026-12-09T21:00:49.406670+00:00",
       "record_path": "assistant_data/spotify/playlists/5uekshuTjqgJ0A6AVNfhgP.json",
       "changed": false
     },
@@ -424,7 +424,7 @@
       "item_count": 11,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:52.393620+00:00",
-      "captured_at": "2026-12-08T18:28:55.362702+00:00",
+      "captured_at": "2026-12-09T21:00:49.409460+00:00",
       "record_path": "assistant_data/spotify/playlists/5STPnvDqoU9Uc0qtlQsBRE.json",
       "changed": false
     },
@@ -441,7 +441,7 @@
       "item_count": 1,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:48.367073+00:00",
-      "captured_at": "2026-12-08T18:28:52.995460+00:00",
+      "captured_at": "2026-12-09T21:00:49.393653+00:00",
       "record_path": "assistant_data/spotify/playlists/4b8bnocxVCRuPNFKIfffCU.json",
       "changed": false
     },
@@ -458,7 +458,7 @@
       "item_count": 1388,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:06.743654+00:00",
-      "captured_at": "2026-12-08T18:29:28.537914+00:00",
+      "captured_at": "2026-12-09T21:00:49.540824+00:00",
       "record_path": "assistant_data/spotify/playlists/3XQz9AyZP6ADcr9i8iBaVx.json",
       "changed": false
     },
@@ -475,9 +475,9 @@
       "item_count": 82,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:29:29.170666+00:00",
-      "captured_at": "2026-12-08T18:29:29.170662+00:00",
+      "captured_at": "2026-12-09T21:00:49.575501+00:00",
       "record_path": "assistant_data/spotify/playlists/4uj6bJgjBtW7r91ognROc7.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "3tyyzePtZplN4Ezifl9Zyc",
@@ -492,7 +492,7 @@
       "item_count": 3,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:09.654245+00:00",
-      "captured_at": "2026-12-08T18:29:28.580045+00:00",
+      "captured_at": "2026-12-09T21:00:49.572365+00:00",
       "record_path": "assistant_data/spotify/playlists/3tyyzePtZplN4Ezifl9Zyc.json",
       "changed": false
     },
@@ -509,7 +509,7 @@
       "item_count": 3,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:57.776109+00:00",
-      "captured_at": "2026-12-08T18:29:03.326879+00:00",
+      "captured_at": "2026-12-09T21:00:49.435390+00:00",
       "record_path": "assistant_data/spotify/playlists/3QOXoyzMgmR11E3uApwAXV.json",
       "changed": false
     },
@@ -526,7 +526,7 @@
       "item_count": 21,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:50.697434+00:00",
-      "captured_at": "2026-12-08T18:28:53.974446+00:00",
+      "captured_at": "2026-12-09T21:00:49.400390+00:00",
       "record_path": "assistant_data/spotify/playlists/4PlyPb9mptoHrMTb6KSka1.json",
       "changed": false
     },
@@ -543,7 +543,7 @@
       "item_count": 16,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:07.549978+00:00",
-      "captured_at": "2026-12-08T18:29:28.569172+00:00",
+      "captured_at": "2026-12-09T21:00:49.564754+00:00",
       "record_path": "assistant_data/spotify/playlists/2B3Ie8mcurQaou0BxPBuFe.json",
       "changed": false
     },
@@ -560,7 +560,7 @@
       "item_count": 46,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:07.788788+00:00",
-      "captured_at": "2026-12-08T18:29:28.570407+00:00",
+      "captured_at": "2026-12-09T21:00:49.565445+00:00",
       "record_path": "assistant_data/spotify/playlists/0hdqYliqXPsvGEvlC63VnR.json",
       "changed": false
     },
@@ -577,7 +577,7 @@
       "item_count": 14,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:48.019441+00:00",
-      "captured_at": "2026-12-08T18:28:52.994267+00:00",
+      "captured_at": "2026-12-09T21:00:49.392706+00:00",
       "record_path": "assistant_data/spotify/playlists/1Da4M4osxPQ9Undfxz7KOh.json",
       "changed": false
     },
@@ -594,7 +594,7 @@
       "item_count": 5,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:09.514230+00:00",
-      "captured_at": "2026-12-08T18:29:28.579562+00:00",
+      "captured_at": "2026-12-09T21:00:49.571991+00:00",
       "record_path": "assistant_data/spotify/playlists/3N0CIzW2q9EQ7K3wdBRjPv.json",
       "changed": false
     },
@@ -611,9 +611,9 @@
       "item_count": 486,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:29:01.489754+00:00",
-      "captured_at": "2026-12-08T18:29:01.489750+00:00",
+      "captured_at": "2026-12-09T21:00:49.421048+00:00",
       "record_path": "assistant_data/spotify/playlists/10oSwSqfz6NKpdqveJRD1N.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "0SM5JuDrYQMPIcOM5CGrHo",
@@ -628,7 +628,7 @@
       "item_count": 5,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:13.390817+00:00",
-      "captured_at": "2026-12-08T18:29:45.625458+00:00",
+      "captured_at": "2026-12-09T21:01:04.177319+00:00",
       "record_path": "assistant_data/spotify/playlists/0SM5JuDrYQMPIcOM5CGrHo.json",
       "changed": false
     },
@@ -645,7 +645,7 @@
       "item_count": 48,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:08.909918+00:00",
-      "captured_at": "2026-12-08T18:29:28.576682+00:00",
+      "captured_at": "2026-12-09T21:00:49.569771+00:00",
       "record_path": "assistant_data/spotify/playlists/43GBDM9QGiRColXN05iHal.json",
       "changed": false
     },
@@ -662,9 +662,9 @@
       "item_count": 5,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:28:54.129298+00:00",
-      "captured_at": "2026-12-08T18:28:54.129294+00:00",
+      "captured_at": "2026-12-09T21:00:49.402624+00:00",
       "record_path": "assistant_data/spotify/playlists/6gaTNs2hbW1kMvBSq0PGDG.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "52fTS7KOWFC6HvQNiNIOsF",
@@ -679,7 +679,7 @@
       "item_count": 34,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-26T16:56:06.639506+00:00",
-      "captured_at": "2026-12-08T18:28:52.987001+00:00",
+      "captured_at": "2026-12-09T21:00:49.387482+00:00",
       "record_path": "assistant_data/spotify/playlists/52fTS7KOWFC6HvQNiNIOsF.json",
       "changed": false
     },
@@ -696,9 +696,9 @@
       "item_count": 22,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:28:53.909076+00:00",
-      "captured_at": "2026-12-08T18:28:53.909071+00:00",
+      "captured_at": "2026-12-09T21:00:49.396987+00:00",
       "record_path": "assistant_data/spotify/playlists/7yQNzIwGXyEfjKwMbUcYYq.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "1aG27IbNdaUcyAkkfpwpMn",
@@ -713,7 +713,7 @@
       "item_count": 54,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:50.520939+00:00",
-      "captured_at": "2026-12-08T18:28:53.973031+00:00",
+      "captured_at": "2026-12-09T21:00:49.399321+00:00",
       "record_path": "assistant_data/spotify/playlists/1aG27IbNdaUcyAkkfpwpMn.json",
       "changed": false
     },
@@ -730,7 +730,7 @@
       "item_count": 4,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:10.062603+00:00",
-      "captured_at": "2026-12-08T18:29:28.580961+00:00",
+      "captured_at": "2026-12-09T21:00:49.573119+00:00",
       "record_path": "assistant_data/spotify/playlists/27W6XAOB0y8rOVs1sEM1qU.json",
       "changed": false
     },
@@ -747,7 +747,7 @@
       "item_count": 13,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:50.189807+00:00",
-      "captured_at": "2026-12-08T18:28:53.972303+00:00",
+      "captured_at": "2026-12-09T21:00:49.398753+00:00",
       "record_path": "assistant_data/spotify/playlists/0XybIFtyBNGcPQV4hKpjrl.json",
       "changed": false
     },
@@ -764,9 +764,9 @@
       "item_count": 100,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:29:03.876913+00:00",
-      "captured_at": "2026-12-08T18:29:03.876909+00:00",
+      "captured_at": "2026-12-09T21:00:49.435962+00:00",
       "record_path": "assistant_data/spotify/playlists/1xp9Nsr1Q92gFHTSPaTUjT.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "0VdggmUS2v9YwRvbL2wJb8",
@@ -781,9 +781,9 @@
       "item_count": 106,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:29:03.321897+00:00",
-      "captured_at": "2026-12-08T18:29:03.321893+00:00",
+      "captured_at": "2026-12-09T21:00:49.433397+00:00",
       "record_path": "assistant_data/spotify/playlists/0VdggmUS2v9YwRvbL2wJb8.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "4aLdllLgRPh5vKOznkC97D",
@@ -798,7 +798,7 @@
       "item_count": 25,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-02T10:39:07.431225+00:00",
-      "captured_at": "2026-12-08T18:28:52.988889+00:00",
+      "captured_at": "2026-12-09T21:00:49.388855+00:00",
       "record_path": "assistant_data/spotify/playlists/4aLdllLgRPh5vKOznkC97D.json",
       "changed": false
     },
@@ -815,7 +815,7 @@
       "item_count": 23,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:12.191671+00:00",
-      "captured_at": "2026-12-08T18:29:45.620114+00:00",
+      "captured_at": "2026-12-09T21:01:04.173293+00:00",
       "record_path": "assistant_data/spotify/playlists/36yV3rN8VqwAKm8ZBp28Zb.json",
       "changed": false
     },
@@ -832,7 +832,7 @@
       "item_count": 11,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:10.269971+00:00",
-      "captured_at": "2026-12-08T18:29:28.581406+00:00",
+      "captured_at": "2026-12-09T21:00:49.573478+00:00",
       "record_path": "assistant_data/spotify/playlists/2ICCklgbF6cg0q5p4xAHKi.json",
       "changed": false
     },
@@ -849,7 +849,7 @@
       "item_count": 54,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:07.335517+00:00",
-      "captured_at": "2026-12-08T18:29:28.567403+00:00",
+      "captured_at": "2026-12-09T21:00:49.563159+00:00",
       "record_path": "assistant_data/spotify/playlists/388CR6TFu3pZZGlMsAXlEy.json",
       "changed": false
     },
@@ -866,7 +866,7 @@
       "item_count": 10,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-20T15:28:53.345508+00:00",
-      "captured_at": "2026-12-08T18:28:52.994915+00:00",
+      "captured_at": "2026-12-09T21:00:49.393212+00:00",
       "record_path": "assistant_data/spotify/playlists/7L2rSp4SuohBEyNxEtAurx.json",
       "changed": false
     },
@@ -883,9 +883,9 @@
       "item_count": 180,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:28:51.780107+00:00",
-      "captured_at": "2026-12-08T18:28:51.780101+00:00",
+      "captured_at": "2026-12-09T21:00:49.380584+00:00",
       "record_path": "assistant_data/spotify/playlists/2aUwIY4RlFfKyrhxjCvGnl.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "24DRwQJlzcXYm6fKH770Ty",
@@ -900,9 +900,9 @@
       "item_count": 119,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:29:02.334027+00:00",
-      "captured_at": "2026-12-08T18:29:02.334023+00:00",
+      "captured_at": "2026-12-09T21:00:49.430935+00:00",
       "record_path": "assistant_data/spotify/playlists/24DRwQJlzcXYm6fKH770Ty.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "5meDjtqrqOe5oHpvZGWRMz",
@@ -917,7 +917,7 @@
       "item_count": 16,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:48.898294+00:00",
-      "captured_at": "2026-12-08T18:28:52.996565+00:00",
+      "captured_at": "2026-12-09T21:00:49.394782+00:00",
       "record_path": "assistant_data/spotify/playlists/5meDjtqrqOe5oHpvZGWRMz.json",
       "changed": false
     },
@@ -934,9 +934,9 @@
       "item_count": 350,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:28:58.095974+00:00",
-      "captured_at": "2026-12-08T18:28:58.095970+00:00",
+      "captured_at": "2026-12-09T21:00:49.413753+00:00",
       "record_path": "assistant_data/spotify/playlists/7pV0AvO89TBM9Jsyo4tgNl.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "3Py0bGiIJQHtirIbhwLpdG",
@@ -951,7 +951,7 @@
       "item_count": 82,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:51.155894+00:00",
-      "captured_at": "2026-12-08T18:28:53.975435+00:00",
+      "captured_at": "2026-12-09T21:00:49.401172+00:00",
       "record_path": "assistant_data/spotify/playlists/3Py0bGiIJQHtirIbhwLpdG.json",
       "changed": false
     },
@@ -968,7 +968,7 @@
       "item_count": 100,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:58.764183+00:00",
-      "captured_at": "2026-12-08T18:29:04.272052+00:00",
+      "captured_at": "2026-12-09T21:00:49.439404+00:00",
       "record_path": "assistant_data/spotify/playlists/7ktZCiqIBwsOPWShhqLzRi.json",
       "changed": false
     },
@@ -985,7 +985,7 @@
       "item_count": 60,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-30T19:15:33.667281+00:00",
-      "captured_at": "2026-12-08T18:50:02.264985+00:00",
+      "captured_at": "2026-12-09T21:00:49.391479+00:00",
       "record_path": "assistant_data/spotify/playlists/4yUVHSMQySfWeEowfIMcx7.json",
       "changed": false
     },
@@ -1002,7 +1002,7 @@
       "item_count": 2,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:56.626518+00:00",
-      "captured_at": "2026-12-08T18:29:01.515951+00:00",
+      "captured_at": "2026-12-09T21:00:49.429570+00:00",
       "record_path": "assistant_data/spotify/playlists/1C6heonV5mxcBwNpmOGMjC.json",
       "changed": false
     },
@@ -1019,9 +1019,9 @@
       "item_count": 79,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:28:53.640868+00:00",
-      "captured_at": "2026-12-08T18:28:53.640863+00:00",
+      "captured_at": "2026-12-09T21:00:49.395444+00:00",
       "record_path": "assistant_data/spotify/playlists/0co3cJkCBANbHlMTxMnAmS.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "3VCP3OvTTY4tCE8cR7SXYZ",
@@ -1036,9 +1036,9 @@
       "item_count": 23,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:29:28.522133+00:00",
-      "captured_at": "2026-12-08T18:29:28.522128+00:00",
+      "captured_at": "2026-12-09T21:00:49.531716+00:00",
       "record_path": "assistant_data/spotify/playlists/3VCP3OvTTY4tCE8cR7SXYZ.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "6zATzTjlOTxtMLM1cC9MQX",
@@ -1053,7 +1053,7 @@
       "item_count": 100,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:36:52.245649+00:00",
-      "captured_at": "2026-12-08T18:28:55.360181+00:00",
+      "captured_at": "2026-12-09T21:00:49.407637+00:00",
       "record_path": "assistant_data/spotify/playlists/6zATzTjlOTxtMLM1cC9MQX.json",
       "changed": false
     },
@@ -1070,7 +1070,7 @@
       "item_count": 4,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:10.504958+00:00",
-      "captured_at": "2026-12-08T18:29:28.581964+00:00",
+      "captured_at": "2026-12-09T21:00:49.573927+00:00",
       "record_path": "assistant_data/spotify/playlists/4lwoL79floIi7Yptos6Xt8.json",
       "changed": false
     },
@@ -1087,7 +1087,7 @@
       "item_count": 141,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:13.031813+00:00",
-      "captured_at": "2026-12-08T18:29:45.621704+00:00",
+      "captured_at": "2026-12-09T21:01:04.174558+00:00",
       "record_path": "assistant_data/spotify/playlists/2dXmAFyjrI8TMmea1OILCX.json",
       "changed": false
     }
