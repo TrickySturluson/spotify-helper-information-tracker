@@ -16,7 +16,7 @@ This protocol is a coordination layer, not a fourth worker and not a replacement
 |---|---|---|---|
 | Buddy | Babel documentation and continuity | `recovery/buddy-babel-2026-12-09` | [#205](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/205) |
 | Jockey | Tricky Daily priority engineering | `recovery/jockey-daily-2026-12-09` | [#204](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/204) |
-| Boots | General engineering outside Daily and Babel | `recovery/boots-general-2026-12-09` | Create only after a substantive change exists |
+| Boots | General engineering outside Daily and Babel | `recovery/boots-general-2026-12-09` | [#207](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/207) |
 | Coordination | Shared protocol and goal workspace | `recovery/trio-coordination-2026-12-09` | [#206](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/206) |
 
 Legacy branches and PRs #200–203 remain preserved for audit. Do not write to the legacy branches. The active branches above were created from current main; exact-head CI and review are still required.
@@ -54,7 +54,7 @@ Record one status:
 
 ## Broken-chain fallback
 
-If the immediate successor's latest run is failed, incomplete, missing, or has not produced a report after its expected window, also perform a lightweight readiness check of the following worker. For example, if Jockey is blocked, Buddy checks both Jockey and Boots. This is detection redundancy, not permission to transfer implementation ownership.
+If the immediate successor is disabled, its latest run is failed/incomplete/missing, it has not produced a report after its expected window, or its active branch/PR is blocked (for example, diverged, missing, or failing required exact-head checks), also perform a lightweight readiness check of the following worker. For example, if Jockey is disabled or blocked by branch/PR recovery, Buddy checks both Jockey and Boots. Record the original successor as BLOCKED; fallback does not silently reassign its work. This is detection redundancy, not permission to transfer implementation ownership.
 
 The next worker must also perform its own startup checks. A predecessor's READY result never substitutes for its own preflight.
 
