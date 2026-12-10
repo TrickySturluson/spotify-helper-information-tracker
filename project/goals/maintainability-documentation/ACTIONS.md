@@ -1,5 +1,7 @@
 ## 2026-12-10 — Recovered Buddy prerequisites and refreshed successor evidence (09:36 Eastern)
 
+> Older action records below are historical evidence and are superseded wherever their branch, automation, PR, or priority state conflicts with this current checkpoint.
+
 - **Selected task:** finish the Buddy-owned recovery prerequisites on `recovery/buddy-babel-2026-12-09`, PR #205. Current main `915a84ff80d3d711716a963e25a8e467578727fe`; PR current head `41edd9a0bb4b20adc1be509b6e7083d6eb75f5cc`, 15 ahead / 0 behind, open/draft.
 - **Files:** updated `docs/BABEL_CHATGPT_BUDDY.md` to name the recovered branch/PR #205 as active and preserve `babel/chatgpt-buddy-v2` / #201 as historical; prepended a fresh dated evidence overlay to `project/ACTIVE_SESSION_BRIEF.md` and `project/LOOSE_ENDS.md`; refreshed this ROADMAP and ACTIONS checkpoint. `docs/README.md` was re-read and left unchanged because it already contains the required historical Codex/API phrase, Trio Start here entry, Daily recommendation-memory guide, and 22-workflow catalogue count.
 - **Exact-head CI:** On the immediately preceding head `ffcc50b7cc8ff26ec4fec76fa5d37dce594952be`, Daily tests #48434015022 and security #48434014962 passed while broker #48434014954 failed. No workflow runs or combined status checks have yet appeared for current head `41edd9a0bb4b20adc1be509b6e7083d6eb75f5cc`. No manual test run or workflow dispatch was performed.
