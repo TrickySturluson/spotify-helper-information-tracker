@@ -1,3 +1,14 @@
+## 2026-12-10 — Recovered Buddy branch and live successor checkpoint (09:36 Eastern)
+
+- **Current main:** `915a84ff80d3d711716a963e25a8e467578727fe`. Active Buddy recovery branch `recovery/buddy-babel-2026-12-09`, PR #205 head `ffcc50b7cc8ff26ec4fec76fa5d37dce594952be`, 10 ahead / 0 behind, open/draft.
+- **Selected task:** restore and reconcile the Buddy guide/index prerequisites and create fresh source-grounded handoff overlays on Buddy's branch. The docs index already contains the exact historical Codex/API phrase, Trio Start here entry, Daily recommendation-memory guide, and 22-workflow catalogue count; it was read back and left unchanged. The Buddy guide now points at the recovered branch/PR #205 and preserves the old #201 branch as historical.
+- **Shared merge gate:** #205 and legacy #202 overlap on the Buddy guide, docs index, active-session brief, and loose-ends register. #202 remains 68 ahead / 94 behind on `coordination/trio-readiness-handoffs`; #206 is the fresh protocol PR, 11 ahead / 0 behind. PR #200 also overlaps the handoff files. Do not merge #205/#202 until shared-file reconciliation and merge order are approved.
+- **Exact-head CI for #205:** Daily curator tests #48434015022 passed; public repository security scan #48434014962 passed; Mobile Auth Broker Tests #48434014954 failed. This is not a clean exact-head CI set; diagnose and revalidate. #206 Daily #48470824216 and security #48470824211 passed.
+- **Successor readiness:** Jockey BLOCKED (enabled but latest matching run/result #033cfef5-9bf8-8331-b179-a3632dca5fe2 completed Nov 27; subsequent daily windows missed; environment unknown; PR #204 8/0; Daily/security pass, broker #48434259421 fails). Boots fallback BLOCKED (enabled but latest matching run/result #183a1311-bac4-832d-b8a7-21afa10020d3 completed Nov 25; subsequent daily windows missed; environment unknown; PR #207 3/0; all exact-head checks action_required). Both saved prompts still match their role/safety contracts. No peer settings or branches were changed.
+- **Next:** independent full-diff review of #205; diagnose broker failure; preserve #205 draft; obtain explicit merge order for shared handoffs; re-check exact-head CI after any commit. Babel remains in progress.
+
+---
+
 ## 2026-12-04 — Buddy / Trio overlap and successor checkpoint (09:15 Eastern)
 
 - **Main baseline:** `main` at `04c2a078d3db0f5ded71af90f30b868c278e514f`. Buddy PR #201 remains open/draft on `babel/chatgpt-buddy-v2`, head `db52e0293d0b381d81e09e0ed617a480744ebd9d`, **122 ahead / 70 behind**, diverged. The PR has 12 changed paths (11 Markdown and one documentation-contract test).
