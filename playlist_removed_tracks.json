@@ -1264,7 +1264,301 @@
     },
     "6c6Ra1iI1JjhADV2gnT7p6": {
       "name": "Compact Cassette",
-      "removed": []
+      "removed": [
+        {
+          "uri": "spotify:track:6dqj8i7iAG69DQZTgj5H7h",
+          "name": "Mystify",
+          "artists": [
+            "16 Underground"
+          ],
+          "album": "Without a Trace"
+        },
+        {
+          "uri": "spotify:track:2ag9AoYjVRKNSF8uQUj223",
+          "name": "Other Side",
+          "artists": [
+            "ANGLES"
+          ],
+          "album": "Dream for Me"
+        },
+        {
+          "uri": "spotify:track:59Mm6qA9SrbM5a0ZUYXKTv",
+          "name": "Dovetail",
+          "artists": [
+            "ANT ENOCH"
+          ],
+          "album": "Dovetail"
+        },
+        {
+          "uri": "spotify:track:5TMxzI4ARSWL2KObS9Cp52",
+          "name": "Steeper Stairs",
+          "artists": [
+            "Able Baker"
+          ],
+          "album": "Able Baker"
+        },
+        {
+          "uri": "spotify:track:1rvJLDp2Rq4dW74Ou9s6K8",
+          "name": "Blissin' Out",
+          "artists": [
+            "Big Winner"
+          ],
+          "album": "Blissin' Out"
+        },
+        {
+          "uri": "spotify:track:5snvp77A1cclZQxyAQiQbY",
+          "name": "Night Fright",
+          "artists": [
+            "Biita Houdei"
+          ],
+          "album": "Night Fright"
+        },
+        {
+          "uri": "spotify:track:128cEB2IAuyglVl3eNBNWe",
+          "name": "Piece of Clay",
+          "artists": [
+            "Caitlin Starr"
+          ],
+          "album": "Piece of Clay"
+        },
+        {
+          "uri": "spotify:track:1FRCdfWs0hS8ebtvZ8KxLe",
+          "name": "Mr. Sentimental",
+          "artists": [
+            "Crippling Alcoholism"
+          ],
+          "album": "Camgirl"
+        },
+        {
+          "uri": "spotify:track:4A6n0D0nOSPPLRh6PbblyR",
+          "name": "Ecto",
+          "artists": [
+            "Cyst",
+            "Iglooghost",
+            "daisy*"
+          ],
+          "album": "ᲘᲘ"
+        },
+        {
+          "uri": "spotify:track:7LuQLOBZpQ7Mo9lxiwuLqZ",
+          "name": "Hunter, Archer",
+          "artists": [
+            "Daire Heffernan"
+          ],
+          "album": "Hunter, Archer"
+        },
+        {
+          "uri": "spotify:track:3ISM1I1EBOpxY9HOWU4Yjn",
+          "name": "Crystal",
+          "artists": [
+            "Fleeting Colours"
+          ],
+          "album": "Crystal"
+        },
+        {
+          "uri": "spotify:track:4WJspkXNat2ntN7jJhW0jw",
+          "name": "Boys Will Be Boys",
+          "artists": [
+            "Fleur de Peau"
+          ],
+          "album": "Contre-sens"
+        },
+        {
+          "uri": "spotify:track:3qEJhcW5puemMPvUKQgpGf",
+          "name": "Evil Eye",
+          "artists": [
+            "Fraternal Twin"
+          ],
+          "album": "Halo Fell Forever"
+        },
+        {
+          "uri": "spotify:track:6WQpyoib9ilRgDz72d9ETc",
+          "name": "Cranes in Flight",
+          "artists": [
+            "Gloria de Oliveira"
+          ],
+          "album": "The Lying Swans"
+        },
+        {
+          "uri": "spotify:track:665KdHaA11IYPuFQKWyMmg",
+          "name": "Kill Devil Hills",
+          "artists": [
+            "Gollylagging"
+          ],
+          "album": "Real Life"
+        },
+        {
+          "uri": "spotify:track:4c1SQkpGwiVzeDMsUv9wY5",
+          "name": "Halo 2",
+          "artists": [
+            "HOTT MT"
+          ],
+          "album": "Haunted House"
+        },
+        {
+          "uri": "spotify:track:1byS3TXKbnTTJILP0REncG",
+          "name": "High As Fuck",
+          "artists": [
+            "Heathers"
+          ],
+          "album": "Awesome"
+        },
+        {
+          "uri": "spotify:track:63Y3YE8Jy72hDPj8jj1Kyu",
+          "name": "God Today",
+          "artists": [
+            "John Errol"
+          ],
+          "album": "Damage"
+        },
+        {
+          "uri": "spotify:track:0kjzDuYEfNS6YhKAcRTtte",
+          "name": "Simon Says",
+          "artists": [
+            "John Errol"
+          ],
+          "album": "Damage"
+        },
+        {
+          "uri": "spotify:track:6pxjskMHpE4QBmxoOX6O5H",
+          "name": "Pusher (feat. Gesaffelstein) [From GTAVI: Original Score]",
+          "artists": [
+            "Justice",
+            "Gesaffelstein",
+            "Grand Theft Auto VI"
+          ],
+          "album": "Pusher (feat. Gesaffelstein) [From GTAVI: Original Score]"
+        },
+        {
+          "uri": "spotify:track:1oikiBsY5kKyFLRm5dVnGp",
+          "name": "o.o.w",
+          "artists": [
+            "LANNDS"
+          ],
+          "album": "lotus deluxe"
+        },
+        {
+          "uri": "spotify:track:4mbb1JCI4RocvOtIKBqfNp",
+          "name": "Face It",
+          "artists": [
+            "Lennie Rayen"
+          ],
+          "album": "Believe That It's Blue"
+        },
+        {
+          "uri": "spotify:track:2thwoeCRi2QVUUZm4IGGQr",
+          "name": "White Light",
+          "artists": [
+            "Locust",
+            "Olive Kimoto"
+          ],
+          "album": "White Light"
+        },
+        {
+          "uri": "spotify:track:23tbcp9w9dgkP9rnzocmEY",
+          "name": "Loveandpain",
+          "artists": [
+            "Maz"
+          ],
+          "album": "Loveandpain"
+        },
+        {
+          "uri": "spotify:track:2jvcyJcbG8Oi4lmiKOPA6X",
+          "name": "Tell You That",
+          "artists": [
+            "PROM"
+          ],
+          "album": "Tell You That"
+        },
+        {
+          "uri": "spotify:track:56DIuF8R2UsWokeC4CO2jc",
+          "name": "Rear view mirror",
+          "artists": [
+            "Penny Arcade"
+          ],
+          "album": "Double Exposure"
+        },
+        {
+          "uri": "spotify:track:2Pua7OJQUOed7UjpDORH8E",
+          "name": "Unbenighted",
+          "artists": [
+            "R. Missing"
+          ],
+          "album": "Unbenighted"
+        },
+        {
+          "uri": "spotify:track:6720DeGuqbfUfK6p1yuuKF",
+          "name": "End Song",
+          "artists": [
+            "RIP Magic"
+          ],
+          "album": "1,2,3"
+        },
+        {
+          "uri": "spotify:track:1eVxaOhaGL7V7i9XkeAZf4",
+          "name": "I gave you a shell (because I felt like one)",
+          "artists": [
+            "Sarah Meth"
+          ],
+          "album": "Something Shameful"
+        },
+        {
+          "uri": "spotify:track:7hCpvG9fUnbaOI8IXQVDvq",
+          "name": "Sonic",
+          "artists": [
+            "Sarah Meth"
+          ],
+          "album": "Something Shameful"
+        },
+        {
+          "uri": "spotify:track:3ft5ng8TqoPqrepdG0K6uD",
+          "name": "Rain",
+          "artists": [
+            "Wadaness"
+          ],
+          "album": "Who Sewed Your Mind Back Together?"
+        },
+        {
+          "uri": "spotify:track:2vY2EiJQgwcVE2t4we0sUR",
+          "name": "is it a mirror?",
+          "artists": [
+            "dilute_calico98"
+          ],
+          "album": "VIRTUA"
+        },
+        {
+          "uri": "spotify:track:4JJagujzRqfQYMAR4PfUWy",
+          "name": "Kitchen",
+          "artists": [
+            "haloplus+"
+          ],
+          "album": "Kitchen"
+        },
+        {
+          "uri": "spotify:track:3iILCG6P2m4PFux6W2XAQx",
+          "name": "On10",
+          "artists": [
+            "untitled (halo)"
+          ],
+          "album": "untitled (halo)"
+        },
+        {
+          "uri": "spotify:track:6R4jGWPkqmfGHyaLTJekTr",
+          "name": "easy rider",
+          "artists": [
+            "untitled (halo)"
+          ],
+          "album": "easy rider"
+        },
+        {
+          "uri": "spotify:track:5RB4PPdB50yGkF42bVzxl3",
+          "name": "you're going to jail now",
+          "artists": [
+            "untitled (halo)"
+          ],
+          "album": "untitled (halo)"
+        }
+      ]
     },
     "1DfldKacNIZzRc1wvUbd7a": {
       "name": "Feeling GirlyPoP",
