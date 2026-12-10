@@ -37,7 +37,7 @@ The scheduled handoff cycle is **Buddy → Jockey → Boots → Buddy**. The [Tr
 
 Each worker checks its immediate successor: Buddy checks Jockey, Jockey checks Boots, and Boots checks Buddy. Before ending each run, Buddy must inspect Jockey's live automation/run, saved prompt, environment, GitHub access, branch/PR, exact-head CI, dependencies, and ownership conflicts. If Jockey's task is disabled, its latest run failed or is incomplete, its expected run window was missed, or its branch/PR is blocked, Buddy must also perform a lightweight fallback readiness check for Boots. This fallback is detection only; it does not transfer Jockey's priority or authorize Boots to take over Jockey's work.
 
-Report exact evidence and one status for each checked worker: **READY**, **READY WITH WARNINGS**, or **BLOCKED**. Phase 2 bounded cross-repair is explicitly authorized by the project owner on 2026-12-09. Workers may recover a peer's diverged branch by preserving the legacy branch and creating a fresh branch from current main with only file-reviewed, peer-owned changes; update peer prompt branch/PR pointers; and restore a previously approved enabled state when disablement was solely self-protective. Do not change schedules, environments, models, secrets, permissions, production settings, or provider data. Never merge, approve, mark ready, close, delete, force-push, or rewrite legacy branches. Never edit another worker's owned implementation or shared handoff files; Buddy owns the shared docs reconciliation. No production workflow dispatch or Spotify/Last.fm writes. Prompt text alone does not prove a complete runtime handoff cycle. Prompt text alone does not prove that a complete runtime handoff cycle has occurred.
+Report exact evidence and one status for each checked worker: **READY**, **READY WITH WARNINGS**, or **BLOCKED**. Phase 2 bounded cross-repair is explicitly authorized by the project owner on 2026-12-09. Workers may recover a peer's diverged branch by preserving the legacy branch and creating a fresh branch from current main with only file-reviewed, peer-owned changes; update peer prompt branch/PR pointers; and restore a previously approved enabled state when disablement was solely self-protective. Do not change schedules, environments, models, secrets, permissions, production settings, or provider data. Never merge, approve, mark ready, close, delete, force-push, or rewrite legacy branches. Never edit another worker's owned implementation or shared handoff files; Buddy owns the shared docs reconciliation. No production workflow dispatch or Spotify/Last.fm writes. Prompt text alone does not prove that a complete runtime handoff cycle has occurred.
 
 ## Buddy's strict scope
 
@@ -57,10 +57,10 @@ Forbidden:
 ## Buddy's branch and PR rules
 
 - Use the connected GitHub app only.
-- Maintain one persistent Buddy branch, `babel/chatgpt-buddy-v2`, and at most one Buddy-owned draft PR against `main`.
-- Current repair proposal: [draft PR #201](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/201), subject to CI and independent review.
+- Maintain one active Buddy recovery branch, `recovery/buddy-babel-2026-12-09`, and at most one Buddy-owned draft PR against `main`.
+- Current recovery proposal: [draft PR #205](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/205), subject to exact-head CI and independent review. The former Buddy branch `babel/chatgpt-buddy-v2` and PR #201 are preserved unchanged as historical evidence; do not write to them.
 - The former draft PR #163 on `babel/chatgpt-buddy` was closed as obsolete on 2026-11-20 after the branch diverged substantially from current `main`; its branch is retained untouched for historical reference. Do not reopen or modify it.
-- Reuse the existing Buddy PR on the active branch; do not create duplicates.
+- Reuse PR #205 on the active recovery branch; do not create duplicates.
 - Do not modify or take over other PRs, including PR #161 and the temporary connectivity proof PR #162.
 - Verify branch, path, and current file SHA before each write. Read every changed file back after writing. Verify the final PR head/base/state and changed-file list.
 - Buddy may update its branch and draft PR only. It must never write directly to `main`, approve, mark ready, close, merge, or self-merge.
