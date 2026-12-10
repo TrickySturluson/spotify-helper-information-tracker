@@ -1,5 +1,7 @@
 # Verified continuation overlay — 2026-12-10 09:36 Eastern
 
+> All dated snapshots below this overlay are historical and superseded wherever their branch, automation, PR, or priority state conflicts with the live evidence above.
+
 ## Repository and Buddy recovery checkpoint
 
 - Default branch: `main`, baseline `915a84ff80d3d711716a963e25a8e467578727fe`.
