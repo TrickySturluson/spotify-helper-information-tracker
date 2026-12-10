@@ -1,5 +1,7 @@
 ## 2026-12-10 09:36 Eastern — Current recovery, overlap, and successor blockers
 
+> Historical entries below this current checkpoint are retained for audit and are superseded wherever their branch, automation, PR, or priority state conflicts with the live evidence above.
+
 - **Main baseline:** `915a84ff80d3d711716a963e25a8e467578727fe`.
 - **Buddy PR #205:** open/draft; branch `recovery/buddy-babel-2026-12-09`; current head `41edd9a0bb4b20adc1be509b6e7083d6eb75f5cc`; 15 ahead / 0 behind. No workflow runs or combined status checks have yet appeared for this head. On the immediately preceding head `ffcc50b7cc8ff26ec4fec76fa5d37dce594952be`, Daily #48434015022 and security #48434014962 passed while broker #48434014954 failed; these results do not transfer to the current head.
 - **Trio recovery PR #206:** open/draft; branch `recovery/trio-coordination-2026-12-09`; head `a3e1106dc03dcd1dd1a6b440a35e4509cd61e8cb`; 11 ahead / 0 behind. Exact-head Daily tests #48470824216 and security scan #48470824211 passed. Protocol remains branch-only.
