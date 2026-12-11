@@ -1,3 +1,16 @@
+## 2026-12-09 — Recommendation-engine roadmap recovered onto current main
+
+- **User-approved scope:** improve Daily's memory, recent-taste learning, repeat suppression, artist saturation, diversity, explainability, and offline evaluation after the user reported recurring artists/tracks and similar ordering (including Sound of Ceres and VIAL).
+- **Existing implementation verified in current main:** recent listening momentum exists in `spotify_listening_trends.py`; candidate scoring and liked/post-add feedback exist in `spotify_discovery.py`; liked/listening observation exists in `spotify_daily_feedback.py`; an append-only recommendation-memory foundation exists in `daily_recommendation_memory.py`.
+- **Integration gap:** the memory ledger is not yet wired through Daily selection, publication/verification, or the scheduled observation workflow. Repeat cooldowns, rolling artist saturation/order penalties, and offline replay remain unfinished. This is a roadmap update, not a feature implementation.
+- **Recovery:** the prior draft PR #203 was based on stale main. Its approved scope was reviewed and ported into this fresh branch from current main; the legacy branch and PR remain preserved for audit.
+- **Evidence boundaries:** Last.fm scrobbles, Spotify playback-tracker observations, likes/saves, playlist exposure, explicit removals, retention, and unknown coverage remain separate. Missing coverage is unknown, not zero. Neutral curator rotation is not rejection; one track-level removal does not imply artist-level dislike.
+- **Safety/order:** finish remaining P0 operational/recovery gates; integrate and test memory; evaluate repeat/diversity changes offline before production scoring-weight changes. Preserve the 60-track target, exact blacklist/whitelist, URI uniqueness, transactional stage/snapshot/recovery, and no-write-by-default safeguards.
+- **Side effects:** documentation-only changes. No runtime code, tests, Spotify/Last.fm requests, live playlist writes, or generated data were changed.
+- **Next:** review the new roadmap PR and run exact-head documentation/Daily tests; then implement the memory integration as Jockey's next priority after operational recovery gates.
+
+---
+
 ## 2026-11-07 UTC / 2026-11-06 Eastern — Liked-song observation limit fixed
 
 - **Audit finding:** successful live cycle #42316296314 exposed HTTP 400 from `GET /me/library/contains` because the code sent 50 URIs in a request. Spotify's current endpoint limit is 40. The cycle still completed and the playlist replacement/read-back succeeded, but `liked_at_add` and immediate post-add liked observation were unavailable for that cycle.
