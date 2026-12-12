@@ -1,3 +1,20 @@
+## 2026-12-10 09:36 Eastern — Current recovery, overlap, and successor blockers
+
+> Historical entries below this current checkpoint are retained for audit and are superseded wherever their branch, automation, PR, or priority state conflicts with the live evidence above.
+
+- **Main baseline:** `915a84ff80d3d711716a963e25a8e467578727fe`.
+- **Buddy PR #205:** open/draft; branch `recovery/buddy-babel-2026-12-09`; current head `41edd9a0bb4b20adc1be509b6e7083d6eb75f5cc`; 15 ahead / 0 behind. No workflow runs or combined status checks have yet appeared for this head. On the immediately preceding head `ffcc50b7cc8ff26ec4fec76fa5d37dce594952be`, Daily #48434015022 and security #48434014962 passed while broker #48434014954 failed; these results do not transfer to the current head.
+- **Trio recovery PR #206:** open/draft; branch `recovery/trio-coordination-2026-12-09`; head `a3e1106dc03dcd1dd1a6b440a35e4509cd61e8cb`; 11 ahead / 0 behind. Exact-head Daily tests #48470824216 and security scan #48470824211 passed. Protocol remains branch-only.
+- **Legacy coordination PR #202:** open/draft; branch `coordination/trio-readiness-handoffs`; head `8d4a25e2516d404610fdf6cd9e1e9c55f062b6e0`; 68 ahead / 94 behind. Its changed-file list overlaps #205 on `docs/BABEL_CHATGPT_BUDDY.md`, `docs/README.md`, `project/ACTIVE_SESSION_BRIEF.md`, and `project/LOOSE_ENDS.md`. PR #200 also overlaps the handoff files. **PR #205 and PR #202 must not be merged until their shared files and merge order are reconciled.** Do not edit #202/#200 branches or infer a merge order.
+- **Jockey — BLOCKED:** automation `6af1645551a48191900c77833073fdfd`, enabled, daily 11:00 Eastern, next 2026-12-10 11:00; run/result `033cfef5-9bf8-8331-b179-a3632dca5fe2` match, completed Nov 27, result created after start; daily expected windows subsequently missed. Environment unknown (inherited, details unavailable). Branch `recovery/jockey-daily-2026-12-09`, head `4865babb1ae9601721761c0b0e39aeddde061dda`, 8/0; PR #204 open/draft. Exact-head Daily #48434259433 and security #48434259399 passed; broker #48434259421 failed. Prompt retains Jockey's Daily role and safety boundaries. Next: complete a fresh run and resolve/revalidate failed broker check.
+- **Boots fallback — BLOCKED:** automation `Automation_2e1357c87e688191829bd2380047f46d`, enabled, daily 16:30 Eastern, next 2026-12-10 16:30; run/result `183a1311-bac4-832d-b8a7-21afa10020d3` match, completed Nov 25, result created after start; subsequent daily windows missed. Environment unknown (inherited, details unavailable). Branch `recovery/boots-general-2026-12-09`, head `295fca331d9f17a1d115471d28df492ffe18f688`, 3/0; PR #207 open/draft. Exact-head Daily #48470987868, security #48470988053, and broker #48470987817 are all `action_required`. Prompt retains General Engineering scope and safeguards. Next: resolve action-required CI through the authorized owner process and complete a fresh run.
+- The 4-file #205/#202 overlap is now reconciled on Buddy's own branch content only: the Buddy guide/index preserve v2 history, historical Codex/API status, Trio readiness, Daily recommendation-memory entry, and 22-workflow count. The index includes the required literal test phrase. This does not reconcile #202's competing handoff snapshots or authorize merging.
+- Environments for Jockey and Boots are not confirmed online/offline; status is **unknown**. GitHub read access was confirmed. No peer task/prompt/schedule/environment/branch/PR or provider/production/playlist/Library state was modified.
+
+**Next safe action:** keep #205, #202, #200, and #206 draft; independently review #205's complete diff; diagnose the #205 broker CI failure; obtain owner-approved merge order for shared handoff paths; then refresh exact-head CI after any changes. Babel remains incomplete.
+
+---
+
 ## 2026-11-20 08:29 UTC — Authentication code correction merged; production cutover pending
 
 - PR #198 merged as `fbd1b7a7e245479a73742f007ad6d401152f09b9`. Exact-head broker tests #44702575255, Daily tests #44702575185, security scan #44702575262, and Cloudflare preview build/deployment passed.
