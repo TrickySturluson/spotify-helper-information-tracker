@@ -60,7 +60,7 @@ The second run, [#42183337573](https://github.com/TrickySturluson/spotify-helper
 
 ## Recovery and operations
 
-- **Latest work:** the historical Codex branch is `babel/agent-progress`; it is separate from the current ChatGPT Buddy recovery branch `recovery/buddy-babel-mainline-2026-12-13` and draft PR #211.
+- **Latest work:** the historical Codex branch is `babel/agent-progress`; it is separate from the current scheduled ChatGPT Buddy task, which publishes allowlisted Markdown directly to `main`; recovery PR #211 was merged on 2026-12-13 and is historical.
 - **Latest execution:** scheduled runs #44808721608 and #44878119328 are the latest observed. Both passed preflight, failed in the Codex agent on API quota, and skipped validation/publication. The initial runs #42181953313 and #42183337573 remain historical runner/quota diagnostics.
 - **Resume:** only after explicit user reauthorization and owner confirmation of the repository-level workflow state. Do not manually dispatch while authorization is absent. The YAML's scheduled trigger remains present in source.
 - **Interrupted run:** no progress is assumed unless it was committed to the legacy branch. Reconcile current main and the legacy branch before any reauthorized continuation.
