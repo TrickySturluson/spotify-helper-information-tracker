@@ -25,6 +25,7 @@ on:
   push:
     branches:
       - "feature/**"
+      - "recovery/boots-general-2026-12-09"
     paths:
       - "auth-broker/**"
       - ".github/workflows/spotify-auth-health-check.yml"
@@ -108,7 +109,7 @@ jobs:
 
   commit-lockfile:
     needs: test
-    if: github.event_name == 'push' && github.actor == 'TrickySturluson' && (github.ref == 'refs/heads/feature/mobile-spotify-reauth-reconciled' || github.ref == 'refs/heads/feature/oidc-broker-refresh-endpoint')
+    if: github.event_name == 'push' && github.actor == 'TrickySturluson' && (github.ref == 'refs/heads/feature/mobile-spotify-reauth-reconciled' || github.ref == 'refs/heads/feature/oidc-broker-refresh-endpoint' || github.ref == 'refs/heads/recovery/boots-general-2026-12-09')
     runs-on: ubuntu-latest
     permissions:
       contents: write
