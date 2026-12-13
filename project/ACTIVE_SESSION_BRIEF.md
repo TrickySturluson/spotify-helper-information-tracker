@@ -1,11 +1,11 @@
-# Verification addendum — 2026-12-13 (recovery PR review)
+# Verification addendum — 2026-12-13 (recovery PRs merged)
 
-- **Boots #210:** open draft PR carrying the tested broker dependency repair and a Boots-specific lockfile workflow allowlist.
-- **Buddy #211:** open, ready for review; 14 changed files covering Babel documentation, project records, and documentation-contract tests.
-- **Jockey #212:** open, ready for review; 7 changed files covering Tricky Daily scheduling, snapshots, recovery, and regression tests.
-- Buddy and Jockey include the same broker package manifest/lockfile repair tested in Boots #210. Their remaining work is separately scoped. Check each live PR for its current head and exact-head CI; any new commit requires fresh checks.
-- Legacy PRs #204–#208 and their branches remain preserved. PR #209 is the Daily roadmap companion and is outside this recovery merge batch.
-- No recovery PR has been merged yet. No production workflow was dispatched, no production deployment occurred, and no Spotify/Last.fm request, live playlist write, credential change, or playlist-manager state/audit mutation was performed.
+- **Boots #210** merged into `main` as `b652218c702113a39e2db6d7943d7eac8ef2a7a5`: tested broker dependency repair and Boots-specific lockfile workflow allowlist.
+- **Jockey #212** merged into `main` as `bd7cdba3da9ce09b441195031584ad26b7763d61`: EST/EDT schedule gate, durable before/after snapshots, owner-confirmed stage recovery, and regression tests.
+- **Buddy #211** merged into `main` as `f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b`: Babel documentation, workflow catalogue, continuity overlays, maintainability goal records, and documentation-contract tests.
+- All three PRs passed their three required exact-head workflows before merge. Post-merge Daily curator tests and public security scan have started on the new `main` head; GitHub Actions is authoritative for their final result.
+- Legacy PRs #204–#208 and their branches remain preserved. PR #209 remains the Daily roadmap companion and was not part of this merge batch.
+- No production workflow was dispatched, no production deployment occurred, and no Spotify/Last.fm request, live playlist write, credential change, or playlist-manager state/audit mutation was performed.
 - **Operational distinction:** CI does not prove a live Tricky Daily rotation. The last confirmed live rotation remains November 30, 2026; production verification requires a separate owner-authorized action.
 
 
