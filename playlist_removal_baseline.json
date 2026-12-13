@@ -38917,6 +38917,1236 @@
     ],
     "6c6Ra1iI1JjhADV2gnT7p6": [
       {
+        "uri": "spotify:track:5Qci7HqkXebRXR3VMVOff2",
+        "name": "Girl at the Door",
+        "artists": [
+          "Brimheim"
+        ],
+        "album": "Girl at the Door"
+      },
+      {
+        "uri": "spotify:track:2RtBuwRZCLyTsYdMHBb58C",
+        "name": "Big Ideas",
+        "artists": [
+          "After Louise"
+        ],
+        "album": "Big Ideas"
+      },
+      {
+        "uri": "spotify:track:1iaFpYcnkT8AGvj20dvgcU",
+        "name": "Tough Night",
+        "artists": [
+          "Shuttle"
+        ],
+        "album": "Tough Night"
+      },
+      {
+        "uri": "spotify:track:2OMf0IASAV3tQhY3SbCaHm",
+        "name": "I Try My Best",
+        "artists": [
+          "Mireal"
+        ],
+        "album": "Picking Memories"
+      },
+      {
+        "uri": "spotify:track:7Bbg5SH5DRduwk6OqPAV6E",
+        "name": "Through Your Eyes",
+        "artists": [
+          "Mireal"
+        ],
+        "album": "Picking Memories"
+      },
+      {
+        "uri": "spotify:track:4f2O4msjNNBweviK7U9vNZ",
+        "name": "Overtime - Devours Remix",
+        "artists": [
+          "Jody Glenham",
+          "Devours"
+        ],
+        "album": "Overtime (Devours Remix)"
+      },
+      {
+        "uri": "spotify:track:1RkDeRnOaOqOajFxlc18lS",
+        "name": "Lost Without You",
+        "artists": [
+          "Brad stank",
+          "two blinks, i love you"
+        ],
+        "album": "All is Well"
+      },
+      {
+        "uri": "spotify:track:2hJHNYSh66AIGLmVB17AeF",
+        "name": "Failure Days",
+        "artists": [
+          "Bobbing"
+        ],
+        "album": "Fortunes"
+      },
+      {
+        "uri": "spotify:track:18zAaLpF5UlQkHyTNfpwOG",
+        "name": "GGG",
+        "artists": [
+          "Bobbing"
+        ],
+        "album": "Fortunes"
+      },
+      {
+        "uri": "spotify:track:46OJo1tPdWifSbpbUQo1Uk",
+        "name": "Japanese Garden",
+        "artists": [
+          "Pale Puma"
+        ],
+        "album": "Japanese Garden"
+      },
+      {
+        "uri": "spotify:track:2G5dRK1KMxT3R2Newm8n6O",
+        "name": "Dead Man Dollar Signs",
+        "artists": [
+          "Lipsticism"
+        ],
+        "album": "Dead Man Dollar Signs"
+      },
+      {
+        "uri": "spotify:track:3u6i2fq45lycAvsHMlFPcE",
+        "name": "Plan",
+        "artists": [
+          "Slow Corpse"
+        ],
+        "album": "Plan"
+      },
+      {
+        "uri": "spotify:track:4FKKPDNAIdORZzoAvNdqVD",
+        "name": "This One",
+        "artists": [
+          "Born At Midnite"
+        ],
+        "album": "Eternal BAM Nation"
+      },
+      {
+        "uri": "spotify:track:3FGrMBl40bHc14JIGVA3QN",
+        "name": "Wash You Out",
+        "artists": [
+          "Born At Midnite"
+        ],
+        "album": "Eternal BAM Nation"
+      },
+      {
+        "uri": "spotify:track:6KZaaL41r3g99RDhQLPgOa",
+        "name": "Sweetie",
+        "artists": [
+          "Ursula VI"
+        ],
+        "album": "Sweetie"
+      },
+      {
+        "uri": "spotify:track:1H8R0IiVnfhidEmkd9Z94x",
+        "name": "Brainglow Nights",
+        "artists": [
+          "R. Missing"
+        ],
+        "album": "Brainglow Nights"
+      },
+      {
+        "uri": "spotify:track:5YXZUCGIWzJweix4HLppcr",
+        "name": "Catalina Speedwash",
+        "artists": [
+          "Sterling Gavinski"
+        ],
+        "album": "Catalina Speedwash"
+      },
+      {
+        "uri": "spotify:track:4wTTx5fx6pJCsGreDGcw3H",
+        "name": "Going Nowhere",
+        "artists": [
+          "Babitha"
+        ],
+        "album": "Going Nowhere"
+      },
+      {
+        "uri": "spotify:track:3V7w0wuHTcTXJtMvC3Nq9e",
+        "name": "Sawfish (Flip)",
+        "artists": [
+          "Oxis",
+          "torr"
+        ],
+        "album": "Dance Fish 1 (Deluxe)"
+      },
+      {
+        "uri": "spotify:track:4TcagcYHZvgTdXdvpSRU84",
+        "name": "New York baby",
+        "artists": [
+          "Eilish Constance"
+        ],
+        "album": "New York baby"
+      },
+      {
+        "uri": "spotify:track:2DAmcBXZ0szgD7X9P5p4rr",
+        "name": "Little Dove",
+        "artists": [
+          "Beatrix"
+        ],
+        "album": "Little Dove"
+      },
+      {
+        "uri": "spotify:track:1edHZWvuFJtoREZsE9TXF8",
+        "name": "call if you need",
+        "artists": [
+          "mou"
+        ],
+        "album": "call if you need, ill be out with the dogs"
+      },
+      {
+        "uri": "spotify:track:5PtLItTNXtr07gvbcFKdx3",
+        "name": "Radio",
+        "artists": [
+          "Chickenmilk dot com",
+          "Valeria Litvakov"
+        ],
+        "album": "Radio"
+      },
+      {
+        "uri": "spotify:track:26Xn89bO3iKPES9vvw41oQ",
+        "name": "Lola Moon",
+        "artists": [
+          "SMILE"
+        ],
+        "album": "Lola Moon"
+      },
+      {
+        "uri": "spotify:track:679nTkunyy5OFMk8t3APK4",
+        "name": "One Request",
+        "artists": [
+          "CALLIE"
+        ],
+        "album": "One Request"
+      },
+      {
+        "uri": "spotify:track:6fRoxlIodmJaIazKdUb8gJ",
+        "name": "Plain Jane",
+        "artists": [
+          "Seren Forever "
+        ],
+        "album": "Plain Jane"
+      },
+      {
+        "uri": "spotify:track:3gP2VAvXZwXaMRjqsztksH",
+        "name": "Morning Fog",
+        "artists": [
+          "Meguri Love"
+        ],
+        "album": "Meguri Love I: The Magical Mystery City"
+      },
+      {
+        "uri": "spotify:track:0WrGPkBHr8WkB73zHJbmfk",
+        "name": "Magical Mystery City",
+        "artists": [
+          "Meguri Love"
+        ],
+        "album": "Meguri Love I: The Magical Mystery City"
+      },
+      {
+        "uri": "spotify:track:4r1QXXwk9rUqN74d13srVV",
+        "name": "HEY ITS ME AGAIN",
+        "artists": [
+          "Claar"
+        ],
+        "album": "HEY ITS ME AGAIN"
+      },
+      {
+        "uri": "spotify:track:3ErFtPQN6m8AEXnimQeKL2",
+        "name": "nothings promised",
+        "artists": [
+          "yeongseo"
+        ],
+        "album": "nothings promised"
+      },
+      {
+        "uri": "spotify:track:014uVRm6CkBM8hyh4rTFAY",
+        "name": "ghost in sofia",
+        "artists": [
+          "Clara Kimera"
+        ],
+        "album": "the plushies, they love you bro (deluxe edition)"
+      },
+      {
+        "uri": "spotify:track:0SNmsCyDPkNaIT95a1O8cQ",
+        "name": "Opting Out",
+        "artists": [
+          "HONEYMOAN"
+        ],
+        "album": "Squaring the Circle"
+      },
+      {
+        "uri": "spotify:track:5tj0PcJJgAfSy5azjX58Ss",
+        "name": "Squaring the Circle, Pt. 1",
+        "artists": [
+          "HONEYMOAN"
+        ],
+        "album": "Squaring the Circle"
+      },
+      {
+        "uri": "spotify:track:33WPNVHZ7FmOWHuUDc4VE2",
+        "name": "Call Me",
+        "artists": [
+          "HONEYMOAN"
+        ],
+        "album": "Squaring the Circle"
+      },
+      {
+        "uri": "spotify:track:0EGqLaZUTrbxIn5G8pVoLx",
+        "name": "Easy - Duet",
+        "artists": [
+          "Nite",
+          "Tania Cassette"
+        ],
+        "album": "Easy (Cassette Version)"
+      },
+      {
+        "uri": "spotify:track:0YQgSn0JB2t4s8osXbfzy2",
+        "name": "SHES SHOOTIN",
+        "artists": [
+          "BALACLAVA"
+        ],
+        "album": "SHES SHOOTIN"
+      },
+      {
+        "uri": "spotify:track:461xsDuzow1fEJNMp1U1Ml",
+        "name": "Spacedust",
+        "artists": [
+          "Beverly Hell"
+        ],
+        "album": "Spacedust"
+      },
+      {
+        "uri": "spotify:track:0DzjX3RTM1ZnNjOCEv0Nf3",
+        "name": "Listen, The Snow Is Falling",
+        "artists": [
+          "F.G.S."
+        ],
+        "album": "Listen, The Snow Is Falling"
+      },
+      {
+        "uri": "spotify:track:0ZYmwj1EQD5u642wSCEgRH",
+        "name": "so alone 2",
+        "artists": [
+          "2beef"
+        ],
+        "album": "Token"
+      },
+      {
+        "uri": "spotify:track:6t3sb8nbiFy3Zo6SYXrf5j",
+        "name": "Dog on the freeway",
+        "artists": [
+          "Marsh Davis",
+          "Chic Chameleon"
+        ],
+        "album": "Dog on the freeway"
+      },
+      {
+        "uri": "spotify:track:1Ma0BnI7S1VgPCEtzDDK0q",
+        "name": "Icarus Icarus",
+        "artists": [
+          "Twink Priest"
+        ],
+        "album": "Icarus Icarus"
+      },
+      {
+        "uri": "spotify:track:62H4n49FYPiS5KY9Xw22n2",
+        "name": "How To Feel",
+        "artists": [
+          "The Last Whole Earth Catalog"
+        ],
+        "album": "How To Feel"
+      },
+      {
+        "uri": "spotify:track:1cULgTwayao2OEEWNPV1PT",
+        "name": "Curdled",
+        "artists": [
+          "catbandcat"
+        ],
+        "album": "Under My Foot"
+      },
+      {
+        "uri": "spotify:track:0TPTqltmQpOGQyIzYsR1JG",
+        "name": "Momentary Setback",
+        "artists": [
+          "Mila Degray"
+        ],
+        "album": "Porcelain Saint"
+      },
+      {
+        "uri": "spotify:track:3uvTH8Tq39G6pQ2ZMJeeRC",
+        "name": "I Have to Buy Stuff",
+        "artists": [
+          "7ebra"
+        ],
+        "album": "I Have To Buy Stuff"
+      },
+      {
+        "uri": "spotify:track:7DRVMFAvYZhNnQ78N4t1OF",
+        "name": "Personal Day",
+        "artists": [
+          "Qozy"
+        ],
+        "album": "Exactly What It Seems"
+      },
+      {
+        "uri": "spotify:track:6TmqV8uWDEcQvjTQOgXeJe",
+        "name": "Wishbone",
+        "artists": [
+          "Zoe Bayani"
+        ],
+        "album": "It's Not That Bad"
+      },
+      {
+        "uri": "spotify:track:2FlIELCbhyinjjxO0qdaeP",
+        "name": "Secret World",
+        "artists": [
+          "Bathrobe"
+        ],
+        "album": "Secret World"
+      },
+      {
+        "uri": "spotify:track:6NIoFvaXBrkltJZljYRuBM",
+        "name": "Shiver",
+        "artists": [
+          "Loa Loa"
+        ],
+        "album": "Wretch"
+      },
+      {
+        "uri": "spotify:track:5bANJIKLIVNkTCGcvr5bTp",
+        "name": "PayPhone",
+        "artists": [
+          "Martian Subculture"
+        ],
+        "album": "ty4beingthere"
+      },
+      {
+        "uri": "spotify:track:4LbX6y2ynXR4wRQn7uiYXD",
+        "name": "Low Battery Heart",
+        "artists": [
+          "Heeonn"
+        ],
+        "album": "Low Battery Heart"
+      },
+      {
+        "uri": "spotify:track:4w4RKlbtqzwp3tF0zmdw97",
+        "name": "Haunt Me",
+        "artists": [
+          "Chloe Saavedra",
+          "Jia"
+        ],
+        "album": "Haunt Me"
+      },
+      {
+        "uri": "spotify:track:5AUJ5hvPAHF2OW0FSE1mmV",
+        "name": "You'd Like it if I Did",
+        "artists": [
+          "mer marcum"
+        ],
+        "album": "You'd Like it if I Did / siamese dream cd"
+      },
+      {
+        "uri": "spotify:track:7nqdDisOYd2E3fjpvKOJA1",
+        "name": "I Don't",
+        "artists": [
+          "Crate"
+        ],
+        "album": "Crate"
+      },
+      {
+        "uri": "spotify:track:4wCWKW59zgstzhnnPMWRMP",
+        "name": "Fulton County Stadium at 8:05 AM",
+        "artists": [
+          "Philip Frobos"
+        ],
+        "album": "Fulton County Stadium at 8:05 AM"
+      },
+      {
+        "uri": "spotify:track:6z7zOSKf1hUco6y8QgY2Lw",
+        "name": "What's For Us Won't Pass Us",
+        "artists": [
+          "Holly Munro"
+        ],
+        "album": "What's For Us Won't Pass Us"
+      },
+      {
+        "uri": "spotify:track:4rbRyxwIGQBUILavvW3l3I",
+        "name": "Bullshit",
+        "artists": [
+          "Maz"
+        ],
+        "album": "Loveandpain"
+      },
+      {
+        "uri": "spotify:track:41dppSz6buUlstdmuzxT3f",
+        "name": "Radiosilence",
+        "artists": [
+          "Maz"
+        ],
+        "album": "Loveandpain"
+      },
+      {
+        "uri": "spotify:track:0vXUhUx2TAbkDZzei8KTQy",
+        "name": "Choke",
+        "artists": [
+          "Maz"
+        ],
+        "album": "Loveandpain"
+      },
+      {
+        "uri": "spotify:track:4NmxyqCq0n9Y4wW9GMSjjD",
+        "name": "violet",
+        "artists": [
+          "kaeto"
+        ],
+        "album": "violet"
+      },
+      {
+        "uri": "spotify:track:30gnIT8VXTMgSg6sqWaTKg",
+        "name": "Believe In Magic",
+        "artists": [
+          "Malaika"
+        ],
+        "album": "Believe In Magic"
+      },
+      {
+        "uri": "spotify:track:1a27d1QqgJGmM59hCYr0u8",
+        "name": "Not Again",
+        "artists": [
+          "Emma-Rose"
+        ],
+        "album": "Not Again"
+      },
+      {
+        "uri": "spotify:track:6nKgYMSk1CAEjO3Qas7KKQ",
+        "name": "Lick The Stars",
+        "artists": [
+          "Soft Orbit"
+        ],
+        "album": "Lick The Stars"
+      },
+      {
+        "uri": "spotify:track:0TJ8U50K49BG7v6o91x86w",
+        "name": "One More Candied Nut",
+        "artists": [
+          "Blinker The Star"
+        ],
+        "album": "All Over Creation"
+      },
+      {
+        "uri": "spotify:track:4QcTfToM95buENdF75rJ2n",
+        "name": "Samsara",
+        "artists": [
+          "Field Season"
+        ],
+        "album": "Samsara"
+      },
+      {
+        "uri": "spotify:track:4TeB861HYSXr9GkjSJwCkD",
+        "name": "Jelly Beanie",
+        "artists": [
+          "GREEN EERIE"
+        ],
+        "album": "Sleeper"
+      },
+      {
+        "uri": "spotify:track:4Lxyydt9Wy13SsrlM8JVAu",
+        "name": "Alright",
+        "artists": [
+          "Cablo"
+        ],
+        "album": "Alright"
+      },
+      {
+        "uri": "spotify:track:3n0yg5q6C8COid23HU8WIe",
+        "name": "Over/over",
+        "artists": [
+          "evisaveme"
+        ],
+        "album": "Over/over"
+      },
+      {
+        "uri": "spotify:track:0btKvKtu9ejNYbtliyyr6I",
+        "name": "kalt&leer",
+        "artists": [
+          "Lukas Mondlicht"
+        ],
+        "album": "kalt&leer"
+      },
+      {
+        "uri": "spotify:track:55yTIY8FFw27UfiQbOmNhF",
+        "name": "I Like It Like This",
+        "artists": [
+          "Dan Olsen"
+        ],
+        "album": "I Like It Like This"
+      },
+      {
+        "uri": "spotify:track:7Dpw5lzhDDuklXjBhlwtmu",
+        "name": "Laughing At Myself",
+        "artists": [
+          "ROREY"
+        ],
+        "album": "Laughing At Myself"
+      },
+      {
+        "uri": "spotify:track:5WdzBxbisuWeT6GCRkuUVt",
+        "name": "UNNOTICED",
+        "artists": [
+          "The Charlies"
+        ],
+        "album": "Raise Your Glasses to Charlie"
+      },
+      {
+        "uri": "spotify:track:1WHGrHo2htW4tqyTAB6cHz",
+        "name": "Knee Deep",
+        "artists": [
+          "Rose Signet"
+        ],
+        "album": "Out On A Limb"
+      },
+      {
+        "uri": "spotify:track:05xKfwDqzQt2WBcAxOsZxx",
+        "name": "wish u tried",
+        "artists": [
+          "Wistful"
+        ],
+        "album": "wish u tried"
+      },
+      {
+        "uri": "spotify:track:67ZXDEtgkhXnDAvVf3Y0ry",
+        "name": "The Celebration",
+        "artists": [
+          "Lovely Trees"
+        ],
+        "album": "The Celebration"
+      },
+      {
+        "uri": "spotify:track:3r0WhVwe8SFoNlqgS9jxZ4",
+        "name": "Fall in Line",
+        "artists": [
+          "Three Wishes"
+        ],
+        "album": "Roadside Shrine"
+      },
+      {
+        "uri": "spotify:track:1j0EpJJZIPeQU4AdNKnXbp",
+        "name": "The Chase",
+        "artists": [
+          "Private Agenda"
+        ],
+        "album": "The Chase"
+      },
+      {
+        "uri": "spotify:track:5eM3vS7GA6HTw3aUrOHQFf",
+        "name": "CDG",
+        "artists": [
+          "Hundred Bliss"
+        ],
+        "album": "CDG"
+      },
+      {
+        "uri": "spotify:track:5UJYzzYpJZVqDSt92AyORI",
+        "name": "Norilsk",
+        "artists": [
+          "Magda"
+        ],
+        "album": "Norilsk"
+      },
+      {
+        "uri": "spotify:track:2lFM5RIRpmb0lD8EoH2fth",
+        "name": "Airplane Joey",
+        "artists": [
+          "Joey Nebulous"
+        ],
+        "album": "Airplane Joey"
+      },
+      {
+        "uri": "spotify:track:6zPEMTZlz0z484gqnauI2U",
+        "name": "job job job",
+        "artists": [
+          "Telescope Club"
+        ],
+        "album": "job job job"
+      },
+      {
+        "uri": "spotify:track:7BmjXGIelsrRJnJ4GeipVl",
+        "name": "Let Me Get A Pencil, I See Your Point",
+        "artists": [
+          "Drive Deep"
+        ],
+        "album": "Let Me Get A Pencil, I See Your Point"
+      },
+      {
+        "uri": "spotify:track:3qRd92g0pKIutK0oBJ6V1U",
+        "name": "Everything",
+        "artists": [
+          "Mope"
+        ],
+        "album": "Everything"
+      },
+      {
+        "uri": "spotify:track:0O78RBMnOiXhyQv0J6HqDL",
+        "name": "Honeymoon",
+        "artists": [
+          "Blush Davis"
+        ],
+        "album": "Honeymoon"
+      },
+      {
+        "uri": "spotify:track:1e53yIYlS65vXaOQi5y4Qg",
+        "name": "Gravel Ghost",
+        "artists": [
+          "Graham Hill"
+        ],
+        "album": "Gravel Ghost"
+      },
+      {
+        "uri": "spotify:track:7KlW5mypoetkry3jRlM9yg",
+        "name": "Black Sun",
+        "artists": [
+          "YOKO.T"
+        ],
+        "album": "Black Sun"
+      },
+      {
+        "uri": "spotify:track:6KAJhqcG441zyXsJ8qoB8F",
+        "name": "Tracer",
+        "artists": [
+          "Babe Lewis"
+        ],
+        "album": "The View From Halfway Down"
+      },
+      {
+        "uri": "spotify:track:2bHFGzxEJIRa1t29wKVvXb",
+        "name": "Alaska",
+        "artists": [
+          "Th Blisks"
+        ],
+        "album": "How So?"
+      },
+      {
+        "uri": "spotify:track:7pnKphGiESql5SNkj2dxnn",
+        "name": "Paranoid",
+        "artists": [
+          "Puppy Teeth"
+        ],
+        "album": "Teething"
+      },
+      {
+        "uri": "spotify:track:7gbUbxWdC7xiqTEdkowAt7",
+        "name": "Andronike",
+        "artists": [
+          "Andronike"
+        ],
+        "album": "Andronike"
+      },
+      {
+        "uri": "spotify:track:3WFgS9EFIGmevVSjKbrMYo",
+        "name": "Get Away",
+        "artists": [
+          "Andria Rose"
+        ],
+        "album": "Painted Pout"
+      },
+      {
+        "uri": "spotify:track:30LIni7Nvk2ve1VrLH4TNG",
+        "name": "New Age Breaks",
+        "artists": [
+          "HAIR CONTROL",
+          "Chad VanGaalen"
+        ],
+        "album": "Electric Pleasure"
+      },
+      {
+        "uri": "spotify:track:3qz1CXATsNKtVz19K7r5gC",
+        "name": "no horses",
+        "artists": [
+          "American Motors"
+        ],
+        "album": "Functional Music"
+      },
+      {
+        "uri": "spotify:track:07QVcXdQlm2iuyJ5pnKzPt",
+        "name": "Blackout",
+        "artists": [
+          "FFO: Chillin"
+        ],
+        "album": "High Horse"
+      },
+      {
+        "uri": "spotify:track:4fztNWDy06gkaF2magCROo",
+        "name": "Men in Black",
+        "artists": [
+          "Mackeeper"
+        ],
+        "album": "Believe You Me"
+      },
+      {
+        "uri": "spotify:track:3hhxws87fjI2QTx7lkky3Q",
+        "name": "know me",
+        "artists": [
+          "muuk"
+        ],
+        "album": "funnel web"
+      },
+      {
+        "uri": "spotify:track:2FvMZ0YugxnEOzyS9tvvnW",
+        "name": "Pen Pal",
+        "artists": [
+          "Cute Door"
+        ],
+        "album": "Night School"
+      },
+      {
+        "uri": "spotify:track:0f090UTzo8bKM8Psc1btPL",
+        "name": "Heaven",
+        "artists": [
+          "Crab"
+        ],
+        "album": "crab"
+      },
+      {
+        "uri": "spotify:track:3i3niN4RmRaFs9nMQYoml2",
+        "name": "Boy",
+        "artists": [
+          "Catherine Moan"
+        ],
+        "album": "Boy"
+      },
+      {
+        "uri": "spotify:track:07jkyaDEbm6rW2GZpbB4RS",
+        "name": "On and On",
+        "artists": [
+          "Joyer"
+        ],
+        "album": "On and On"
+      },
+      {
+        "uri": "spotify:track:4kBlDMw95A67I0wF9Z052B",
+        "name": "the ravers",
+        "artists": [
+          "helen island"
+        ],
+        "album": "Silence Extended"
+      },
+      {
+        "uri": "spotify:track:5vWJCnpMU6zUSRtObadDLh",
+        "name": "Dead shark II",
+        "artists": [
+          "Helen"
+        ],
+        "album": "Linda's Head"
+      },
+      {
+        "uri": "spotify:track:0ezKg2npTkGxGOkKkUlaV4",
+        "name": "All_you_young_ppl_are_so_old",
+        "artists": [
+          "Wedding"
+        ],
+        "album": "you_will_never_be_alone"
+      },
+      {
+        "uri": "spotify:track:1RbdhkLSqaqMtbV48CGzSs",
+        "name": "The Driver",
+        "artists": [
+          "New Modern"
+        ],
+        "album": "The Driver"
+      },
+      {
+        "uri": "spotify:track:1UpEwnlFKZOomF3P07SpG9",
+        "name": "St Marks",
+        "artists": [
+          "Canty"
+        ],
+        "album": "Dim Binge"
+      },
+      {
+        "uri": "spotify:track:0NY2rZyAgyJimP8BCnw9eM",
+        "name": "All Bad Score Emulations",
+        "artists": [
+          "draag me"
+        ],
+        "album": "I Am Gambling With My Life"
+      },
+      {
+        "uri": "spotify:track:0yJIrKneOe2rm9e7ymjKLS",
+        "name": "Gloria",
+        "artists": [
+          "Minimal Schlager"
+        ],
+        "album": "GLORIA"
+      },
+      {
+        "uri": "spotify:track:1hB6tjuymtaHOaeuqSuoZc",
+        "name": "Robocaller",
+        "artists": [
+          "V.V. Lightbody"
+        ],
+        "album": "Period Piece"
+      },
+      {
+        "uri": "spotify:track:1Nr3ldlck7MAmnJbF5oIQp",
+        "name": "Fatal Love",
+        "artists": [
+          "Tania Cassette"
+        ],
+        "album": "The Death of Me"
+      },
+      {
+        "uri": "spotify:track:0wO4gxHbm1H0YWpbHCBwRx",
+        "name": "four",
+        "artists": [
+          "The Crying Nudes"
+        ],
+        "album": "DJ"
+      },
+      {
+        "uri": "spotify:track:2eP5eBas4RdTSrrIXgHtWF",
+        "name": "Rip Swan",
+        "artists": [
+          "Giant Claw",
+          "galen tipton"
+        ],
+        "album": "Mobile Suit Gym Rat"
+      },
+      {
+        "uri": "spotify:track:67xBD3S5RMWnPGjGGPCZR7",
+        "name": "Cats",
+        "artists": [
+          "Mono Mochi"
+        ],
+        "album": "Static Pleasure"
+      },
+      {
+        "uri": "spotify:track:0EqzDETFfUwXpXXFoTXSux",
+        "name": "My Little Helicopter",
+        "artists": [
+          "Green Eyes, Witch Hands"
+        ],
+        "album": "Evil Twin"
+      },
+      {
+        "uri": "spotify:track:3fhef4n742sDK7bpi3R02s",
+        "name": "Souvenir From Hell",
+        "artists": [
+          "Legit Smitty"
+        ],
+        "album": "This Living Ain't That Hard"
+      },
+      {
+        "uri": "spotify:track:0p9HKQ4AWeUCvMW9I3Bvxv",
+        "name": "Lifetime",
+        "artists": [
+          "Harmony Tividad"
+        ],
+        "album": "Lifetime"
+      },
+      {
+        "uri": "spotify:track:6QJdq3GUjcD40tiR7n1Mjn",
+        "name": "WDYE",
+        "artists": [
+          "Beaks"
+        ],
+        "album": "ALDIE"
+      },
+      {
+        "uri": "spotify:track:5KIcIqzJKw39xk5NucQlbf",
+        "name": "flowers",
+        "artists": [
+          "kid on air"
+        ],
+        "album": "flowers"
+      },
+      {
+        "uri": "spotify:track:3Mjx1cK9uUNnGDzVwhr48h",
+        "name": "Stars Are Fake",
+        "artists": [
+          "Marci"
+        ],
+        "album": "Mask Lady and Late Night Girl"
+      },
+      {
+        "uri": "spotify:track:1DzrnUJSdmxi3SlEpcGHQb",
+        "name": "Bad Apple",
+        "artists": [
+          "Sailor Honeymoon"
+        ],
+        "album": "The Worst of Sailor Honeymoon"
+      },
+      {
+        "uri": "spotify:track:02diG318QeMzYdHExiAUXN",
+        "name": "Little Tea",
+        "artists": [
+          "HONEYMOAN"
+        ],
+        "album": "LOVE DESTROY ME"
+      },
+      {
+        "uri": "spotify:track:5PdSQT6D1VNipv7Wet4nsu",
+        "name": "Texas Tea",
+        "artists": [
+          "Lyfe Indoors"
+        ],
+        "album": "Texas Tea"
+      },
+      {
+        "uri": "spotify:track:2nfniZgriWnsGwg96dakJz",
+        "name": "Ride at Nite",
+        "artists": [
+          "Toner"
+        ],
+        "album": "Dynasty House"
+      },
+      {
+        "uri": "spotify:track:14UhwdHcu7Qt7POtmhBsBJ",
+        "name": "yellow dolphins (ft. Cooking, RXKNephew, FearDorian, Izzy Camina)",
+        "artists": [
+          "They Are Gutting a Body of Water",
+          "Cooking",
+          "RXKNephew",
+          "FearDorian",
+          "Izzy Camina"
+        ],
+        "album": "KOOL FAITH / LOOSIES II"
+      },
+      {
+        "uri": "spotify:track:2GrIHLyV8j8W220fZTV1xc",
+        "name": "Family Dinner",
+        "artists": [
+          "Robbing Millions"
+        ],
+        "album": "Holidays Inside"
+      },
+      {
+        "uri": "spotify:track:6r3sMsTJkboqiENCelLN6K",
+        "name": "weeds",
+        "artists": [
+          "olive wreath"
+        ],
+        "album": "weeds"
+      },
+      {
+        "uri": "spotify:track:3NvhaIt8PdqNUUtDHKCd4k",
+        "name": "shame!",
+        "artists": [
+          "Scottie Coggin"
+        ],
+        "album": "shame!"
+      },
+      {
+        "uri": "spotify:track:4BC0tZ2DyxScyM6qwbQo7Y",
+        "name": "Hunter, Archer",
+        "artists": [
+          "Daire Heffernan"
+        ],
+        "album": "Sundeath"
+      },
+      {
+        "uri": "spotify:track:5ra1fUnQvEXyukbU89XfNZ",
+        "name": "choice",
+        "artists": [
+          "bifff"
+        ],
+        "album": "choice"
+      },
+      {
+        "uri": "spotify:track:5Nw5JJ59zLD3efQEZ6kOLM",
+        "name": "Dewey",
+        "artists": [
+          "LANNDS"
+        ],
+        "album": "If the Door Closes"
+      },
+      {
+        "uri": "spotify:track:4NoF85jfketuY00NXa5Mro",
+        "name": "ice the bruise",
+        "artists": [
+          "Dev Lemons"
+        ],
+        "album": "hunting what we already killed"
+      },
+      {
+        "uri": "spotify:track:1JDE34WXP1nsvCmzxcSXsU",
+        "name": "Rush",
+        "artists": [
+          "Fleeting Colours"
+        ],
+        "album": "Crystal"
+      },
+      {
+        "uri": "spotify:track:0GSpKqFhY1znq0oS7nQK7W",
+        "name": "Radio Radio",
+        "artists": [
+          "Rome Evers"
+        ],
+        "album": "Radio Radio"
+      },
+      {
+        "uri": "spotify:track:7CK20AF7Z8oKYuMNHs65Ys",
+        "name": "Cannon",
+        "artists": [
+          "supadark"
+        ],
+        "album": "Cannon"
+      },
+      {
+        "uri": "spotify:track:47xeKat4c1eZVSpVfEIqVS",
+        "name": "Perséides",
+        "artists": [
+          "Fleur de Peau"
+        ],
+        "album": "Parachute"
+      },
+      {
+        "uri": "spotify:track:0M1V18Py5ZhusRQkZhuseB",
+        "name": "Give It Up",
+        "artists": [
+          "Lennie Rayen"
+        ],
+        "album": "Entertain the Space"
+      },
+      {
+        "uri": "spotify:track:6yq9L3dYJddakIEN1jKK4v",
+        "name": "esper",
+        "artists": [
+          "dilute_calico98"
+        ],
+        "album": "VIRTUA"
+      },
+      {
+        "uri": "spotify:track:5zucdMJznlMG7n3xOoQm0w",
+        "name": "Worst Trip",
+        "artists": [
+          "Penny Arcade"
+        ],
+        "album": "Double Exposure"
+      },
+      {
+        "uri": "spotify:track:2AVwIP3IrfuD9tgmzEpTbN",
+        "name": "Hot Snow",
+        "artists": [
+          "Betty Hammerschlag"
+        ],
+        "album": "Psycho Summer"
+      },
+      {
+        "uri": "spotify:track:73KGw0xQMor6Urg1TjHvle",
+        "name": "Peaceful",
+        "artists": [
+          "Monde Ray"
+        ],
+        "album": "Attraction"
+      },
+      {
+        "uri": "spotify:track:65XGZf3DW7qIBJ2j6BSUqW",
+        "name": "wishbone",
+        "artists": [
+          "drifting."
+        ],
+        "album": "polaroids // wishbone"
+      },
+      {
+        "uri": "spotify:track:58AUVPJ6m9hmTICHBsf6WU",
+        "name": "Uncorked",
+        "artists": [
+          "Gift Horse"
+        ],
+        "album": "A Career in Architecture"
+      },
+      {
+        "uri": "spotify:track:2tO4T94ffoQUXuX3ZkhhKU",
+        "name": "Wherever",
+        "artists": [
+          "Boy With Apple"
+        ],
+        "album": "Navigation"
+      },
+      {
+        "uri": "spotify:track:5RjZ0ilStICExghu8SnWkn",
+        "name": "Strange kid",
+        "artists": [
+          "frix"
+        ],
+        "album": "Strange kid"
+      },
+      {
+        "uri": "spotify:track:1uNeK7Qbsp8v6lWfqebQPl",
+        "name": "Ruins",
+        "artists": [
+          "Or Best Offer"
+        ],
+        "album": "Ruins"
+      },
+      {
+        "uri": "spotify:track:245vIfpgvO6Hnx67pdtwFe",
+        "name": "Whippet Thin",
+        "artists": [
+          "Unschooling"
+        ],
+        "album": "Whippet Thin"
+      },
+      {
+        "uri": "spotify:track:0qvRGEbLTHhyRD1X74CmCk",
+        "name": "kinda mad",
+        "artists": [
+          "boredslide",
+          "Johnny Deformed"
+        ],
+        "album": "kinda mad"
+      },
+      {
+        "uri": "spotify:track:0BdI9CZWAzUPbmcnyDWvvq",
+        "name": "Copper Hill Road",
+        "artists": [
+          "Finnish Postcard"
+        ],
+        "album": "Sacred Monday Morning Mixtape"
+      },
+      {
+        "uri": "spotify:track:47Hals7WQbCfz0Nx0f99MM",
+        "name": "Attic Room",
+        "artists": [
+          "Finnish Postcard"
+        ],
+        "album": "Sacred Monday Morning Mixtape"
+      },
+      {
+        "uri": "spotify:track:3WCThy2BDfxnwVGfoa1r9J",
+        "name": "No Ordinary Word",
+        "artists": [
+          "Curbside Lambsear"
+        ],
+        "album": "Put Rings On All My Fingers To Weigh Down My Hands"
+      },
+      {
+        "uri": "spotify:track:0w391uFGmWyRWCBqKKvLKT",
+        "name": "taste love",
+        "artists": [
+          "lene 3000"
+        ],
+        "album": "Greatest swamp hits"
+      },
+      {
+        "uri": "spotify:track:4yqpZZdKiAl1nFrp1CzomJ",
+        "name": "Kaiju Colossus",
+        "artists": [
+          "Weird 1000"
+        ],
+        "album": "Just Desserts"
+      },
+      {
+        "uri": "spotify:track:4koXL5oPhwFBPjcq6C8jgc",
+        "name": "Night Layers",
+        "artists": [
+          "Sooj"
+        ],
+        "album": "Crusher"
+      },
+      {
         "uri": "spotify:track:59PzsuPkhHujdpyPERvfzE",
         "name": "If I'm Dead",
         "artists": [
@@ -47483,14 +48713,6 @@
           "Balduvian Bears"
         ],
         "album": "Bearfate"
-      },
-      {
-        "uri": "spotify:track:1ThMwwz7hYL0Q8r53YnuIM",
-        "name": "crimson",
-        "artists": [
-          "Aspen Forest"
-        ],
-        "album": "Crimson"
       },
       {
         "uri": "spotify:track:64OFYNpOhExPVSIW2k0V9h",
@@ -87456,6 +88678,78 @@
           "¿Téo?"
         ],
         "album": "Pockets"
+      },
+      {
+        "uri": "spotify:track:2L5JQFkUdGxL8zDiruxUsm",
+        "name": "I Just Want You",
+        "artists": [
+          "DLG."
+        ],
+        "album": "I Learned It The Hard Way"
+      },
+      {
+        "uri": "spotify:track:4cUNoWObWUKmNuwAEUm7bQ",
+        "name": "So Delighted When She Speaks",
+        "artists": [
+          "RYLAND"
+        ],
+        "album": "So Delighted When She Speaks"
+      },
+      {
+        "uri": "spotify:track:52wkO1jouhxRQ7HQwJs623",
+        "name": "Sex on the Floor",
+        "artists": [
+          "Magenta Wave"
+        ],
+        "album": "The Well"
+      },
+      {
+        "uri": "spotify:track:1R1wfqCACadR1Z2UWtT0Sp",
+        "name": "pollen",
+        "artists": [
+          "Thomas Day"
+        ],
+        "album": "kids"
+      },
+      {
+        "uri": "spotify:track:4GRZNetIUacDBydGS5HGWt",
+        "name": "Way It Was",
+        "artists": [
+          "Ameer Isaiah"
+        ],
+        "album": "Way It Was"
+      },
+      {
+        "uri": "spotify:track:08wT1oUODAFWYVSYMtwyHc",
+        "name": "thats all she wrote",
+        "artists": [
+          "OZIAS"
+        ],
+        "album": "thats all she wrote"
+      },
+      {
+        "uri": "spotify:track:1RX7eySXESZN4sDsC5IwEl",
+        "name": "The Buzz",
+        "artists": [
+          "Good Neighbours"
+        ],
+        "album": "Blue Sky Mentality (Complete Edition)"
+      },
+      {
+        "uri": "spotify:track:71n80bXZzdyDl60KFLtgHZ",
+        "name": "Red Wine",
+        "artists": [
+          "kxstutz"
+        ],
+        "album": "Red Wine"
+      },
+      {
+        "uri": "spotify:track:64uV5l1Q3Kq3b0jn6ZPN01",
+        "name": "Inject Me",
+        "artists": [
+          "Evening Elephants"
+        ],
+        "album": "Carefree, very"
       }
     ],
     "4uj6bJgjBtW7r91ognROc7": [
@@ -100138,7 +101432,7 @@
       }
     ]
   },
-  "seeded_from_reference_library_at": "2026-12-12T22:13:21.665029+00:00",
+  "seeded_from_reference_library_at": "2026-12-13T21:39:04.169444+00:00",
   "seeded_playlist_count": 0,
   "daily_cycle_marker": "2026-11-30T14:49:51.250016+00:00",
   "daily_cycle_playlist_id": "4yUVHSMQySfWeEowfIMcx7"
