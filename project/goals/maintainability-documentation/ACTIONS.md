@@ -1,12 +1,13 @@
-## 2026-12-13 — Review recovery PRs and reconcile dependency handoff
+## 2026-12-13 — Merge recovery PRs into main
 
-- **Boots #210:** open draft PR containing the tested broker dependency repair and a Boots-specific lockfile workflow allowlist.
-- **Buddy #211:** open and ready for review; 14 changed files across Babel documentation, project continuity, and documentation-contract tests.
-- **Jockey #212:** open and ready for review; 7 changed files across Tricky Daily scheduling, snapshot durability, recovery, and regression tests.
-- **Dependency consistency:** Buddy and Jockey contain the same broker package manifest/lockfile repair tested in Boots #210. Their other changes remain separately scoped. Review the current exact-head checks on each PR immediately before merge.
-- **Review:** inspected the changed-file sets and substantive documentation/code paths. No blocking defect was identified in the reviewed changes; exact-head CI remains a required merge gate. The live PR pages are authoritative for current review and check state.
-- **Safety:** no recovery PR has been merged yet; no production workflow was dispatched, no production deployment occurred, and no Spotify/Last.fm operation, live playlist write, credential change, or playlist-manager state/audit mutation occurred.
-- **Next:** merge the explicitly authorized recovery PRs in a controlled order and verify each resulting mainline head/check state. Keep live Tricky Daily verification separate; CI success does not authorize or prove a production rotation.
+- **Boots #210:** squash-merged as `b652218c702113a39e2db6d7943d7eac8ef2a7a5`. This integrated the tested broker dependency manifest/lockfile repair and the Boots-specific lockfile workflow allowlist.
+- **Jockey #212:** squash-merged as `bd7cdba3da9ce09b441195031584ad26b7763d61`. This integrated EST/EDT schedule gating, durable before/after snapshots, owner-confirmed fail-closed stage recovery, and regression tests.
+- **Buddy #211:** squash-merged as `f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b`. This integrated Babel documentation, workflow catalogue, continuity overlays, maintainability goal records, and documentation-contract tests.
+- **Pre-merge verification:** all three PRs were open, ready for review, mergeable, and passed Daily curator tests, Mobile Auth Broker Tests, and public repository security scan on their exact final heads. The Buddy documentation checkpoint was corrected before its final CI run.
+- **Post-merge verification:** mainline Daily curator tests and public security scan were triggered on the final merge commit; their live Actions results remain the authority for final status.
+- **Preservation:** legacy PRs #204–#208 and their branches remain untouched. PR #209 remains open as the Daily roadmap companion.
+- **Safety:** no production workflow was dispatched, no production deployment occurred, and no Spotify/Last.fm operation, live playlist write, credential change, or playlist-manager state/audit mutation occurred. Cloudflare's Jockey PR preview was a branch preview, not production.
+- **Next:** continue Babel acceptance work. Verify Tricky Daily in production only after separate explicit owner authorization; passing CI is not evidence of a successful live rotation.
 
 
 ---
