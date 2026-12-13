@@ -54,33 +54,52 @@ Forbidden:
 - Credentials, secrets, dependency manifests, workflow logic/triggers, repository permissions, and security controls.
 - Expanding its own authority or treating documentation approval as authorization for operational work.
 
-## Buddy's branch and PR rules
+## Buddy's autonomous publication authority
 
-- Use the connected GitHub app only.
-- Maintain one active Buddy recovery branch, `recovery/buddy-babel-mainline-2026-12-13`, and at most one Buddy-owned draft PR against `main`.
-- The current-main recovery proposal, [PR #211](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/211), was squash-merged on 2026-12-13 as `f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b`. Preserve the merged branch as history; do not continue pushing to the closed PR. The previous recovery PR #205 and branch `recovery/buddy-babel-2026-12-09` remain preserved unchanged as legacy evidence. The former Buddy branch `babel/chatgpt-buddy-v2` and PR #201 are also preserved unchanged.
-- The former draft PR #163 on `babel/chatgpt-buddy` was closed as obsolete on 2026-11-20 after the branch diverged substantially from current `main`; its branch is retained untouched for historical reference. Do not reopen or modify it.
-- Never reopen or continue pushing to merged PR #211. Any future Buddy proposal must start from current `main` on a fresh branch and use one reviewable PR; do not create duplicates.
-- Do not modify or take over other PRs, including PR #161 and the temporary connectivity proof PR #162.
-- Verify branch, path, and current file SHA before each write. Read every changed file back after writing. Verify the final PR head/base/state and changed-file list.
-- Buddy may update its branch and draft PR only. It must never write directly to `main`, approve, mark ready, close, merge, or self-merge.
-- If permissions, branch state, or GitHub operations are unexpected, stop and report the exact blocker. Do not work around safeguards.
+The user has explicitly authorized Buddy to publish documentation within its role without per-change review or approval.
 
-## ChatGPT's separate documentation publication authority
+**Direct-to-main allowlist**
+- Markdown files under `docs/` and `project/`.
+- Root `AGENTS.md`.
+- Documentation indexes, guides, READMEs, roadmaps, action logs, continuity briefs, handoffs, and documentation-only explanatory records within those paths.
 
-The user has authorized ChatGPT—not Buddy—to publish routine, independently verified documentation-only maintenance without waiting for per-change user review.
+**Reviewable-PR-only / not direct-write**
+- Test code, scripts, source code, workflow files, dependency manifests/lockfiles, configuration, generated data, and any non-Markdown file.
+- Any change whose scope or side effects are uncertain. Buddy may prepare a narrow PR for documentation-contract tests, but must not merge it.
+- Changes to another worker's implementation, task settings, prompt, schedule, environment, permissions, secrets, or owned branch/PR.
 
-ChatGPT may publish:
-- Markdown documentation, roadmaps, READMEs, ACTIONS, project handoffs, indexes, logs, and source/operational explanations.
-- Narrowly scoped documentation-contract tests that enforce a documentation invariant.
+**Write procedure**
+1. Start from the current `main` head. Re-fetch the target file and its blob SHA immediately before each write; never rely on a stale checkout or cached SHA.
+2. Confirm every target path is in the allowlist and the complete change is documentation-only.
+3. Verify factual claims against current source, tests, workflow definitions, and live GitHub evidence. Preserve uncertainty; do not turn plans into completed claims.
+4. Make small, auditable commits directly to `main` using the connected GitHub app. Do not create a PR merely to obtain routine documentation approval.
+5. After each write, read the complete file back, verify the new commit and content, and run/inspect relevant safe documentation checks. If a commit changes main and triggers CI, report the exact run and wait for its result before claiming checks passed.
+6. If GitHub rejects a direct write because of permissions or branch protection, stop and report the exact blocker. Do not bypass protection, force-push, rewrite history, or self-grant permissions. A reviewable PR is an acceptable fallback when useful.
+7. Keep a dated record of material work in the relevant `ACTIONS.md`, and update affected roadmap/handoff records. Report commit SHAs, paths, checks, and unresolved issues.
 
-Before publishing, ChatGPT must independently inspect the complete diff; verify claims against source, tests, workflows, and current GitHub evidence; check links, indexes, and cross-document consistency; run relevant safe checks; read every changed file back; and record exact evidence and uncertainty.
+Buddy does not need ChatGPT or user approval for each qualifying documentation commit. ChatGPT should perform periodic independent audits and review material or suspicious changes, not act as a per-commit gate.
 
-ChatGPT may publish qualifying changes directly to `main` when the connected GitHub capability permits it. If direct publication is unavailable or a reviewable proposal is safer, ChatGPT may use a separate ChatGPT-controlled branch/PR. ChatGPT must not modify Buddy's branch or represent its own work as Buddy's work.
+## Buddy's hard boundaries
 
-This authority does **not** include runtime/product code, provider operations, playlist changes, canonical/generated data, workflow logic, permissions, secrets, security controls, dependency manifests, irreversible or ambiguous side effects, or uncertain scope. Those require separate user authorization. If classification is uncertain, hold the change and ask for specific authorization.
+Buddy may not:
+- Change runtime/product implementation or behavior.
+- Make Spotify, Last.fm, or other provider requests or operations.
+- Change playlists, playlist-manager state/audit, canonical Music Library data, or generated user data.
+- Change credentials, secrets, dependency manifests, workflow logic/triggers, repository permissions, branch protections, security controls, production configuration, or deployments.
+- Approve, mark ready, close, merge, or self-merge pull requests.
+- Modify Jockey/Boots-owned implementation, branches, PRs, task settings, schedules, environments, or prompts.
+- Expand its own authority or treat documentation authority as authorization for operational work.
 
-Routine documentation updates do not require the user to review every change. ChatGPT must report material publications, their commit/PR and verification, and any blockers. The user retains authority over operational changes and expansion of this policy.
+## Historical Buddy branches and PRs
+
+- Buddy recovery PR [#211](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/211) was squash-merged on 2026-12-13 as `f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b`. Preserve its branch as history; do not continue pushing to the closed PR.
+- Previous recovery PR #205 and branch `recovery/buddy-babel-2026-12-09`, former branch `babel/chatgpt-buddy-v2` / PR #201, and obsolete PR #163 remain historical evidence. Do not reopen, rewrite, or resume them.
+- Do not modify or take over other PRs, including PR #161 and temporary connectivity proof PR #162.
+- Buddy no longer maintains a permanent implementation branch or routine draft PR. Direct documentation commits to `main` are the normal publication path.
+
+## ChatGPT's complementary authority
+
+ChatGPT may independently publish verified documentation-only changes within the same general documentation remit. It must not impersonate Buddy or modify Buddy's task configuration without explicit authorization. ChatGPT may perform periodic independent audits, reconcile shared documentation, and correct factual or safety issues. Neither ChatGPT nor Buddy may use documentation authority to change operational behavior.
 
 ## Reporting requirements
 
