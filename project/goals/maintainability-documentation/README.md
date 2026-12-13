@@ -23,7 +23,7 @@ Read [ACTIONS.md](ACTIONS.md) for dated work and evidence. After each meaningful
 
 ## Scheduled ChatGPT Buddy — current continuation worker
 
-Babel's active recurring documentation worker is the scheduled ChatGPT task using the connected GitHub app. It works from repository state, makes bounded documentation-only changes, and publishes through a single draft PR. It does not require a local PC, repository-hosted Codex execution, or an OpenAI API key. Its operating rules and current branch/PR status are documented in [docs/BABEL_CHATGPT_BUDDY.md](../../../docs/BABEL_CHATGPT_BUDDY.md).
+Babel's active recurring documentation worker is the scheduled ChatGPT task using the connected GitHub app. It works from repository state, makes bounded documentation-only changes, and publishes through a single reviewable PR. It does not require a local PC, repository-hosted Codex execution, or an OpenAI API key. Its operating rules and current branch/PR status are documented in [docs/BABEL_CHATGPT_BUDDY.md](../../../docs/BABEL_CHATGPT_BUDDY.md).
 
 ## Separate Codex/API experiment — quota-blocked; workflow enablement unverified
 
