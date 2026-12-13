@@ -1,3 +1,17 @@
+## 2026-12-13 — Recovered Buddy work on current main and refreshed trio handoff
+
+- **Selected task:** recover Buddy-owned Babel documentation and continuity artifacts onto a fresh branch from current main, then reconcile the current live trio status. Owner authorized the recovery pushes and reactivation.
+- **Repository/PR:** main `32cf680d6c1369eab021d422b0d948d5edef9b01`; active Buddy branch `recovery/buddy-babel-mainline-2026-12-13`; draft PR [#211](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/211), current head at this checkpoint `ccd6b29600e1d869eb603c1156b342fc29f29309`, 18 commits ahead / 0 behind main.
+- **Ported files:** Babel guides/index, workflow catalogue, Buddy state, maintainability goal ROADMAP/README/ACTIONS, and documentation-contract tests. Added fresh `project/ACTIVE_SESSION_BRIEF.md` and `project/LOOSE_ENDS.md` overlays based on live automation/PR/CI evidence. Stale historical handoff snapshots were not copied. PR #206 and all legacy branches remain untouched.
+- **Buddy daily gate:** automation `6aed3a70baf88191ab1dbfaa8f7dba91` is enabled; latest run/result `a2b47779-a480-8324-9aa0-dd7fee74d852` match and completed Dec 13. This report is independently reconciled against current PRs and exact-head checks. Full final diff review remains pending.
+- **Jockey — BLOCKED:** automation `6af1645551a48191900c77833073fdfd` enabled; latest run `47a7819b-4b1c-832d-9994-120bd4628ea4` completed but no report-bearing result. Active branch/PR #212; Daily curator tests passed, security scan passed on its recorded exact head, broker test failed at the six-finding mainline dependency audit. Environment inherited/unknown.
+- **Boots — BLOCKED:** automation `Automation_2e1357c87e688191829bd2380047f46d` enabled; latest recorded run/result `904dd3c5-f6a4-8325-9d4a-d89b72cca121` match but are from Dec 10. Active branch/PR #210. Its three exact-head Actions runs remain `action_required`; owner UI approval is required. Environment inherited/unknown.
+- **CI:** PR #211's earlier exact-head Daily curator tests and security scan passed on pre-overlay head `063ef4f02455cebb60140fc16e6a19f138ee3284`; those passes do not transfer to the current head. The current head has a Mobile Auth Broker Tests run in progress at the time of this log; await current exact-head results. PR #212's broker audit failure is the same mainline dependency issue. PR #210 is the dependency prerequisite.
+- **Safety/review:** all writes were confined to Buddy's own current-main recovery branch and documentation/test paths. No manual workflow dispatch, approval, merge, production deployment, Spotify/Last.fm operation, playlist write, credential change, playlist-manager state/audit mutation, or canonical Library write. Cloudflare's PR #210 deployment is a preview only.
+- **Next:** finish independent review of all 12 changed paths, verify exact-head CI on the final PR #211 head, keep it draft, and resolve the legacy #205/#206 shared-file overlap before any merge. Do not duplicate Boots' dependency repair or Jockey's Daily implementation.
+
+---
+
 ## 2026-12-10 — Recovered Buddy prerequisites and refreshed successor evidence (09:36 Eastern)
 
 > Older action records below are historical evidence and are superseded wherever their branch, automation, PR, or priority state conflicts with this current checkpoint.
