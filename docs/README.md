@@ -18,7 +18,7 @@ This index is the navigation map for **Spotify Helper & Information Tracker (SHI
 10. [Project log](../project/PROJECT_LOG.md) — chronological milestone and decision history.
 11. [Goal index](../project/goals/README.md) — each workstream's ROADMAP, README, and ACTIONS.
 
-The Trio Coordination Protocol is proposed in open draft PR #206 and is not yet present on `main`. The link above intentionally targets that review branch to avoid a broken local link. After PR #202 is merged, replace it with a repository-relative link.
+The Trio Coordination Protocol is proposed in open draft PR #206 and is not yet present on `main`. The link above intentionally targets that review branch to avoid a broken local link. After PR #206 is merged, replace it with a repository-relative link.
 
 ## Documentation families
 
