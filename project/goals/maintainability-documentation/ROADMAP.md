@@ -1,3 +1,7 @@
+## 2026-12-13 — Buddy autonomy authorized
+
+The owner has authorized Buddy to publish qualifying documentation directly to `main`, without per-change approval. Exact allowlist: Markdown under `docs/`, Markdown under `project/`, and root `AGENTS.md`. All other file types and operational areas remain outside direct-write authority. Buddy must use current file SHAs, small auditable commits, complete read-back, and relevant check verification; it must never bypass branch protection. See the current [Buddy operating guide](../../../../docs/BABEL_CHATGPT_BUDDY.md) and [repository policy](../../../../AGENTS.md).
+
 # Current status — 2026-12-13
 
 Babel's current-main recovery was merged through PR #211 as `f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b`. The merge includes the Buddy guide, documentation index/workflow catalogue, historical Codex experiment records, maintainability goal artifacts, documentation-contract tests, and current continuity overlays. Legacy PR #205 and all other legacy branches remain preserved.
