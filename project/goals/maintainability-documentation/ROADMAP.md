@@ -1,13 +1,10 @@
 # Current status — 2026-12-13
 
-Babel documentation recovery is active on `recovery/buddy-babel-mainline-2026-12-13`, PR #211, now ready for review. Legacy PR #205 and all other legacy branches remain preserved. This PR updates the Buddy guide, documentation index/workflow catalogue, historical Codex experiment records, maintainability goal artifacts, and documentation-contract tests, plus current evidence overlays in the active-session brief and loose-ends register.
+Babel documentation recovery is active on `recovery/buddy-babel-mainline-2026-12-13`, PR #211, now ready for review. Legacy PR #205 and all other legacy branches remain preserved. The PR updates the Buddy guide, documentation index/workflow catalogue, historical Codex experiment records, maintainability goal artifacts, documentation-contract tests, and current continuity overlays.
 
-The dependency blocker has been addressed by the tested repair from Boots #210. Exact-head CI is green on all three recovery PRs:
-- Boots #210, head `49b92d201ce9a0fef6cf2e12f9c6cd3cf9cc31b3`: Daily curator tests, Mobile Auth Broker Tests, and public security scan passed.
-- Buddy #211, head `02ee9b495b16f37591c55a35077a23eb692826c8`: all three passed.
-- Jockey #212, head `7b88c84a541030c32f6e6aa8e6d555c33847b8cd`: all three passed.
+The broker dependency blocker has been addressed by the tested repair in Boots #210. Buddy #211 and Jockey #212 also carry the same package manifest/lockfile repair; their remaining changes are separately scoped. All three recovery PRs are based on the same mainline baseline. The live PR pages are authoritative for current head SHAs and exact-head CI; any new commit requires fresh checks before merge.
 
-Buddy and Jockey contain the same tested broker package manifest/lockfile repair; their other changes remain separately scoped. No PR has been merged. The next integration step is to merge the requested recovery work in a controlled order, then re-check any remaining PR against the updated mainline.
+No PR has been merged yet. The next integration step is to merge the authorized recovery work in a controlled order, then verify each resulting mainline head and its checks. Tricky Daily's live rotation remains a separate operational verification; passing CI does not prove a production playlist update.
 
 Babel acceptance remains incomplete until the maintained-file/workflow audit, guide/index/link checks, current handoff reconciliation, operational safety-contract audit, and fresh-session simulation are complete.
 
