@@ -1,3 +1,15 @@
+## 2026-12-13 — Replace conflicting trio instructions and refresh current Buddy evidence
+
+- **Automation repair:** replaced the full saved prompts for Buddy, Jockey, and Boots with one authoritative current assignment each. Preserved all three existing daily Eastern schedules, timezone, and enabled states. Legacy PRs #204/#205/#207 and branches remain preserved; active targets are Jockey #212, Buddy #211, Boots #210. Immediate `run_now` calls returned the new prompt with "Ready to run in this conversation"; they are not counted as completed automation runs.
+- **Buddy-owned documentation fixes:** updated `docs/BABEL_CHATGPT_BUDDY.md` to identify recovery branch `recovery/buddy-babel-mainline-2026-12-13` and draft PR #211 as active, while preserving #205 as legacy. Corrected the #206 merge reference in `docs/README.md`. Updated the historical Codex guide and state file so their references distinguish the current Buddy branch/PR from the separate Codex experiment.
+- **Fresh continuity:** added current prompt/CI evidence to `project/ACTIVE_SESSION_BRIEF.md` and `project/LOOSE_ENDS.md`; corrected the PR classification so #209 is the active Daily roadmap companion, not a legacy PR. Refreshed this ROADMAP's current CI summary. All changes are on Buddy's own recovery branch.
+- **Current PR #211:** head before this checkpoint was `654764a2e9752408ad7e6575e692df36ca910012`; at that head Daily and security checks were in progress and broker audit `49150152364` failed at "Audit complete broker dependency tree". The checkpoint commits advance the head again; exact-head CI must be rechecked. The full 12-path diff review is not yet complete.
+- **Dependency and Daily handoff:** Boots #210 remains draft and all three exact-head runs are `action_required`, awaiting owner UI approval. Jockey #212 remains draft; Daily/security checks pass and broker audit fails against the current main dependency tree. #209 Daily and security checks pass. No dependency changes were duplicated.
+- **Safety:** no PR merged or marked ready; no workflow manually dispatched or approved; no production deployment, Spotify/Last.fm request, live playlist write, credential/secret change, playlist-manager state/audit mutation, or canonical Library write.
+- **Next:** owner approves #210's three exact-head Actions runs. Boots verifies the fix; after owner merge, Jockey/Buddy refresh and re-run exact-head CI. Buddy continues full changed-file review and fresh-session/documentation acceptance work. Tricky Daily production rotation remains separately unauthorized and unverified.
+
+---
+
 ## 2026-12-13 — Recovered Buddy work on current main and refreshed trio handoff
 
 - **Selected task:** recover Buddy-owned Babel documentation and continuity artifacts onto a fresh branch from current main, then reconcile the current live trio status. Owner authorized the recovery pushes and reactivation.
