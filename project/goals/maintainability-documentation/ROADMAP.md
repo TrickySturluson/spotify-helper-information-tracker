@@ -1,10 +1,16 @@
 # Current status — 2026-12-13
 
-Babel documentation recovery is active on fresh current-main branch `recovery/buddy-babel-mainline-2026-12-13`, draft PR #211. Legacy PR #205 is preserved unchanged. The current PR includes the Buddy guide/index, workflow catalogue, maintainability goal artifacts, documentation-contract tests, and fresh live-evidence overlays for the active-session brief and loose-ends register. No PR has been merged.
+Babel documentation recovery is active on `recovery/buddy-babel-mainline-2026-12-13`, PR #211, now ready for review. Legacy PR #205 and all other legacy branches remain preserved. This PR updates the Buddy guide, documentation index/workflow catalogue, historical Codex experiment records, maintainability goal artifacts, and documentation-contract tests, plus current evidence overlays in the active-session brief and loose-ends register.
 
-The trio automations are enabled but not yet healthy. Their saved prompts have been replaced with clean, current assignments; immediate run requests returned prompts for execution in this conversation, not completed worker runs. Boots' dependency PR #210 remains blocked on GitHub's owner-only workflow approval gate. Jockey #212's Daily and security checks pass on its current head, but its broker audit fails against main's dependency tree. Buddy #211 is at head `654764a2e9752408ad7e6575e692df36ca910012`: Daily and security checks are in progress, while broker audit run `49150152364` failed at the dependency-audit step. #209's Daily and security checks pass. Every changed head requires exact-head verification. See the top of ACTIONS.md and `project/ACTIVE_SESSION_BRIEF.md` for exact evidence.
+The dependency blocker has been addressed by the tested repair from Boots #210. Exact-head CI is green on all three recovery PRs:
+- Boots #210, head `49b92d201ce9a0fef6cf2e12f9c6cd3cf9cc31b3`: Daily curator tests, Mobile Auth Broker Tests, and public security scan passed.
+- Buddy #211, head `02ee9b495b16f37591c55a35077a23eb692826c8`: all three passed.
+- Jockey #212, head `7b88c84a541030c32f6e6aa8e6d555c33847b8cd`: all three passed.
 
-Babel acceptance remains incomplete until the maintained-file/workflow audit, guide/index/link checks, current handoff reconciliation, operational safety-contract audit, passing exact-head checks, and fresh-session simulation are complete.
+Buddy and Jockey contain the same tested broker package manifest/lockfile repair; their other changes remain separately scoped. No PR has been merged. The next integration step is to merge the requested recovery work in a controlled order, then re-check any remaining PR against the updated mainline.
+
+Babel acceptance remains incomplete until the maintained-file/workflow audit, guide/index/link checks, current handoff reconciliation, operational safety-contract audit, and fresh-session simulation are complete.
+
 
 ---
 
