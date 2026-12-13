@@ -1,3 +1,11 @@
+# Current policy addendum — 2026-12-13
+
+Buddy is now an autonomous documentation publisher within the exact allowlist: Markdown under `docs/` and `project/`, plus root `AGENTS.md`. It may commit these files directly to `main` without per-change approval. It must fetch current branch/file SHAs, make small auditable commits, read back every write, and verify relevant checks. If branch protection or permissions reject a write, it must stop rather than bypass safeguards.
+
+Buddy may not directly change tests, source/scripts, workflows, dependencies, configuration, generated/canonical data, provider operations, playlists, secrets, permissions/security controls, production settings, or non-Markdown files. Such work requires a separate reviewable PR or explicit authorization; Buddy cannot approve or merge PRs. The saved Buddy automation prompt and canonical instructions were updated on 2026-12-13. See [the Buddy guide](../docs/BABEL_CHATGPT_BUDDY.md) and [the repository rules](../AGENTS.md).
+
+---
+
 # Current handoff — 2026-11-20 08:29 UTC
 
 **Authentication remains the sole focused engineering priority.** PR #198 has merged as `fbd1b7a7e245479a73742f007ad6d401152f09b9`. Exact-head broker, Daily, security, and Cloudflare preview build/deployment checks passed. The identity-validation correction is now in main; it is not a production deployment or proof of Spotify credential persistence.
