@@ -58,9 +58,9 @@ Forbidden:
 
 - Use the connected GitHub app only.
 - Maintain one active Buddy recovery branch, `recovery/buddy-babel-mainline-2026-12-13`, and at most one Buddy-owned draft PR against `main`.
-- Current recovery proposal: [PR #211](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/211), ready for review; the live PR is authoritative for current head and exact-head CI status. The previous recovery PR #205 and branch `recovery/buddy-babel-2026-12-09` are preserved unchanged as legacy evidence; do not write to them. The former Buddy branch `babel/chatgpt-buddy-v2` and PR #201 are also preserved unchanged.
+- The current-main recovery proposal, [PR #211](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/211), was squash-merged on 2026-12-13 as `f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b`. Preserve the merged branch as history; do not continue pushing to the closed PR. The previous recovery PR #205 and branch `recovery/buddy-babel-2026-12-09` remain preserved unchanged as legacy evidence. The former Buddy branch `babel/chatgpt-buddy-v2` and PR #201 are also preserved unchanged.
 - The former draft PR #163 on `babel/chatgpt-buddy` was closed as obsolete on 2026-11-20 after the branch diverged substantially from current `main`; its branch is retained untouched for historical reference. Do not reopen or modify it.
-- Reuse PR #211 on the active recovery branch; do not create duplicates.
+- Never reopen or continue pushing to merged PR #211. Any future Buddy proposal must start from current `main` on a fresh branch and use one reviewable PR; do not create duplicates.
 - Do not modify or take over other PRs, including PR #161 and the temporary connectivity proof PR #162.
 - Verify branch, path, and current file SHA before each write. Read every changed file back after writing. Verify the final PR head/base/state and changed-file list.
 - Buddy may update its branch and draft PR only. It must never write directly to `main`, approve, mark ready, close, merge, or self-merge.
