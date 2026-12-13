@@ -1,3 +1,15 @@
+# Verification addendum — 2026-12-13 (prompt alignment and fresh-head check)
+
+The three saved automation prompts were replaced in full with a single current assignment per worker. Buddy remains enabled daily at 09:00 Eastern, Jockey at 11:00, and Boots at 16:30. Their schedules, timezone, and enabled states were preserved. Immediate run requests returned "Ready to run in this conversation" with the updated prompts; they did not create completed run records, so no post-update worker execution is claimed. Latest completed records remain Buddy `a2b47779-a480-8324-9aa0-dd7fee74d852`, Jockey `47a7819b-4b1c-832d-9994-120bd4628ea4` (no report-bearing result), and Boots `904dd3c5-f6a4-8325-9d4a-d89b72cca121` (Dec 10).
+
+Buddy PR #211 is current-main-based, open/draft/mergeable at head `654764a2e9752408ad7e6575e692df36ca910012`. Exact-head Daily curator tests `49150152368` and security scan `49150152367` were still in progress at this check. Mobile Auth Broker Tests `49150152364` failed at the "Audit complete broker dependency tree" step; its commit-lockfile job was skipped. The guide/index and historical Codex references were corrected on Buddy's branch to point at current recovery PR #211 and preserve old #205 as legacy. The full 12-file diff review is still outstanding.
+
+Boots PR #210 remains open/draft on main at `49b92d201ce9a0fef6cf2e12f9c6cd3cf9cc31b3`; all three exact-head checks remain `action_required` and require owner approval in GitHub. Jockey PR #212 remains open/draft on main at `cd55a7db293979550cb26e2bebcc4e581a0895af`; Daily and security pass, broker audit fails on main's dependency tree. Daily roadmap PR #209 has both its Daily and security checks passing. No PR was merged, no production workflow was dispatched, and no live Spotify/playlist write or deployment occurred.
+
+Do not report the trio healthy yet. Owner approval for #210 is still required; after #210 is merged by the owner, #211 and #212 need fresh-base refresh and exact-head CI. Tricky Daily remains unverified live; the last confirmed rotation was Nov 30 and the Dec 9 attempt failed HTTP 403.
+
+---
+
 # Verification addendum — 2026-12-13
 
 At the start of this addendum, Buddy PR #211 was at head `fa4f2b61b75125556963bab3eb8bf006c38c655c`, based on current main `32cf680d6c1369eab021d422b0d948d5edef9b01`, 20 ahead / 0 behind, open/draft/mergeable. Its current-head Mobile Auth Broker Tests run `49145232590` failed at `npm audit` with the same 6 findings (2 moderate, 4 high) present on main; Daily curator tests `49145232516` and public security scan `49145232517` were still in progress. These runs attach to the pre-addendum head; this documentation commit advances the branch and requires fresh exact-head verification. Do not report the trio as healthy until all required current-head checks and a full handoff cycle are verified.
@@ -20,7 +32,7 @@ The owner authorized recovery pushes and reactivation. Buddy, Jockey, and Boots 
 
 ## Branch and PR preservation
 
-Fresh active branches are `recovery/boots-dependency-mainline-2026-12-13`, `recovery/buddy-babel-mainline-2026-12-13`, and `recovery/jockey-daily-mainline-2026-12-13`. Legacy PRs #204, #205, #206, #207, #208, and #209 and their branches remain preserved. No PR has been merged. Do not merge legacy #205 or #206 until their shared-file overlap and merge order are reconciled. Fresh #211 intentionally excludes stale session/loose-end snapshots and does not edit #206.
+Fresh active branches are `recovery/boots-dependency-mainline-2026-12-13`, `recovery/buddy-babel-mainline-2026-12-13`, and `recovery/jockey-daily-mainline-2026-12-13`. Legacy PRs #204, #205, #206, #207, and #208 and their branches remain preserved; #209 is the active Daily roadmap companion PR. No PR has been merged. Do not merge legacy #205 or #206 until their shared-file overlap and merge order are reconciled. Fresh #211 intentionally excludes stale session/loose-end snapshots and does not edit #206.
 
 ## Safety / deployment
 
