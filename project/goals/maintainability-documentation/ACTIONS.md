@@ -1,3 +1,14 @@
+## 2026-12-13 — Authorized Buddy direct documentation publication
+
+- **Owner decision:** Buddy may publish routine documentation directly to `main` without per-change user or ChatGPT approval.
+- **Allowlist:** Markdown under `docs/` and `project/`, plus root `AGENTS.md`.
+- **Hard exclusions:** source/runtime code, tests, scripts, workflows, dependencies, configuration, generated/canonical data, provider operations, playlists, credentials/secrets, permissions/security controls, production settings/deployments, and non-Markdown files.
+- **Controls:** fresh main/file SHA before writes; small auditable commits; complete read-back; verify relevant checks; no force-push, bypass, or self-granted permissions. If blocked, stop and report. Non-documentation work remains separately authorized or PR-only.
+- **Implemented:** canonical rules updated in `AGENTS.md` and `docs/BABEL_CHATGPT_BUDDY.md`; saved Buddy automation prompt updated successfully. See commits `1b36f0abd296e35bb0b3ec1fe16eeac74b633e30`, `f3c2c53fe7fd347bb3401a004e36fd61669fa47d`, `6b17d150c577220ab2861afbcc975b2b0dbd4a07`, and `e5370a7096dc1f5d543d9cd2d230ba0d5b08b288`.
+- **Read-back:** all four repository file updates were fetched and verified; automation update returned success. No workflow dispatch or production/provider/playlist operation occurred.
+
+---
+
 ## 2026-12-13 — Merge recovery PRs into main
 
 - **Boots #210:** squash-merged as `b652218c702113a39e2db6d7943d7eac8ef2a7a5`. This integrated the tested broker dependency manifest/lockfile repair and the Boots-specific lockfile workflow allowlist.
