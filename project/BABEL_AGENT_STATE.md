@@ -5,7 +5,7 @@
 status: active
 worker: historical OpenAI Codex experiment through openai/codex-action; not the current SHIT Buddy
 current_buddy: scheduled ChatGPT task using the connected GitHub app; see docs/BABEL_CHATGPT_BUDDY.md
-branch: babel/agent-progress (legacy Codex branch; separate from babel/chatgpt-buddy-v2)
+branch: babel/agent-progress (legacy Codex branch; separate from current Buddy branch recovery/buddy-babel-mainline-2026-12-13, PR #211)
 trigger: workflow YAML declares a six-hour schedule, manual dispatch, and push to babel/dispatch-* when .github/babel/dispatch.json changes; repository-level enabled/disabled state not confirmed
 publication: legacy dedicated branch and one reviewable pull request; never auto-merge
 scope: documentation, continuity records, and narrowly scoped documentation-contract tests only
