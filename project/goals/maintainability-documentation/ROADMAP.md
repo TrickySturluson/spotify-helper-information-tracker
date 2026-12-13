@@ -1,3 +1,13 @@
+# Current status — 2026-12-13
+
+Babel documentation recovery is active on fresh current-main branch `recovery/buddy-babel-mainline-2026-12-13`, draft PR #211. Legacy PR #205 is preserved unchanged. The current PR includes the Buddy guide/index, workflow catalogue, maintainability goal artifacts, documentation-contract tests, and fresh live-evidence overlays for the active-session brief and loose-ends register. No PR has been merged.
+
+The trio automations are enabled but not yet healthy. Boots' dependency PR #210 is blocked on GitHub's owner-only workflow approval gate; Jockey #212 and Buddy #211 both encounter the same pre-fix dependency audit on main. Their Daily/security checks have passed on earlier exact heads, but every changed head requires fresh exact-head verification. The current Buddy head's broker test is still in progress at the time of this checkpoint. See the top of ACTIONS.md and `project/ACTIVE_SESSION_BRIEF.md` for exact run IDs, heads, and next steps.
+
+Babel acceptance remains incomplete until the maintained-file/workflow audit, guide/index/link checks, current handoff reconciliation, operational safety-contract audit, passing exact-head checks, and fresh-session simulation are complete.
+
+---
+
 ## 2026-12-10 — Recovered Buddy branch and live successor checkpoint (09:36 Eastern)
 
 > Older roadmap checkpoints below are historical and superseded wherever their branch, automation, PR, or priority state conflicts with this live-evidence overlay.
