@@ -1,7 +1,7 @@
 # Tricky Daily — Roadmap
 
-**Last reviewed:** 2026-11-07 UTC / 2026-11-06 Eastern  
-**Status:** First fully verified live 60-track cycle completed on 2026-11-06 Eastern. The committed stage and recovery backup were verified before publication; Spotify read-back confirmed 60 unique tracks, zero blacklist hits, exact order, and the rotated description. The GET-only Daily snapshot/catalog/index and removal baseline now also report 60 tracks. The next scheduled automatic rotation after the cooldown-persistence fix remains unverified. Guided recovery and Daily recommendation memory remain open workstreams.
+**Last reviewed:** 2026-12-09  
+**Status:** Daily's transactional publication, exclusion, feedback, and recent-listening foundations exist, but current operational recovery work remains proposed in draft PR #204 and must be reviewed before use. The append-only recommendation-memory foundation is present on main but is not yet integrated into candidate selection, publication/verification, or the scheduled outcome observer. Recent listening momentum and liked/post-add feedback already exist; repeat-exposure cooldowns, artist saturation control, and outcome-driven scoring remain unfinished. The user has reported recurring artists/tracks and similar ordering (including Sound of Ceres and VIAL); measure this as a quality issue rather than assuming a specific scoring defect.
 
 ## Purpose
 Maintain a reliable daily 60-track discovery playlist that balances familiar taste with fresh discoveries, learns from meaningful feedback, and never overrides explicit user exclusions or playlist safety controls.
@@ -42,7 +42,7 @@ The playlist-local `playlist_removed_tracks.json` record has separate `removed` 
 - Workflows: .github/workflows/spotify-daily-midnight-cycle.yml, spotify-daily-live-preflight.yml, spotify-daily-remote-verification.yml, spotify-daily-feedback-observation.yml
 - Regression tests: tests/test_spotify_daily_cycle_schedule.py, test_spotify_daily_feedback_scoring.py, test_spotify_daily_playlist.py, test_spotify_daily_preflight.py
 
-## Recommendation memory — accepted product requirement, design pending
+## Recommendation memory — approved product requirement and partial implementation
 
 Daily must maintain durable, playlist-specific history of its own recommendations and later outcomes. This is an explicit product requirement, not an optional enhancement.
 
@@ -50,15 +50,45 @@ Store recommendation events, not merely current playlist membership. Each event 
 
 Keep outcomes distinct: measured Spotify playback; Last.fm scrobbles; likes/saves; explicit manual removal/blacklist; later retention; ignored/no observed play; not-yet-observed; and unknown due to incomplete coverage. Store source and observation windows. Missing playback coverage is unknown, never zero. A high-play-then-remove track must remain distinguishable from an unplayed track that was removed. Track-level rejection must not automatically become artist-level rejection.
 
-Memory must be append-safe/idempotent, versioned, recoverable, auditable, and scoped only to Tricky Daily. Define migration, retention and compaction before implementation. Test repeated recommendations, duplicate ingestion, delayed scrobbles, high-play-then-remove, unplayed-then-remove, retained-but-unplayed, missing coverage, whitelist behavior and source attribution. Do not invent historical outcomes from candidate rows whose listening fields are null. Memory never overrides blacklist/whitelist policy or publication safety.
+The `scripts/spotify/daily_recommendation_memory.py` module on main provides an append-only, versioned event-ledger foundation with selection, publication, verification, and outcome-reconciliation functions. It is not yet integrated into `spotify_daily_cycle.py` or the scheduled observation workflow; treat the feature as unfinished. Memory must be append-safe/idempotent, versioned, recoverable, auditable, and scoped only to Tricky Daily. Define migration, retention and compaction before implementation. Test repeated recommendations, duplicate ingestion, delayed scrobbles, high-play-then-remove, unplayed-then-remove, retained-but-unplayed, missing coverage, whitelist behavior and source attribution. Do not invent historical outcomes from candidate rows whose listening fields are null. Memory never overrides blacklist/whitelist policy or publication safety.
 
 ## Feedback nuance — high-engagement removals
 
 Exact removed-track exclusions remain hard blocks. However, `load_playlist_feedback()` currently adds an artist-level negative event for any removed track with at least one measured post-add play or Last.fm scrobble, regardless of how many plays occurred or how many distinct tracks by that artist were removed. A highly played track removed for rotation/freshness can therefore penalize its artist. This is a P1 scoring-quality issue: decide a conservative aggregation rule (multiple distinct removed tracks vs low/high engagement) and add tests before changing weights. Never weaken exact track exclusions.
 
+## Recommendation engine upgrade — approved scope, 2026-11-25
+
+The user approved a focused improvement after reporting recurring artists/tracks and very similar ordering across Daily cycles (including Sound of Ceres and VIAL). The goal is better taste prediction with memory and controlled variety, not randomization.
+
+### Existing foundation (extend rather than rebuild)
+- `scripts/spotify/spotify_listening_trends.py` produces recent listening windows and confidence-gated artist momentum; Daily already supplies this context during discovery.
+- `scripts/spotify/spotify_discovery.py` already scores candidates and incorporates liked status, post-add listening evidence, and playlist-local feedback. Liked tracks are soft-ranked, not hard-excluded.
+- `scripts/spotify/spotify_daily_feedback.py` observes liked status and listening feedback.
+- `scripts/spotify/daily_recommendation_memory.py` provides an append-only event-ledger foundation, but is not yet wired into the Daily cycle or scheduled observation workflow.
+- Last.fm scrobbles and Spotify playback-tracker observations remain distinct evidence sources. Missing playback coverage is unknown, not zero.
+
+### Implementation sequence
+1. **Wire memory end-to-end:** record selected candidates, rank/score, confidence, rationale, strategy/config version, cycle/run ID, and evidence provenance. Record publication accepted and independently verified as separate events; close exposure intervals on later cycles/removals. Make retries idempotent and observe outcomes in a reliable read-only workflow. Do not backfill unsupported historical outcomes.
+2. **Improve recent-taste learning:** use existing recent windows and confidence-gated momentum to identify rising, returning, and cooling affinities. Reward newly liked after-add tracks; treat pre-liked tracks as familiarity, not proof of recommendation success. Keep Spotify plays and Last.fm scrobbles separate and diminishing-return capped.
+3. **Suppress repetition:** add per-track recency/cycle cooldowns and rolling artist exposure/saturation penalties. Penalize consecutive-cycle appearances and repeated placements near the same sequence position. Relax soft artist limits only as needed to fill 60; never relax uniqueness, blacklist/removal exclusions, or publication safeguards.
+4. **Recover diversity without losing fit:** balance familiar-artist/new-track discoveries with less predictable taste-compatible tracks. Measure artist, genre, mood, and sound-profile diversity debt; do not inject unrelated tracks or hard-filter genres merely to increase novelty.
+5. **Explain outcomes and scoring:** preserve score components, confidence, evidence source/coverage, cooldown/penalty reasons, and concise selection explanations. Distinguish engaged, newly liked, retained, explicitly removed, high-play-then-removed, unplayed-then-removed, not-yet-observed, and unknown-coverage outcomes. A single track rejection must not automatically penalize its artist.
+6. **Evaluate offline before weight changes:** build deterministic replay/simulation using historical candidate events and observed outcomes. Compare repeat rate, artist concentration, order similarity, discovery/familiarity mix, engagement, and coverage. Version strategies/configuration and preserve rollback.
+
+### Acceptance criteria
+- Duplicate ingestion creates no duplicate recommendation events; repeated recommendations link to one track history while remaining separate exposures.
+- Cooldowns represent actual recommendation exposure, not inferred dislike. Neutral curator rotation is not a negative outcome.
+- Rolling artist limits measurably reduce consecutive-cycle saturation; any fallback relaxation is explicit and audited.
+- Recent listening signals are confidence-gated, time-windowed, and source-attributed; missing data cannot dominate scoring.
+- Newly liked after-add tracks are rewarded; tracks liked before addition are not misclassified as newly accepted.
+- Spotify playback, Last.fm scrobbles, likes/saves, removals, retention, and unknown coverage remain separate outcomes.
+- Exact blacklist/whitelist, URI uniqueness, exactly-60 publication, stage/snapshot/recovery, and no-write-by-default safeguards remain unchanged.
+- Offline evaluation demonstrates improved repeat/diversity metrics without materially degrading engagement or taste fit before production weights change.
+- Every selected track can be explained by recorded evidence and score components.
+
 ## Roadmap
 
-**Execution priority:** prove and stabilize the existing daily operational cycle first. Do not expand recommendation intelligence until the no-write staging path is proven end-to-end and scheduled/forced behavior is reconciled. Recommendation memory is a committed P1 workstream to build after that operational gate.
+**Execution priority:** finish remaining P0 operational/recovery gates while integrating the existing recommendation-memory foundation safely. Implement recommendation-quality changes behind tests and offline evaluation; do not weaken publication safeguards or authorize live playlist writes.
 
 1. **P0 — Exclusion and reconciliation integrity [IMPLEMENTED].** Centralize blacklist/removed-track enforcement and verify it before scoring and immediately before publication. Reconcile whitelist/blacklist and live playlist state on every invocation, including forced runs.
 2. **P0 — Transactional publication [IMPLEMENTED WITH RECOVERY GAPS].** Persist exact 60-track staging, make retries idempotent, guard concurrent invocations, preserve known-good state, and verify live ordered contents/count/uniqueness/exclusions before marking complete.
@@ -97,7 +127,7 @@ The first successful production rotation in this session was a forced/manual pus
 - Strict cron-to-DST matching remains open. Current dual cron entries plus Eastern-local gate provide catch-up behavior but do not validate the exact cron event against the active offset.
 - Spotify quota can still be exhausted. The workflow now persists Retry-After cooldown state even when discovery fails before staging; do not clear a non-expiring manual-clear state without provider evidence.
 - Playback-tracker coverage remains unknown because `playback_data/segments.jsonl` is absent. Last.fm coverage is available and liked-song observations are recorded; missing playback data is not zero plays.
-- Daily recommendation memory is approved but not implemented. Historical candidate rows with null listening evidence must not be backfilled as plays, ignores, or approval.
+- The recommendation-memory module exists but is not integrated into the Daily selection/publication/verification or scheduled observation path. Historical candidate rows with null listening evidence must not be backfilled as plays, ignores, or approval.
 - Verify current mainline state and latest workflow evidence before changing anything. The guide and roadmap are continuity aids, not substitutes for live read-back.
 
 ## Current verified state — 2026-11-07 UTC / 2026-11-06 Eastern
@@ -116,7 +146,8 @@ The live-cycle trigger `.github/test-triggers/tricky-daily-live-cycle.json` is n
 
 1. Verify the next scheduled Eastern-midnight rotation after the cooldown-persistence fix; distinguish a real 60-track publication from a snapshot-only refresh or duplicate no-op.
 2. Implement and failure-test guided resume/rollback/discard for a surviving production stage so interrupted publication is recoverable without blind regeneration.
-3. Once the scheduled path and recovery behavior are proven, design and implement Daily recommendation memory, preserving separate Spotify playback, Last.fm scrobbles, likes, manual removals, retention, ignored, and unknown coverage.
+3. Integrate the existing recommendation-memory ledger into selection, staged publication, accepted/verified publication, and read-only outcome observation, preserving separate Spotify playback, Last.fm scrobbles, likes, manual removals, retention, and unknown coverage.
+4. Add track cooldowns, rolling artist saturation/order penalties, explainable confidence-aware scoring, and offline replay/rollback before production weight changes.
 4. Keep the trigger in read-only `verify-only` mode unless a future live cycle is explicitly authorized.
 
 ## Related records
