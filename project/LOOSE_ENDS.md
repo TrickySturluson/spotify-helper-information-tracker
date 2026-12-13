@@ -1,10 +1,10 @@
-# Verification addendum — 2026-12-13 (review-ready recovery PRs)
+# Verification addendum — 2026-12-13 (recovery PR review)
 
-- **Boots #210:** open draft PR at `49b92d201ce9a0fef6cf2e12f9c6cd3cf9cc31b3`; all three exact-head checks pass (Daily curator tests, Mobile Auth Broker Tests, public security scan). It contains the tested broker dependency repair plus the Boots-specific lockfile workflow allowlist.
-- **Buddy #211:** open and ready for review at `02ee9b495b16f37591c55a35077a23eb692826c8`; all three exact-head checks pass; 14 changed files.
-- **Jockey #212:** open and ready for review at `7b88c84a541030c32f6e6aa8e6d555c33847b8cd`; all three exact-head checks pass; 7 changed files.
-- #211 and #212 each include the exact same broker package manifests/lockfile repair tested in #210. Their remaining changes are separately scoped to Babel documentation and Tricky Daily reliability.
-- No GitHub review submissions or inline review threads were present at the time of this check. The assistant completed a source/diff review; merges remain separately owner-authorized.
+- **Boots #210:** open draft PR containing the tested broker dependency repair and a branch-specific lockfile workflow allowlist.
+- **Buddy #211:** open and ready for review; 14 changed files.
+- **Jockey #212:** open and ready for review; 7 changed files.
+- #211 and #212 include the same broker package manifest/lockfile repair tested in #210. Their other changes remain separately scoped to Babel documentation and Tricky Daily reliability.
+- Check the live PRs for current head SHAs and exact-head CI results; any new commit requires fresh checks before merge.
 - Legacy PRs #204–#208 remain preserved and unchanged. #209 is the Daily roadmap companion and is outside this merge batch.
 - **Still open operational work:** Tricky Daily has not been verified by a live rotation. Passing CI does not establish that Spotify writes work. Do not dispatch the production workflow or change the playlist without separate explicit authorization.
 
