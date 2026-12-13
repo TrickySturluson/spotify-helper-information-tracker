@@ -1,13 +1,12 @@
-## 2026-12-13 — Exact-head review and dependency-repair handoff
+## 2026-12-13 — Review recovery PRs and reconcile dependency handoff
 
-- **Boots #210:** verified exact head `49b92d201ce9a0fef6cf2e12f9c6cd3cf9cc31b3`; Daily curator tests, Mobile Auth Broker Tests, and public repository security scan all passed. The PR contains the tested broker dependency repair and a branch-specific workflow allowlist for its lockfile job.
-- **Buddy #211:** verified exact head `02ee9b495b16f37591c55a35077a23eb692826c8`; all three workflows passed. The PR is open and ready for review.
-- **Jockey #212:** verified exact head `7b88c84a541030c32f6e6aa8e6d555c33847b8cd`; all three workflows passed. The PR is open and ready for review.
-- **Diff review:** Buddy's documentation changes distinguish the active ChatGPT Buddy from the historical Codex/API experiment, preserve legacy branches, and retain the explicit worker authority boundaries. Jockey's changes add offset-aware EST/EDT schedule gating, durable before/after snapshots, and owner-confirmed fail-closed recovery with regression coverage. No blocking defect was identified in the reviewed changes.
-- **Dependency consistency:** Buddy and Jockey carry the exact tested broker package manifests/lockfile repair from Boots; their other changes remain separately scoped. The three PRs are based on the same main baseline `32cf680d6c1369eab021d422b0d948d5edef9b01`.
-- **Review records:** no existing review submissions or inline review threads were present when checked. The assistant's source/diff review is recorded here; GitHub merge is performed only under the owner's explicit instruction.
-- **Safety:** no PR has been merged yet; no production workflow was dispatched, no production deployment occurred, and no Spotify/Last.fm operation, live playlist write, credential change, or playlist-manager state/audit mutation occurred.
-- **Next:** merge the authorized recovery PRs in a controlled order and verify each resulting mainline head/check state. Keep live Tricky Daily verification separate; CI success does not authorize or prove a production rotation.
+- **Boots #210:** open draft PR containing the tested broker dependency repair and a Boots-specific lockfile workflow allowlist.
+- **Buddy #211:** open and ready for review; 14 changed files across Babel documentation, project continuity, and documentation-contract tests.
+- **Jockey #212:** open and ready for review; 7 changed files across Tricky Daily scheduling, snapshot durability, recovery, and regression tests.
+- **Dependency consistency:** Buddy and Jockey contain the same broker package manifest/lockfile repair tested in Boots #210. Their other changes remain separately scoped. Review the current exact-head checks on each PR immediately before merge.
+- **Review:** inspected the changed-file sets and substantive documentation/code paths. No blocking defect was identified in the reviewed changes; exact-head CI remains a required merge gate. The live PR pages are authoritative for current review and check state.
+- **Safety:** no recovery PR has been merged yet; no production workflow was dispatched, no production deployment occurred, and no Spotify/Last.fm operation, live playlist write, credential change, or playlist-manager state/audit mutation occurred.
+- **Next:** merge the explicitly authorized recovery PRs in a controlled order and verify each resulting mainline head/check state. Keep live Tricky Daily verification separate; CI success does not authorize or prove a production rotation.
 
 
 ---
