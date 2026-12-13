@@ -1,12 +1,10 @@
 # Current status — 2026-12-13
 
-Babel documentation recovery is active on `recovery/buddy-babel-mainline-2026-12-13`, PR #211, now ready for review. Legacy PR #205 and all other legacy branches remain preserved. The PR updates the Buddy guide, documentation index/workflow catalogue, historical Codex experiment records, maintainability goal artifacts, documentation-contract tests, and current continuity overlays.
+Babel's current-main recovery was merged through PR #211 as `f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b`. The merge includes the Buddy guide, documentation index/workflow catalogue, historical Codex experiment records, maintainability goal artifacts, documentation-contract tests, and current continuity overlays. Legacy PR #205 and all other legacy branches remain preserved.
 
-The broker dependency blocker has been addressed by the tested repair in Boots #210. Buddy #211 and Jockey #212 also carry the same package manifest/lockfile repair; their remaining changes are separately scoped. All three recovery PRs are based on the same mainline baseline. The live PR pages are authoritative for current head SHAs and exact-head CI; any new commit requires fresh checks before merge.
+The broker dependency repair from Boots #210 (`b652218c702113a39e2db6d7943d7eac8ef2a7a5`) and Tricky Daily reliability work from Jockey #212 (`bd7cdba3da9ce09b441195031584ad26b7763d61`) are also merged. All three PRs passed their required exact-head workflows before merge. Post-merge Daily curator tests and public security scan have started on `main`; consult the live Actions results for final conclusions.
 
-No PR has been merged yet. The next integration step is to merge the authorized recovery work in a controlled order, then verify each resulting mainline head and its checks. Tricky Daily's live rotation remains a separate operational verification; passing CI does not prove a production playlist update.
-
-Babel acceptance remains incomplete until the maintained-file/workflow audit, guide/index/link checks, current handoff reconciliation, operational safety-contract audit, and fresh-session simulation are complete.
+The next work is to continue Babel's maintained-file/workflow audit, guide/index/link checks, operational safety-contract audit, and fresh-session simulation. Tricky Daily's live rotation remains a separate operational verification; passing CI does not prove a production playlist update.
 
 
 ---
