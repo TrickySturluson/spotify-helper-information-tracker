@@ -1,3 +1,14 @@
+## 2026-12-13 — Core Daily operation made the immediate P0 priority
+
+- **User decision:** establish dependable core functionality for Tricky Daily before expanding recommendation intelligence.
+- **Operational context:** the last confirmed completed rotation in the recovery audit was November 30. The December 9 attempt returned HTTP 403; the December 10 preflight confirmed authentication and playlist access but did not modify the playlist. A preflight, snapshot refresh, feedback observation, or green workflow is not a successful rotation.
+- **Priority:** diagnose the exact failing 403 operation; restore scheduled Eastern-time dispatch and catch-up behavior; prove safe end-to-end staging/publication/read-back under existing authorization; strengthen cycle observability and missed-run escalation.
+- **Acceptance:** exactly 60 unique valid tracks, hard exclusions and explicit whitelist semantics, transactional stage/snapshot/recovery, verified description/order, independent Spotify read-back, and an auditable outcome. Do not count workflow completion alone as success.
+- **Sequencing:** recommendation-memory integration, track cooldowns, artist saturation/order penalties, and offline diversity evaluation remain approved work, but follow the core operational reliability gate.
+- **Safety:** roadmap-only change. No Spotify requests, playlist writes, credential changes, or deployment were performed.
+
+---
+
 ## 2026-12-09 — Recommendation-engine roadmap recovered onto current main
 
 - **User-approved scope:** improve Daily's memory, recent-taste learning, repeat suppression, artist saturation, diversity, explainability, and offline evaluation after the user reported recurring artists/tracks and similar ordering (including Sound of Ceres and VIAL).
