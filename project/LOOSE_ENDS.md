@@ -1,11 +1,10 @@
-# Verification addendum — 2026-12-13 (recovery PR review)
+# Verification addendum — 2026-12-13 (recovery PRs merged)
 
-- **Boots #210:** open draft PR containing the tested broker dependency repair and a branch-specific lockfile workflow allowlist.
-- **Buddy #211:** open and ready for review; 14 changed files.
-- **Jockey #212:** open and ready for review; 7 changed files.
-- #211 and #212 include the same broker package manifest/lockfile repair tested in #210. Their other changes remain separately scoped to Babel documentation and Tricky Daily reliability.
-- Check the live PRs for current head SHAs and exact-head CI results; any new commit requires fresh checks before merge.
-- Legacy PRs #204–#208 remain preserved and unchanged. #209 is the Daily roadmap companion and is outside this merge batch.
+- Boots #210 merged as `b652218c702113a39e2db6d7943d7eac8ef2a7a5`.
+- Jockey #212 merged as `bd7cdba3da9ce09b441195031584ad26b7763d61`.
+- Buddy #211 merged as `f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b`.
+- All three passed their required exact-head Daily curator, Mobile Auth Broker, and public security workflows before merge. Post-merge Daily curator and security checks were triggered on `main`; confirm their final conclusions in Actions.
+- Legacy PRs #204–#208 remain preserved and unchanged. #209 remains the Daily roadmap companion.
 - **Still open operational work:** Tricky Daily has not been verified by a live rotation. Passing CI does not establish that Spotify writes work. Do not dispatch the production workflow or change the playlist without separate explicit authorization.
 
 
