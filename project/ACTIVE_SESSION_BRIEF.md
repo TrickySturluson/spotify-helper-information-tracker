@@ -1,3 +1,15 @@
+# Policy update — 2026-12-13 (Buddy autonomy)
+
+- **Owner decision:** Buddy is authorized to publish its documentation work directly to `main` without per-change ChatGPT or user approval.
+- **Exact direct-write allowlist:** Markdown under `docs/`; Markdown under `project/`; root `AGENTS.md`.
+- **Out of scope:** source/runtime code, tests, scripts, workflows, dependencies, configuration, generated/canonical data, provider operations, playlists, credentials/secrets, permissions/security controls, production configuration/deployments, and all non-Markdown files. Those remain PR-only or separately authorized; Buddy cannot approve or merge PRs.
+- **Publication safeguards:** fetch current `main` and each target file SHA immediately before writing; make small auditable commits; read every changed file back; verify resulting commit and relevant checks; never bypass branch protection or force-push. If direct write is rejected, stop and report the blocker.
+- **Policy implementation:** root `AGENTS.md`, `docs/BABEL_CHATGPT_BUDDY.md`, and Buddy's scheduled automation prompt now carry the same authority. Automation update succeeded for `6aed3a70baf88191ab1dbfaa8f7dba91`.
+- **Repository commits:** `1b36f0abd296e35bb0b3ec1fe16eeac74b633e30` (initial AGENTS policy); `f3c2c53fe7fd347bb3401a004e36fd61669fa47d` (Buddy guide); `6b17d150c577220ab2861afbcc975b2b0dbd4a07` (daily gate); `e5370a7096dc1f5d543d9cd2d230ba0d5b08b288` (final Buddy guide daily-gate alignment).
+- **Verification:** all four file writes were read back successfully; old proposal-only rule is absent from current AGENTS and Buddy guide. The automation tool confirmed the saved prompt update. No workflow was dispatched and no provider/playlist/production operation occurred.
+
+---
+
 # Verification addendum — 2026-12-13 (recovery PRs merged)
 
 - **Boots #210** merged into `main` as `b652218c702113a39e2db6d7943d7eac8ef2a7a5`: tested broker dependency repair and Boots-specific lockfile workflow allowlist.
