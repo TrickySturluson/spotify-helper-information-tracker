@@ -1,14 +1,12 @@
-# Verification addendum — 2026-12-13 (review-ready recovery PRs)
+# Verification addendum — 2026-12-13 (recovery PR review)
 
-Current `main` baseline: `32cf680d6c1369eab021d422b0d948d5edef9b01`.
-
-- **Boots #210:** open draft PR at `49b92d201ce9a0fef6cf2e12f9c6cd3cf9cc31b3`. Daily curator tests, Mobile Auth Broker Tests, and public repository security scan all passed on that exact head. It carries the tested broker dependency repair and a branch-specific lockfile workflow allowlist.
-- **Buddy #211:** open, ready for review, head `02ee9b495b16f37591c55a35077a23eb692826c8`. Daily curator tests, Mobile Auth Broker Tests, and public repository security scan all passed on that exact head. It contains 14 changed files.
-- **Jockey #212:** open, ready for review, head `7b88c84a541030c32f6e6aa8e6d555c33847b8cd`. Daily curator tests, Mobile Auth Broker Tests, and public repository security scan all passed on that exact head. It contains 7 changed files.
-- Buddy and Jockey each carry the same tested `auth-broker/package.json` and `auth-broker/package-lock.json` dependency repair as Boots. Their implementation/documentation changes remain distinct. No review submissions or inline review threads were present when checked.
-- Legacy PRs #204–#208 and their branches remain preserved. PR #209 remains the Daily roadmap companion; it is not part of this merge batch.
-- No PR has been merged yet. No production workflow was dispatched, no production deployment occurred, and no Spotify/Last.fm request, live playlist write, credential change, or playlist-manager state/audit mutation was performed.
-- **Operational distinction:** green CI validates the code and tests; it does not prove a successful live Tricky Daily rotation. The last confirmed live rotation remains November 30, 2026, and production verification requires a separate owner-authorized action.
+- **Boots #210:** open draft PR carrying the tested broker dependency repair and a Boots-specific lockfile workflow allowlist.
+- **Buddy #211:** open, ready for review; 14 changed files covering Babel documentation, project records, and documentation-contract tests.
+- **Jockey #212:** open, ready for review; 7 changed files covering Tricky Daily scheduling, snapshots, recovery, and regression tests.
+- Buddy and Jockey include the same broker package manifest/lockfile repair tested in Boots #210. Their remaining work is separately scoped. Check each live PR for its current head and exact-head CI; any new commit requires fresh checks.
+- Legacy PRs #204–#208 and their branches remain preserved. PR #209 is the Daily roadmap companion and is outside this recovery merge batch.
+- No recovery PR has been merged yet. No production workflow was dispatched, no production deployment occurred, and no Spotify/Last.fm request, live playlist write, credential change, or playlist-manager state/audit mutation was performed.
+- **Operational distinction:** CI does not prove a live Tricky Daily rotation. The last confirmed live rotation remains November 30, 2026; production verification requires a separate owner-authorized action.
 
 
 ---
