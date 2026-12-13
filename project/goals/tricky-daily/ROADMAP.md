@@ -3,6 +3,31 @@
 **Last reviewed:** 2026-12-09  
 **Status:** Daily's transactional publication, exclusion, feedback, and recent-listening foundations exist, but current operational recovery work remains proposed in draft PR #204 and must be reviewed before use. The append-only recommendation-memory foundation is present on main but is not yet integrated into candidate selection, publication/verification, or the scheduled outcome observer. Recent listening momentum and liked/post-add feedback already exist; repeat-exposure cooldowns, artist saturation control, and outcome-driven scoring remain unfinished. The user has reported recurring artists/tracks and similar ordering (including Sound of Ceres and VIAL); measure this as a quality issue rather than assuming a specific scoring defect.
 
+## P0 priority — restore dependable core Daily operation first (user reaffirmed 2026-12-13)
+
+**Priority decision:** Establishing Tricky Daily's core functionality is the immediate highest-priority Daily objective. Recommendation intelligence, memory enrichment, cooldown tuning, and diversity/scoring improvements must not displace restoring a dependable daily rotation. A clever recommender is not useful if the playlist is not actually updating.
+
+### Current operational concern
+- The last confirmed completed Tricky Daily rotation recorded in the recovery audit was November 30, 2026. Later scheduled attempts have not established a successful new rotation; the December 9 attempt returned HTTP 403, while the December 10 live preflight verified Spotify authentication and playlist access without modifying the playlist.
+- A passing preflight, snapshot refresh, feedback observation, or green workflow is not a successful rotation. Count a cycle as complete only after the intended workflow has run the full publication path and independent Spotify read-back verifies the result.
+- The exact source of the HTTP 403 remains to be identified. Do not assume token expiry or repeatedly retry a live write without identifying the failing endpoint and operation.
+
+### Required order of work
+1. **Diagnose and restore the scheduled path:** inspect the exact failing 403 request and response context; verify workflow dispatch, central credential use, permissions/scopes, quota/cooldown handling, and the playlist mutation endpoint separately. Confirm the schedule's Eastern-time behavior and catch-up path.
+2. **Prove a safe end-to-end cycle:** use dry-run/stage and read-only verification first. Validate candidate generation, 60 unique playable tracks, exact blacklist/whitelist enforcement, distinct-artist retry/fallback behavior, transactional stage and recovery backup, description update, publication, and independent ordered Spotify read-back. Live publication requires the existing explicit authorization and safeguards; this roadmap does not grant new write permission.
+3. **Restore daily observability:** record scheduled invocation, actual start/completion, stage outcome, publication outcome, read-back result, playlist snapshot, and a clear failure reason. Distinguish a true rotation from a no-op, preflight, snapshot refresh, or feedback-only run. Alert/escalate on a missed or failed daily cycle instead of silently reporting workflow success.
+4. **Demonstrate reliability:** verify the next scheduled cycle and subsequent daily cycles, including delayed-run recovery and duplicate-dispatch protection. Do not mark core operation restored based on one green check or a manual preflight.
+5. **Only then expand recommendation intelligence:** wire the existing recommendation-memory ledger end-to-end, then implement track cooldowns, rolling artist saturation/order penalties, and offline diversity evaluation. These remain important, but follow the core reliability gate.
+
+### Core-functionality acceptance criteria
+- A scheduled Eastern-time invocation reliably reaches the intended Daily cycle, with documented catch-up behavior.
+- A successful cycle means the playlist was actually updated (or a correctly audited idempotent no-op was proven) and independently read back from Spotify; workflow completion alone is insufficient.
+- Successful publication contains exactly 60 unique valid track URIs, respects hard exclusions and explicit whitelist semantics, and has a verified description and order.
+- Staging, snapshots, recovery/rollback, audit records, quota cooldowns, and duplicate/concurrency protections remain intact.
+- Failures identify the failing stage and endpoint without leaking credentials; no blind retries or safety bypasses.
+- A missed scheduled cycle is visible and actionable.
+- No recommendation enhancement may weaken the core publication, exclusion, or recovery invariants.
+
 ## Purpose
 Maintain a reliable daily 60-track discovery playlist that balances familiar taste with fresh discoveries, learns from meaningful feedback, and never overrides explicit user exclusions or playlist safety controls.
 
@@ -88,7 +113,7 @@ The user approved a focused improvement after reporting recurring artists/tracks
 
 ## Roadmap
 
-**Execution priority:** finish remaining P0 operational/recovery gates while integrating the existing recommendation-memory foundation safely. Implement recommendation-quality changes behind tests and offline evaluation; do not weaken publication safeguards or authorize live playlist writes.
+**Execution priority:** restore and demonstrate dependable core Daily operation first (scheduled dispatch → safe staging → authorized publication → independent Spotify read-back → audit/recovery). Recommendation-memory integration and recommendation-quality work follow that operational gate; do not weaken publication safeguards or authorize live playlist writes.
 
 1. **P0 — Exclusion and reconciliation integrity [IMPLEMENTED].** Centralize blacklist/removed-track enforcement and verify it before scoring and immediately before publication. Reconcile whitelist/blacklist and live playlist state on every invocation, including forced runs.
 2. **P0 — Transactional publication [IMPLEMENTED WITH RECOVERY GAPS].** Persist exact 60-track staging, make retries idempotent, guard concurrent invocations, preserve known-good state, and verify live ordered contents/count/uniqueness/exclusions before marking complete.
