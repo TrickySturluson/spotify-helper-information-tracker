@@ -24,9 +24,9 @@ Whenever ChatGPT works on, discusses, reviews, plans, or reports on SHIT, Babel,
 1. First perform a lightweight status lookup for the Buddy automation and its latest run/result.
 2. Use `America/New_York` to determine the current calendar date.
 3. If no successful, report-bearing run completed for that date, report **Buddy pending today** (or the exact failure/blocker). On subsequent SHIT conversations, repeat only the lightweight status check until the run completes.
-4. After a successful run appears, independently inspect the report, Buddy's current draft PR, complete changed-file list and diff, GitHub read-back, and CI/check state. Verify the claims against current source, tests, workflows, and repository evidence. A green check or Buddy's own self-review is not enough.
-5. Record a durable checkpoint in `project/ACTIVE_SESSION_BRIEF.md`: Eastern date, automation run ID, PR number/head SHA (or no-PR result), independent review outcome, and remaining user action.
-6. On later SHIT conversations that same day, skip a repeated full audit only when the run ID and PR head SHA match the recorded checkpoint. Re-review if a new run appears, the head changes, or material check/failure state changes.
+4. After a successful run appears, inspect the report and publication commit(s), confirm they landed on current `main`, and verify any reported checks. Do not require a PR or per-run approval for allowlisted documentation commits. Perform periodic independent audits; immediately inspect any suspicious, out-of-scope, or materially consequential change.
+5. Record a durable checkpoint in `project/ACTIVE_SESSION_BRIEF.md`: Eastern date, automation run ID, publication commit SHA(s) (or no-write result), report outcome, audit status if sampled, and remaining blocker.
+6. On later SHIT conversations that same day, skip repeated full inspection when the run ID matches the recorded checkpoint. Investigate new commits or material check/failure changes when an anomaly or out-of-scope path is indicated; routine commits do not require per-change approval.
 7. A failed or incomplete run does not count as a successful daily completion.
 
 This gate is conversation-triggered. It does not mean ChatGPT is continuously monitoring the automation between conversations.
