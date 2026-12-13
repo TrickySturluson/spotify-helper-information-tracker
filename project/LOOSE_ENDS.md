@@ -1,3 +1,50 @@
+# Verification addendum — 2026-12-13 (recovery PR review)
+
+- **Boots #210:** open draft PR containing the tested broker dependency repair and a branch-specific lockfile workflow allowlist.
+- **Buddy #211:** open and ready for review; 14 changed files.
+- **Jockey #212:** open and ready for review; 7 changed files.
+- #211 and #212 include the same broker package manifest/lockfile repair tested in #210. Their other changes remain separately scoped to Babel documentation and Tricky Daily reliability.
+- Check the live PRs for current head SHAs and exact-head CI results; any new commit requires fresh checks before merge.
+- Legacy PRs #204–#208 remain preserved and unchanged. #209 is the Daily roadmap companion and is outside this merge batch.
+- **Still open operational work:** Tricky Daily has not been verified by a live rotation. Passing CI does not establish that Spotify writes work. Do not dispatch the production workflow or change the playlist without separate explicit authorization.
+
+
+---
+
+# Verification addendum — 2026-12-13
+
+At the start of this addendum, Buddy PR #211 was at head `fa4f2b61b75125556963bab3eb8bf006c38c655c`, based on current main `32cf680d6c1369eab021d422b0d948d5edef9b01`, 20 ahead / 0 behind, open/draft/mergeable. Its current-head Mobile Auth Broker Tests run `49145232590` failed at `npm audit` with the same 6 findings (2 moderate, 4 high) present on main; Daily curator tests `49145232516` and public security scan `49145232517` were still in progress. These runs attach to the pre-addendum head; this documentation commit advances the branch and requires fresh exact-head verification. Do not report the trio as healthy until all required current-head checks and a full handoff cycle are verified.
+
+The dependency prerequisite remains Boots PR #210, head `49b92d201ce9a0fef6cf2e12f9c6cd3cf9cc31b3`, whose three checks remain `action_required` pending owner UI approval. Jockey PR #212 remains head `cd55a7db293979550cb26e2bebcc4e581a0895af`; its Daily and security checks passed, while its broker audit failed on the same mainline dependency tree. Daily roadmap PR #209 has Daily and security checks passed on head `3f7eac6a201639abbb56903a9dd55ced9b8e094f`.
+
+---
+
+# Current verified blockers — 2026-12-13
+
+## Trio recovery
+
+The owner authorized recovery pushes and reactivation. Buddy, Jockey, and Boots automations are enabled, but the trio is **not yet healthy**.
+
+- Boots dependency repair is draft PR [#210](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/210), head `49b92d201ce9a0fef6cf2e12f9c6cd3cf9cc31b3`, 4 ahead / 0 behind current main. Exact-head Mobile Auth Broker Tests, Daily tests, and security scan are all `action_required` (runs [49141832015](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49141832015), [49141831973](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49141831973), [49141832254](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49141832254)). Owner UI approval is still required; ChatGPT cannot approve these runs.
+- Buddy's fresh current-main draft PR [#211](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/211) has Daily tests and security scan green, but broker tests fail on the same 6 npm audit findings from main.
+- Jockey's fresh current-main draft PR [#212](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/212) has Daily tests and security scan green, but broker tests fail on the same 6 npm audit findings from main.
+- PR #210 is the dependency prerequisite. Do not duplicate its dependency changes. Once #210 is owner-approved and merged, refresh #211/#212 against main and require new exact-head CI.
+- All three automation schedules are enabled. Environment connection state is inherited and unknown. Boots' last recorded completed run is Dec 10; the immediate run invocation returned an inline task prompt, not a completed automation result.
+
+## Branch and PR preservation
+
+Fresh active branches are `recovery/boots-dependency-mainline-2026-12-13`, `recovery/buddy-babel-mainline-2026-12-13`, and `recovery/jockey-daily-mainline-2026-12-13`. Legacy PRs #204, #205, #206, #207, and #208 and their branches remain preserved; #209 is the active Daily roadmap companion PR. No PR has been merged. Do not merge legacy #205 or #206 until their shared-file overlap and merge order are reconciled. Fresh #211 intentionally excludes stale session/loose-end snapshots and does not edit #206.
+
+## Safety / deployment
+
+No workflow was manually dispatched; no owner-only workflow approval was performed; no production deployment, live Spotify/Last.fm operation, playlist write, playlist-manager state/audit mutation, credential change, or canonical Library write occurred. The Cloudflare deployment attached to #210 is a branch preview only, not production.
+
+## Next action
+
+Owner approves the exact-head #210 workflows in GitHub's **Approve and run workflows** UI. Boots then verifies all three checks. After #210 is owner-merged, Jockey and Buddy refresh their branches against main and re-run exact-head CI. Daily production rotation remains gated separately.
+
+---
+
 ## 2026-11-20 08:29 UTC — Authentication code correction merged; production cutover pending
 
 - PR #198 merged as `fbd1b7a7e245479a73742f007ad6d401152f09b9`. Exact-head broker tests #44702575255, Daily tests #44702575185, security scan #44702575262, and Cloudflare preview build/deployment passed.

@@ -1,3 +1,63 @@
+# Verification addendum — 2026-12-13 (recovery PR review)
+
+- **Boots #210:** open draft PR carrying the tested broker dependency repair and a Boots-specific lockfile workflow allowlist.
+- **Buddy #211:** open, ready for review; 14 changed files covering Babel documentation, project records, and documentation-contract tests.
+- **Jockey #212:** open, ready for review; 7 changed files covering Tricky Daily scheduling, snapshots, recovery, and regression tests.
+- Buddy and Jockey include the same broker package manifest/lockfile repair tested in Boots #210. Their remaining work is separately scoped. Check each live PR for its current head and exact-head CI; any new commit requires fresh checks.
+- Legacy PRs #204–#208 and their branches remain preserved. PR #209 is the Daily roadmap companion and is outside this recovery merge batch.
+- No recovery PR has been merged yet. No production workflow was dispatched, no production deployment occurred, and no Spotify/Last.fm request, live playlist write, credential change, or playlist-manager state/audit mutation was performed.
+- **Operational distinction:** CI does not prove a live Tricky Daily rotation. The last confirmed live rotation remains November 30, 2026; production verification requires a separate owner-authorized action.
+
+
+---
+
+# Verification addendum — 2026-12-13
+
+At the start of this addendum, Buddy PR #211 was at head `fa4f2b61b75125556963bab3eb8bf006c38c655c`, based on current main `32cf680d6c1369eab021d422b0d948d5edef9b01`, 20 ahead / 0 behind, open/draft/mergeable. Its current-head Mobile Auth Broker Tests run `49145232590` failed at `npm audit` with the same 6 findings (2 moderate, 4 high) present on main; Daily curator tests `49145232516` and public security scan `49145232517` were still in progress. These runs attach to the pre-addendum head; this documentation commit advances the branch and requires fresh exact-head verification. Do not report the trio as healthy until all required current-head checks and a full handoff cycle are verified.
+
+The dependency prerequisite remains Boots PR #210, head `49b92d201ce9a0fef6cf2e12f9c6cd3cf9cc31b3`, whose three checks remain `action_required` pending owner UI approval. Jockey PR #212 remains head `cd55a7db293979550cb26e2bebcc4e581a0895af`; its Daily and security checks passed, while its broker audit failed on the same mainline dependency tree. Daily roadmap PR #209 has Daily and security checks passed on head `3f7eac6a201639abbb56903a9dd55ced9b8e094f`.
+
+---
+
+# Verified continuation overlay — 2026-12-13
+
+## Recovery status and current ownership
+
+Current `main` is `32cf680d6c1369eab021d422b0d948d5edef9b01`. The owner has authorized current-mainline recovery pushes and trio reactivation. The three daily automations are enabled; this is not yet proof that all three workers are healthy.
+
+| Worker | Automation | Active branch / PR | Latest run evidence | Current status |
+|---|---|---|---|---|
+| Buddy | `6aed3a70baf88191ab1dbfaa8f7dba91` | `recovery/buddy-babel-mainline-2026-12-13` / [#211](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/211) | `a2b47779-a480-8324-9aa0-dd7fee74d852`, completed; result matches | BLOCKED pending exact-head broker audit dependency and full diff review |
+| Jockey | `6af1645551a48191900c77833073fdfd` | `recovery/jockey-daily-mainline-2026-12-13` / [#212](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/212) | `47a7819b-4b1c-832d-9994-120bd4628ea4`, completed; no report-bearing latest_result | BLOCKED pending dependency PR #210 and final exact-head checks |
+| Boots | `Automation_2e1357c87e688191829bd2380047f46d` | `recovery/boots-dependency-mainline-2026-12-13` / [#210](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/210) | `904dd3c5-f6a4-8325-9d4a-d89b72cca121`, completed Dec 10; result matches | BLOCKED pending GitHub Actions approval for exact-head checks |
+
+All three saved schedules are enabled and retain their approved daily Eastern targets: Buddy 9:00 AM, Jockey 11:00 AM, Boots 4:30 PM. Next scheduled runs: Buddy Dec 14 9:00 AM ET; Jockey Dec 14 11:00 AM ET; Boots Dec 13 4:30 PM ET. Environments are inherited and their live connection state is unavailable/unknown; do not claim they are online.
+
+## Recovery PRs and CI
+
+- **Boots #210** is based on current main, 4 commits ahead / 0 behind, draft, head `49b92d201ce9a0fef6cf2e12f9c6cd3cf9cc31b3`. Its Mobile Auth Broker Tests run [49141832015](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49141832015), Daily tests [49141831973](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49141831973), and security scan [49141832254](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49141832254) all have conclusion `action_required`. The repository owner must use GitHub's **Approve and run workflows** UI; chat authorization does not change that state. No available ChatGPT GitHub action or broker route can approve these runs.
+- **Buddy #211** is based on current main, 16 commits ahead / 0 behind, draft, head `063ef4f02455cebb60140fc16e6a19f138ee3284`. Daily curator tests [49144195002](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49144195002) and security scan [49144194903](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49144194903) passed. Mobile Auth Broker Tests [49144197147](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49144197147) failed at `npm audit`: 6 findings (2 moderate, 4 high) in the current-main dependency tree.
+- **Jockey #212** is based on current main, 5 commits ahead / 0 behind, draft, head `cd55a7db293979550cb26e2bebcc4e581a0895af`. Daily curator tests [49144200136](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49144200136) passed; Mobile Auth Broker Tests [49144200142](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49144200142) failed at the same 6-finding dependency audit; security scan [49144200145](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49144200145) passed.
+
+The dependency repair in #210 is the prerequisite for clearing the broker audit failures on #211/#212. Do not duplicate dependency changes. After #210 is owner-approved and merged, refresh #211/#212 against main and require fresh exact-head CI. No PR has been merged.
+
+## Scope, overlap, and side effects
+
+- Buddy owns Babel documentation; Jockey owns Tricky Daily reliability; Boots owns general engineering and the broker dependency repair. Saved prompts were updated to these current recovery branches and PRs.
+- Fresh #211 and #212 are based on current main. Legacy PRs #204–#208 and their branches remain preserved; #209 is the active Daily roadmap companion PR. The legacy #205/#206 shared-file overlap remains unresolved on those old PRs; #211 intentionally omits stale `ACTIVE_SESSION_BRIEF.md` and `LOOSE_ENDS.md` snapshots and does not modify #206.
+- PR #210 has an automated Cloudflare **preview** deployment for its branch head. This is not a production deployment.
+- No workflow was manually dispatched; no workflow approval was performed; no production deployment, Spotify/Last.fm request, live playlist write, playlist-manager state/audit mutation, credential change, or canonical Library write occurred.
+
+## Next executable actions
+
+1. Owner approves the three exact-head #210 Actions runs in GitHub's UI.
+2. Boots verifies all three checks on #210 and reports the result; do not merge automatically.
+3. After the owner merges #210, refresh #211 and #212 from current main, re-run exact-head CI, and independently review their complete diffs.
+4. Buddy finishes the fresh continuity checkpoint and reconciles the legacy #205/#206 overlap without changing either legacy branch.
+5. Jockey continues the Daily reliability P0. Do not run a production cycle until a separate explicit owner authorization and the complete safe-cycle gate are satisfied.
+
+---
+
 # Verified continuation overlay — 2026-11-20 08:29 UTC
 
 - PR #198 merged as `fbd1b7a7e245479a73742f007ad6d401152f09b9`; exact-head broker tests #44702575255, Daily curator tests #44702575185, and full-history security scan #44702575262 passed. Cloudflare preview build/deployment succeeded (build `fc47ae95-819f-4b34-b672-c686f582e2c0`, deployment `8cd44007-5fb5-4356-b999-1f9afe5914a7`). The correction preserves ordinary whitespace in opaque Spotify account IDs exactly and retains empty/control/length rejection.
