@@ -1,3 +1,11 @@
+# Verification addendum — 2026-12-13
+
+At the start of this addendum, Buddy PR #211 was at head `fa4f2b61b75125556963bab3eb8bf006c38c655c`, based on current main `32cf680d6c1369eab021d422b0d948d5edef9b01`, 20 ahead / 0 behind, open/draft/mergeable. Its current-head Mobile Auth Broker Tests run `49145232590` failed at `npm audit` with the same 6 findings (2 moderate, 4 high) present on main; Daily curator tests `49145232516` and public security scan `49145232517` were still in progress. These runs attach to the pre-addendum head; this documentation commit advances the branch and requires fresh exact-head verification. Do not report the trio as healthy until all required current-head checks and a full handoff cycle are verified.
+
+The dependency prerequisite remains Boots PR #210, head `49b92d201ce9a0fef6cf2e12f9c6cd3cf9cc31b3`, whose three checks remain `action_required` pending owner UI approval. Jockey PR #212 remains head `cd55a7db293979550cb26e2bebcc4e581a0895af`; its Daily and security checks passed, while its broker audit failed on the same mainline dependency tree. Daily roadmap PR #209 has Daily and security checks passed on head `3f7eac6a201639abbb56903a9dd55ced9b8e094f`.
+
+---
+
 # Verified continuation overlay — 2026-12-13
 
 ## Recovery status and current ownership
