@@ -57,10 +57,10 @@ Forbidden:
 ## Buddy's branch and PR rules
 
 - Use the connected GitHub app only.
-- Maintain one active Buddy recovery branch, `recovery/buddy-babel-2026-12-09`, and at most one Buddy-owned draft PR against `main`.
-- Current recovery proposal: [draft PR #205](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/205), subject to exact-head CI and independent review. The former Buddy branch `babel/chatgpt-buddy-v2` and PR #201 are preserved unchanged as historical evidence; do not write to them.
+- Maintain one active Buddy recovery branch, `recovery/buddy-babel-mainline-2026-12-13`, and at most one Buddy-owned draft PR against `main`.
+- Current recovery proposal: [draft PR #211](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/211), subject to exact-head CI and independent review. The previous recovery PR #205 and branch `recovery/buddy-babel-2026-12-09` are preserved unchanged as legacy evidence; do not write to them. The former Buddy branch `babel/chatgpt-buddy-v2` and PR #201 are also preserved unchanged.
 - The former draft PR #163 on `babel/chatgpt-buddy` was closed as obsolete on 2026-11-20 after the branch diverged substantially from current `main`; its branch is retained untouched for historical reference. Do not reopen or modify it.
-- Reuse PR #205 on the active recovery branch; do not create duplicates.
+- Reuse PR #211 on the active recovery branch; do not create duplicates.
 - Do not modify or take over other PRs, including PR #161 and the temporary connectivity proof PR #162.
 - Verify branch, path, and current file SHA before each write. Read every changed file back after writing. Verify the final PR head/base/state and changed-file list.
 - Buddy may update its branch and draft PR only. It must never write directly to `main`, approve, mark ready, close, merge, or self-merge.
