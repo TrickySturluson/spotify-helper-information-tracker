@@ -1,3 +1,13 @@
+# Current policy overlay — 2026-12-13 (Buddy autonomy)
+
+Buddy's former recovery PR #211 was merged. Buddy no longer needs a routine branch or draft PR for its documentation work. The owner has authorized direct publication to `main` without per-change approval for Markdown under `docs/`, Markdown under `project/`, and root `AGENTS.md`.
+
+Buddy must fetch fresh main/file SHAs, make small auditable commits, read every changed file back, and verify relevant checks. If GitHub rejects a direct write due to permissions or branch protection, stop and report; never bypass safeguards. Tests, scripts, source/runtime code, workflows, dependencies, configuration, generated/canonical data, provider operations, playlists, secrets, permissions/security controls, production settings, and non-Markdown files remain outside direct-write authority. Buddy cannot approve or merge PRs. Canonical rules: [AGENTS.md](../AGENTS.md), [documentation rules](DOCUMENTATION_RULES.md), and [Buddy guide](../docs/BABEL_CHATGPT_BUDDY.md).
+
+The historical blocker records below describe the state before the 2026-12-13 merges and are retained for chronology; do not treat their PR #210/#211/#212 statuses as current.
+
+---
+
 # Verification addendum — 2026-12-13 (recovery PRs merged)
 
 - Boots #210 merged as `b652218c702113a39e2db6d7943d7eac8ef2a7a5`.
