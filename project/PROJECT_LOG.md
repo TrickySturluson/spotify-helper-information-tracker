@@ -144,3 +144,16 @@
 
 # SHIT Project Log
 
+
+
+## 2026-12-14 — Post-merge continuity reconciliation
+
+- Main baseline: 97613c59523ae1ad13b1182002e49bed4100bf85. Boots #210, Buddy #211, and Jockey #212 are merged; PR #209 remains open/draft and Jockey-owned.
+- Selected Babel task: refresh active handoff and loose-ends records after the recovery merges and reconcile live successor states.
+- Jockey: automation 6af1645551a48191900c77833073fdfd enabled; latest run 47a7819b-4b1c-832d-9994-120bd4628ea4 completed but latest_result is missing. Prompt still references merged #212/#210 as active. Old branch 7 ahead / 24 behind. BLOCKED.
+- Boots fallback: automation Automation_2e1357c87e688191829bd2380047f46d enabled; run/result f6d1a142-0adc-8321-80c1-34016766f943 match and completed. Prompt still references merged #210/#212 as active. Old branch 4 ahead / 24 behind. BLOCKED.
+- PR #209: open/draft, 4 ahead / 24 behind; PR-head Daily #49141991429 and security #49141991442 passed. Jockey ownership preserved.
+- Exact-head PR CI passed before merges; post-merge main Daily/security runs observed on all three merge commits. No live Spotify rotation or production deployment is claimed.
+- Changes: refreshed ACTIVE_SESSION_BRIEF, LOOSE_ENDS, NEXT_WORK, this log, and the Maintainability & Documentation ROADMAP/ACTIONS. No source, tests, workflows, provider data, generated data, playlists, or peer-owned resources changed.
+- Verification: files read back after publication; no manual workflow dispatch. Exact CI triggered by the documentation commits must be inspected when available.
+- Next: continue source-to-guide audit and fresh-session simulation; peers must reconcile their own post-merge prompts/run results.
