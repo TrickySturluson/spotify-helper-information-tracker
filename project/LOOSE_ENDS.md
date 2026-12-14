@@ -1,3 +1,21 @@
+# Current open blockers — 2026-12-14 09:43 Eastern
+
+> Verified against main at 97613c59523ae1ad13b1182002e49bed4100bf85; older entries remain historical and are superseded where their status differs.
+
+- Jockey — BLOCKED: automation 6af1645551a48191900c77833073fdfd is enabled; latest run 47a7819b-4b1c-832d-9994-120bd4628ea4 completed but latest_result is missing. Saved prompt still points to merged #212/#210 as active. Old branch is 7 ahead / 24 behind main. Environment inherited/details unavailable. Next: Jockey must reconcile its own prompt and produce a current run/result.
+- Boots — BLOCKED fallback: automation Automation_2e1357c87e688191829bd2380047f46d is enabled; latest run/result f6d1a142-0adc-8321-80c1-34016766f943 match and completed. Saved prompt still points to merged #210/#212 as active. Old branch is 4 ahead / 24 behind main. Environment inherited/details unavailable. Next: Boots must reconcile its own prompt and choose its next general-engineering task from current main.
+- PR #209 remains open/draft, Jockey-owned, 4 ahead / 24 behind main. Its recorded PR-head Daily and security checks passed (#49141991429, #49141991442), but its base is stale. Buddy must not edit or merge it.
+- Buddy automation 6aed3a70baf88191ab1dbfaa8f7dba91 is enabled; current run 01f7a480-efb8-832a-9eb9-bd1b0aff1de0 is in progress. Environment inherited/details unavailable; this checkpoint is provisional.
+- PRs #210, #211, #212 are merged; legacy PRs/branches remain preserved. No peer prompts, schedules, environments, branches, PRs, or implementation were changed by Buddy.
+
+## Ownership and merge guard
+PR #209 must not be merged on old CI alone while 24 commits behind/diverged from current main. It remains Jockey-owned. The historical overlap involving #201/#202/#205/#206 is no longer the active Buddy publication path: #211 merged the reconciled Babel documentation. Do not treat old references to #202 as the current open coordination PR.
+
+## Next action
+Buddy continues source-to-guide and cold-start acceptance. Jockey and Boots independently refresh their own post-merge task handoffs. No live Daily rotation or production deployment is implied by CI.
+
+---
+
 # Current policy overlay — 2026-12-13 (Buddy autonomy)
 
 Buddy's former recovery PR #211 was merged. Buddy no longer needs a routine branch or draft PR for its documentation work. The owner has authorized direct publication to `main` without per-change approval for Markdown under `docs/`, Markdown under `project/`, and root `AGENTS.md`.
