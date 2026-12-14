@@ -1,3 +1,26 @@
+# Current continuity checkpoint — 2026-12-14 09:43 Eastern
+
+> Verified against main at 97613c59523ae1ad13b1182002e49bed4100bf85. Older snapshots below remain historical and are superseded wherever their branch, PR, automation, or CI status differs.
+
+## Mainline and open work
+- Current main: 97613c59523ae1ad13b1182002e49bed4100bf85.
+- Boots #210 merged as b652218c702113a39e2db6d7943d7eac8ef2a7a5; Buddy #211 merged as f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b; Jockey #212 merged as bd7cdba3da9ce09b441195031584ad26b7763d61. Legacy PRs/branches remain preserved.
+- PR #209 is open/draft and Jockey-owned: head 3f7eac6a201639abbb56903a9dd55ced9b8e094f, base 32cf680d6c1369eab021d422b0d948d5edef9b01; 4 ahead / 24 behind current main (diverged). PR-head Daily tests #49141991429 and security scan #49141991442 passed. Do not modify or merge it.
+
+## Successor handoff
+- Buddy automation 6aed3a70baf88191ab1dbfaa8f7dba91 is enabled, daily 09:00 Eastern. Current run 01f7a480-efb8-832a-9eb9-bd1b0aff1de0 is in progress (started 2026-12-14 14:43:12Z); prior completed run/result a2b47779-a480-8324-9aa0-dd7fee74d852 match. Environment inherited; details unavailable. This checkpoint is provisional until the current run completes.
+- Jockey — BLOCKED: automation 6af1645551a48191900c77833073fdfd enabled, daily 11:00 Eastern, next Dec 14 11:00. Latest run 47a7819b-4b1c-832d-9994-120bd4628ea4 completed, but latest_result is null, so no matching result can be verified. Saved prompt still treats merged #212 as an open draft and refers to #210 as an active dependency. Old branch recovery/jockey-daily-mainline-2026-12-13 is 7 ahead / 24 behind current main; #212 is merged. Environment inherited; details unavailable. Do not modify Jockey-owned resources.
+- Boots — BLOCKED fallback: automation Automation_2e1357c87e688191829bd2380047f46d enabled, daily 16:30 Eastern, next Dec 14 16:30. Latest run/result f6d1a142-0adc-8321-80c1-34016766f943 match and completed. Saved prompt still treats merged #210/#212 as open. Old branch recovery/boots-dependency-mainline-2026-12-13 is 4 ahead / 24 behind current main; #210 is merged. Environment inherited; details unavailable. Do not modify Boots-owned resources.
+
+## CI interpretation
+- Exact-head PR checks passed before merge: #210 Mobile Auth Broker #49141832015, Daily #49141831973, security #49141832254; #211 Daily #49153514430 and security #49153514420 (Mobile Auth Broker also reported passed in merged PR evidence); #212 Daily #49153455792 and security #49153455844 (Mobile Auth Broker also reported passed in merged PR evidence).
+- Post-merge mainline Daily/security runs observed: #210 #49153232108 / #49153232003; #211 #49153514430 / #49153514420; #212 #49153455792 / #49153455844. CI does not prove a live Spotify rotation or production deployment.
+
+## Next safe action
+Continue the Babel maintained-file/workflow and technical-guide semantic audit, then perform the repository-only fresh-session simulation. Jockey and Boots must independently refresh their own post-merge prompts and result records. Buddy only detects/documents these blockers. PR #209 remains Jockey-owned.
+
+---
+
 # Policy update — 2026-12-13 (Buddy autonomy)
 
 - **Owner decision:** Buddy is authorized to publish its documentation work directly to `main` without per-change ChatGPT or user approval.
