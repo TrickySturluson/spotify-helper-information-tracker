@@ -1,3 +1,13 @@
+## 2026-12-14 — Post-merge continuity and successor reconciliation
+
+Current main is 97613c59523ae1ad13b1182002e49bed4100bf85. Recovery PRs #210, #211 and #212 are merged. PR #209 remains open/draft and Jockey-owned; its head is 4 ahead / 24 behind current main, although recorded PR-head Daily and security checks (#49141991429, #49141991442) passed. Do not edit or merge it.
+
+The live successor audit finds Jockey BLOCKED: latest run 47a7819b-4b1c-832d-9994-120bd4628ea4 completed but latest_result is missing, and its saved prompt still describes merged #212/#210 as active. Boots is BLOCKED fallback: matching run/result f6d1a142-0adc-8321-80c1-34016766f943 completed, but its saved prompt also describes merged PRs as active. Their old branches are respectively 7/24 and 4/24 ahead/behind current main. Environment details are inherited and unavailable. Buddy's current run 01f7a480-efb8-832a-9eb9-bd1b0aff1de0 is in progress; its prior result is not a substitute for this run.
+
+Next Babel work remains the maintained-file/workflow and technical-guide semantic audit, followed by the repository-only fresh-session simulation. CI does not establish live Daily operation.
+
+---
+
 ## 2026-12-13 — Buddy autonomy authorized
 
 The owner has authorized Buddy to publish qualifying documentation directly to `main`, without per-change approval. Exact allowlist: Markdown under `docs/`, Markdown under `project/`, and root `AGENTS.md`. All other file types and operational areas remain outside direct-write authority. Buddy must use current file SHAs, small auditable commits, complete read-back, and relevant check verification; it must never bypass branch protection. See the current [Buddy operating guide](../../../docs/BABEL_CHATGPT_BUDDY.md) and [repository policy](../../../AGENTS.md).
