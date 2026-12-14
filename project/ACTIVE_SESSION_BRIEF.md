@@ -6,6 +6,7 @@
 - Current main: 97613c59523ae1ad13b1182002e49bed4100bf85.
 - Boots #210 merged as b652218c702113a39e2db6d7943d7eac8ef2a7a5; Buddy #211 merged as f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b; Jockey #212 merged as bd7cdba3da9ce09b441195031584ad26b7763d61. Legacy PRs/branches remain preserved.
 - PR #209 is open/draft and Jockey-owned: head 3f7eac6a201639abbb56903a9dd55ced9b8e094f, base 32cf680d6c1369eab021d422b0d948d5edef9b01; 4 ahead / 24 behind current main (diverged). PR-head Daily tests #49141991429 and security scan #49141991442 passed. Do not modify or merge it.
+- **Open-PR inventory:** live GitHub search returned 21 open PRs: #209, #208, #207, #206, #205, #204, #203, #202, #201, #200, #186, #176, #162, #161, #160, #159, #158, #121, #120, #65, and #60. #204–#208 and #200–#203 are preserved historical/coordination or companion work; all other PRs retain their existing owners. This audit did not modify any PR.
 
 ## Successor handoff
 - Buddy automation 6aed3a70baf88191ab1dbfaa8f7dba91 is enabled, daily 09:00 Eastern. Current run 01f7a480-efb8-832a-9eb9-bd1b0aff1de0 is in progress (started 2026-12-14 14:43:12Z); prior completed run/result a2b47779-a480-8324-9aa0-dd7fee74d852 match. Environment inherited; details unavailable. This checkpoint is provisional until the current run completes.
