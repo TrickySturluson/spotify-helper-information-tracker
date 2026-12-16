@@ -1,0 +1,58 @@
+# SHIT Patch Notes
+
+Owner-facing rolling digest of meaningful SHIT improvements. This is deliberately shorter and more readable than the engineering action logs.
+
+**Last updated:** 2026-12-16  
+**Purpose:** Make it easy to return after a break and see what actually changed, what is ready to review, what needs a decision, and what is still blocked.
+
+## How to read these notes
+
+- **Shipped / merged** — verified in the current `main` branch. Each entry links the PR/commit and relevant tests. Merged does not automatically mean production/live behavior is verified.
+- **Ready for review** — a reviewable PR exists but has not merged. Not shipped.
+- **In progress** — meaningful work is underway but has not reached reviewable completion.
+- **Needs owner decision** — a proposal is ready and implementation is waiting for an explicit decision.
+- **Blocked / deferred** — work cannot safely proceed until a named dependency or policy question is resolved.
+
+Each entry should answer: **what changed, why it matters, and how we know**. Keep technical details in the linked goal documentation, issues, PRs and action logs.
+
+## Since last review
+
+- The trio now has a shared next-task pickup and approval-tier process. This is an automation-instruction change, not a SHIT runtime feature.
+- A compliance hold remains active. Autonomous implementation is not enabled until the owner resolves the hold and authorizes the next phase.
+
+## 2026-12-16 — Work queue and approval workflow
+
+### Shipped / process established
+
+- **Continuous task pickup:** Jockey and Boots are instructed to select the next highest-priority ready task in their own lane after finishing a deliverable, rather than waiting idle for another chat instruction. Buddy maintains the ordered queue and resolves duplication/ownership conflicts.
+- **Three approval tiers:** small, reversible, bounded improvements can be treated as pre-authorized only after active holds clear; substantial features and sensitive changes require owner approval; production/destructive/security-bypass actions are never autonomous.
+- **Boots feature pipeline:** Boots is expected to maintain a deduplicated, prioritized backlog of useful improvements with user value, effort, dependencies, risks, acceptance criteria and approval tier.
+- **Patch-note discipline:** all workers must record material work with an honest status. Buddy checks that "shipped" means merged to main and that PRs, tests and operational verification are not conflated.
+
+**Evidence:** Trio automation instructions updated 2026-12-16. This entry records process configuration only; it does not claim a code feature was shipped.
+
+### Blocked / active hold
+
+- **Spotify compliance and SHIT feature assessment:** [Issue #219](https://github.com/TrickySturluson/spotify-helper-information-tracker/issues/219). No provider calls, scraping, workflow dispatches, playlist writes, new scheduled collection, runtime/source/test/workflow changes, credentials, canonical/generated user-data changes, or retention/deletion changes during this assessment.
+- **Daily core:** compliance design and bounded reliability diagnosis remain ahead of implementation. [Daily execution contract](goals/tricky-daily/EXECUTION_CONTRACT.md).
+- **Compliance documentation:** [Draft PR #218](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/218) remains a draft; it is not shipped or merged.
+
+## Ready for review
+
+_No entries currently recorded here. Workers should add a concise item when a reviewable PR is ready, including its PR link, user benefit, tests and known limitations._
+
+## In progress
+
+_Workers add only meaningful milestones, not routine status pings. Link the canonical project roadmap and action log._
+
+## Needs owner decision
+
+_Only decisions that genuinely require owner approval belong here. Each entry must state the exact decision and the consequence of either choice._
+
+## Deferred / blocked
+
+_Record the blocker, evidence, what is safe to continue, and the condition that will unblock it._
+
+## Archive
+
+Older dated entries remain here as history. Do not silently rewrite or remove prior patch notes; correct factual errors with a dated clarification.
