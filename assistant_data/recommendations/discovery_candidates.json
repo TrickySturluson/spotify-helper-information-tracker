@@ -231,6 +231,31 @@
     }
   },
   {
+    "spotify_id": "4PwWESSlTwzvw9B7bmtTLS",
+    "spotify_uri": "spotify:track:4PwWESSlTwzvw9B7bmtTLS",
+    "artist": "Adrianne Lenker",
+    "track": "anything",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "6KTXHrliiM0il8gq7AkQPC",
     "spotify_uri": "spotify:track:6KTXHrliiM0il8gq7AkQPC",
     "artist": "AFI",
@@ -718,6 +743,56 @@
     }
   },
   {
+    "spotify_id": "4IU1RL4BKvFyXtbTwaHAvW",
+    "spotify_uri": "spotify:track:4IU1RL4BKvFyXtbTwaHAvW",
+    "artist": "America",
+    "track": "Ventura Highway",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "2W1bWV7CpqITZHt5bKbqU6",
+    "spotify_uri": "spotify:track:2W1bWV7CpqITZHt5bKbqU6",
+    "artist": "Amparanoia",
+    "track": "Andaluces de Jaén",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "7cwNfiLc34Ly4rdsARMSpl",
     "spotify_uri": "spotify:track:7cwNfiLc34Ly4rdsARMSpl",
     "artist": "AnHero",
@@ -808,6 +883,56 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-21"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "1rdPX6dOsKv3G9yKg6hTLt",
+    "spotify_uri": "spotify:track:1rdPX6dOsKv3G9yKg6hTLt",
+    "artist": "Apron",
+    "track": "Aufgeben",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "58ge6dfP91o9oXMzq3XkIS",
+    "spotify_uri": "spotify:track:58ge6dfP91o9oXMzq3XkIS",
+    "artist": "Arctic Monkeys",
+    "track": "505",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -1138,6 +1263,31 @@
     }
   },
   {
+    "spotify_id": "0nrRP2bk19rLc0orkWPQk2",
+    "spotify_uri": "spotify:track:0nrRP2bk19rLc0orkWPQk2",
+    "artist": "Avicii",
+    "track": "Wake Me Up",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "6Ze4Z6TcASPtGhwOnnGKjF",
     "spotify_uri": "spotify:track:6Ze4Z6TcASPtGhwOnnGKjF",
     "artist": "Aviva",
@@ -1342,6 +1492,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-30"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "1IqF5PUDUnaykHLs0RWbDO",
+    "spotify_uri": "spotify:track:1IqF5PUDUnaykHLs0RWbDO",
+    "artist": "BADBADNOTGOOD",
+    "track": "Time Moves Slow",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -1884,6 +2059,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-30"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "51un1T7WnRbyjWdj3sPTiu",
+    "spotify_uri": "spotify:track:51un1T7WnRbyjWdj3sPTiu",
+    "artist": "Blind Faith",
+    "track": "Battle of Evermore",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -2582,6 +2782,56 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-10"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "1gihuPhrLraKYrJMAEONyc",
+    "spotify_uri": "spotify:track:1gihuPhrLraKYrJMAEONyc",
+    "artist": "Calvin Harris",
+    "track": "Feel So Close - Radio Edit",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "4o0LyB69tylqDG6eTGhmig",
+    "spotify_uri": "spotify:track:4o0LyB69tylqDG6eTGhmig",
+    "artist": "Cannons",
+    "track": "Fire for You",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -4096,6 +4346,31 @@
     }
   },
   {
+    "spotify_id": "0DiWol3AO6WpXZgp0goxAV",
+    "spotify_uri": "spotify:track:0DiWol3AO6WpXZgp0goxAV",
+    "artist": "Daft Punk",
+    "track": "One More Time",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "2MkWiQZFdno4xhQTOgwgtq",
     "spotify_uri": "spotify:track:2MkWiQZFdno4xhQTOgwgtq",
     "artist": "Danica Dora",
@@ -4292,6 +4567,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-05"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "0lHAMNU8RGiIObScrsRgmP",
+    "spotify_uri": "spotify:track:0lHAMNU8RGiIObScrsRgmP",
+    "artist": "David Guetta",
+    "track": "Titanium (feat. Sia)",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -4671,6 +4971,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-05"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "1zU2HyUoWzQd9Cr5YozZBK",
+    "spotify_uri": "spotify:track:1zU2HyUoWzQd9Cr5YozZBK",
+    "artist": "Disco Ocultista",
+    "track": "Memories",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -5266,6 +5591,31 @@
     }
   },
   {
+    "spotify_id": "43wyD78YuaQwskCeYuDkDQ",
+    "spotify_uri": "spotify:track:43wyD78YuaQwskCeYuDkDQ",
+    "artist": "Elvis Costello",
+    "track": "Days",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "5Q7ayTarb9Tpmkik5cVMug",
     "spotify_uri": "spotify:track:5Q7ayTarb9Tpmkik5cVMug",
     "artist": "Elvis Presley",
@@ -5555,6 +5905,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-10"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "4tBY04gpGAY6ZULHLATNyk",
+    "spotify_uri": "spotify:track:4tBY04gpGAY6ZULHLATNyk",
+    "artist": "Farhad Harati",
+    "track": "The Ocean of Time",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -6151,6 +6526,31 @@
           "playlist_id": "4Ccwf3QRr8HfSsK48pTuBI",
           "playlist_name": "Poker test",
           "preview_date": "2026-11-08"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "20I8RduZC2PWMWTDCZuuAN",
+    "spotify_uri": "spotify:track:20I8RduZC2PWMWTDCZuuAN",
+    "artist": "Franz Ferdinand",
+    "track": "Take Me Out",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -7219,6 +7619,31 @@
     }
   },
   {
+    "spotify_id": "1kjBncIJpH1miWAtffzBdE",
+    "spotify_uri": "spotify:track:1kjBncIJpH1miWAtffzBdE",
+    "artist": "Henry Hugo",
+    "track": "Got My Yesterdays",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "0NxqVBL9WKNDqkGskaR1Dw",
     "spotify_uri": "spotify:track:0NxqVBL9WKNDqkGskaR1Dw",
     "artist": "Hi-Posi",
@@ -7394,6 +7819,31 @@
     }
   },
   {
+    "spotify_id": "61Fbo3b5mnryclW7Wsgx0D",
+    "spotify_uri": "spotify:track:61Fbo3b5mnryclW7Wsgx0D",
+    "artist": "I Camillas",
+    "track": "Formentera",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "6IyH0EaJuz7hUuiDGQyczM",
     "spotify_uri": "spotify:track:6IyH0EaJuz7hUuiDGQyczM",
     "artist": "I the Mighty",
@@ -7409,6 +7859,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-10"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "79BY6QNQu7FeL6DnaKu5wT",
+    "spotify_uri": "spotify:track:79BY6QNQu7FeL6DnaKu5wT",
+    "artist": "Ian Asher",
+    "track": "Take Me (To The Moon)",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -7544,6 +8019,31 @@
     }
   },
   {
+    "spotify_id": "4UQDZlZhGUDoYMohwrY28v",
+    "spotify_uri": "spotify:track:4UQDZlZhGUDoYMohwrY28v",
+    "artist": "Jamiroquai",
+    "track": "Virtual Insanity - Remastered 2006",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "7wvEO3lImZfVnG6spsyCZ8",
     "spotify_uri": "spotify:track:7wvEO3lImZfVnG6spsyCZ8",
     "artist": "Jasmine Patterson",
@@ -7669,6 +8169,31 @@
     }
   },
   {
+    "spotify_id": "083uu1WzTuFa1c9Yx0ay0n",
+    "spotify_uri": "spotify:track:083uu1WzTuFa1c9Yx0ay0n",
+    "artist": "Jeffrey Alexander and the Heavy Lidders",
+    "track": "Mind Down",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "463wBlCYhDPuOVvAU8bS1h",
     "spotify_uri": "spotify:track:463wBlCYhDPuOVvAU8bS1h",
     "artist": "Jimmy Eat World",
@@ -7685,6 +8210,31 @@
           "playlist_id": "4Ccwf3QRr8HfSsK48pTuBI",
           "playlist_name": "Poker test",
           "preview_date": "2026-11-08"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "6GG73Jik4jUlQCkKg9JuGO",
+    "spotify_uri": "spotify:track:6GG73Jik4jUlQCkKg9JuGO",
+    "artist": "Jimmy Eat World",
+    "track": "The Middle",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -8244,6 +8794,31 @@
           "playlist_id": "4Ccwf3QRr8HfSsK48pTuBI",
           "playlist_name": "Poker test",
           "preview_date": "2026-11-08"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "4UQq8vAlxZVGGgE8oP2kLO",
+    "spotify_uri": "spotify:track:4UQq8vAlxZVGGgE8oP2kLO",
+    "artist": "Kenya Grace",
+    "track": "Strangers",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -9012,6 +9587,31 @@
     }
   },
   {
+    "spotify_id": "6dWilYAxP2aJbTTt0UsatK",
+    "spotify_uri": "spotify:track:6dWilYAxP2aJbTTt0UsatK",
+    "artist": "Laufey",
+    "track": "Lover Girl",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "1Nuc55H7P0XuRkJTQy51GW",
     "spotify_uri": "spotify:track:1Nuc55H7P0XuRkJTQy51GW",
     "artist": "Lee Ritenour",
@@ -9324,6 +9924,31 @@
     }
   },
   {
+    "spotify_id": "6R1lKtITVkOQkqo9pANPkL",
+    "spotify_uri": "spotify:track:6R1lKtITVkOQkqo9pANPkL",
+    "artist": "Lelo",
+    "track": "Chasing",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "04BHT55FLKwNz1WWY7Tz1e",
     "spotify_uri": "spotify:track:04BHT55FLKwNz1WWY7Tz1e",
     "artist": "Lene Lovich",
@@ -9474,6 +10099,56 @@
     }
   },
   {
+    "spotify_id": "33iv3wnGMrrDugd7GBso1z",
+    "spotify_uri": "spotify:track:33iv3wnGMrrDugd7GBso1z",
+    "artist": "Lit",
+    "track": "My Own Worst Enemy",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "43oBNdp6W1Z9YDu1svX1hl",
+    "spotify_uri": "spotify:track:43oBNdp6W1Z9YDu1svX1hl",
+    "artist": "Loe Shimmy",
+    "track": "3am",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "5ovqTZt3VA1vVsVDv0ecE7",
     "spotify_uri": "spotify:track:5ovqTZt3VA1vVsVDv0ecE7",
     "artist": "Loft Trio",
@@ -9489,6 +10164,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-08"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "0iMt8ZMe2BsNvsF9LFDOAn",
+    "spotify_uri": "spotify:track:0iMt8ZMe2BsNvsF9LFDOAn",
+    "artist": "Lord Huron",
+    "track": "Ends of the Earth",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -9625,6 +10325,56 @@
     }
   },
   {
+    "spotify_id": "6Mc3kLhgKWaHR9nK9WfDrR",
+    "spotify_uri": "spotify:track:6Mc3kLhgKWaHR9nK9WfDrR",
+    "artist": "Lucifr",
+    "track": "Klytie",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "3icILkEkTKNPaPQ5usTbsw",
+    "spotify_uri": "spotify:track:3icILkEkTKNPaPQ5usTbsw",
+    "artist": "LUCKI",
+    "track": "New Drank",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "3IlYkyctlcTqXAZOA4ZPzz",
     "spotify_uri": "spotify:track:3IlYkyctlcTqXAZOA4ZPzz",
     "artist": "Ludo",
@@ -9716,6 +10466,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-08"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "0pQjPKIof0HScZSTUAlYhi",
+    "spotify_uri": "spotify:track:0pQjPKIof0HScZSTUAlYhi",
+    "artist": "Mada",
+    "track": "Lahalak",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -9930,6 +10705,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-05"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "5vPUv0xziXbV4lnWeVNXNq",
+    "spotify_uri": "spotify:track:5vPUv0xziXbV4lnWeVNXNq",
+    "artist": "Malcolm Todd",
+    "track": "Roommates",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -10253,6 +11053,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-07"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "1LzNfuep1bnAUR9skqdHCK",
+    "spotify_uri": "spotify:track:1LzNfuep1bnAUR9skqdHCK",
+    "artist": "Mazzy Star",
+    "track": "Fade Into You",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -11183,6 +12008,31 @@
     }
   },
   {
+    "spotify_id": "0EuCroyg7R2aG2lATcylA0",
+    "spotify_uri": "spotify:track:0EuCroyg7R2aG2lATcylA0",
+    "artist": "Nawather",
+    "track": "Falling down the slope",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "1DplnY6lDY6GGiCa6VUqf7",
     "spotify_uri": "spotify:track:1DplnY6lDY6GGiCa6VUqf7",
     "artist": "Ndotz",
@@ -11576,6 +12426,56 @@
     }
   },
   {
+    "spotify_id": "5mc6EyF1OIEOhAkD0Gg9Lc",
+    "spotify_uri": "spotify:track:5mc6EyF1OIEOhAkD0Gg9Lc",
+    "artist": "Nine Inch Nails",
+    "track": "Closer",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "5ghIJDpPoe3CfHMGu71E6T",
+    "spotify_uri": "spotify:track:5ghIJDpPoe3CfHMGu71E6T",
+    "artist": "Nirvana",
+    "track": "Smells Like Teen Spirit",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "5y8FIZ6PTHar4J2hxsGdBV",
     "spotify_uri": "spotify:track:5y8FIZ6PTHar4J2hxsGdBV",
     "artist": "No More Kings",
@@ -11626,6 +12526,31 @@
     }
   },
   {
+    "spotify_id": "4ck9vo0gEmjVHWUb5q2rYe",
+    "spotify_uri": "spotify:track:4ck9vo0gEmjVHWUb5q2rYe",
+    "artist": "Noah Kahan",
+    "track": "The Great Divide",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "2sOncurUkrw3CYWliyxYSU",
     "spotify_uri": "spotify:track:2sOncurUkrw3CYWliyxYSU",
     "artist": "North West Trio",
@@ -11641,6 +12566,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-08"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "2ihCaVdNZmnHZWt0fvAM7B",
+    "spotify_uri": "spotify:track:2ihCaVdNZmnHZWt0fvAM7B",
+    "artist": "Of Monsters and Men",
+    "track": "Little Talks",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -11667,6 +12617,31 @@
           "playlist_id": "4diIlnF8BlgoJrwUfejf49",
           "playlist_name": "Booze or Boos!",
           "preview_date": "2026-11-02"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "7hZfBSSnG2gDNJ8Uyz2yiU",
+    "spotify_uri": "spotify:track:7hZfBSSnG2gDNJ8Uyz2yiU",
+    "artist": "Ole Devil Music",
+    "track": "Natten den lange",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -11884,6 +12859,31 @@
     }
   },
   {
+    "spotify_id": "6qzuJto7ys2qcQ70K8jzGy",
+    "spotify_uri": "spotify:track:6qzuJto7ys2qcQ70K8jzGy",
+    "artist": "Overhang Party",
+    "track": "Ohkami Sasori Daichi No Kiba",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "2epXtSEg9a7e79EmroKk91",
     "spotify_uri": "spotify:track:2epXtSEg9a7e79EmroKk91",
     "artist": "Ovlov",
@@ -11959,6 +12959,31 @@
     }
   },
   {
+    "spotify_id": "0R7BWzdXe7BVtGgFV6jqay",
+    "spotify_uri": "spotify:track:0R7BWzdXe7BVtGgFV6jqay",
+    "artist": "Panchiko",
+    "track": "D>E>A>T>H>M>E>T>A>L",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "7hUadZNzjZsYLbQQHeqbkP",
     "spotify_uri": "spotify:track:7hUadZNzjZsYLbQQHeqbkP",
     "artist": "Panic Shack",
@@ -11974,6 +12999,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-08"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "1j8z4TTjJ1YOdoFEDwJTQa",
+    "spotify_uri": "spotify:track:1j8z4TTjJ1YOdoFEDwJTQa",
+    "artist": "Paramore",
+    "track": "Ain't It Fun",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -12406,6 +13456,31 @@
           "playlist_id": "4Ccwf3QRr8HfSsK48pTuBI",
           "playlist_name": "Poker test",
           "preview_date": "2026-11-08"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "4xAeGuaLgULyL6FxBt3JD6",
+    "spotify_uri": "spotify:track:4xAeGuaLgULyL6FxBt3JD6",
+    "artist": "Pink Mountaintops",
+    "track": "North Hollywood Microwaves",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -13499,6 +14574,31 @@
     }
   },
   {
+    "spotify_id": "6YfeKSMKCVPCcBqsJXpxDl",
+    "spotify_uri": "spotify:track:6YfeKSMKCVPCcBqsJXpxDl",
+    "artist": "Sara Kays",
+    "track": "Remember That Night?",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "2wYxDCMRYdnMnMQRRFIKGR",
     "spotify_uri": "spotify:track:2wYxDCMRYdnMnMQRRFIKGR",
     "artist": "Say Anything",
@@ -13933,6 +15033,31 @@
     }
   },
   {
+    "spotify_id": "4Em46I7QyM8Q7zqoVpOJRe",
+    "spotify_uri": "spotify:track:4Em46I7QyM8Q7zqoVpOJRe",
+    "artist": "Shaman Elephant",
+    "track": "Magnets",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "4J28eKrMo7vD217UlbcZat",
     "spotify_uri": "spotify:track:4J28eKrMo7vD217UlbcZat",
     "artist": "Shayfer James",
@@ -14215,6 +15340,31 @@
           "playlist_id": "4diIlnF8BlgoJrwUfejf49",
           "playlist_name": "Booze or Boos!",
           "preview_date": "2026-11-02"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "5MSKQlRJKEHwyKNa8CPG86",
+    "spotify_uri": "spotify:track:5MSKQlRJKEHwyKNa8CPG86",
+    "artist": "Skuliak Maniak",
+    "track": "St. Florest",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -15394,6 +16544,31 @@
     }
   },
   {
+    "spotify_id": "52ojopYMUzeNcudsoz7O9D",
+    "spotify_uri": "spotify:track:52ojopYMUzeNcudsoz7O9D",
+    "artist": "Tame Impala",
+    "track": "New Person, Same Old Mistakes",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "1p80LdxRV74UKvL8gnD7ky",
     "spotify_uri": "spotify:track:1p80LdxRV74UKvL8gnD7ky",
     "artist": "Taylor Swift",
@@ -15775,6 +16950,31 @@
           "playlist_id": "4diIlnF8BlgoJrwUfejf49",
           "playlist_name": "Booze or Boos!",
           "preview_date": "2026-11-02"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "2zWXr42iQfJdGkBBwAxeow",
+    "spotify_uri": "spotify:track:2zWXr42iQfJdGkBBwAxeow",
+    "artist": "The Blank Tapes",
+    "track": "I've Lost the One I Never Had",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -16761,6 +17961,31 @@
     }
   },
   {
+    "spotify_id": "14AyWf6y7KlWWLfAjdKMKI",
+    "spotify_uri": "spotify:track:14AyWf6y7KlWWLfAjdKMKI",
+    "artist": "The Lumineers",
+    "track": "Ophelia",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "5drBYtUe4dKZEIxqeVFALT",
     "spotify_uri": "spotify:track:5drBYtUe4dKZEIxqeVFALT",
     "artist": "The Meteors",
@@ -16803,6 +18028,31 @@
           "playlist_id": "4diIlnF8BlgoJrwUfejf49",
           "playlist_name": "Booze or Boos!",
           "preview_date": "2026-11-02"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "0eXCqALSMefDGcKZJPhgWe",
+    "spotify_uri": "spotify:track:0eXCqALSMefDGcKZJPhgWe",
+    "artist": "The Monkees",
+    "track": "Gravy",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -17348,6 +18598,31 @@
     }
   },
   {
+    "spotify_id": "7r1uHY2CYWQ6kzxP4FGBA1",
+    "spotify_uri": "spotify:track:7r1uHY2CYWQ6kzxP4FGBA1",
+    "artist": "The Triffids",
+    "track": "The Seabirds - Rehearsal",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "7pFibnxpBbPhCtA3VthLAS",
     "spotify_uri": "spotify:track:7pFibnxpBbPhCtA3VthLAS",
     "artist": "The Velveteers",
@@ -17413,6 +18688,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-05"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "4BFLFhKvrJEpIPlngI3oKH",
+    "spotify_uri": "spotify:track:4BFLFhKvrJEpIPlngI3oKH",
+    "artist": "Theresa Andersson",
+    "track": "Na Na Na - Empty Heart",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -17690,6 +18990,31 @@
     }
   },
   {
+    "spotify_id": "2zGIJoCMOEyv5PgMhWQgMH",
+    "spotify_uri": "spotify:track:2zGIJoCMOEyv5PgMhWQgMH",
+    "artist": "Tori Amos",
+    "track": "Crucify",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "1yYr4D1KjhhyDD5bZIiFQy",
     "spotify_uri": "spotify:track:1yYr4D1KjhhyDD5bZIiFQy",
     "artist": "Trivium",
@@ -17830,6 +19155,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-08"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "6dBUzqjtbnIa1TwYbyw5CM",
+    "spotify_uri": "spotify:track:6dBUzqjtbnIa1TwYbyw5CM",
+    "artist": "TV Girl",
+    "track": "Lovers Rock",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -17988,6 +19338,31 @@
     }
   },
   {
+    "spotify_id": "4TFOpl0juiBGT5VTHlrige",
+    "spotify_uri": "spotify:track:4TFOpl0juiBGT5VTHlrige",
+    "artist": "twentythree",
+    "track": "Queen St",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "4KsiYGlw97i9AbyQxLLAhR",
     "spotify_uri": "spotify:track:4KsiYGlw97i9AbyQxLLAhR",
     "artist": "UhOhSlater",
@@ -18103,6 +19478,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-07"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "2uXlHCUbq9OMUwx3hrk06o",
+    "spotify_uri": "spotify:track:2uXlHCUbq9OMUwx3hrk06o",
+    "artist": "Vance Joy",
+    "track": "Riptide",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -18473,6 +19873,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-07"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "7gis4m2Zz1Y4c8RPVO36tE",
+    "spotify_uri": "spotify:track:7gis4m2Zz1Y4c8RPVO36tE",
+    "artist": "Warren Zevon",
+    "track": "Werewolves of London - 2007 Remaster",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
@@ -18951,6 +20376,56 @@
     }
   },
   {
+    "spotify_id": "60wwxj6Dd9NJlirf84wr2c",
+    "spotify_uri": "spotify:track:60wwxj6Dd9NJlirf84wr2c",
+    "artist": "Zedd",
+    "track": "Clarity",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "4xF4ZBGPZKxECeDFrqSAG4",
+    "spotify_uri": "spotify:track:4xF4ZBGPZKxECeDFrqSAG4",
+    "artist": "Øneheart",
+    "track": "snowfall",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "6JG0UA6jmxA5ZrM5aRJDPf",
     "spotify_uri": "spotify:track:6JG0UA6jmxA5ZrM5aRJDPf",
     "artist": "БЦХ",
@@ -18991,6 +20466,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-05"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "08Tfp6OY2Z7IISCQUMLNrN",
+    "spotify_uri": "spotify:track:08Tfp6OY2Z7IISCQUMLNrN",
+    "artist": "Год Змеи",
+    "track": "Крысы",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-16T10:22:38.283577+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-16"
         }
       }
     ],
