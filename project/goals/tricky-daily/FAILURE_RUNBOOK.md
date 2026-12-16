@@ -117,3 +117,14 @@ Read-only live preflight [#49730221691](https://github.com/TrickySturluson/spoti
 - **State/audit:** `.github/spotify_playlist_manager_state.json` records `daily_cycle.status=completed` for 2026-12-16 and points to the after-snapshot. Audit event `daily_cycle_completed` records 60 recommendations, 60 neutral rotation removals, the after-snapshot path, and 57 Spotify requests, all HTTP 200 (including successful playlist-item and description writes).
 - **Description:** read-back confirmed `Today's detour starts here.`
 - **Conclusion:** Daily's local genre discovery path is operational and has completed a full production rotation. Keep the manual trigger file in `verify-only` mode. Do not run another production cycle without a fresh explicit owner request.
+
+
+## 2026-12-16 — Duplicate same-day cycle and stale-tree containment
+
+A second same-day production rotation occurred in [run #49774955537](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49774955537) after the first successful rotation. This was unintended. A documentation commit was created from an outdated tree and restored the temporary trigger file to `action: cycle`, while also reverting the just-persisted Daily cycle state. The resulting push launched another full cycle. This was a repository-publication process error.
+
+The second cycle also completed successfully. Its stage `assistant_data/spotify/staging/tricky_daily/2026-12-16-49774955537.json` and after-snapshot `playlist_backups/20261216T102818313918Z_4yUVHSMQySfWeEowfIMcx7.json` match exactly in ordered URI list: 60 items, 60 unique URIs, 60 distinct primary artists. The audit records `daily_cycle_completed`, 60 neutral rotation removals, and 57 successful Spotify requests (HTTP 200).
+
+**Containment:** the manual trigger was reset to `verify-only` in commit [3610bfd](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/3610bfd50756d5707995c9eb9a913b058b293556). The current state is completed for 2026-12-16 and points to the latest after-snapshot. The next run associated with this reset is read-only; no further production cycle is authorized without a fresh explicit owner request.
+
+**Prevention:** never create a tree/commit from an outdated base tree. Before any direct-to-main file update, fetch the current main ref and tree, preserve all current workflow-generated state/backups, and update the ref with the exact expected parent. Prefer a file-level update using the current blob SHA for small documentation changes.
