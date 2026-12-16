@@ -1,3 +1,31 @@
+# Current continuity checkpoint — 2026-12-16 06:45 Eastern
+
+> Governance update published on current main. This checkpoint supersedes older approval/autonomy wording below where they conflict.
+
+## Owner decision — approval first, direct-to-main after approval
+- Canonical policy: [CHANGE_AUTHORIZATION_POLICY.md](CHANGE_AUTHORIZATION_POLICY.md).
+- Before non-documentation implementation, the responsible worker must ask **"Can we do this work?"** with exact scope, user benefit, impact surface, tests, rollback and policy dependencies, then wait for explicit owner approval.
+- Cross-cutting changes (shared interfaces/data, multiple workstreams, auth/security/privacy, workflows/infrastructure, providers/playlists, compatibility, cost or maintenance burden) require an enhanced impact map and explicit approval.
+- After approval, direct-to-main is preferred for bounded, tested, documented work. PRs are not default. If branch protection/permissions reject direct publication, stop and ask before creating a PR; never bypass controls.
+- Production/provider operations, live playlist changes, deployments, credentials, destructive data changes and irreversible operations require separate explicit authorization.
+- Buddy's existing documentation-only allowlist remains autonomous.
+- **Issue #219 remains the active override:** no runtime/source/test/workflow changes, provider calls, workflow dispatches, playlist writes, credentials, canonical/generated user-data changes or retention/deletion changes during the compliance hold. This governance update does not lift it.
+
+## Publication evidence
+- project/CHANGE_AUTHORIZATION_POLICY.md created in commit c9a130e997996649089459dbee1e9ba13a8b0423.
+- AGENTS.md updated in e61f9d16a62480b750d80b33b6b388391783d1f4.
+- project/DOCUMENTATION_RULES.md updated in d64eee8955f6c2fcd33699e1e5bfa6d7df174628.
+- project/NEXT_WORK.md updated in 8915dccbd7d1eff1d4a0be12918a90f6ca0977f6.
+- project/PATCH_NOTES.md updated in 2647069542afecf19765415c9383cf3dad2a5e09.
+- Buddy, Jockey and Boots automation prompts updated successfully on 2026-12-16. Schedules unchanged.
+- No source/runtime code, tests, workflows, credentials, provider operations, playlist contents or canonical user data changed.
+
+## Buddy daily gate
+- Buddy automation latest completed report-bearing run: eea78435-eaa4-8330-82da-19c7bd1c7557, scheduled Dec 15 Eastern; run/result IDs match.
+- **Buddy pending today (Dec 16 Eastern).** Next scheduled run is 9:00 AM Eastern. No claim of today's review or publication.
+
+---
+
 # Current continuity checkpoint — 2026-12-14 09:43 Eastern
 
 > Verified against main at 97613c59523ae1ad13b1182002e49bed4100bf85. Older snapshots below remain historical and are superseded wherever their branch, PR, automation, or CI status differs.
