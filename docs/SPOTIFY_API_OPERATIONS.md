@@ -1,5 +1,7 @@
 # Spotify API Operations & Recovery
 
+> **Spotify policy gate — 2026-12-16:** No new Spotify-derived content ingestion, persistent Library enrichment, listening analytics, or AI processing is approved while the policy review is unresolved. Spotify's current Developer Terms restrict persistent Spotify Content storage and AI-tool input; the Developer Policy effective 2027-01-07 adds direct agent/assistant and derived-analytics prohibitions. See [the full review](SPOTIFY_DEVELOPER_POLICY_REVIEW.md). This is a documentation hold, not a runtime pause: existing workflows have not been disabled by this change.
+
 ## Current operating constraints
 
 SHIT uses the Spotify Web API through the GitHub Actions secret `SPOTIFY_REFRESH_TOKEN` and repository variable `SPOTIFY_CLIENT_ID`. The identity that matters for cloud operations is the Spotify account represented by that refresh token, not whichever Spotify account is open in a browser.

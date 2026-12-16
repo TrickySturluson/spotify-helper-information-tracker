@@ -1,4 +1,16 @@
-# Current continuity checkpoint — 2026-12-14 09:43 Eastern
+# Current continuity checkpoint — 2026-12-16 05:43 Eastern
+
+> Current-main update: verified main head before this documentation branch was `14141cebf037ab84e06d26774ec4908621362f3d`. Earlier checkpoint snapshots below remain historical.
+
+## Current session — Spotify policy review
+- Policy review published on branch `docs/spotify-policy-compliance-review-2026-12-16`; no runtime or workflow changes have been made.
+- Current Developer Terms page last updated 2026-12-08: persistent Spotify Content storage and inputting Spotify Content into AI-assisted development tools are restricted.
+- Developer Policy effective 2027-01-07: no agent/assistant SDAs; no analysis of Spotify Content for derived metrics/profiles; “Wrapped” is reserved without prior written permission.
+- Proposed 30-minute Spotify recently-played ingestion is on hold. No Spotify API call or playlist write was performed.
+- Existing Spotify-connected workflows were not disabled and may still run; owner decision and separate operational change required.
+- A GitHub commit-diff response surfaced existing Spotify-derived record fields in the AI review context. No Spotify API request occurred; treat as a possible AI-tool handling concern and avoid content-bearing record retrieval pending clarification.
+- Buddy daily gate: pending today. Latest completed run/result `eea78435-eaa4-8330-82da-19c7bd1c7557` completed Dec 15; next run Dec 16 09:00 Eastern.
+
 
 > Verified against main at 97613c59523ae1ad13b1182002e49bed4100bf85. Older snapshots below remain historical and are superseded wherever their branch, PR, automation, or CI status differs.
 

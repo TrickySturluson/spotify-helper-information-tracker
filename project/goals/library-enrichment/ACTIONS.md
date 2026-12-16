@@ -1,3 +1,12 @@
+## 2026-12-16 — Spotify-sourced enrichment policy hold
+
+- **Finding:** current Spotify Developer Terms restrict persistent Spotify Content storage and AI-assisted-tool input; the Developer Policy effective 2027-01-07 adds agent/assistant and derived-analytics/profile prohibitions.
+- **Decision:** do not add Spotify-sourced metadata, playability, playlist snapshots, or listening events to the permanent Library while written clarification is pending. No 30-minute recently-played importer.
+- **Preserve:** Last.fm scrobbles remain the historical listening source. Keep each independent metadata provider's evidence, timestamp, confidence, and conflicts separate. Do not relabel Spotify evidence as another source.
+- **Existing data:** no deletion or rewrite was performed. Inventory provenance and retention first, then prepare a backup-protected owner-reviewed cleanup plan.
+- **No provider requests, Spotify API calls, workflow dispatches, playlist writes, or generated-data mutations were performed.**
+- **Next:** continue content-free design of multi-provider enrichment and obtain written Spotify clarification before any Spotify-derived Library write.
+
 # Canonical Library Enrichment — Actions & Evidence
 
 Newest entries first. Record verified outcomes separately from plans, assumptions and unverified artifacts.

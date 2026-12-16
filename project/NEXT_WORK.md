@@ -1,5 +1,16 @@
 # Current handoff — 2026-12-14 09:43 Eastern
 
+
+## 2026-12-16 — Urgent Spotify policy compliance gate
+
+- New compliance workstream: [Spotify Developer Policy Compliance](goals/spotify-policy-compliance/README.md); full review: [docs/SPOTIFY_DEVELOPER_POLICY_REVIEW.md](../docs/SPOTIFY_DEVELOPER_POLICY_REVIEW.md).
+- Do not implement the proposed Spotify recently-played importer at 30-minute intervals or any other cadence. Do not add new Spotify-derived persistent Library content or AI processing pending written Spotify clarification.
+- Current Developer Terms (page last updated 2026-12-08) restrict persistent Spotify Content storage and AI-assisted-tool input. Developer Policy effective 2027-01-07 prohibits agent/assistant SDAs and derived Spotify analytics/profiles. Spotify Premium does not override these restrictions.
+- Existing Spotify-connected workflows have **not** been disabled by this documentation-only work and may still run. Owner decision and a separate reviewed operational change are required to pause them; do not describe them as paused.
+- Continue independent-provider Library planning with source-level provenance. Last.fm scrobbles remain separate historical listening evidence.
+- Buddy daily gate: **pending today** as of 05:43 Eastern; latest completed Buddy report is Dec 15 (run/result `eea78435-eaa4-8330-82da-19c7bd1c7557`). Next scheduled run Dec 16 at 09:00 Eastern.
+
+
 Babel continues the maintained-file/workflow and technical-guide semantic audit from main (97613c59523ae1ad13b1182002e49bed4100bf85), followed by the repository-only fresh-session simulation. Buddy's recovery PR #211 merged as f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b; qualifying routine Markdown publication is direct-to-main under the documented allowlist. No replacement Buddy PR is needed.
 
 Jockey is BLOCKED: latest completed run 47a7819b-4b1c-832d-9994-120bd4628ea4 has no latest result, and its saved prompt still treats merged #212/#210 as active. Boots is BLOCKED fallback: matching completed run/result f6d1a142-0adc-8321-80c1-34016766f943, but its saved prompt also treats merged PRs as active. Both environment details are inherited/unavailable. Buddy performs read-only detection and does not edit peer prompts or branches.

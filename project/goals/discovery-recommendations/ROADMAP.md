@@ -3,6 +3,11 @@
 **Last reviewed:** 2026-11-05  
 **Status:** Proposed; PR #60 and its current implementation/test status require inspection.
 
+
+## Spotify policy gate — 2026-12-16
+
+Spotify-sourced discovery and recommendation candidates are on hold pending written clarification. Do not add new Spotify catalogue searches, persist new Spotify-derived candidate content, or analyze Spotify-derived candidates with AI. Candidate exposure remains distinct from plays, scrobbles, likes, saves, and confirmed preferences. Continue only independent-provider discovery designs whose terms permit the intended storage and analysis. Existing candidate records are not deleted by this documentation update. See [the full policy review](../../../docs/SPOTIFY_DEVELOPER_POLICY_REVIEW.md).
+
 ## Purpose
 Capture suggested/recommended/discovered tracks as evidence-rich candidate events that can be enriched and retrieved without polluting listening history or falsely claiming user preference.
 

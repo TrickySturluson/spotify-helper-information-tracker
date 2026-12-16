@@ -1,5 +1,8 @@
 # GitHub Actions Workflow Catalogue
 
+> **Spotify policy gate — 2026-12-16:** No new Spotify-derived content ingestion, persistent Library enrichment, listening analytics, or AI processing is approved while the policy review is unresolved. Spotify's current Developer Terms restrict persistent Spotify Content storage and AI-tool input; the Developer Policy effective 2027-01-07 adds direct agent/assistant and derived-analytics prohibitions. See [the full review](SPOTIFY_DEVELOPER_POLICY_REVIEW.md). This is a documentation hold, not a runtime pause: existing workflows have not been disabled by this change.
+
+
 **Last reviewed:** 2026-11-09. This catalogue summarizes the 22 workflows under .github/workflows on the reconciled branch. The YAML source is authoritative: when triggers, permissions, secrets, or side effects change, update this page in the same change. Never copy secret values into documentation.
 
 ## Verification note — 2026-11-07

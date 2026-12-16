@@ -1,4 +1,7 @@
 # Spotify Track Playability & Availability
+
+> **Policy hold — 2026-12-16:** Do not run new Spotify Get Track refreshes or persist new Spotify playability observations pending written clarification. Existing snapshot-time observations remain historical records; this documentation change does not delete or rewrite them. See [Spotify Developer Policy review](../../../docs/SPOTIFY_DEVELOPER_POLICY_REVIEW.md).
+
 > **Roadmap:** [ROADMAP.md](ROADMAP.md) is the durable plan and next-action reference. Read it before work; update it and [ACTIONS.md](ACTIONS.md) in the same session as implementation, testing, decisions, or blockers.
 
 ## Goal

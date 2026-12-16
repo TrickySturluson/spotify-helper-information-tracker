@@ -1,7 +1,7 @@
 # Spotify Track Playability & Availability — Roadmap
 
 **Last reviewed:** 2026-11-05  
-**Status:** Market-aware observation persistence, refresh planning and offline backfill are implemented/merged; freshness and coverage must be monitored.
+**Status:** Historical market-aware observation persistence and offline backfill are implemented/merged. New Spotify refreshes and observation writes are on hold pending policy clarification.
 
 ## Purpose
 Record whether a Spotify-linked recording is playable in a particular market/context, separately from whether it can be found or added to a playlist.
@@ -28,3 +28,6 @@ Run a fresh read-only playability coverage report and inspect the weekly refresh
 
 ## Related records
 [README](README.md) · [ACTIONS](ACTIONS.md) · [Metadata freshness](../metadata-freshness/ROADMAP.md)
+
+> **Policy hold — 2026-12-16:** Do not run new Spotify Get Track refreshes or persist new Spotify playability observations pending written clarification. Existing snapshot-time observations remain historical records; this documentation change does not delete or rewrite them. See [Spotify Developer Policy review](../../../docs/SPOTIFY_DEVELOPER_POLICY_REVIEW.md).
+
