@@ -1873,6 +1873,55 @@
           "source": "manual removal detected by Tricky Daily live reconciliation",
           "detected_at": "2026-12-16T10:27:59.427755+00:00",
           "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
+        },
+        {
+          "uri": "spotify:track:7MmG8p0F9N3C4AXdK6o6Eb",
+          "name": "Outside (feat. Ellie Goulding)",
+          "artists": [
+            "Calvin Harris",
+            "Ellie Goulding"
+          ],
+          "album": "Motion"
+        },
+        {
+          "uri": "spotify:track:61Fbo3b5mnryclW7Wsgx0D",
+          "name": "Formentera",
+          "artists": [
+            "I Camillas"
+          ],
+          "album": "Mi scrocchia il cuore"
+        },
+        {
+          "uri": "spotify:track:6P8rBeOxn0ervew8cr0jcD",
+          "name": "Randomly",
+          "artists": [
+            "LUCKI"
+          ],
+          "album": "Days B4 III"
+        },
+        {
+          "uri": "spotify:track:3mrRsFCXnKL5tKzoSUy1Mj",
+          "name": "Limbless",
+          "artists": [
+            "Lelo"
+          ],
+          "album": "Limbless"
+        },
+        {
+          "uri": "spotify:track:0pQjPKIof0HScZSTUAlYhi",
+          "name": "Lahalak",
+          "artists": [
+            "Mada"
+          ],
+          "album": "Dhilal"
+        },
+        {
+          "uri": "spotify:track:0EuCroyg7R2aG2lATcylA0",
+          "name": "Falling down the slope",
+          "artists": [
+            "Nawather"
+          ],
+          "album": "Wasted Years"
         }
       ],
       "whitelisted": []
@@ -3144,6 +3193,38 @@
             "tyra jay"
           ],
           "album": "lighthouses"
+        },
+        {
+          "uri": "spotify:track:1BJnC6KnXV51WR4oNlUPQZ",
+          "name": "Alien",
+          "artists": [
+            "A.C. Freazy"
+          ],
+          "album": "Alien"
+        },
+        {
+          "uri": "spotify:track:6cJ9G9qCEfcxep7dEBT2hN",
+          "name": "f1",
+          "artists": [
+            "bs"
+          ],
+          "album": "f1"
+        },
+        {
+          "uri": "spotify:track:6vMWHxbtL2u34lk510XQv3",
+          "name": "is it enough?",
+          "artists": [
+            "bs"
+          ],
+          "album": "always under pressure"
+        },
+        {
+          "uri": "spotify:track:6Iv4fbYhItwYs0zhwaqqgM",
+          "name": "freer",
+          "artists": [
+            "pecq"
+          ],
+          "album": "freer"
         }
       ]
     },
