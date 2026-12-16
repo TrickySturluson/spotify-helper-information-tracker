@@ -2,18 +2,16 @@
 
 > This section is the current authoritative queue. Older handoffs below are historical unless explicitly reaffirmed here. Every worker must update this queue when a task changes state, then pick the next ready task in its own lane. See [PATCH_NOTES.md](PATCH_NOTES.md) for the owner-facing digest and [issue #219](https://github.com/TrickySturluson/spotify-helper-information-tracker/issues/219) for the controlling compliance assessment.
 
-## Active global gate
+## Active priorities and authorization
 
-**P0 — Spotify policy compliance assessment (in progress; no implementation authority).** Existing app compliance deadline: 2027-01-07. Preserve data in place during assessment, but do not assume indefinite retention is permitted. Issue #219's hard restrictions remain in force: no Spotify/Last.fm API calls, scraping, workflow dispatches, playlist writes, new scheduled collection, runtime/source/test/workflow changes, credentials, canonical/generated data changes, or retention/deletion changes. Do not ingest Spotify-derived user records/content into AI tools.
+**P0 — Spotify policy compliance implementation (owner-authorized).** The owner has explicitly authorized the trio to research, design, implement, test and publish changes reasonably necessary to make SHIT compliant with Spotify Developer Policy/Terms, including cross-cutting code/workflow/storage safeguards and compliant replacements. The previous blanket hold on source/test/workflow changes is superseded for necessary compliance work. Workers must research their own task-specific blockers, use official policy evidence, classify allowed/prohibited/uncertain, and proceed with compliant repository changes without asking again solely because the work is cross-cutting. Do not read Spotify-derived user records or feed Spotify Content into AI tools. Preserve existing data only where demonstrably compliant; any policy-required deletion must be narrow and have its exact policy basis documented.
 
-| Priority | Owner | Deliverable | Status | Approval tier | Next executable action |
-|---|---|---|---|---|---|
-| P0 | Jockey | Daily compliance map, minimum-compliant design, bounded HTTP 403 code-path diagnosis, requirement acceptance matrix | In progress | Hold / read-only | Inspect Daily source/tests/workflow definitions and FAILURE_RUNBOOK; publish exact evidence and unknowns in Daily docs / issue #219. No provider calls or runtime edits. |
-| P0 | Boots | Library, playback, playability, playlist snapshot and analytics compliance inventory with replacement options | In progress | Hold / read-only | Deliver one feature-family inventory at a time with exact source paths, endpoints, persistence and policy classification. No provider calls or runtime edits. |
-| P0 | Buddy | Consolidated policy matrix, source register, clarification questions, staged minimum-viable-SHIT plan; review Jockey/Boots deliverables | In progress | Documentation only | Track the two technical lanes, review each artifact promptly, return gaps to authors and consolidate verified evidence. Do not invent missing findings. |
-| P1 | Repository owner + Buddy | Resolve written policy questions and approve the post-assessment implementation scope | Blocked on P0 | Owner decision | Draft precise Spotify support questions; do not infer answers or start implementation automatically. |
-| P2 | Jockey | Daily core reliability implementation and staged acceptance | Deferred until P0/owner authorization | Owner approval required after P0 | Prepare a fresh milestone plan from current main only after the hold is resolved and owner authorizes it. |
-| P2 | Boots | Prioritized, deduplicated feature proposals and small quality-improvement queue | Deferred until P0/owner authorization | Owner approval required after P0 | After the hold, seed backlog with high-value, low-risk ideas and acceptance/rollback details; do not produce idea volume for its own sake. |
+**Operational boundary:** no live Spotify/Last.fm calls or writes, playlist writes, deployments, credential changes, purchases, or other external side effects without separate explicit operational authorization. Compliance code/workflow changes do not require that separate approval.
+
+**P1 — Tricky Daily compliant core and reliability.** Jockey owns Daily's compliance redesign, reliability diagnosis and compliant minimum viable replacement. Keep live provider validation separate from repository implementation.
+
+**P2 — Contained feature delivery.** Boots may autonomously build useful, reversible, self-contained features in its own lane and push directly to main after tests. Any feature that may affect another feature, shared contract/process, provider behavior, user data, security, or production operation must first ask the owner "Can we do this work?" with an impact map and rollback. Do not let safe independent features stall behind compliance research.
+
 
 ## Continuous pickup and implementation authorization
 
