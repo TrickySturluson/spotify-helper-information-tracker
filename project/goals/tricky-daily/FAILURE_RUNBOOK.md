@@ -128,3 +128,8 @@ The second cycle also completed successfully. Its stage `assistant_data/spotify/
 **Containment:** the manual trigger was reset to `verify-only` in commit [3610bfd](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/3610bfd50756d5707995c9eb9a913b058b293556). The current state is completed for 2026-12-16 and points to the latest after-snapshot. The next run associated with this reset is read-only; no further production cycle is authorized without a fresh explicit owner request.
 
 **Prevention:** never create a tree/commit from an outdated base tree. Before any direct-to-main file update, fetch the current main ref and tree, preserve all current workflow-generated state/backups, and update the ref with the exact expected parent. Prefer a file-level update using the current blob SHA for small documentation changes.
+
+
+### Final read-only verification
+
+After resetting the manual trigger, read-only run [#49775448836](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49775448836) completed successfully. It confirmed exactly 60 unique live tracks, zero blacklisted tracks, and the expected description; no playlist write was attempted. The manual trigger remains `verify-only` in commit `3610bfd50756d5707995c9eb9a913b058b293556`.
