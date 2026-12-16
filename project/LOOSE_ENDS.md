@@ -1,5 +1,8 @@
 # Current open blockers — 2026-12-14 09:43 Eastern
 
+- **Spotify policy compliance — urgent blocker:** Current Developer Terms restrict persistent Spotify Content storage and AI-assisted-tool input; Developer Policy effective 2027-01-07 prohibits agent/assistant SDAs and derived analytics/profiles. The proposed 30-minute recently-played importer is not to be built. Existing Spotify workflows have not been disabled and may still run. Next: obtain written Spotify clarification and owner decision on pausing existing workflows; complete content-free endpoint/workflow inventory and backup-protected retention plan. See [policy review](../docs/SPOTIFY_DEVELOPER_POLICY_REVIEW.md) and [goal roadmap](goals/spotify-policy-compliance/ROADMAP.md).
+
+
 > Verified against main at 97613c59523ae1ad13b1182002e49bed4100bf85; older entries remain historical and are superseded where their status differs.
 
 - Jockey — BLOCKED: automation 6af1645551a48191900c77833073fdfd is enabled; latest run 47a7819b-4b1c-832d-9994-120bd4628ea4 completed but latest_result is missing. Saved prompt still points to merged #212/#210 as active. Old branch is 7 ahead / 24 behind main. Environment inherited/details unavailable. Next: Jockey must reconcile its own prompt and produce a current run/result.
