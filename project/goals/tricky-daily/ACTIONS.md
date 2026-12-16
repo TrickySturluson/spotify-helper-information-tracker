@@ -331,3 +331,13 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - **Review trail:** draft PR [#216](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/216) preserves the implementation review trail; it was not merged. Draft PR #215 is superseded and explicitly marked do-not-merge.
 - **Remaining verification:** perform a live Daily run using the new Spotify genre search, confirm exactly 60 valid unique candidates, and verify persisted state/audit plus independent Spotify read-back. Do not declare Daily fixed until the live cycle completes and read-back matches.
 - **Safety:** no live playlist write was made by the code publication.
+
+
+## 2026-12-16 — Live stage-only test found Spotify Search limit mismatch
+
+- **Run:** [#49773082475](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49773082475), push-triggered stage-only test of local genre discovery.
+- **Passed:** compile/full unit suite, schedule gate, central Spotify broker token acquisition.
+- **Failure:** first Spotify Search genre query returned HTTP 400 `Invalid limit`; the adapter requested `limit=50`.
+- **Root cause:** Spotify reduced Search's maximum `limit` from 50 to 10 in February 2026. Correct the Daily page size to 10 and paginate in 10-result increments.
+- **Safety:** stage-only mode did not call Spotify playlist write endpoints. No playlist track or description changes occurred.
+- **Next:** verify the 10-result page-size fix with another stage-only run and confirm a complete 60-track unique candidate set before any live rotation.
