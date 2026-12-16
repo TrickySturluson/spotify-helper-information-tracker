@@ -17,7 +17,7 @@ Each entry should answer: **what changed, why it matters, and how we know**. Kee
 
 ## Since last review
 
-- The trio now has a shared next-task pickup and approval-tier process. This is an automation-instruction change, not a SHIT runtime feature.
+- The trio now has a shared next-task pickup and owner-approval workflow: workers ask before implementation, then prefer tested direct-to-main commits within the approved scope. This is a governance change, not a SHIT runtime feature.
 - A compliance hold remains active. Autonomous implementation is not enabled until the owner resolves the hold and authorizes the next phase.
 
 ## 2026-12-16 — Work queue and approval workflow
@@ -25,7 +25,9 @@ Each entry should answer: **what changed, why it matters, and how we know**. Kee
 ### Shipped / process established
 
 - **Continuous task pickup:** Jockey and Boots are instructed to select the next highest-priority ready task in their own lane after finishing a deliverable, rather than waiting idle for another chat instruction. Buddy maintains the ordered queue and resolves duplication/ownership conflicts.
-- **Three approval tiers:** small, reversible, bounded improvements can be treated as pre-authorized only after active holds clear; substantial features and sensitive changes require owner approval; production/destructive/security-bypass actions are never autonomous.
+- **Owner approval handshake:** before non-documentation implementation, the worker asks "Can we do this work?" with scope, user benefit, impact, tests and rollback, then waits for explicit approval. Cross-cutting work requires an enhanced impact map.
+- **Direct-to-main default after approval:** bounded, tested, documented work should go directly to main when repository controls permit; PRs are no longer the default. If direct publication is blocked, the worker stops and asks rather than bypassing controls or automatically creating a PR.
+- **Separate operational approval:** live provider calls/writes, playlist changes, deployments, credentials, destructive data operations and irreversible actions still require separate explicit authorization. Issue #219's current compliance hold remains in force.
 - **Boots feature pipeline:** Boots is expected to maintain a deduplicated, prioritized backlog of useful improvements with user value, effort, dependencies, risks, acceptance criteria and approval tier.
 - **Patch-note discipline:** all workers must record material work with an honest status. Buddy checks that "shipped" means merged to main and that PRs, tests and operational verification are not conflated.
 
@@ -36,6 +38,12 @@ Each entry should answer: **what changed, why it matters, and how we know**. Kee
 - **Spotify compliance and SHIT feature assessment:** [Issue #219](https://github.com/TrickySturluson/spotify-helper-information-tracker/issues/219). No provider calls, scraping, workflow dispatches, playlist writes, new scheduled collection, runtime/source/test/workflow changes, credentials, canonical/generated user-data changes, or retention/deletion changes during this assessment.
 - **Daily core:** compliance design and bounded reliability diagnosis remain ahead of implementation. [Daily execution contract](goals/tricky-daily/EXECUTION_CONTRACT.md).
 - **Compliance documentation:** [Draft PR #218](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/218) remains a draft; it is not shipped or merged.
+
+### New owner direction — ask first, then execute efficiently
+
+- **Change authorization policy:** [project/CHANGE_AUTHORIZATION_POLICY.md](CHANGE_AUTHORIZATION_POLICY.md) now defines the "Can we do this work?" handshake, enhanced approval for cross-area impact, direct-to-main as the preferred post-approval route, and separate approval for operational side effects.
+- **Current restriction:** issue #219 still blocks implementation/runtime/provider activity. This process change does not lift that hold.
+- **Verification:** policy document and repository instructions published to main; automation prompts are being aligned. No runtime behavior, provider operation or playlist state was changed.
 
 ## Ready for review
 
