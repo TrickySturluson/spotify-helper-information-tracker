@@ -32,6 +32,7 @@ Each major objective has its own folder under [`goals/`](goals/README.md). Read 
 
 - [NEXT_WORK.md](NEXT_WORK.md) — current priorities, active work, blockers, and concrete next actions. Update this whenever status changes.
 - [PROJECT_LOG.md](PROJECT_LOG.md) — chronological record of meaningful work, decisions, tests, failures, and handoffs.
+- [PATCH_NOTES.md](PATCH_NOTES.md) — concise owner-facing digest of shipped changes, review-ready PRs, decisions needed, and blocked work.
 - [LOOSE_ENDS.md](LOOSE_ENDS.md) — cross-project index of unfinished work, known failures, deferred requirements, and next verification steps.
 - [RETRY_QUEUE_SPEC.md](RETRY_QUEUE_SPEC.md) — contract for the machine-maintained metadata retry queue.
 - [GitHub-hosted operation requirements](../docs/SPOTIFY_API_OPERATIONS.md#product-requirement-github-hosted-and-pc-independent-operation) — PC-independent runtime, centralized state, and OAuth/token setup boundaries.
