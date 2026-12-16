@@ -2,6 +2,7 @@ import json
 from io import BytesIO
 import tempfile
 import unittest
+from contextlib import ExitStack
 from datetime import date
 from pathlib import Path
 from unittest.mock import Mock, patch
@@ -131,6 +132,87 @@ class DiscoveryScoringTests(unittest.TestCase):
         self.assertEqual(rows[0]["artist"], "Zulu Artist")
         self.assertEqual(rows[0]["supporting_seeds"], 3)
         self.assertGreater(rows[0]["similarity"], rows[1]["similarity"])
+
+    def test_daily_genre_queries_are_weighted_and_suppress_near_duplicates(self):
+        profiles = {
+            "a": {"artist": "Artist A", "status": "matched", "plays": 1000, "genres": ["indie rock", "indie", "shoegaze"]},
+            "b": {"artist": "Artist B", "status": "matched", "plays": 500, "genres": ["indie rock", "dream pop"]},
+            "c": {"artist": "Artist C", "status": "matched", "plays": 100, "genres": ["jazz"]},
+            "d": {"artist": "Ignored", "status": "not_found", "plays": 9999, "genres": ["metal"]},
+        }
+        rows = discovery.discover_daily_genre_queries(profiles)
+        genres = [discovery.norm(row["genre"]) for row in rows]
+        self.assertEqual(genres[0], "indie rock")
+        self.assertNotIn("indie", genres)
+        self.assertNotIn("metal", genres)
+        self.assertIn("jazz", genres)
+        self.assertGreater(rows[0]["similarity"], 0.5)
+
+    def test_daily_genre_batches_expand_in_bounded_groups(self):
+        genres = [{"genre": f"genre {index}"} for index in range(10)]
+        batches = list(discovery.iter_daily_genre_batches(genres, batch_size=4))
+        self.assertEqual([len(batch) for batch in batches], [4, 4, 2])
+        self.assertEqual([row for batch in batches for row in batch], genres)
+
+    def test_spotify_genre_search_uses_documented_filter_and_retries_transient_errors(self):
+        sp = Mock()
+        sp.call.side_effect = [
+            RuntimeError("Spotify API GET /search: HTTP 503"),
+            {"tracks": {"items": [{"uri": "spotify:track:ok"}]}},
+        ]
+        with patch.object(discovery.time, "sleep"):
+            rows = discovery.spotify_genre_tracks(sp, "indie rock", offset=50)
+        self.assertEqual(rows[0]["uri"], "spotify:track:ok")
+        endpoint = sp.call.call_args.args[1]
+        self.assertIn("genre%3A%22indie+rock%22", endpoint)
+        self.assertIn("offset=50", endpoint)
+        self.assertEqual(sp.call.call_count, 2)
+
+    def test_daily_discovery_uses_local_genres_without_lastfm_credentials_or_calls(self):
+        with tempfile.TemporaryDirectory() as directory:
+            profiles_path = Path(directory) / "profiles.json"
+            features_path = Path(directory) / "features.json"
+            profiles_path.write_text(json.dumps({
+                "seed": {"artist": "Seed Artist", "status": "matched", "plays": 100, "genres": ["indie rock"]}
+            }), encoding="utf-8")
+            features_path.write_text("[]", encoding="utf-8")
+            tracks = [
+                {
+                    "name": f"Track {index}",
+                    "uri": f"spotify:track:{index}",
+                    "artists": [{"name": f"Candidate Artist {index}"}],
+                    "popularity": 50,
+                }
+                for index in range(60)
+            ]
+            with ExitStack() as stack:
+                genre_search = stack.enter_context(patch.object(discovery, "spotify_genre_tracks", return_value=tracks))
+                stack.enter_context(patch.object(
+                    discovery, "discover_similar_artists",
+                    side_effect=AssertionError("Last.fm must not be called"),
+                ))
+                stack.enter_context(patch.object(discovery, "load_playlist_feedback", return_value={
+                    "negative_keys": set(), "negative_uris": set(), "negative_artists": {},
+                    "positive_artists": {}, "positive_keys": set(), "positive_uris": set(),
+                    "daily_evidence": {},
+                }))
+                stack.enter_context(patch.object(discovery.intelligence, "track_metadata_index", return_value={}))
+                stack.enter_context(patch.object(
+                    discovery.intelligence, "playlist_track_metadata", return_value={"lyric_themes": []},
+                ))
+                stack.enter_context(patch.object(
+                    discovery.listening_trends, "candidate_affinity", return_value=(0.0, "low", []),
+                ))
+                rows, skipped = discovery.build_discovery_recommendations(
+                    Mock(), [], profiles_path=profiles_path, features_path=features_path,
+                    liked_keys=set(), playlist_id=discovery.DAILY_PLAYLIST_ID, target_size=60,
+                )
+            self.assertEqual(len(rows), 60)
+            self.assertEqual(len({row["uri"] for row in rows}), 60)
+            self.assertEqual(genre_search.call_count, 1)
+            self.assertTrue(all(row["discovery_genres"] == ["indie rock"] for row in rows))
+            self.assertTrue(all(row["supporting_seeds"] == 0 for row in rows))
+            self.assertTrue(all(row["supporting_genres"] == 1 for row in rows))
 
     def test_normalization_collapses_whitespace(self):
         self.assertEqual(discovery.norm("  Two   Words  "), "two words")
@@ -383,8 +465,8 @@ if __name__ == "__main__":
 
 # -----------------------------------------------------------------------------
 # FILE OVERVIEW
-# Purpose: Protect discovery ranking, Spotify candidate resolution and playlist-local feedback rules.
-# Scope: Artist diversity/fallback caps, similar-artist consensus, retry behavior, familiarity and
+# Purpose: Protect local Daily genre discovery, Spotify candidate resolution and playlist-local feedback rules.
+# Scope: Local genre ranking/search, artist diversity/fallback caps, legacy non-Daily similarity, retry behavior, familiarity and
 #        liked-track penalties, exact removal blocks, explicit re-add whitelists and corrupt-state failure.
 # Run: python -m unittest tests.test_spotify_discovery -v
 # Related: scripts/spotify/spotify_discovery.py; scripts/spotify/spotify_daily_cycle.py;
