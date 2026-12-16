@@ -8,9 +8,12 @@
 
 **Start here:** [DO_NOT_TOUCH_READ_ONLY.md](./DO_NOT_TOUCH_READ_ONLY.md) contains the mandatory handling and isolation rules. Read it before inspecting any archive material.
 
+**Snapshot manifest:** [SNAPSHOT_MANIFEST.md](./SNAPSHOT_MANIFEST.md)  
 **Archive date:** 2026-12-16  
 **Project:** Spotify Helper & Information Tracker (SHIT)  
-**Status:** Archive scaffold only — preservation snapshot not yet assembled or verified.  
+**Status:** <badge>Git snapshot checkpoint created</badge>  
+**Archive branch:** `archive/2026-12-16`  
+**Source commit:** `2911de466a1f8b986c8183bd3f33265bde72314b`  
 **Owner:** Repository owner
 
 ## Non-negotiable handling rule
@@ -24,15 +27,14 @@
 
 ## Keep the archive inert and the project unaffected
 
-This folder is documentation/preservation space only. Its existence and contents must have no operational effect on the active project.
+This archive is held on its dedicated dated branch, not on the active `main` branch. It is not a runtime, build, deployment, test, release, or automation input.
 
-- Do not add imports, references, dependencies, configuration includes, workflow triggers, hooks, package scripts, scheduled jobs, or path references connecting active project systems to this directory.
+- Do not add imports, references, dependencies, configuration includes, workflow triggers, hooks, package scripts, scheduled jobs, or path references connecting active project systems to this archive branch or directory.
 - Do not place executable code, scripts, binaries, workflow definitions, dependency manifests, or active configuration here.
-- Do not make builds, tests, deployments, releases, application behavior, or automations read from or depend on this directory.
 - Do not copy archived material back into the active project or restore it without explicit owner authorization and a separately reviewed recovery procedure.
-- Continue all otherwise-authorized project work outside this directory as normal.
+- Continue all otherwise-authorized project work on active project branches as normal.
 
-**Technical honesty:** These files state the required handling policy; documentation alone does not enforce GitHub folder-level permissions. Do not claim this directory is technically write-protected unless a separate access-control mechanism has been configured and verified.
+**Technical honesty:** The archive is separated from active `main` by branch, but documentation and branch naming do not enforce immutability. GitHub branch protection could not be verified with the current integration. Treat this branch as owner-maintained and do not write to it.
 
 ## Dated archive structure
 
@@ -42,34 +44,24 @@ Each future archive point must use a new sibling directory named with its ISO da
 
 Never overwrite an earlier dated archive to create a newer one. The repository owner alone maintains archive contents.
 
-## Preservation scope
+## Snapshot scope
 
-The archive should preserve recoverable project materials and gathered data where retention is permitted, with provenance clearly distinguished. Do not blindly copy Spotify Content or Spotify-derived records into an archive: applicable Spotify policies and terms may restrict persistent copies, storage, aggregation, and retention. Do not delete existing material merely because its status is uncertain. Flag affected data classes for an owner decision and record exclusions or unresolved retention questions in a manifest without reproducing the restricted content.
+The branch points to the complete repository state at source commit `2911de466a1f8b986c8183bd3f33265bde72314b` and retains its reachable Git history. No project files were manually copied, transformed, or regenerated. This is a Git-native point-in-time checkpoint within the same repository, not an independent/off-site backup.
 
-Exclude credentials, tokens, secrets, private keys, and other authentication material.
+The snapshot preserves the repository as it existed at that commit, including already-tracked project data. It does not certify that all existing data is eligible for indefinite retention. No new Spotify Content was fetched or added for this snapshot. Do not create additional persistent copies of Spotify-derived content unless retention has been reviewed and confirmed.
 
-## Snapshot manifest
+Exclude credentials, tokens, secrets, private keys, and other authentication material from any future separate backup process.
 
-Populate this manifest only after the owner has approved the preservation scope and the snapshot has actually been created.
+## Verification
 
-| Item | Status | Notes |
-|---|---|---|
-| Source tree and documentation | Not yet archived | Preserve source and project documentation |
-| Git history and references | Not yet archived | Record commit/ref and verification details |
-| Independent data (for example, Last.fm-provenance data) | Not yet assessed | Keep provenance distinct; confirm retention terms |
-| Spotify-derived data | Pending policy review | Do not copy into this archive until retention is confirmed |
-| External assets and generated artifacts | Not yet inventoried | Record source, provenance, and retention basis |
-| Credentials and secrets | Excluded | Never include |
+- Dated archive branch created from the recorded source commit: **Yes**
+- Snapshot manifest recorded: **Yes**
+- Full repository state and reachable Git history retained at the source commit: **Yes, via Git reference**
+- Separate/off-site backup: **Not created**
+- Branch-level write protection: **Not configured or verified**
+- Independent full secret/retention audit: **Not completed**
 
-## Verification record
-
-- Snapshot date: Not yet created
-- Source commit: Not yet recorded
-- Archive integrity/checksum: Not yet verified
-- Storage location and access controls: Not yet configured
-- Owner verification: Pending
-
-**Important:** The presence of this directory is not evidence that a backup exists. Do not describe the project as archived until the owner has created and verified the actual snapshot.
+The presence of a Git checkpoint does not imply a separate backup, confidentiality, or technically enforced immutability.
 
 ---
 
