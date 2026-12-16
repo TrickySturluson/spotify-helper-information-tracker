@@ -1,7 +1,7 @@
 # Canonical Library Enrichment — Roadmap
 
 **Last reviewed:** 2026-11-05  
-**Status:** Ongoing; canonical Library exists, field-level enrichment is incomplete.
+**Status:** Ongoing; canonical Library exists, field-level enrichment is incomplete; Spotify-sourced enrichment is on hold pending policy clarification.
 
 ## Purpose
 Increase useful, trustworthy metadata for recordings, artists, and albums using bounded provider-aware enrichment with exact identity, provenance, timestamps, confidence, and evidence.
@@ -37,3 +37,8 @@ Run a fresh read-only coverage/provider-checkpoint audit and select a small, hig
 
 ## Related records
 [README](README.md) · [ACTIONS](ACTIONS.md) · [Retry specification](../../RETRY_QUEUE_SPEC.md)
+
+## Spotify policy gate — 2026-12-16
+
+Spotify-sourced catalogue fields and persistent snapshots are on hold pending written clarification of the current Developer Terms and the Developer Policy effective 2027-01-07. Do not add Spotify-derived metadata, playability observations, or listening history to the canonical Library during this hold. Continue designing multi-source enrichment around independent providers whose own terms permit the intended storage and analysis. Keep Last.fm scrobbles as a distinct historical listening source; never relabel Spotify evidence as another provider's evidence. Existing Spotify-derived records are not deleted by this documentation change; a separate provenance/retention audit and owner-approved backup-protected cleanup plan are required. See [the policy review](../../../docs/SPOTIFY_DEVELOPER_POLICY_REVIEW.md).
+
