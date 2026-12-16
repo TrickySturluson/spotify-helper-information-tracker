@@ -1,3 +1,11 @@
+## 2026-12-16 — Spotify playability policy hold
+
+- Existing market-aware snapshot observations and the bounded Get Track refresh planner were identified as Spotify-derived data paths.
+- Do not execute the Spotify Get Track refresh planner or write new playability observations pending written clarification of storage/processing terms.
+- Existing observations remain historical; no canonical data was deleted or rewritten.
+- No Spotify API calls, playlist writes, provider requests, or workflow dispatches were performed.
+- Next: content-free inventory of refresh callers/workflows and written Spotify clarification; then owner-reviewed retention decision.
+
 ## 2026-11-06 — Documentation-only pause recorded
 
 - The repository-wide priority remains completion of SHIT Documentation & Continuity (internal codename: Babel).
