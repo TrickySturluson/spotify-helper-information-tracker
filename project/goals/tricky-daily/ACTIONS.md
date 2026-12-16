@@ -314,3 +314,11 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - Public repository security scan [#49770385311](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49770385311) passed on direct main implementation commit `6eb0077f8eab46c5ddec5f8c965279a2fae2944b`.
 - Together with Daily curator tests [#49770385455](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49770385455), both mainline checks on the exact implementation commit are green. Broker tests also passed on the identical PR-head content in #49769868292.
 - This verifies the code/tests/security checks, not the next live scheduled playlist rotation. Await the next scheduled cycle's sanitized provider diagnostics and independent Spotify read-back.
+
+
+## 2026-12-16 — Confirmed Last.fm Pro restriction; replace Daily similarity dependency
+
+- **Confirmed provider error:** scheduled run [#49691320561, attempt 2](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49691320561) passed compile/tests, credential validation, schedule gate, and central Spotify broker token acquisition. The cycle failed on Last.fm `artist.getSimilar` with HTTP 403 / error 33: Pro Required. No playlist update occurred.
+- **Conclusion:** this is a Last.fm API subscription restriction introduced by the December 2026 policy, not a Spotify auth failure or rate-limit issue. Reauth and slower pacing cannot fix it.
+- **Implementation direction:** remove the Last.fm call from Daily only. Generate weighted genre queries from local committed artist profiles, search Spotify's catalogue using the documented `genre` filter, and apply existing local familiarity, feedback, lyric/trend, blacklist, and artist-diversity ranking. Non-Daily discovery keeps its existing explicit legacy similarity path.
+- **Safety:** no playlist write is authorized by this diagnosis. Preserve all existing staging, backup, exact 60-track, uniqueness, lock, same-day guard, state/audit, and read-back checks.
