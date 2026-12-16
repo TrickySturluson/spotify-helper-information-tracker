@@ -47,3 +47,7 @@ A passing unit test does not prove a live Spotify operation. A successful API wr
 
 ## Related work
 [Playlist Intelligence & Safety](../playlist-intelligence/README.md) owns shared fit-model and sequencing behavior. Daily-specific requirements and acceptance criteria remain in this workspace, even when shared modules implement them.
+
+## Execution and finish-line contract
+
+The current ownership, compliance hold, bounded deliverables, implementation gates and operational acceptance criteria are maintained in [EXECUTION_CONTRACT.md](EXECUTION_CONTRACT.md). Read it before starting or resuming Daily work. It separates policy assessment, technical reliability diagnosis, future implementation and separately authorized live acceptance.
