@@ -1,3 +1,13 @@
+# Current operational incident — 2026-12-16
+
+**Status:** Scheduled automated rotations are currently failing and have not been verified since the previously documented live cycle. Runs [#49405133049](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49405133049) and [#49412441579](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49412441579) passed compile/full tests, schedule gate and broker token acquisition, then failed in the Daily cycle with raw HTTP 403. The strong working diagnosis is an uncaught direct Last.fm similarity-request HTTPError in `scripts/spotify/spotify_discovery.py::_lastfm_similar()`; the original provider response body/code is unavailable, so the exact cause remains unconfirmed.
+
+The active Daily owner must read and maintain [FAILURE_RUNBOOK.md](FAILURE_RUNBOOK.md). It documents the evidence, sanitized diagnostics, provider triage, fallback constraints and future-owner handoff. Draft PR [#213](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/213) proposes Last.fm HTTPError diagnostics; it is not merged, its fixture does not prove the production error code, and its branch must be reconciled with current main and exact-head CI before reuse.
+
+**Next P0:** confirm the failing provider and actual error details, repair the underlying cause or add a safe tested fallback, then verify a later scheduled 60-track cycle with state/audit and independent Spotify read-back. CI, broker token issuance, and read-only preflight do not count as a successful rotation. No live cycle is authorized by this investigation.
+
+---
+
 # Tricky Daily — Roadmap
 
 **Last reviewed:** 2026-11-07 UTC / 2026-11-06 Eastern  
