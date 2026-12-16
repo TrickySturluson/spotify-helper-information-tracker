@@ -7,8 +7,9 @@
 
 Verified GitHub Actions evidence:
 
-- Scheduled run [#49405133049](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49405133049) failed.
-- Scheduled run [#49412441579](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49412441579) failed.
+- Scheduled runs [#49405133049](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49405133049) and [#49412441579](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49412441579) failed on December 14.
+- Scheduled runs [#49688313444](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49688313444) and [#49691320561](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49691320561) failed again on December 16. Both passed the schedule gate and central broker token acquisition, then failed in the cycle with the same raw HTTP 403.
+- Earlier December 16 deliveries [#49678606446](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49678606446) and [#49681867115](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49681867115) were green only because the schedule gate rejected the mismatched UTC cron; token acquisition and the cycle step were skipped. They are not successful rotations.
 - Both completed the compile/full-test step successfully.
 - Both passed Last.fm key presence validation and the schedule gate.
 - Both passed central broker access-token acquisition.
