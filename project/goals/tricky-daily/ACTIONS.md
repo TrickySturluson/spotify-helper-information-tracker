@@ -1,3 +1,11 @@
+## 2026-12-16 — Spotify policy review hold
+
+- Tricky Daily's Spotify catalogue search, playlist automation, and feedback paths are included in the cross-cutting policy review.
+- Do not dispatch Daily workflows or make live Spotify API/playlist changes as part of this review. Do not add Spotify-derived listening ingestion or analytics while written clarification is pending.
+- Existing scheduled workflows have not been disabled by this documentation change and may still run; owner decision and a separate reviewed operational change are required to pause them.
+- No workflow triggers, code, playlist contents, state, credentials, or generated data were changed.
+- See [Spotify Developer Policy review](../../../docs/SPOTIFY_DEVELOPER_POLICY_REVIEW.md). Next: written clarification and owner decision on existing scheduled Daily operations.
+
 ## 2026-11-07 UTC / 2026-11-06 Eastern — Liked-song observation limit fixed
 
 - **Audit finding:** successful live cycle #42316296314 exposed HTTP 400 from `GET /me/library/contains` because the code sent 50 URIs in a request. Spotify's current endpoint limit is 40. The cycle still completed and the playlist replacement/read-back succeeded, but `liked_at_add` and immediate post-add liked observation were unavailable for that cycle.
