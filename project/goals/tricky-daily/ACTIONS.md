@@ -258,3 +258,10 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - PR [#213](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/213) is confirmed open, draft, not merged, head `35b3d33e8db732ba0648c1145f8161d2cb725b53`, base SHA `b4e3a669f317c4fcfc1a7987d5cb9342cddb9cca`. Its current comparison to main is 4 commits ahead / 8 behind. PR body was updated with the pacing finding and accurate verification caveats; PR state was not changed.
 - CI passed on earlier diagnostic-only commit `362b663e68deb8125af6370790f99d01f0f78b58`: Daily curator tests #49767762724, Mobile Auth Broker Tests #49767762669, public security scan #49767762736. The later throttle + pacing-test commits have no observed exact-head CI. Do not treat old checks as covering the latest head.
 - The latest runbook now records exact branch/CI state. Reconcile from current main without force-pushing or blindly merging. No PR merge, live workflow dispatch, provider write, or playlist mutation occurred.
+
+
+## 2026-12-16 — PR #213 current-main divergence correction
+
+- A fresh compare after the additional mainline documentation commits shows branch `fix/daily-lastfm-http-diagnostics-2026-12-16` at 4 ahead / 11 behind current main, diverged from merge base `b4e3a669f317c4fcfc1a7987d5cb9342cddb9cca`. PR #213 is still open/draft and currently not mergeable. Its body and FAILURE_RUNBOOK.md were corrected; no branch history was rewritten.
+- The latest-main push triggered Daily curator tests #49769719899 and public repository security scan #49769719651; both were in progress at this checkpoint. These are mainline documentation-commit checks, not checks for the stale PR head.
+- Next owner action: start from current main and carry the small diagnostic + pacing patch forward without force-pushing the stale branch; obtain exact-head CI on the current-main continuation. Keep PR #213 intact and draft.
