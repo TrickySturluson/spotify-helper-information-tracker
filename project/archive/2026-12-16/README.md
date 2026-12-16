@@ -11,7 +11,7 @@
 **Snapshot manifest:** [SNAPSHOT_MANIFEST.md](./SNAPSHOT_MANIFEST.md)  
 **Archive date:** 2026-12-16  
 **Project:** Spotify Helper & Information Tracker (SHIT)  
-**Status:** <badge>Git snapshot checkpoint created</badge>  
+**Status:** Git snapshot checkpoint created  
 **Archive branch:** `archive/2026-12-16`  
 **Source commit:** `2911de466a1f8b986c8183bd3f33265bde72314b`  
 **Owner:** Repository owner
