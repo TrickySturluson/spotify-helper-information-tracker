@@ -23,6 +23,19 @@ Therefore the generic raw urllib 403 strongly points to the direct Last.fm simil
 
 A diagnostic implementation was prepared on branch `fix/daily-lastfm-http-diagnostics-2026-12-16` and draft PR [#213](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/213). It reads a safe JSON error code/message from an HTTPError body when available and avoids logging the request URL (which contains the API key). Its regression test uses a synthetic error-code-29 response; that test fixture is not evidence that the production incident returned code 29. Check branch ancestry and exact-head CI before reusing or publishing it. Do not force-push or blindly merge the stale branch.
 
+### Request-rate finding
+
+The current-main discovery loop makes up to 24 Last.fm similar-artist calls and previously slept only 0.18 seconds between calls. Last.fm's own [API introduction](https://www.last.fm/api/intro) asks clients not to make excessive calls and warns that continuous requests several times per second can result in application suspension. Its [official API error-code reference](https://www.last.fm/fr/api/errorcodes) identifies error 26 as a suspended API key and error 29 as a rate-limit violation. A separate community-maintained reference describes error 29 as rate limiting, but the exact response body from these incidents was not captured.
+
+This makes request pacing a credible contributing factor, not a confirmed explanation. A conservative 1.1-second inter-request delay plus a regression test has been added to the diagnostic branch (latest known commit `35b3d33e8db732ba0648c1145f8161d2cb725b53`). That branch change has not yet been verified by fresh CI at its latest head or published to main. Slowing future calls cannot automatically reinstate an API key if Last.fm has already suspended it.
+
+If the captured Last.fm code is:
+- **26:** treat the API key as suspended. Stop calls, preserve the diagnostic evidence, and contact Last.fm support for the application's status. Do not create/rotate keys to evade a suspension.
+- **29:** treat as rate limiting. Stop repeated attempts, reduce request frequency, add a bounded cooldown/backoff based on documented provider guidance, and retry only after the cooldown.
+- **10:** the API key is invalid; request owner-approved credential correction through the normal secret-management process, never print the value.
+- **11 or 16:** transient provider/service failure; bounded backoff is appropriate, but do not publish a low-quality fallback set.
+- **No JSON code / HTML / empty body:** record HTTP status and body classification only; escalate as an upstream or edge restriction without guessing.
+
 ## Standard diagnostic procedure
 
 1. Open the newest failed run of **SHIT — Tricky Daily Midnight Cycle**. Record run ID, event, schedule cron, commit SHA, job ID, failing step and UTC/Eastern timestamps.
