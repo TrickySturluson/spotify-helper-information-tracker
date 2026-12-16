@@ -1,101 +1,110 @@
-# SHIT Change Authorization & Direct-to-Main Policy
+# SHIT Autonomous Delivery, Cross-Impact Approval & Spotify Compliance Mandate
 
 **Owner direction:** 2026-12-16  
-**Status:** Active governance policy; subordinate to repository security controls and any stricter workstream hold.
+**Status:** Active. This policy supersedes older approval-tier and compliance-hold wording where they conflict.
 
-## Purpose
+## 1. The goal
 
-Reduce branch and pull-request overhead without giving workers open-ended authority. Workers should prepare a clear, bounded request, ask **"Can we do this work?"**, wait for the owner's approval, then carry out the approved task efficiently—preferably as a small, tested direct commit to `main`.
+The workers should deliver useful, self-contained improvements continuously, without requiring the owner to supervise every small feature. Direct commits to `main` are the default publication route when repository controls permit. The owner is brought in when a proposed change could materially affect other features, shared processes, data, security, or operations.
 
-The owner approves the work before implementation, not every individual command or commit. Approval is scoped to the proposal and its stated boundaries.
+## 2. Autonomous implementation is allowed for contained work
 
-## 1. The authorization handshake
+Workers may independently select, design, implement, test, document, and publish **contained, reversible improvements** in their assigned workstream without asking for individual approval, provided all of the following are true:
 
-Before starting any non-documentation implementation that changes source code, tests, runtime behavior, data contracts, dependencies, workflows, configuration, or user-visible behavior, the responsible worker must publish a concise authorization request.
+- The change has a clear user benefit and a narrow, identifiable scope.
+- It does not change shared interfaces, shared data contracts, canonical data semantics, or behavior relied on by another feature/workstream.
+- It does not materially alter another feature, workflow, schedule, provider integration, security boundary, user data, or production operation.
+- It is testable, documented, auditable, and has a straightforward rollback.
+- It stays within the worker's assigned ownership and repository permissions.
+- It does not conflict with an active compliance, security, or other explicit hold.
 
-Use this format:
+Examples include isolated new features, self-contained quality-of-life improvements, local bug fixes, internal refactors with behavior-preserving tests, and isolated tests or diagnostics. "More features" is encouraged when they are useful and genuinely isolated; do not invent filler or ship untested novelty.
 
-> **Can we do this work?**
-> - **Task / user benefit:** what problem it solves and why it matters.
-> - **Proposed scope:** exact components/files and intended behavior.
-> - **Impact surface:** what other workstreams, interfaces, data, workflows, users, or services could be affected; explicitly say "none identified" only after checking.
-> - **Risk / approval tier:** contained or cross-cutting, with rationale.
-> - **Validation:** tests/checks and success criteria.
-> - **Recovery:** rollback/revert approach and any irreversible effects.
-> - **Policy / authorization dependencies:** providers, privacy, security, credentials, production operations, costs, or external permissions.
-> - **Estimated size:** small / medium / large and dependencies.
+Workers should maintain an idea backlog, prioritize by user value/effort, and pick the next ready contained task after finishing work. Do not wait idle for the owner when another safe, independent task is available.
 
-Then wait. A clear affirmative response from the repository owner authorizes only the stated task and scope. Silence, a worker's own recommendation, a green CI run, or a prior approval for a different task is not authorization. If implementation reveals a materially wider impact or changes the proposed scope, stop and ask again.
+## 3. Ask first when other areas or shared processes may be affected
 
-Workers may continue independent research, documentation, test design with isolated fixtures, and other explicitly permitted preparation while approval is pending. They must not begin the gated implementation.
+Before implementing a change that could materially affect another feature or process, the worker must ask the owner **"Can we do this work?"** and wait for explicit approval.
 
-## 2. Impact classification
-
-### Contained change — standard "Can we do this work?" request
-
-A change is contained only when it has a narrow owner/workstream, limited files and dependencies, no shared contract or data semantics change, no external side effects, a clear test strategy, and a straightforward rollback.
-
-Examples may include a bounded bug fix, a local reliability improvement, or an isolated internal refactor. Even these implementation changes require the task-level owner approval described above unless they are documentation-only work within an existing explicit allowlist.
-
-### Cross-cutting / materially impactful — enhanced request
-
-Ask explicitly before any work likely to affect other areas. Treat as cross-cutting if it touches or could alter:
-- shared APIs, interfaces, schemas, canonical data, data provenance, migrations or retention;
+Treat as cross-impact if the change touches or could alter:
+- shared libraries, interfaces, APIs, schemas, data models, canonical/generated data, migrations or retention;
+- behavior or assumptions used by multiple features/workstreams;
 - authentication, credentials, security, privacy, permissions or trust boundaries;
-- workflow triggers, schedules, deployment, infrastructure or dependencies;
-- Spotify/Last.fm/other provider behavior, playlist selection/publication or user-feedback semantics;
-- more than one goal/workstream, shared libraries, common automation, or downstream consumers;
-- cost, ongoing maintenance burden, reliability guarantees, or backwards compatibility.
+- workflow triggers, schedules, CI, deployments, infrastructure or dependencies;
+- Spotify/Last.fm/other provider integrations, playlist selection/publication, feedback semantics or data provenance;
+- more than one workstream, downstream consumers, compatibility guarantees, cost or ongoing maintenance burden.
 
-The enhanced request must include an impact map: affected components and owners, compatibility risks, migration/rollout stages, test coverage, monitoring/verification, rollback, and what is deliberately out of scope. Prefer breaking the work into independently testable milestones. Do not treat approval of a design discussion as approval to implement it.
+The request must explain user benefit, exact scope, affected features/processes and owners, compatibility/dependency risks, test and rollout plan, monitoring/verification, rollback, and what is excluded. Prefer splitting cross-cutting work into safe independent components. Research, code reading, isolated fixture tests and design may continue while approval is pending; do not implement the gated cross-impact portion.
 
-### Documentation-only exception
+Approval is task- and scope-specific. If implementation reveals wider impact than expected, stop and ask again. Silence is not approval.
 
-Buddy (and ChatGPT where explicitly authorized) may continue routine, verified Markdown documentation maintenance within the existing exact allowlist without asking for every edit. This does not authorize product behavior, code, workflow, data, or operational changes.
+## 4. Direct-to-main delivery
 
-## 3. After approval: direct-to-main by default
+For autonomous contained work and explicitly approved cross-impact work:
+1. Re-read the latest `main` head and relevant files immediately before editing.
+2. Serialize writes and check for concurrent worker commits.
+3. Make small, atomic, descriptive commits directly to `main` when permissions and branch protection allow.
+4. Run relevant tests, lint/type/security checks and documentation checks before publishing. Do not publish code when required checks fail or cannot be run; report the blocker.
+5. Read changed files back, verify the exact commit/diff, inspect applicable CI, and update the workstream README/ROADMAP/ACTIONS, `project/NEXT_WORK.md` and `project/PATCH_NOTES.md` as appropriate.
+6. Report commit, tests, CI evidence and remaining uncertainty.
 
-For an approved, bounded implementation:
-1. Re-read the current `main` head and target files immediately before editing; serialize writes and check for concurrent worker commits.
-2. Work only within the approved scope. Keep the change small and atomic.
-3. Run the relevant tests, lint/type/security checks and documentation updates. Do not publish code if required checks fail or cannot be run; report the blocker.
-4. Commit directly to `main` when repository permissions and branch protections permit. Use a descriptive commit message and preserve history.
-5. Read the changed files back, verify the exact commit/diff, and inspect applicable CI. Report test names/results and any uncertainty.
-6. Update the workstream `ACTIONS.md` / `ROADMAP.md`, `NEXT_WORK.md` as needed, and the owner-facing `PATCH_NOTES.md`.
+PRs are not the default. Use a PR only when a real repository safeguard or technical review requirement calls for one, or the owner explicitly chooses one. If direct publication is rejected, stop and ask before choosing another publication route. Never bypass branch protection, required checks, reviews or permissions; never force-push, rewrite history, overwrite concurrent work, or self-merge/close/approve PRs.
 
-Direct-to-main is the preferred publication route after approval; a pull request is not the default for routine implementation. Do not create a branch or PR merely out of habit.
+## 5. Explicit owner mandate: make SHIT compliant with Spotify policy
 
-Never bypass branch protection, required checks, reviews, permissions or rulesets. Never force-push, rewrite history, amend another worker's commit, or overwrite concurrent work. If direct publication is rejected, stop and report the exact blocker. Do not automatically fall back to a PR; ask the owner whether to use a reviewable PR or another permitted route. A PR may still be appropriate where a specific technical safeguard or review requirement genuinely calls for it, but explain why before creating it.
+The owner grants the workers standing authority to research, design, implement, test, document and publish the changes reasonably necessary to bring SHIT into compliance with applicable Spotify Developer Policy and Developer Terms, and to keep it compliant. This is an explicit exception to the normal ask-first rule for cross-cutting changes: **do not wait for another owner approval merely because a necessary compliance fix touches multiple features or shared processes.**
 
-## 4. Work that still needs separate, specific authorization
+This mandate includes, when supported by policy research and necessary for compliance:
+- auditing all affected features, data flows, endpoints, collection methods, workflows, storage, processing, retention and AI/tool exposure;
+- obtaining and recording authoritative policy interpretations and identifying unresolved questions;
+- stopping or disabling prohibited collection, scraping, processing, storage, transfer, analytics, or automation;
+- changing code, schemas, workflows, schedules, permissions and architecture to prevent prohibited behavior;
+- redesigning or replacing affected features while preserving compliant user value where possible;
+- implementing compliant retention/deletion controls where policy clearly requires them;
+- adding tests, guardrails, documentation, migration plans and compliance verification.
 
-A task approval does not automatically authorize live or irreversible operations. The following always need a separate, explicit approval naming the operation and its scope, even if related code work was approved:
-- production/provider API calls or writes, live playlist changes, data export/transfer or scheduled collection;
-- deployments, credential/secret creation or mutation, OAuth/consent actions;
-- destructive/irreversible data changes, migrations, retention/deletion, or changes to canonical/generated user data;
-- paid services, purchases, or new recurring costs.
+The workers must research their own task-specific policy questions rather than treating uncertainty as a permanent blocker. For each question, distinguish explicit policy text, authoritative written clarification, reasonable interpretation, and unresolved uncertainty. Seek clarification from Spotify where the answer materially changes the design and an appropriate channel exists. Do not represent silence or community speculation as official approval. Where a feature cannot safely operate under the documented rules, disable or constrain the non-compliant behavior and propose a compliant replacement rather than leaving a known violation running.
 
-Some actions may remain prohibited by provider policy or platform rules even if requested. No approval authorizes policy circumvention, secret disclosure, security bypass, branch-protection bypass, or worker self-merging/closing/approving PRs.
+### Compliance safeguards
 
-## 5. Active holds override this policy
+- The mandate is to achieve compliance, not to preserve every existing feature at any cost. However, preserve user value and existing data wherever doing so is demonstrably compliant.
+- Do not inspect or ingest Spotify-derived user records, playlist contents, listening histories, cover art or other Spotify Content into AI tools during the audit/development process. Use source code, schemas, synthetic fixtures, policy text and permitted documentation.
+- Keep Last.fm data and Spotify-derived data clearly separated by provenance. Do not assume Last.fm is covered by Spotify's rules, or use it as a proxy to reconstruct prohibited Spotify data.
+- Do not send Spotify Content or Spotify-derived personal data to AI services for analysis, development, enrichment or training.
+- A policy-driven retention/deletion change is authorized only when the team records the exact policy basis, affected data classes, provenance, scope, alternatives considered, and why retention is not permitted. Use the narrowest required change; do not perform broad cleanup for convenience. Do not create a backup that would itself violate the same retention restriction.
+- No worker may bypass policy, user consent, platform restrictions, repository security or access controls. If policy is genuinely ambiguous, apply a conservative interim safeguard to stop potentially prohibited new processing while researching/asking for clarification.
+- Production provider calls, live playlist writes, credential rotation, deployments and other external side effects are not automatically authorized by this mandate. They require separate operational authorization unless an already documented, narrowly scoped operational permission expressly covers the action. Compliance code and workflow changes can be implemented without a live provider call; live validation must be planned separately.
+- No purchase, paid API or new recurring cost is authorized.
 
-A workstream's stricter hold takes precedence. In particular, issue [#219 — Audit SHIT features and design compliant replacements](https://github.com/TrickySturluson/spotify-helper-information-tracker/issues/219) currently prohibits provider calls, scraping, workflow dispatches, playlist writes, new scheduled collection, runtime/source/test/workflow changes, credential changes, canonical/generated user-data changes, and retention/deletion changes during the compliance assessment.
+## 6. Compliance research and work clearance
 
-Therefore this policy does **not** currently authorize Jockey or Boots to resume implementation. They may continue only the read-only assessment, design and documentation explicitly permitted by issue #219. Once the hold is resolved, the owner must authorize the next implementation phase; workers must not infer that the end of an investigation is blanket approval.
+Every worker must investigate the policy and technical constraints relevant to its own lane. For each blocked task:
+1. Identify the exact blocker and the source that created it.
+2. Research the applicable official policy/terms and current implementation paths without reading protected user records.
+3. Determine whether the task is prohibited, allowed with constraints, or genuinely unresolved.
+4. Identify a compliant implementation, a feature-reduced alternative, or a safe disablement.
+5. Record evidence, confidence, assumptions, unanswered questions, and any request for authoritative clarification.
+6. If the work is covered by the compliance mandate and no external operational approval is required, proceed with implementation and tests.
+7. If an action falls outside the mandate or requires separate live operational authorization, isolate that action and continue all independent work.
 
-## 6. Continuous task pickup and patch notes
+The old blanket implementation hold under issue #219 is superseded by this mandate. Issue #219 remains the coordinating assessment and audit record, but is no longer a reason to prohibit compliance-related source/test/workflow changes that this mandate expressly authorizes.
 
-After completing an authorized task, each worker must:
-- record the evidence and update its own canonical documentation;
-- update the ordered queue and select the next highest-priority task in its own lane;
-- if that task requires implementation approval, prepare the "Can we do this work?" request and then continue independent permitted preparation rather than silently starting it;
-- avoid duplicate work and respect single-owner assignments;
-- add a concise patch-note entry with honest status.
+## 7. Separate operational authorization still applies
 
-Buddy reviews documentation, checks impact classification and queue consistency, and prepares a digest for the owner. Patch notes must distinguish:
-- **Shipped:** committed to `main`, with commit and checks.
-- **In progress:** approved work underway.
-- **Needs approval:** request waiting for owner decision.
-- **Blocked / deferred:** exact blocker and unblocking condition.
+The compliance mandate does not itself authorize live Spotify/Last.fm API calls, playlist writes, data exports/transfers, deployments, credential/secret creation or rotation, purchases, or other external/irreversible operations. Those require separate explicit authorization naming the exact operation and scope, unless an existing explicit permission already covers it. No authorization permits policy circumvention, security bypass, secret disclosure, branch-protection bypass, or unauthorized access.
 
-A direct commit is not proof of production behavior. A passing test is not proof of live provider acceptance. No worker may mark a proposal as shipped before the evidence supports it.
+## 8. Worker ownership, task pickup and patch notes
+
+- Buddy owns documentation standards, cross-project queue coordination, compliance evidence consolidation, policy source register, decision log and owner-facing digest. Buddy may review all work for clarity and documentation quality, but cannot grant owner approval.
+- Jockey owns Tricky Daily and its compliance redesign/reliability work.
+- Boots owns its assigned general engineering lane and its compliance audit/replacement proposals, plus a deduplicated backlog of self-contained features.
+- Each worker documents its own technical work in the relevant README/ROADMAP/ACTIONS and updates the shared queue.
+- After a deliverable, pick the next highest-priority ready task in the same lane. Do not take over another worker's active task.
+- Patch notes distinguish **Shipped** (committed to main and checks verified), **In progress**, **Needs owner approval** (cross-impact non-compliance work), and **Blocked / deferred**. Tests are not proof of live provider acceptance.
+
+## 9. Current priorities
+
+1. Complete the Spotify policy audit and implement the necessary compliance safeguards/replacements under the standing mandate.
+2. Restore Tricky Daily's compliant core and diagnose its reliability failures.
+3. Continue other permitted, independent engineering and contained feature work; do not let the compliance investigation prevent unrelated safe improvements.
+4. Defer features that rely on prohibited collection, long-term Spotify Content storage, prohibited analytics, or unapproved external operations until a compliant design is proven.
