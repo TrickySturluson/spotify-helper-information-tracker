@@ -74,7 +74,7 @@ This policy supersedes any conflicting requirement that every routine implementa
 
 ### Publication model
 
-- Routine, bounded, reversible changes may be committed directly to `main) by the worker that owns the work, but only when the connected GitHub capability permits the write without bypassing repository controls.
+- Routine, bounded, reversible changes may be committed directly to `main` by the worker that owns the work, but only when the connected GitHub capability permits the write without bypassing repository controls.
 - A PR is still required for high-risk, cross-cutting, security-sensitive, destructive, ambiguous, or insufficiently tested changes; for work needing human review; or whenever direct publication is blocked.
 - Never weaken or bypass branch protection, rulesets, required checks, reviews, or repository permissions to make a direct push work. If GitHub rejects a direct write, fall back to a reviewable PR or report the exact blocker.
 - Never force-push, rewrite history, amend another worker's commit, or overwrite unreviewed work.
