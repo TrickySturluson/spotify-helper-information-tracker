@@ -4560,12 +4560,19 @@
         {
           "at": "2026-11-29T12:54:22.579600+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604080+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604080+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:4SC0RcnLhIof8hKa2igvSH": {
       "uri": "spotify:track:4SC0RcnLhIof8hKa2igvSH",
@@ -10134,12 +10141,19 @@
         {
           "at": "2026-11-29T12:54:22.640402+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604364+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604364+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:0B3CiXqWGEVVNotPWIPt3G": {
       "uri": "spotify:track:0B3CiXqWGEVVNotPWIPt3G",
@@ -11132,12 +11146,19 @@
         {
           "at": "2026-11-29T12:54:22.377845+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604401+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604401+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:48vIfHaK7by6x0T6ucpODL": {
       "uri": "spotify:track:48vIfHaK7by6x0T6ucpODL",
@@ -11545,12 +11566,19 @@
         {
           "at": "2026-11-29T12:54:22.402004+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604413+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604413+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:1EryAkZ0VHstC6haIxVBiE": {
       "uri": "spotify:track:1EryAkZ0VHstC6haIxVBiE",
@@ -12597,12 +12625,19 @@
         {
           "at": "2026-11-28T12:40:46.463971+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604444+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604444+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:4b6jdpUJGDQ9ImXMDpEt7l": {
       "uri": "spotify:track:4b6jdpUJGDQ9ImXMDpEt7l",
@@ -12725,12 +12760,19 @@
         {
           "at": "2026-11-29T12:54:22.494651+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604447+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604447+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:3QdvgBVYTRr8iQrsQGoPTn": {
       "uri": "spotify:track:3QdvgBVYTRr8iQrsQGoPTn",
@@ -12829,12 +12871,19 @@
         {
           "at": "2026-11-29T12:54:22.244057+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604451+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604451+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:6eCsRg7OBi1zT2CEKKyoXN": {
       "uri": "spotify:track:6eCsRg7OBi1zT2CEKKyoXN",
@@ -12873,12 +12922,19 @@
         {
           "at": "2026-11-25T13:49:51.397161+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604452+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604452+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:6E78oPQHLEMI6ceoCDdd0r": {
       "uri": "spotify:track:6E78oPQHLEMI6ceoCDdd0r",
@@ -12935,12 +12991,19 @@
         {
           "at": "2026-11-29T12:54:22.518932+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604454+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604454+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:3gNEUjzw7G2CauxXLeh9h3": {
       "uri": "spotify:track:3gNEUjzw7G2CauxXLeh9h3",
@@ -13069,12 +13132,19 @@
         {
           "at": "2026-11-29T12:54:22.757815+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604459+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604459+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:555poPmhRmQWPsMDGwkifG": {
       "uri": "spotify:track:555poPmhRmQWPsMDGwkifG",
@@ -13299,12 +13369,19 @@
         {
           "at": "2026-11-29T12:54:22.389941+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604468+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604468+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:72xjEGzvtjyioPKM7T4oiJ": {
       "uri": "spotify:track:72xjEGzvtjyioPKM7T4oiJ",
@@ -13439,12 +13516,19 @@
         {
           "at": "2026-11-29T12:54:22.615932+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604473+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604473+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:1NmQY9XzHSVwHBBTlC6tlk": {
       "uri": "spotify:track:1NmQY9XzHSVwHBBTlC6tlk",
@@ -13501,12 +13585,19 @@
         {
           "at": "2026-11-29T12:54:22.652580+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604475+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604475+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:5FCpXVj6dePAF1A93HeqwZ": {
       "uri": "spotify:track:5FCpXVj6dePAF1A93HeqwZ",
@@ -13563,12 +13654,19 @@
         {
           "at": "2026-11-29T12:54:22.664754+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604477+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604477+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:4b3FN7tBCRrkLcbN5ae4v9": {
       "uri": "spotify:track:4b3FN7tBCRrkLcbN5ae4v9",
@@ -13625,12 +13723,19 @@
         {
           "at": "2026-11-29T12:54:22.219835+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604479+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604479+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:7n5S59fN77Z1sgo57X87UB": {
       "uri": "spotify:track:7n5S59fN77Z1sgo57X87UB",
@@ -13687,12 +13792,19 @@
         {
           "at": "2026-11-29T12:54:22.701214+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604481+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604481+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:5Jpj3lCgX06bu6STIjUYKN": {
       "uri": "spotify:track:5Jpj3lCgX06bu6STIjUYKN",
@@ -13749,12 +13861,19 @@
         {
           "at": "2026-11-29T12:54:22.905452+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604483+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604483+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:0KvlvootDUnrXPdZLq57tn": {
       "uri": "spotify:track:0KvlvootDUnrXPdZLq57tn",
@@ -13811,12 +13930,19 @@
         {
           "at": "2026-11-29T12:54:22.292648+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604485+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604485+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:4TxBGpTxrNvRNhF39Dl3NQ": {
       "uri": "spotify:track:4TxBGpTxrNvRNhF39Dl3NQ",
@@ -13864,12 +13990,19 @@
         {
           "at": "2026-11-28T12:40:46.532604+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604488+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604488+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:2Iq6HhIquO7JKr0KfTNLzU": {
       "uri": "spotify:track:2Iq6HhIquO7JKr0KfTNLzU",
@@ -13926,12 +14059,19 @@
         {
           "at": "2026-11-29T12:54:22.806669+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604490+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604490+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:1mrAlj4btJnjnAlD2cSJrT": {
       "uri": "spotify:track:1mrAlj4btJnjnAlD2cSJrT",
@@ -14075,12 +14215,19 @@
         {
           "at": "2026-11-29T12:54:22.195136+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604495+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604495+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:1zNBVe8QG37iPLLQHlUS2u": {
       "uri": "spotify:track:1zNBVe8QG37iPLLQHlUS2u",
@@ -14137,12 +14284,19 @@
         {
           "at": "2026-11-29T12:54:22.329294+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604497+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604497+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:2ZRQixbe1MCJxpcO96Zj1y": {
       "uri": "spotify:track:2ZRQixbe1MCJxpcO96Zj1y",
@@ -14199,12 +14353,19 @@
         {
           "at": "2026-11-29T12:54:22.725564+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604498+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604498+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:6rVsAMC7Ry972qHIyaKtjA": {
       "uri": "spotify:track:6rVsAMC7Ry972qHIyaKtjA",
@@ -14300,12 +14461,19 @@
         {
           "at": "2026-11-29T12:54:22.365823+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604502+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604502+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:6fxSiGZCY4y2S1GYj16Hi9": {
       "uri": "spotify:track:6fxSiGZCY4y2S1GYj16Hi9",
@@ -14362,12 +14530,19 @@
         {
           "at": "2026-11-29T12:54:22.256108+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604503+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604503+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:13o809dZq6zk19lHuc4y43": {
       "uri": "spotify:track:13o809dZq6zk19lHuc4y43",
@@ -14424,12 +14599,19 @@
         {
           "at": "2026-11-29T12:54:22.893099+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604505+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604505+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:6iRtqW6oe1jSITUb5Krjb5": {
       "uri": "spotify:track:6iRtqW6oe1jSITUb5Krjb5",
@@ -14486,12 +14668,19 @@
         {
           "at": "2026-11-29T12:54:22.567570+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604507+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604507+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:700ptoNpqWqnU9H7iUGz04": {
       "uri": "spotify:track:700ptoNpqWqnU9H7iUGz04",
@@ -14596,12 +14785,19 @@
         {
           "at": "2026-11-29T12:54:22.470272+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604510+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604510+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:1pA7B5yYdhsopaWPCOKDac": {
       "uri": "spotify:track:1pA7B5yYdhsopaWPCOKDac",
@@ -14787,12 +14983,19 @@
         {
           "at": "2026-11-29T12:54:22.555456+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604517+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604517+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:4Ilw2lD6z4WBqh65vUUZUf": {
       "uri": "spotify:track:4Ilw2lD6z4WBqh65vUUZUf",
@@ -14879,12 +15082,19 @@
         {
           "at": "2026-11-29T12:54:22.317024+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604521+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604521+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:1xoZihD7GhBI5mBA3QZkYR": {
       "uri": "spotify:track:1xoZihD7GhBI5mBA3QZkYR",
@@ -14941,12 +15151,19 @@
         {
           "at": "2026-11-29T12:54:22.207556+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604523+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604523+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:5zYduVIUSgSWmv56IwBmRl": {
       "uri": "spotify:track:5zYduVIUSgSWmv56IwBmRl",
@@ -14994,12 +15211,19 @@
         {
           "at": "2026-11-29T12:54:22.713342+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604524+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604524+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:2QKLrgXNQtK2c8QbLRO3XC": {
       "uri": "spotify:track:2QKLrgXNQtK2c8QbLRO3XC",
@@ -15098,12 +15322,19 @@
         {
           "at": "2026-11-29T12:54:22.794463+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604528+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604528+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:2CamkFYDdWR4qH2uAJG1MD": {
       "uri": "spotify:track:2CamkFYDdWR4qH2uAJG1MD",
@@ -15151,12 +15382,19 @@
         {
           "at": "2026-11-29T12:54:22.868594+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604529+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604529+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:1o0mSf3ll5CbCSDl5DzWRl": {
       "uri": "spotify:track:1o0mSf3ll5CbCSDl5DzWRl",
@@ -15213,12 +15451,19 @@
         {
           "at": "2026-11-29T12:54:22.426341+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604531+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604531+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:50PyquzZ9BaBwLZZd1AuuV": {
       "uri": "spotify:track:50PyquzZ9BaBwLZZd1AuuV",
@@ -15275,12 +15520,19 @@
         {
           "at": "2026-11-29T12:54:22.438481+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604533+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604533+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:5s9CL6Py7LlbEfB9ReTdzY": {
       "uri": "spotify:track:5s9CL6Py7LlbEfB9ReTdzY",
@@ -15337,12 +15589,19 @@
         {
           "at": "2026-11-29T12:54:22.591696+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604535+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604535+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:6oyJip5XQHRqcsy6hOTqw3": {
       "uri": "spotify:track:6oyJip5XQHRqcsy6hOTqw3",
@@ -15441,12 +15700,19 @@
         {
           "at": "2026-11-29T12:54:22.531233+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604538+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604538+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:3B5GUqlFlkUNoTFJ5khCJl": {
       "uri": "spotify:track:3B5GUqlFlkUNoTFJ5khCJl",
@@ -15602,12 +15868,19 @@
         {
           "at": "2026-11-29T12:54:22.482498+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604545+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604545+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:1CLRYGKMwpi6n6rNgOgwfh": {
       "uri": "spotify:track:1CLRYGKMwpi6n6rNgOgwfh",
@@ -15904,12 +16177,19 @@
         {
           "at": "2026-11-29T12:54:22.414148+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604554+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604554+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:7i9763l5SSfOnqZ35VOcfy": {
       "uri": "spotify:track:7i9763l5SSfOnqZ35VOcfy",
@@ -16026,12 +16306,19 @@
         {
           "at": "2026-11-24T14:30:54.781904+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604560+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604560+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:5npuKs3eItAgjBOJr8jiMm": {
       "uri": "spotify:track:5npuKs3eItAgjBOJr8jiMm",
@@ -16241,12 +16528,19 @@
         {
           "at": "2026-11-29T12:54:22.353730+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604567+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604567+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:3s1BdA5PikyYgfAAiGEhMg": {
       "uri": "spotify:track:3s1BdA5PikyYgfAAiGEhMg",
@@ -16342,12 +16636,19 @@
         {
           "at": "2026-11-29T12:54:22.268318+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604570+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604570+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:0e4u0sFRGxHL4U2iFBrUvZ": {
       "uri": "spotify:track:0e4u0sFRGxHL4U2iFBrUvZ",
@@ -16395,12 +16696,19 @@
         {
           "at": "2026-11-29T12:54:22.929970+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604572+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604572+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:5hR92ZjhZsVVUPLuEJcxDf": {
       "uri": "spotify:track:5hR92ZjhZsVVUPLuEJcxDf",
@@ -16547,12 +16855,19 @@
         {
           "at": "2026-11-29T12:54:22.770173+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604579+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604579+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:2ME6yTB0bL3wFbjZPJu6z0": {
       "uri": "spotify:track:2ME6yTB0bL3wFbjZPJu6z0",
@@ -16795,12 +17110,19 @@
         {
           "at": "2026-11-29T12:54:22.917699+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604589+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604589+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:7H8mxTjF6Dhgvgx0LlhACG": {
       "uri": "spotify:track:7H8mxTjF6Dhgvgx0LlhACG",
@@ -16839,12 +17161,19 @@
         {
           "at": "2026-11-29T12:54:22.280484+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604591+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604591+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:1hqrv4RHtqRres6Szcibvv": {
       "uri": "spotify:track:1hqrv4RHtqRres6Szcibvv",
@@ -16922,12 +17251,19 @@
         {
           "at": "2026-11-29T12:54:22.880794+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604595+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604595+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:69Y6dB1U7AZ0FfDdzol6ir": {
       "uri": "spotify:track:69Y6dB1U7AZ0FfDdzol6ir",
@@ -16966,12 +17302,19 @@
         {
           "at": "2026-11-29T12:54:22.831158+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604596+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604596+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:6KociSV5Mzy4wcTvuhQYHU": {
       "uri": "spotify:track:6KociSV5Mzy4wcTvuhQYHU",
@@ -17010,12 +17353,19 @@
         {
           "at": "2026-11-29T12:54:22.628150+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604598+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604598+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:5hol7AeZaBhCTacMYAfLUX": {
       "uri": "spotify:track:5hol7AeZaBhCTacMYAfLUX",
@@ -17084,12 +17434,19 @@
         {
           "at": "2026-11-27T13:26:30.951616+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604601+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604601+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:0TlcczkVTGpinpkGJpT81L": {
       "uri": "spotify:track:0TlcczkVTGpinpkGJpT81L",
@@ -17128,12 +17485,19 @@
         {
           "at": "2026-11-29T12:54:22.341495+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604603+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604603+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:2skZSmKuBgg37tMT2JnZUn": {
       "uri": "spotify:track:2skZSmKuBgg37tMT2JnZUn",
@@ -17202,12 +17566,19 @@
         {
           "at": "2026-11-29T12:54:22.818925+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604606+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604606+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:0jqq2VYq4gNrMXutpnUjtd": {
       "uri": "spotify:track:0jqq2VYq4gNrMXutpnUjtd",
@@ -17246,12 +17617,19 @@
         {
           "at": "2026-11-29T12:54:22.676864+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604608+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604608+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:1TEL6MlSSVLSdhOSddidlJ": {
       "uri": "spotify:track:1TEL6MlSSVLSdhOSddidlJ",
@@ -17458,12 +17836,19 @@
         {
           "at": "2026-11-29T12:54:22.458028+00:00",
           "reason": "curator_rotation"
+        },
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
         }
       ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604618+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604618+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:3LDNcikQd7Zui9gJCISTtR": {
       "uri": "spotify:track:3LDNcikQd7Zui9gJCISTtR",
@@ -17574,11 +17959,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604624+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604624+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:5XhuPA2XvYOeYJ8Lwn2Dnx": {
       "uri": "spotify:track:5XhuPA2XvYOeYJ8Lwn2Dnx",
@@ -17599,11 +17992,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604626+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604626+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:0aHMT9dIdPDz094fc37Xq0": {
       "uri": "spotify:track:0aHMT9dIdPDz094fc37Xq0",
@@ -17624,11 +18025,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604627+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604627+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:3zhnWxM7euo1GiDunIslYb": {
       "uri": "spotify:track:3zhnWxM7euo1GiDunIslYb",
@@ -17649,11 +18058,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604629+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604629+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:5tf8NV1rHghYymjIqeKMus": {
       "uri": "spotify:track:5tf8NV1rHghYymjIqeKMus",
@@ -17674,11 +18091,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "2026-12-16T10:27:59.427755+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-11-30T14:49:51.250016+00:00"
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-11-30T14:49:51.280369+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604631+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604631+00:00",
+      "last_removed_at": "2026-12-16T10:27:59.427755+00:00"
     },
     "spotify:track:6K4t31amVTZDgR3sKmwUJJ": {
       "uri": "spotify:track:6K4t31amVTZDgR3sKmwUJJ",
@@ -17749,11 +18174,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "unknown",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": null
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-12-16T10:28:20.226519+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604638+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604638+00:00",
+      "last_removed_at": "unknown"
     },
     "spotify:track:0qM45zLz3KgE14Tr4j8cjO": {
       "uri": "spotify:track:0qM45zLz3KgE14Tr4j8cjO",
@@ -17799,11 +18232,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "unknown",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": null
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-12-16T10:28:20.226519+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604641+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604641+00:00",
+      "last_removed_at": "unknown"
     },
     "spotify:track:2W1bWV7CpqITZHt5bKbqU6": {
       "uri": "spotify:track:2W1bWV7CpqITZHt5bKbqU6",
@@ -17899,11 +18340,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "unknown",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": null
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-12-16T10:28:20.226519+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604648+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604648+00:00",
+      "last_removed_at": "unknown"
     },
     "spotify:track:0EuCroyg7R2aG2lATcylA0": {
       "uri": "spotify:track:0EuCroyg7R2aG2lATcylA0",
@@ -17924,11 +18373,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "unknown",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": null
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-12-16T10:28:20.226519+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604650+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604650+00:00",
+      "last_removed_at": "unknown"
     },
     "spotify:track:7r1uHY2CYWQ6kzxP4FGBA1": {
       "uri": "spotify:track:7r1uHY2CYWQ6kzxP4FGBA1",
@@ -17999,11 +18456,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "unknown",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": null
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-12-16T10:28:20.226519+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604656+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604656+00:00",
+      "last_removed_at": "unknown"
     },
     "spotify:track:6P8rBeOxn0ervew8cr0jcD": {
       "uri": "spotify:track:6P8rBeOxn0ervew8cr0jcD",
@@ -18024,11 +18489,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "unknown",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": null
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-12-16T10:28:20.226519+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-16T10:28:21.604657+00:00"
+      "lastfm_observed_at": "2026-12-16T10:28:21.604657+00:00",
+      "last_removed_at": "unknown"
     },
     "spotify:track:1yjY7rpaAQvKwpdUliHx0d": {
       "uri": "spotify:track:1yjY7rpaAQvKwpdUliHx0d",
@@ -19194,5 +19667,5 @@
       "file_present": false
     }
   },
-  "updated_at": "2026-12-16T10:28:21.604738+00:00"
+  "updated_at": "2026-12-16T17:26:14.978379+00:00"
 }
