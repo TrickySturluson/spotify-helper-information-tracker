@@ -9,6 +9,7 @@ import json
 import math
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import defaultdict
@@ -31,6 +32,8 @@ TARGET_SIZE = 30
 MIN_MATCHES = 20
 SEED_ARTISTS = 24
 SIMILAR_PER_SEED = 20
+# Last.fm asks API clients to avoid sustained bursts of several requests per second.
+LASTFM_REQUEST_INTERVAL_SECONDS = 1.1
 DISCOVERY_ARTISTS = 300
 DAILY_INITIAL_ARTIST_BATCH = 80
 TRACKS_PER_ARTIST = 10
@@ -114,8 +117,33 @@ def _lastfm_similar(seed, api_key, limit=SIMILAR_PER_SEED):
         LASTFM_URL + "?" + urllib.parse.urlencode(params),
         headers={"User-Agent": "TrickyLastFM/1.0 (discovery curator)"},
     )
-    with urllib.request.urlopen(request, timeout=25) as response:
-        payload = json.loads(response.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(request, timeout=25) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as error:
+        # Last.fm errors used to escape as an unlabelled urllib exception,
+        # making scheduled Daily failures indistinguishable from Spotify 403s.
+        # Keep diagnostics provider-specific without ever echoing the request URL
+        # (which contains the API key) or arbitrary response fields.
+        provider_code = None
+        provider_message = None
+        try:
+            error_payload = json.loads(error.read().decode("utf-8", errors="replace"))
+            if isinstance(error_payload, dict):
+                raw_code = error_payload.get("error")
+                if isinstance(raw_code, (int, str)) and str(raw_code).isdigit():
+                    provider_code = str(raw_code)
+                raw_message = error_payload.get("message")
+                if isinstance(raw_message, str):
+                    provider_message = " ".join(raw_message.split())[:160]
+        except (TypeError, ValueError, UnicodeDecodeError):
+            pass
+        detail = f"Last.fm error {provider_code}" if provider_code else "provider error body unavailable"
+        if provider_message:
+            detail += f": {provider_message}"
+        raise RuntimeError(
+            f"Last.fm similar-artist lookup failed (HTTP {error.code}; {detail})."
+        ) from None
     if "error" in payload:
         raise RuntimeError("Last.fm similar-artist lookup failed: " + str(payload.get("message", payload["error"])))
     rows = (payload.get("similarartists") or {}).get("artist") or []
@@ -169,7 +197,7 @@ def discover_similar_artists(profiles, api_key, today=None, seed_limit=SEED_ARTI
             if previous is None or match > previous:
                 evidence["matches"][seed_name] = match
             evidence["seed_strength"] = max(evidence["seed_strength"], seed_strength)
-        time.sleep(0.18)
+        time.sleep(LASTFM_REQUEST_INTERVAL_SECONDS)
 
     ranked = []
     for evidence in found.values():
