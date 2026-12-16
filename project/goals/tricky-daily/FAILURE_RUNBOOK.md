@@ -16,13 +16,17 @@ Verified GitHub Actions evidence:
 - Both failed in the `Cycle Tricky Daily` step with only `HTTP Error 403: Forbidden`.
 - Neither failure reached a verified playlist update. Do not count either as a successful cycle.
 
-### Working diagnosis (not yet conclusively confirmed)
+### Confirmed root cause and remediation
 
-The maintained Spotify client in `scripts/spotify/spotify_playlist_manager.py` catches Spotify `urllib.error.HTTPError` responses and converts them into provider/method-specific `ManagerError` messages. By contrast, `scripts/spotify/spotify_discovery.py::_lastfm_similar()` calls Last.fm directly with `urllib.request.urlopen()` and, on current main at the time of this investigation, allowed raw `HTTPError` exceptions to escape. The Daily recommendation builder calls this similarity lookup.
+The December 16 retry [#49691320561, attempt 2](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49691320561) captured the provider response:
 
-Therefore the generic raw urllib 403 strongly points to the direct Last.fm similarity request, rather than the broker token step or a normal Spotify API request. The actual Last.fm response body/code was not captured in the failed runs, so this is a strong working diagnosis, not proof of the exact Last.fm cause. Do not assume the 403 means an invalid API key, rate limit, IP block, or any particular Last.fm error code.
+`Last.fm error 33: Pro Required — The owner of this API key must have an active Pro subscription to call this method.`
 
-The original diagnostic branch `fix/daily-lastfm-http-diagnostics-2026-12-16` / draft PR [#213](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/213) is preserved but stale. The diagnostic and pacing implementation was published directly to main in commit [6eb0077f8eab46c5ddec5f8c965279a2fae2944b](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/6eb0077f8eab46c5ddec5f8c965279a2fae2944b). Main read-back confirmed both source and test files. The exact same contents passed PR-head CI on commit `36dd983f0843aedf45dfa36cc59141e4a52e3e32`: Daily curator tests #49769868373, Mobile Auth Broker Tests #49769868292, and public security scan #49769868278 all passed. Post-push mainline Daily curator tests #49770385455 passed on commit `6eb0077f8eab46c5ddec5f8c965279a2fae2944b`; the corresponding public security scan #49770385311 also passed. Both required mainline checks on the direct implementation commit are green. PR #214 remains open/draft as an audit trail and was not merged; PR #213 remains preserved as stale historical draft. No live cycle was dispatched.
+This is a permanent product-access restriction, not Spotify authentication, a bad key, or a rate-limit condition. Last.fm's December 2026 API policy now restricts non-scrobbling read methods for non-Pro key owners. The failing method was `artist.getSimilar`. Do not try to evade this restriction by rotating keys or repeatedly retrying.
+
+**Remediation in progress:** Daily is being moved off live Last.fm similar-artist requests. Its discovery candidates will instead come from Spotify's documented Search `genre` filter, with genre affinity derived locally from the committed SHIT artist-profile/listening library. This preserves Spotify as the catalogue/playability resolver and removes the Last.fm Pro dependency from the scheduled Daily workflow. The old Last.fm similarity path remains available only to non-Daily/general discovery callers that explicitly use it.
+
+The fallback must not silently publish low-quality or incomplete results. It still has to produce exactly 60 valid unique Spotify track URIs, respect exact playlist removals/whitelists, preserve artist-diversity behavior, stage and back up before mutation, and pass independent Spotify read-back. If the local genre profile or Spotify search cannot produce a valid 60-track set, fail closed and leave the playlist unchanged.
 
 ### Request-rate finding
 
@@ -56,7 +60,7 @@ Read-only live preflight [#49730221691](https://github.com/TrickySturluson/spoti
 
 ## Safe fallback and fail-closed policy
 
-- Current Daily recommendation generation requires Last.fm similarity data unless an explicit similar-artist result set is supplied. Do not simply swallow a Last.fm 403 and continue with an empty candidate pool.
+- Daily recommendation generation must use the local genre-derived Spotify Search path and must not call Last.fm. Non-Daily discovery may retain its explicit legacy Last.fm path. Do not swallow provider errors or continue with an empty candidate pool.
 - Any fallback must be deliberately designed and tested (for example, a bounded, freshness-aware cached similarity set with provenance and expiry). It must still satisfy exact 60-track count, valid/unique Spotify track URIs, exclusion/whitelist rules, and minimum quality requirements.
 - If a safe fallback cannot produce a valid set, fail closed and leave the live playlist untouched. Never publish a degraded or incomplete set silently.
 - Never bypass blacklist/removal controls, artist/track uniqueness, staging, backup, same-day idempotency, lock/authorization, or post-write read-back.
@@ -79,3 +83,12 @@ Read-only live preflight [#49730221691](https://github.com/TrickySturluson/spoti
 - [ ] Update this runbook and ACTIONS with the diagnosis and repeatable fix.
 - [ ] Keep live playlist writes separately gated until explicitly authorized.
 - [ ] Never report the system fixed based only on CI or an automation run completing.
+
+
+## 2026-12-16 — Last.fm Pro restriction identified; Daily migration to local genre discovery
+
+- Retry [#49691320561 attempt 2](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49691320561) completed with Last.fm error 33 (Pro Required) from `artist.getSimilar`. Spotify broker token and credential validation passed; the cycle failed before playlist mutation.
+- Root cause is a Last.fm product-access policy change, not Spotify reauthorization or request pacing.
+- Daily replacement design: derive weighted genre queries from committed matched artist profiles; query Spotify Search using its documented `genre` field filter; rank returned tracks with local track familiarity, liked status, playlist-local feedback, lyric/trend context, and artist diversity. No live Last.fm calls or Last.fm API secret are required by the Daily workflow.
+- Keep the existing exact 60-track validation, hard exact-removal exclusions, staged write/backup, idempotency, state/audit, and complete Spotify read-back requirements.
+- Verification required before considering this complete: focused and full CI on exact commit; a safe production run only with owner authorization; exactly 60 valid unique tracks; persisted state/audit; independent Spotify read-back.
