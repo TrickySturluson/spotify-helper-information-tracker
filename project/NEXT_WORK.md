@@ -8,7 +8,7 @@
 
 **Operational boundary:** no live Spotify/Last.fm calls or writes, playlist writes, deployments, credential changes, purchases, or other external side effects without separate explicit operational authorization. Compliance code/workflow changes do not require that separate approval.
 
-**P1 — Tricky Daily compliant core and reliability.** Jockey owns Daily's compliance redesign, reliability diagnosis and compliant minimum viable replacement. Keep live provider validation separate from repository implementation.
+**P1 — Tricky Daily policy redesign and remaining reliability.** Jockey has already replaced the Last.fm Pro-blocked similarity call with local genre-weighted discovery; the current roadmap records passing tests and a verified live rotation, plus an unintended duplicate same-day rotation contained by resetting the trigger to verify-only. The remaining P1 is to assess Daily's Spotify policy exposure (agent/assistant classification, persistent Spotify Content, scheduled API use) and design/implement the compliant minimum. No further live cycle without separate explicit operational authorization.
 
 **P2 — Contained feature delivery.** Boots may autonomously build useful, reversible, self-contained features in its own lane and push directly to main after tests. Any feature that may affect another feature, shared contract/process, provider behavior, user data, security, or production operation must first ask the owner "Can we do this work?" with an impact map and rollback. Do not let safe independent features stall behind compliance research.
 
