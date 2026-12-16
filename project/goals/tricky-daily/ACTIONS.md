@@ -283,3 +283,13 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - Earlier scheduled deliveries [#49678606446](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49678606446) and [#49681867115](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49681867115) ended green only because the gate rejected the wrong-offset `0 4` / `15 4` crons; token acquisition and Cycle Tricky Daily were skipped. Do not count them as rotations.
 - This confirms the raw 403 persisted on December 16, not just December 14. The strong working diagnosis remains the direct Last.fm similarity lookup, with 0.18-second pacing a plausible contributing risk. Exact provider error code/body remains unavailable.
 - Updated FAILURE_RUNBOOK.md with these four classes of scheduled evidence and clarified the distinction between gate no-op and successful cycle. No production workflow was dispatched by this investigation.
+
+
+## 2026-12-16 — Last.fm diagnostics and pacing published directly to main
+
+- After exact-head CI passed on the fresh current-main PR branch, the bounded two-file implementation was published atomically to main under the controlled direct-to-main authorization.
+- Main commit: [6eb0077f8eab46c5ddec5f8c965279a2fae2944b](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/6eb0077f8eab46c5ddec5f8c965279a2fae2944b). It updates `scripts/spotify/spotify_discovery.py` and `tests/test_spotify_discovery.py`.
+- Read-back confirmed the main source contains provider-specific Last.fm HTTPError diagnostics and 1.1-second pacing; the main test file contains the diagnostics/redaction and pacing regression tests.
+- The exact same source/test contents passed on PR-head commit `36dd983f0843aedf45dfa36cc59141e4a52e3e32`: Daily curator tests #49769868373, Mobile Auth Broker Tests #49769868292, and public security scan #49769868278 all succeeded.
+- No new main-push workflow runs were visible for commit #6eb0077 at the time of verification. Do not claim post-push mainline CI passed until observed. PR #214 remains open/draft as an audit trail; PR #213 remains preserved stale history. Neither was merged.
+- This improves diagnostics and future request pacing; it does not prove an already-suspended Last.fm key is restored or that the live Daily cycle now succeeds. No production workflow was dispatched and no Spotify/Last.fm write or playlist mutation occurred.
