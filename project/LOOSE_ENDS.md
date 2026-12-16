@@ -345,3 +345,10 @@ For every item, record status as **not started / in progress / blocked / ready f
 - **Data:** Booze has 3 removal records; none match the 15-track batch already added. That earlier batch was resolved before this guard existed; no retroactive filtering claim.
 - **Status:** ready for verification; CI runs #41415718003/#41415724736/#41415730381 pending at last check. Next: inspect final CI, then use a fresh read-only preview to verify live feedback counts.
 
+
+
+## 2026-12-16 — Spotify compliance and repository visibility
+
+- **Owner decision required:** GitHub repository is public while workflows/source indicate persistent Spotify-derived playlist snapshots/catalogues, backups, feedback state and Spotify-linked Library/playability records. Should the repository be made private immediately as a containment measure? Evidence: project/goals/spotify-policy-compliance/POLICY_MATRIX.md and issue #219. No records were opened; no visibility change made.
+- **Compliance implementation:** owner has granted standing authority for necessary cross-cutting repository/code/workflow changes. Workers should continue implementation and policy research without waiting for another approval solely because compliance changes span workstreams. Separate live provider operations and playlist writes remain gated.
+- **Policy deadline:** Spotify Developer Policy/Terms effective 2027-01-07 for existing apps. Do not claim compliance until feature/data/workflow inventory, compliant replacements, and external clarifications are complete.
