@@ -354,3 +354,12 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - **Independent read-back:** after-snapshot `playlist_backups/20261216T102443645832Z_4yUVHSMQySfWeEowfIMcx7.json` has 60 items, 60 unique URIs, and 60 distinct primary artists. Ordered URIs exactly match the staged production target and differ from the pre-write snapshot. State is `completed`; audit event `daily_cycle_completed` is persisted. All 60 prior tracks were rotated out neutrally; no blacklisted tracks were included.
 - **Description:** `Today's detour starts here.` was read back from Spotify.
 - **Trigger safety:** the manual test trigger has been restored to `verify-only`. No further production cycle should run without a new explicit owner request.
+
+
+## 2026-12-16 — Duplicate same-day rotation incident and trigger reset
+
+- **Unexpected second run:** [#49774955537](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49774955537) performed a second full 60-track rotation after the first successful run. This was unintended.
+- **Cause:** a documentation commit was constructed from an outdated repository tree and inadvertently restored the manual trigger file to `action: cycle` while also rolling back the just-written Daily state/snapshot files. The resulting push launched another production cycle. This was an operator-side stale-tree publication error, not a defect in the local-genre discovery code.
+- **Second-run verification:** its production stage was `assistant_data/spotify/staging/tricky_daily/2026-12-16-49774955537.json`; its after-snapshot was `playlist_backups/20261216T102818313918Z_4yUVHSMQySfWeEowfIMcx7.json`. The after-snapshot contains 60 items, 60 unique URIs, 60 distinct primary artists, and exactly matches the stage target in order. Audit event `daily_cycle_completed` records 60 tracks rotated out neutrally; all 57 Spotify requests returned HTTP 200.
+- **Containment:** manual trigger was reset again in commit [3610bfd](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/3610bfd50756d5707995c9eb9a913b058b293556) to `verify-only`. Current main state records `daily_cycle.status=completed` for 2026-12-16 and points to the latest after-snapshot.
+- **Policy:** do not create commits from stale tree SHAs. For any further documentation update, fetch the current main ref/tree immediately before editing and use a compare-and-swap update. No more production rotations without a fresh explicit owner request.
