@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T02:15:50.594039+00:00",
+  "generated_at": "2026-12-16T02:22:13.617803+00:00",
   "playlists": {
     "total": 64,
     "accessible": 64,
@@ -9,8 +9,8 @@
     "item_count_mismatches": []
   },
   "index": {
-    "unique_tracks": 9723,
-    "unique_artists": 6224
+    "unique_tracks": 9676,
+    "unique_artists": 6199
   },
   "daily_feedback": {
     "tracks_observed": 464,
@@ -20,12 +20,12 @@
       "reason": "segment_file_missing",
       "segment_count": 0,
       "latest_segment_at": null,
-      "observed_at": "2026-12-13T23:48:12.982730+00:00",
+      "observed_at": "2026-12-15T05:07:26.434519+00:00",
       "file_present": false
     },
     "lastfm_status": "available",
     "liked_songs_status": "observed",
-    "updated_at": "2026-12-13T23:48:13.711969+00:00",
+    "updated_at": "2026-12-15T05:07:27.209784+00:00",
     "segments_file_in_sync_environment": false
   },
   "overall_status": "ok"
