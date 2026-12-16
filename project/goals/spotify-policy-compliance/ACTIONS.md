@@ -32,3 +32,15 @@
 - Immediate run requests were accepted as inline runs, not background executions. The next scheduled worker runs remain enabled; do not report the deep dive complete until their actual deliverables are inspected.
 - Reporting phase boundary: no data deletion/migration, workflow disabling, playlist changes, live provider calls/writes, deployment or credential changes as part of the report.
 - Status: initial evidence captured; trio technical reports and independent review pending.
+
+
+## 2026-12-16 — Buddy independent clause-level review
+
+- Independently checked the live official [Spotify Developer Policy](https://developer.spotify.com/policy) and [Developer Terms](https://developer.spotify.com/terms), rather than relying only on the initial internal summary.
+- Confirmed exact Policy anchors: III.3 agent/assistant prohibition; III.9 narrow transfer allowance for a user's personal data or own-playlist metadata; III.13 prohibition on analysis of Spotify Content/Service for derived metrics/functionality/profiles; III.14 automated access/collection and AI ingestion; VI.3 “Wrapped” trademark restriction.
+- Confirmed Terms anchors: II definition of Spotify Content; III.1.1 conditional private-personal-use license; IV.2.1 automated means/AI restrictions; IV.3.1 persistent storage and prompt deletion; V.7–8 Personal Data necessity and five-day disconnect deletion.
+- Corrected the provisional report: own-playlist archive status is **CLARIFICATION REQUIRED** rather than prematurely “no route”; split Last.fm historical analytics from Spotify-derived analytics, so the explicit III.13 blocker is not conflated with recoverable independent analytics.
+- Considered local-only processing, user-exported Spotify data and private personal use as candidate routes; none removes the III.13 analysis restriction for Spotify-derived analytics. No blanket private/local/user-triggered exception was found in the published text.
+- Added targeted written questions for Spotify on III.3, III.9 + IV.3.1, III.13, III.14 and immediate-operation state retention.
+- Jockey's and Boots' current technical reports are still pending at this checkpoint. The integrated report remains provisional until both live deliverables are independently reviewed.
+- No Spotify/Last.fm calls, playlist writes, workflow dispatches, data changes, runtime changes or deployments were performed.
