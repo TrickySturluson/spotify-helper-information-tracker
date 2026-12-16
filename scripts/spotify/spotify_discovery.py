@@ -36,6 +36,9 @@ SIMILAR_PER_SEED = 20
 LASTFM_REQUEST_INTERVAL_SECONDS = 1.1
 DISCOVERY_ARTISTS = 300
 DAILY_INITIAL_ARTIST_BATCH = 80
+DAILY_GENRE_QUERY_LIMIT = 16
+DAILY_GENRE_BATCH_SIZE = 4
+DAILY_GENRE_TRACK_LIMIT = 50
 TRACKS_PER_ARTIST = 10
 
 
@@ -225,6 +228,89 @@ def discover_similar_artists(profiles, api_key, today=None, seed_limit=SEED_ARTI
             -row["raw_similarity"], norm(row["artist"]),
         ),
     )[:DISCOVERY_ARTISTS]
+
+
+def discover_daily_genre_queries(profiles, limit=DAILY_GENRE_QUERY_LIMIT):
+    """Rank Spotify-searchable genres from the committed listening-derived artist profiles.
+
+    This is deliberately local-only: it reads the existing SHIT library and makes
+    no Last.fm calls. Genre weights are logarithmically weighted by artist plays,
+    and near-duplicate labels are suppressed to keep the query set diverse.
+    """
+    weights = defaultdict(float)
+    contributors = defaultdict(set)
+    labels = {}
+    for profile in (profiles or {}).values():
+        if not isinstance(profile, dict) or profile.get("status") != "matched":
+            continue
+        artist = norm(profile.get("artist") or profile.get("name"))
+        if not artist:
+            continue
+        strength = math.log1p(max(0, int(profile.get("plays") or 0)))
+        for raw_genre in (profile.get("genres") or [])[:8]:
+            genre = " ".join(str(raw_genre or "").split()).strip()
+            key = norm(genre)
+            if len(key) < 3:
+                continue
+            labels.setdefault(key, genre)
+            weights[key] += strength
+            contributors[key].add(artist)
+
+    ranked = sorted(weights, key=lambda key: (-weights[key], key))
+    if not ranked:
+        return []
+    maximum = max(weights.values()) or 1.0
+    selected = []
+    selected_tokens = []
+    for key in ranked:
+        tokens = set(key.split())
+        if any(
+            len(tokens & existing) / max(1, len(tokens | existing)) >= 0.5
+            for existing in selected_tokens
+        ):
+            continue
+        selected_tokens.append(tokens)
+        selected.append({
+            "genre": labels[key],
+            "similarity": round(0.5 + 0.5 * weights[key] / maximum, 6),
+            "supporting_seeds": min(5, len(contributors[key])),
+            "supporting_artists": len(contributors[key]),
+        })
+        if len(selected) >= max(1, int(limit)):
+            break
+    return selected
+
+
+def iter_daily_genre_batches(genre_rows, batch_size=DAILY_GENRE_BATCH_SIZE):
+    """Yield bounded genre-search batches, expanding only when more artists are needed."""
+    rows = list(genre_rows or [])
+    size = max(1, int(batch_size))
+    for start in range(0, len(rows), size):
+        yield rows[start:start + size]
+
+
+def spotify_genre_tracks(sp, genre, limit=DAILY_GENRE_TRACK_LIMIT, offset=0):
+    """Search Spotify tracks using its documented genre field filter."""
+    query = f'genre:"{genre}"'
+    endpoint = "/search?" + urllib.parse.urlencode({
+        "type": "track", "limit": limit, "offset": offset, "q": query,
+    })
+    for attempt in range(3):
+        try:
+            response = sp.call("GET", endpoint)
+            return ((response or {}).get("tracks") or {}).get("items") or []
+        except Exception as error:
+            message = str(error)
+            if any(code in message for code in ("HTTP 401", "HTTP 403", "HTTP 429")):
+                raise
+            transient = (
+                any(code in message for code in ("HTTP 500", "HTTP 502", "HTTP 503", "HTTP 504"))
+                or isinstance(error, (TimeoutError, ConnectionError, urllib.error.URLError))
+            )
+            if not transient or attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
+    return []
 
 
 def liked_track_keys(sp):
@@ -644,8 +730,9 @@ def build_discovery_recommendations(
 ):
     today = today or date.today()
     api_key = api_key or __import__("os").environ.get("LASTFM_API_KEY")
-    if not api_key and similar_artist_rows is None:
-        raise RuntimeError("LASTFM_API_KEY is required for similar-artist discovery.")
+    is_daily = playlist_id == "4yUVHSMQySfWeEowfIMcx7"
+    if not is_daily and not api_key and similar_artist_rows is None:
+        raise RuntimeError("LASTFM_API_KEY is required for non-Daily similar-artist discovery.")
     if not profiles_path.is_file() or not features_path.is_file():
         raise RuntimeError("Music artist profiles or track familiarity features are missing.")
     profiles = json.loads(profiles_path.read_text(encoding="utf-8"))
@@ -657,7 +744,6 @@ def build_discovery_recommendations(
     # Daily receives user-wide momentum as a soft signal, never a fixed mood target.
     trends_report = {}
     trends_path = Path("assistant_data/spotify/listening_trends.json")
-    is_daily = playlist_id == "4yUVHSMQySfWeEowfIMcx7"
     if is_daily and trends_path.is_file():
         try:
             trends_report = json.loads(trends_path.read_text(encoding="utf-8"))
@@ -673,8 +759,89 @@ def build_discovery_recommendations(
     existing_uris = {row.get("uri") for row in playlist_items if row.get("uri")}
     if liked_keys is None:
         liked_keys = liked_track_keys(sp)
-    similar = similar_artist_rows if similar_artist_rows is not None else discover_similar_artists(profiles, api_key, today)
+    similar = (
+        similar_artist_rows if similar_artist_rows is not None
+        else (discover_similar_artists(profiles, api_key, today) if not is_daily else [])
+    )
+    daily_genres = discover_daily_genre_queries(profiles) if is_daily else []
+    if is_daily and not daily_genres:
+        raise RuntimeError("No usable local artist genres are available for Daily discovery; playlist was not changed.")
     candidates = {}
+
+    def add_candidate_track(track, artist_row, artist_tags=None):
+        artists = track.get("artists") or []
+        if not track.get("name") or not artists:
+            return
+        artist = artists[0].get("name") or ""
+        if not artist:
+            return
+        uri = track.get("uri")
+        if not isinstance(uri, str) or not uri.startswith("spotify:track:") or uri in existing_uris:
+            return
+        if is_playlist_candidate_blocked(artist, track["name"], uri, feedback):
+            return
+        key = track_key(artist, track["name"])
+        similarity = float(artist_row.get("similarity") or 0.0)
+        score, plays, last, is_liked = candidate_score(
+            track, similarity, familiarity, liked_keys, today, feedback
+        )
+        lyric_analysis = (track_metadata.get((intelligence.track_norm(artist), intelligence.track_norm(track["name"])), {}) or {}).get("lyric_analysis") or {}
+        theme_affinity = lyric_theme_affinity(lyric_analysis, playlist_theme_counts)
+        profile_tags = artist_tags
+        if profile_tags is None:
+            profile_tags = next((
+                listening_trends.tags_of(profile) for profile in profiles.values()
+                if isinstance(profile, dict)
+                and norm(profile.get("artist") or profile.get("name")) == norm(artist)
+            ), [])
+        trend_affinity, trend_confidence, trend_reasons = (
+            listening_trends.candidate_affinity(artist, trends_report, profile_tags)
+            if is_daily and trends_report.get("coverage", {}).get("status") == "available"
+            else (0.0, "low", [])
+        )
+        if is_daily:
+            if trend_confidence in ("medium", "high"):
+                score += 0.03 * trend_affinity
+        else:
+            score += 0.06 * theme_affinity
+        row = {
+            "uri": uri, "artist": artist, "track": track["name"],
+            "plays": plays, "last_scrobble": last, "score": round(score, 6),
+            "lyric_theme_affinity": None if is_daily else theme_affinity,
+            "daily_trend_affinity": trend_affinity if is_daily else None,
+            "daily_trend_confidence": trend_confidence if is_daily else None,
+            "lyric_themes": sorted((lyric_analysis.get("themes") or {}).keys()),
+            "lyric_horror_relevance": lyric_analysis.get("horror_relevance"),
+            "lyric_assessment": lyric_analysis.get("assessment"),
+            "lyric_source_count": lyric_analysis.get("source_count", 0),
+            "similarity": similarity,
+            "supporting_seeds": artist_row.get("supporting_seeds", 0),
+            "supporting_genres": artist_row.get("supporting_genres", 0),
+            "discovery_genres": artist_row.get("genres", []),
+            "liked": is_liked,
+            "tier": "discovery" if plays == 0 else ("rediscovery" if plays <= 2 else "familiar"),
+            "popularity": track.get("popularity"),
+            "positive_artist_count": feedback.get("positive_artists", {}).get(norm(artist), 0),
+            "removed_artist_count": feedback.get("negative_artists", {}).get(norm(artist), 0),
+            "removed_exact": False,
+            "whitelisted": key in feedback.get("positive_keys", set()) or uri in feedback.get("positive_uris", set()),
+            "positive_exact": key in feedback.get("positive_keys", set()) or uri in feedback.get("positive_uris", set()),
+        }
+        row["confidence"] = intelligence.recommendation_confidence(
+            row["similarity"], row["supporting_seeds"]
+        )
+        row["why"] = intelligence.recommendation_reasons(row)
+        if is_daily and artist_tags:
+            row["why"].insert(0, "matches your listening-derived genres: " + ", ".join(artist_tags[:2]))
+            row["why"] = row["why"][:4]
+        if is_daily and trend_reasons:
+            row["why"].insert(0, trend_reasons[0])
+            row["why"] = row["why"][:4]
+        elif not is_daily and theme_affinity >= 0.2:
+            row["why"].insert(0, "lyrics share themes with this playlist")
+            row["why"] = row["why"][:4]
+        if uri not in candidates or row["score"] > candidates[uri]["score"]:
+            candidates[uri] = row
 
     def collect_artist_candidates(artist_rows, offset=0):
         """Search one Spotify catalogue page per artist and merge scored tracks."""
@@ -688,93 +855,74 @@ def build_discovery_recommendations(
                 continue
             for track in items:
                 artists = track.get("artists") or []
-                if not track.get("name") or not artists or norm(artists[0].get("name")) != norm(artist):
+                if not artists or norm(artists[0].get("name")) != norm(artist):
                     continue
-                uri = track.get("uri")
-                if not isinstance(uri, str) or not uri.startswith("spotify:track:") or uri in existing_uris:
-                    continue
-                if is_playlist_candidate_blocked(artist, track["name"], uri, feedback):
-                    continue
-                key = track_key(artist, track["name"])
-                score, plays, last, is_liked = candidate_score(
-                    track, artist_row["similarity"], familiarity, liked_keys, today, feedback
-                )
-                lyric_analysis = (track_metadata.get((intelligence.track_norm(artist), intelligence.track_norm(track["name"])), {}) or {}).get("lyric_analysis") or {}
-                theme_affinity = lyric_theme_affinity(lyric_analysis, playlist_theme_counts)
-                trend_affinity, trend_confidence, trend_reasons = (
-                    listening_trends.candidate_affinity(
-                        artist, trends_report,
-                        next((listening_trends.tags_of(profile) for profile in profiles.values()
-                              if isinstance(profile, dict)
-                              and norm(profile.get("artist") or profile.get("name")) == norm(artist)), []),
-                    )
-                    if is_daily and trends_report.get("coverage", {}).get("status") == "available"
-                    else (0.0, "low", [])
-                )
-                if is_daily:
-                    if trend_confidence in ("medium", "high"):
-                        score += 0.03 * trend_affinity
-                else:
-                    score += 0.06 * theme_affinity
-                row = {
-                    "uri": uri, "artist": artist, "track": track["name"],
-                    "plays": plays, "last_scrobble": last, "score": round(score, 6),
-                    "lyric_theme_affinity": None if is_daily else theme_affinity,
-                    "daily_trend_affinity": trend_affinity if is_daily else None,
-                    "daily_trend_confidence": trend_confidence if is_daily else None,
-                    "lyric_themes": sorted((lyric_analysis.get("themes") or {}).keys()),
-                    "lyric_horror_relevance": lyric_analysis.get("horror_relevance"),
-                    "lyric_assessment": lyric_analysis.get("assessment"),
-                    "lyric_source_count": lyric_analysis.get("source_count", 0),
-                    "similarity": artist_row["similarity"],
-                    "supporting_seeds": artist_row.get("supporting_seeds", 0),
-                    "liked": is_liked,
-                    "tier": "discovery" if plays == 0 else ("rediscovery" if plays <= 2 else "familiar"),
-                    "popularity": track.get("popularity"),
-                    "positive_artist_count": feedback.get("positive_artists", {}).get(norm(artist), 0),
-                    "removed_artist_count": feedback.get("negative_artists", {}).get(norm(artist), 0),
-                    "removed_exact": False,
-                    "whitelisted": key in feedback.get("positive_keys", set()) or uri in feedback.get("positive_uris", set()),
-                    "positive_exact": key in feedback.get("positive_keys", set()) or uri in feedback.get("positive_uris", set()),
-                }
-                row["confidence"] = intelligence.recommendation_confidence(
-                    row["similarity"], row["supporting_seeds"]
-                )
-                row["why"] = intelligence.recommendation_reasons(row)
-                if is_daily and trend_reasons:
-                    row["why"].insert(0, trend_reasons[0])
-                    row["why"] = row["why"][:4]
-                elif not is_daily and theme_affinity >= 0.2:
-                    row["why"].insert(0, "lyrics share themes with this playlist")
-                    row["why"] = row["why"][:4]
-                if uri not in candidates or row["score"] > candidates[uri]["score"]:
-                    candidates[uri] = row
+                add_candidate_track(track, artist_row)
             time.sleep(0.08)
+
+    def collect_daily_genre_candidates(genre_rows, offset=0):
+        """Search local taste-derived genres and merge Spotify track results by artist/URI."""
+        artist_evidence = {}
+        track_rows = {}
+        for genre_row in genre_rows:
+            genre = genre_row["genre"]
+            try:
+                items = spotify_genre_tracks(sp, genre, offset=offset)
+            except Exception:
+                # A provider/auth/quota error must fail closed; do not disguise it
+                # as a missing genre or silently fall back to Last.fm.
+                raise
+            for track in items:
+                artists = track.get("artists") or []
+                if not track.get("name") or not artists:
+                    continue
+                artist = artists[0].get("name") or ""
+                uri = track.get("uri")
+                if not artist or not isinstance(uri, str) or not uri.startswith("spotify:track:"):
+                    continue
+                evidence = artist_evidence.setdefault(norm(artist), {
+                    "artist": artist, "genres": set(), "scores": [],
+                })
+                evidence["genres"].add(genre)
+                evidence["scores"].append(float(genre_row.get("similarity") or 0.0))
+                track_rows[uri] = track
+        for track in track_rows.values():
+            artist = (track.get("artists") or [{}])[0].get("name") or ""
+            evidence = artist_evidence.get(norm(artist), {})
+            scores = evidence.get("scores") or [0.0]
+            best = max(scores)
+            similarity = 0.7 * best + 0.3 * (sum(scores) / len(scores))
+            genres = sorted(evidence.get("genres") or [])
+            add_candidate_track(track, {
+                "artist": artist,
+                "similarity": round(similarity, 6),
+                "supporting_seeds": 0,
+                "supporting_genres": len(genres),
+                "genres": genres,
+            }, artist_tags=genres)
 
     fallback_used = False
     if is_daily:
-        # Search an initial bounded artist cohort, then double cumulative
-        # coverage only when needed to reach 60 distinct artists.
-        searched_artists = []
+        # Search a bounded set of locally inferred taste genres first, then
+        # expand only when the catalogue results cannot produce 60 unique artists.
+        searched_genres = []
         selected = []
-        for artist_batch in iter_daily_artist_batches(similar):
-            collect_artist_candidates(artist_batch, offset=0)
-            searched_artists.extend(artist_batch)
+        for genre_batch in iter_daily_genre_batches(daily_genres):
+            collect_daily_genre_candidates(genre_batch, offset=0)
+            searched_genres.extend(genre_batch)
             selected = select_unique_artist_candidates(candidates.values(), target_size)
             if len(selected) >= target_size:
                 break
 
-        # Only after exhausting the available artist pool do deeper catalogue
-        # pages add alternate tracks for the final artist-diversity fallback.
-        offset = TRACKS_PER_ARTIST
-        while len(selected) < target_size and offset < 100:
-            collect_artist_candidates(searched_artists, offset=offset)
+        # Search deeper pages only after the initial genre pool is exhausted.
+        offset = DAILY_GENRE_TRACK_LIMIT
+        while len(selected) < target_size and offset < DAILY_GENRE_TRACK_LIMIT * 3:
+            collect_daily_genre_candidates(searched_genres, offset=offset)
             selected = select_unique_artist_candidates(candidates.values(), target_size)
-            offset += TRACKS_PER_ARTIST
+            offset += DAILY_GENRE_TRACK_LIMIT
 
-        # If 60 distinct artists still cannot be found, keep the 60-track
-        # rotation viable by relaxing the artist ceiling one step at a time.
-        # Track URIs remain deduplicated and removed tracks remain blocked.
+        # Preserve the existing controlled artist-cap fallback, while keeping
+        # exact URI uniqueness and playlist-local exclusions hard.
         if len(selected) < target_size:
             fallback_used = True
             max_per_artist = 2
@@ -808,11 +956,11 @@ if __name__ == "__main__":
 
 # -----------------------------------------------------------------------------
 # FILE OVERVIEW
-# Purpose: Discovery-first curator that builds playlist candidates from artist similarity and Spotify tracks.
+# Purpose: Discovery-first curator using local genre affinity for Daily and Last.fm similarity for other playlists.
 # Inputs: Reads assistant_data/music/artist_profiles.json and
-#         assistant_data/recommendations/track_features.json; uses Last.fm similar-artist requests,
-#         Spotify artist-track/catalogue lookups, Liked Songs observations, and playlist-local removal feedback.
-# Ranking: Combines similarity, familiarity/recency, track/artist signals, liked status, and playlist feedback;
+#         assistant_data/recommendations/track_features.json; Daily uses cached local genre profiles,
+#         Spotify genre/artist catalogue searches, Liked Songs observations, and playlist-local removal feedback.
+# Ranking: Combines local genre affinity (Daily), familiarity/recency, liked status, and playlist feedback;
 #          liked tracks are penalized rather than categorically excluded, and exact playlist removals are guarded.
 # Output: Produces a deduplicated, artist-diverse candidate list with exact Spotify identities and diagnostics.
 # Safety: Candidate generation is separate from playlist mutation; it does not write Spotify playlists.

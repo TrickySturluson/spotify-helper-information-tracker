@@ -60,11 +60,6 @@ jobs:
         run: |
           python -m py_compile compat/spotify_daily_cycle.py compat/spotify_playlist_manager.py compat/spotify_discovery.py compat/spotify_daily_feedback.py compat/spotify_listening_trends.py
           python -m unittest discover -s tests -t . -v
-      - name: Validate non-Spotify credentials
-        if: github.event_name != 'workflow_dispatch' || inputs.recovery_action == 'none'
-        env:
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
-        run: test -n "$LASTFM_API_KEY" || { echo "Missing LASTFM_API_KEY" >&2; exit 1; }
       - name: Validate explicit Daily recovery request
         if: github.event_name == 'workflow_dispatch' && inputs.recovery_action != 'none'
         env:
@@ -96,7 +91,6 @@ jobs:
         id: daily-cycle
         env:
           SPOTIFY_CLIENT_ID: ${{ vars.SPOTIFY_CLIENT_ID }}
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
           FORCE_CYCLE: ${{ github.event_name == 'push' && 'true' || inputs.force }}
           SCHEDULE_CRON: ${{ github.event.schedule }}
           RECOVERY_ACTION: ${{ inputs.recovery_action }}
