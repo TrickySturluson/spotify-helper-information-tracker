@@ -311,3 +311,15 @@ For each test or workflow claim, include the exact command or run URL/ID, commit
 ## Privacy and security
 
 This is a curated project brief, not a chat dump. Include only SHIT project context needed for continuation. Exclude unrelated personal conversations, personal or sensitive details, private messages, API keys, secret values, tokens, credentials, and unnecessary account information. Refer to credentials by variable/secret name only.
+
+
+## 2026-12-16 — Autonomous delivery and Spotify compliance mandate
+
+- Owner direction: contained, reversible features may be autonomously implemented and pushed directly to main within each worker's lane; any change that may affect other features/shared processes requires an explicit "Can we do this work?" approval with impact map.
+- Owner grants standing authority for all workers to research, design, implement, test and publish repository/code/workflow changes reasonably necessary to achieve Spotify Developer Policy/Terms compliance, including cross-cutting compliance fixes. Separate live provider operations, playlist writes, deployments, credentials and external side effects remain separately authorized.
+- Canonical policy: project/CHANGE_AUTHORIZATION_POLICY.md. Updated AGENTS.md, DOCUMENTATION_RULES.md, NEXT_WORK.md, PATCH_NOTES.md, issue #219 and Buddy/Jockey/Boots automation prompts. All three automations remain enabled and their existing daily schedules are unchanged.
+- Compliance workspace: project/goals/spotify-policy-compliance/. Initial matrix identifies persistent Spotify snapshots/catalogues, playback-derived analytics, Daily feedback, Library playability observations, playlist-fit analysis, and SHIT's agent/assistant classification as major review areas. Official Spotify policy/terms effective date for existing apps: 2027-01-07.
+- Repository is currently public. Maintained source/workflows indicate Spotify-derived snapshots, backups, feedback and linked Library observations are stored in it. No user records were opened. Repository visibility is a cross-cutting decision; issue #219 and PATCH_NOTES ask whether to make it private. No visibility change made.
+- Daily current mainline already replaced Last.fm Pro-blocked artist.getSimilar dependency with local genre-weighted discovery and records a verified 60-track rotation; an unintended duplicate same-day rotation was contained by resetting the test trigger to verify-only. Do not repeat the live operation.
+- Main at checkpoint: 672e63d69ceb6d941b1d274ceed4cd9b559ea9c4. Documentation read-back passed. CI runs #49790624490 (Daily curator tests) and #49790624304 (public repository security scan) were still in progress at checkpoint.
+- No new provider calls, playlist writes, deployments, credential changes, repository visibility changes or data deletions were performed in this session.
