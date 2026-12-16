@@ -99,3 +99,11 @@ Read-only live preflight [#49730221691](https://github.com/TrickySturluson/spoti
 - Direct-to-main implementation commit: [468331169cc67a939b858036efcc02f0d547f1d4](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/468331169cc67a939b858036efcc02f0d547f1d4). The commit tree is identical to tested PR-head commit `14589cf5645feb5c214ea20f914f0b0dd223c03e`.
 - Exact PR-head checks: full repository suite [#49772343183](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49772343183) passed **576 tests**; broker integration/security workflow [#49772343390](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49772343390) passed; complete Git-history secret scan [#49772343226](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49772343226) passed.
 - The Spotify playlist was not mutated by the code publication. A live genre-search stage and a completed rotation still need verification.
+
+
+## 2026-12-16 — Spotify Search page-size correction
+
+- Live stage-only run [#49773082475](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49773082475) passed compile/tests, schedule gate, and central Spotify broker authentication, then failed on the first Spotify genre search with HTTP 400 `Invalid limit` because the new adapter requested 50 results.
+- Spotify reduced the Search endpoint's maximum `limit` from 50 to 10 in February 2026. See the [official Search reference](https://developer.spotify.com/personal/documentation/web-api/reference/search) and [February 2026 changelog](https://developer.spotify.com/business/documentation/web-api/references/changes/february-2026).
+- Correct the Daily genre page size to 10 and use offsets in 10-result increments. Continue expanding genre batches first, then bounded deeper pages; keep exact 60-track validation and fail closed if fewer than 60 unique valid candidates are available.
+- No Spotify playlist write occurred in run #49773082475. Re-run stage-only validation after the correction before any production rotation.
