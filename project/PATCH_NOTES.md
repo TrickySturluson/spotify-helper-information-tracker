@@ -42,8 +42,19 @@ Each entry should answer: **what changed, why it matters, and how we know**. Kee
 ### New owner direction — ask first, then execute efficiently
 
 - **Change authorization policy:** [project/CHANGE_AUTHORIZATION_POLICY.md](CHANGE_AUTHORIZATION_POLICY.md) now defines the "Can we do this work?" handshake, enhanced approval for cross-area impact, direct-to-main as the preferred post-approval route, and separate approval for operational side effects.
-- **Current restriction:** issue #219 still blocks implementation/runtime/provider activity. This process change does not lift that hold.
+- **Updated authority:** issue #219 remains the coordinating assessment, but the owner has now authorized necessary compliance-related repository implementation. Live provider operations remain separately gated.
 - **Verification:** policy document and repository instructions published to main; Buddy, Jockey and Boots automation prompts have been updated to follow this policy. No runtime behavior, provider operation or playlist state was changed.
+
+## 2026-12-16 — Autonomous feature and compliance mandate
+
+### Shipped / process authority updated
+
+- **Contained feature autonomy:** workers may build useful, reversible features in their own lanes and publish directly to main without asking for each task, provided they do not affect other features or shared processes.
+- **Cross-impact approval:** changes that may affect other features, shared contracts/processes, security, user data, provider behavior or production operations still require a scoped "Can we do this work?" request and owner approval.
+- **Spotify compliance standing mandate:** the owner has authorized the trio to research and implement the code, workflow, storage and feature changes necessary to make SHIT compliant, including cross-cutting changes. They must not wait for a second approval solely because compliance work spans multiple areas.
+- **Operational boundary:** live provider operations, playlist writes, deployments, credentials and other external side effects remain separately gated. Spotify Content/user records must not be fed into AI tools.
+
+**Evidence:** `project/CHANGE_AUTHORIZATION_POLICY.md`, `AGENTS.md`, `project/DOCUMENTATION_RULES.md`, `project/NEXT_WORK.md`; worker automation instructions updated in this session. These are process/authority changes, not a claim that SHIT is already compliant.
 
 ## Ready for review
 
