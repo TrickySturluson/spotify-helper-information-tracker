@@ -341,3 +341,16 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - **Root cause:** Spotify reduced Search's maximum `limit` from 50 to 10 in February 2026. Correct the Daily page size to 10 and paginate in 10-result increments.
 - **Safety:** stage-only mode did not call Spotify playlist write endpoints. No playlist track or description changes occurred.
 - **Next:** verify the 10-result page-size fix with another stage-only run and confirm a complete 60-track unique candidate set before any live rotation.
+
+
+## 2026-12-16 — Tricky Daily restored and live rotation verified
+
+- **Root cause 1:** Last.fm error 33 (Pro Required) blocked `artist.getSimilar`. Daily was migrated to local genre-weighted discovery from committed SHIT artist profiles and Spotify Search's `genre` filter. The Daily workflow no longer requires `LASTFM_API_KEY`.
+- **Root cause 2:** Spotify reduced Search's maximum `limit` to 10 in February 2026. Daily's genre page size was corrected to 10 and its pagination now advances in 10-result increments.
+- **Implementation commits:** local discovery [4683311](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/468331169cc67a939b858036efcc02f0d547f1d4); Spotify page-size correction [da83fed](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/da83fed72bca53887091389af1a3e8c9c5b87da3).
+- **CI:** 576 unit tests passed on each relevant implementation tree; broker integration/security checks and complete Git-history secret scans passed.
+- **Stage-only live validation:** [#49773939970](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49773939970) built and durably verified 60 unique Spotify tracks from 60 distinct artists without changing Spotify.
+- **Live production rotation:** owner-authorized run [#49774290765](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49774290765) completed successfully. Spotify accepted the 60-track replacement and description update; all 57 API requests returned HTTP 200.
+- **Independent read-back:** after-snapshot `playlist_backups/20261216T102443645832Z_4yUVHSMQySfWeEowfIMcx7.json` has 60 items, 60 unique URIs, and 60 distinct primary artists. Ordered URIs exactly match the staged production target and differ from the pre-write snapshot. State is `completed`; audit event `daily_cycle_completed` is persisted. All 60 prior tracks were rotated out neutrally; no blacklisted tracks were included.
+- **Description:** `Today's detour starts here.` was read back from Spotify.
+- **Trigger safety:** the manual test trigger has been restored to `verify-only`. No further production cycle should run without a new explicit owner request.

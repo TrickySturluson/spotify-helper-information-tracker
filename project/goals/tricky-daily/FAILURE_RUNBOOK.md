@@ -107,3 +107,13 @@ Read-only live preflight [#49730221691](https://github.com/TrickySturluson/spoti
 - Spotify reduced the Search endpoint's maximum `limit` from 50 to 10 in February 2026. See the [official Search reference](https://developer.spotify.com/personal/documentation/web-api/reference/search) and [February 2026 changelog](https://developer.spotify.com/business/documentation/web-api/references/changes/february-2026).
 - Correct the Daily genre page size to 10 and use offsets in 10-result increments. Continue expanding genre batches first, then bounded deeper pages; keep exact 60-track validation and fail closed if fewer than 60 unique valid candidates are available.
 - No Spotify playlist write occurred in run #49773082475. Re-run stage-only validation after the correction before any production rotation.
+
+
+## 2026-12-16 — Local genre discovery and live rotation verified
+
+- **Stage-only run:** [#49773939970](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49773939970) passed against live Spotify. It produced 60 valid unique Spotify track URIs from 60 distinct primary artists, with no artist-diversity fallback. The test-only stage was durably committed at `assistant_data/spotify/staging/tricky_daily/tests/2026-12-16-49773939970.json`; no playlist write was attempted.
+- **Live cycle:** [#49774290765](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49774290765) completed successfully after the owner-authorized rotation request.
+- **Independent Spotify read-back:** the committed after-snapshot `playlist_backups/20261216T102443645832Z_4yUVHSMQySfWeEowfIMcx7.json` contains exactly 60 items and 60 unique URIs. Its ordered URI list matches the production stage target exactly; the before-snapshot differs. It also contains 60 distinct primary artists and no repeated artists.
+- **State/audit:** `.github/spotify_playlist_manager_state.json` records `daily_cycle.status=completed` for 2026-12-16 and points to the after-snapshot. Audit event `daily_cycle_completed` records 60 recommendations, 60 neutral rotation removals, the after-snapshot path, and 57 Spotify requests, all HTTP 200 (including successful playlist-item and description writes).
+- **Description:** read-back confirmed `Today's detour starts here.`
+- **Conclusion:** Daily's local genre discovery path is operational and has completed a full production rotation. Keep the manual trigger file in `verify-only` mode. Do not run another production cycle without a fresh explicit owner request.
