@@ -1,6 +1,6 @@
 # Spotify Policy Compliance
 
-> **Roadmap:** [ROADMAP.md](ROADMAP.md) · **Evidence matrix:** [POLICY_MATRIX.md](POLICY_MATRIX.md) · **Action log:** [ACTIONS.md](ACTIONS.md)
+> **Roadmap:** [ROADMAP.md](ROADMAP.md) · **Evidence matrix:** [POLICY_MATRIX.md](POLICY_MATRIX.md) · **Feature survival report:** [FEATURE_SURVIVAL_REPORT.md](FEATURE_SURVIVAL_REPORT.md) · **Action log:** [ACTIONS.md](ACTIONS.md)
 
 ## Goal
 
@@ -32,3 +32,8 @@ Classify every conclusion as:
 - **Unresolved** — cannot safely conclude without clarification or additional evidence.
 
 Do not treat community discussion as official permission. Do not claim SHIT is compliant until all affected functionality, data handling, workflows, tests and external dependencies have been verified.
+
+
+## Feature survival report
+
+The initial owner-facing [Feature Survival & Recovery Report](FEATURE_SURVIVAL_REPORT.md) separates the Spotify-dependent implementation from the user-visible capability and records practical redesign candidates. Its classifications are provisional pending Jockey's and Boots' source-level reports and Buddy's independent review. Do not treat an initial risk classification as permission to delete data, disable a workflow or retire a feature.
