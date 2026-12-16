@@ -138,7 +138,7 @@ Separate production/provider actions, playlist writes, deployments, credentials,
 
 ## Latest owner mandate — autonomous features and compliance implementation (2026-12-16)
 
-This section supersedes all conflicting earlier approval-tier and compliance-hold wording in this file. The full current policy is [project/CHANGE_AUTHORIZATION_POLICY.md](project/CHANGE_AUTHORIZATION_POLICY.md).
+This section supersedes all conflicting earlier approval-tier and compliance-hold wording in this file. The full current policy is [the Change Authorization Policy](CHANGE_AUTHORIZATION_POLICY.md).
 
 - **Contained features:** workers may autonomously design, implement, test, document and commit useful, reversible, self-contained features in their own lanes without asking for each one, provided they do not affect other features, shared processes/contracts, security, provider behavior, user data, or production operations. Direct-to-main is the default when controls permit. Test, read back, inspect CI, and update docs/patch notes.
 - **Cross-impact:** ask the owner "Can we do this work?" before implementing anything that may materially affect other features or shared processes. Include the affected areas, dependencies, compatibility, tests, rollout and rollback. Research and design may continue while awaiting approval.
