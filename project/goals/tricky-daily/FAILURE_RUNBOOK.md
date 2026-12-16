@@ -24,7 +24,7 @@ The December 16 retry [#49691320561, attempt 2](https://github.com/TrickySturlus
 
 This is a permanent product-access restriction, not Spotify authentication, a bad key, or a rate-limit condition. Last.fm's December 2026 API policy now restricts non-scrobbling read methods for non-Pro key owners. The failing method was `artist.getSimilar`. Do not try to evade this restriction by rotating keys or repeatedly retrying.
 
-**Remediation in progress:** Daily is being moved off live Last.fm similar-artist requests. Its discovery candidates will instead come from Spotify's documented Search `genre` filter, with genre affinity derived locally from the committed SHIT artist-profile/listening library. This preserves Spotify as the catalogue/playability resolver and removes the Last.fm Pro dependency from the scheduled Daily workflow. The old Last.fm similarity path remains available only to non-Daily/general discovery callers that explicitly use it.
+**Remediation published on main:** Daily is being moved off live Last.fm similar-artist requests. Its discovery candidates will instead come from Spotify's documented Search `genre` filter, with genre affinity derived locally from the committed SHIT artist-profile/listening library. This preserves Spotify as the catalogue/playability resolver and removes the Last.fm Pro dependency from the scheduled Daily workflow. The old Last.fm similarity path remains available only to non-Daily/general discovery callers that explicitly use it.
 
 The fallback must not silently publish low-quality or incomplete results. It still has to produce exactly 60 valid unique Spotify track URIs, respect exact playlist removals/whitelists, preserve artist-diversity behavior, stage and back up before mutation, and pass independent Spotify read-back. If the local genre profile or Spotify search cannot produce a valid 60-track set, fail closed and leave the playlist unchanged.
 
@@ -92,3 +92,10 @@ Read-only live preflight [#49730221691](https://github.com/TrickySturluson/spoti
 - Daily replacement design: derive weighted genre queries from committed matched artist profiles; query Spotify Search using its documented `genre` field filter; rank returned tracks with local track familiarity, liked status, playlist-local feedback, lyric/trend context, and artist diversity. No live Last.fm calls or Last.fm API secret are required by the Daily workflow.
 - Keep the existing exact 60-track validation, hard exact-removal exclusions, staged write/backup, idempotency, state/audit, and complete Spotify read-back requirements.
 - Verification required before considering this complete: focused and full CI on exact commit; a safe production run only with owner authorization; exactly 60 valid unique tracks; persisted state/audit; independent Spotify read-back.
+
+
+### Published implementation and CI evidence
+
+- Direct-to-main implementation commit: [468331169cc67a939b858036efcc02f0d547f1d4](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/468331169cc67a939b858036efcc02f0d547f1d4). The commit tree is identical to tested PR-head commit `14589cf5645feb5c214ea20f914f0b0dd223c03e`.
+- Exact PR-head checks: full repository suite [#49772343183](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49772343183) passed **576 tests**; broker integration/security workflow [#49772343390](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49772343390) passed; complete Git-history secret scan [#49772343226](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49772343226) passed.
+- The Spotify playlist was not mutated by the code publication. A live genre-search stage and a completed rotation still need verification.

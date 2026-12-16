@@ -322,3 +322,12 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - **Conclusion:** this is a Last.fm API subscription restriction introduced by the December 2026 policy, not a Spotify auth failure or rate-limit issue. Reauth and slower pacing cannot fix it.
 - **Implementation direction:** remove the Last.fm call from Daily only. Generate weighted genre queries from local committed artist profiles, search Spotify's catalogue using the documented `genre` filter, and apply existing local familiarity, feedback, lyric/trend, blacklist, and artist-diversity ranking. Non-Daily discovery keeps its existing explicit legacy similarity path.
 - **Safety:** no playlist write is authorized by this diagnosis. Preserve all existing staging, backup, exact 60-track, uniqueness, lock, same-day guard, state/audit, and read-back checks.
+
+
+## 2026-12-16 — Local genre discovery implementation published to main
+
+- **Implementation:** direct-to-main commit [468331169cc67a939b858036efcc02f0d547f1d4](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/468331169cc67a939b858036efcc02f0d547f1d4) replaces Daily's live Last.fm `artist.getSimilar` dependency with local artist-profile genre weighting and Spotify genre-filtered track search. The scheduled workflow no longer validates or passes `LASTFM_API_KEY`.
+- **Exact tested tree:** PR-head commit `14589cf5645feb5c214ea20f914f0b0dd223c03e` had the same tree as the main implementation commit. Full suite [#49772343183](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49772343183) passed 576 tests; broker integration/security [#49772343390](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49772343390) passed; full Git-history secret scan [#49772343226](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49772343226) passed.
+- **Review trail:** draft PR [#216](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/216) preserves the implementation review trail; it was not merged. Draft PR #215 is superseded and explicitly marked do-not-merge.
+- **Remaining verification:** perform a live Daily run using the new Spotify genre search, confirm exactly 60 valid unique candidates, and verify persisted state/audit plus independent Spotify read-back. Do not declare Daily fixed until the live cycle completes and read-back matches.
+- **Safety:** no live playlist write was made by the code publication.
