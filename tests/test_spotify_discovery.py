@@ -165,6 +165,7 @@ class DiscoveryScoringTests(unittest.TestCase):
         self.assertEqual(rows[0]["uri"], "spotify:track:ok")
         endpoint = sp.call.call_args.args[1]
         self.assertIn("genre%3A%22indie+rock%22", endpoint)
+        self.assertIn("limit=10", endpoint)
         self.assertIn("offset=50", endpoint)
         self.assertEqual(sp.call.call_count, 2)
 
