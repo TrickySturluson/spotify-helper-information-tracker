@@ -300,3 +300,10 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - Mainline Daily curator tests [#49770385455](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49770385455) passed on the direct implementation commit `6eb0077f8eab46c5ddec5f8c965279a2fae2944b`. This is the post-push mainline test result for the exact code/test change.
 - The corresponding public repository security scan [#49770385311](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49770385311) remained in progress at the latest check. Do not claim security verification complete until its final result is read.
 - The live scheduled Daily cycle has not yet been verified after the fix. The next scheduled cycle's sanitized Last.fm error (if any) will determine whether the API key is suspended, rate-limited, or affected by another upstream issue. No manual production cycle was dispatched.
+
+
+## 2026-12-16 — Read-only Spotify preflight succeeded after cycle failures
+
+- Read-only live preflight [#49730221691](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49730221691) passed after the repeated Daily cycle HTTP 403 failures. The run passed central broker token acquisition, live Spotify authentication and exact Tricky Daily access checks, and the no-playlist-mutation assertion.
+- This further reduces the likelihood of a general broker token or basic Spotify playlist-access problem. It does not exercise Last.fm and does not prove all Spotify endpoints used by the full cycle are healthy.
+- The scheduled cycle remains unverified; no live playlist write was initiated by this investigation.
