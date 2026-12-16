@@ -25,3 +25,8 @@
 - No paid APIs or new recurring costs.
 - No broad data deletion. Any policy-required deletion must be narrow, provenance-aware and tied to exact official wording.
 - No PR as default; use direct-to-main for tested work when repository controls permit. Never bypass branch protection.
+
+
+## 2026-12-16 — Feature survival report
+
+An initial owner-facing feature survival and recovery report is published at [FEATURE_SURVIVAL_REPORT.md](FEATURE_SURVIVAL_REPORT.md). The report is explicitly provisional until Jockey and Boots complete their source-level workaround deep dives and Buddy independently reviews the results. The current phase is report/design only; no data deletion, migration, workflow disabling or live provider operation is authorized by this report request.
