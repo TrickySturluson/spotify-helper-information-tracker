@@ -12,20 +12,20 @@
 | P0 | Boots | Library, playback, playability, playlist snapshot and analytics compliance inventory with replacement options | In progress | Hold / read-only | Deliver one feature-family inventory at a time with exact source paths, endpoints, persistence and policy classification. No provider calls or runtime edits. |
 | P0 | Buddy | Consolidated policy matrix, source register, clarification questions, staged minimum-viable-SHIT plan; review Jockey/Boots deliverables | In progress | Documentation only | Track the two technical lanes, review each artifact promptly, return gaps to authors and consolidate verified evidence. Do not invent missing findings. |
 | P1 | Repository owner + Buddy | Resolve written policy questions and approve the post-assessment implementation scope | Blocked on P0 | Owner decision | Draft precise Spotify support questions; do not infer answers or start implementation automatically. |
-| P2 | Jockey | Daily core reliability implementation and staged acceptance | Deferred until P0/owner authorization | Future GREEN/YELLOW | Prepare a fresh milestone plan from current main only after the hold is resolved and owner authorizes it. |
-| P2 | Boots | Prioritized, deduplicated feature proposals and small quality-improvement queue | Deferred until P0/owner authorization | Future GREEN/YELLOW | After the hold, seed backlog with high-value, low-risk ideas and acceptance/rollback details; do not produce idea volume for its own sake. |
+| P2 | Jockey | Daily core reliability implementation and staged acceptance | Deferred until P0/owner authorization | Owner approval required after P0 | Prepare a fresh milestone plan from current main only after the hold is resolved and owner authorizes it. |
+| P2 | Boots | Prioritized, deduplicated feature proposals and small quality-improvement queue | Deferred until P0/owner authorization | Owner approval required after P0 | After the hold, seed backlog with high-value, low-risk ideas and acceptance/rollback details; do not produce idea volume for its own sake. |
 
-## Continuous pickup rules
+## Continuous pickup and implementation authorization
 
 1. When a deliverable is complete, its owner records evidence and updates the relevant goal ROADMAP/ACTIONS plus this queue.
 2. The worker immediately selects the highest-priority ready task in its own lane. If blocked, record the exact blocker and move to the next independent ready task.
 3. No worker takes over another worker's active deliverable. Buddy stewards ordering, dependency/ownership clarity and documentation review.
-4. After the compliance hold is cleared and the owner authorizes the next phase:
-   - **GREEN:** small, reversible, bounded, tested in-scope fixes, docs, tests and behavior-preserving refactors may be implemented autonomously on an authorized branch/PR. Never merge or bypass checks.
-   - **YELLOW:** new user-facing features, new data sources/providers, taste/recommendation behavior, schema/migration/retention changes, infrastructure/dependencies, workflows/permissions, auth/security/privacy changes, playlist-selection semantics or material cost/maintenance require an explicit owner decision before implementation.
-   - **RED:** production/provider/playlist writes, credentials, deployments, destructive changes, security bypasses, merges/closures and policy circumvention are never autonomous.
-5. Keep PRs reviewable and do not stack dependent unmerged work. Workers may continue with independent tasks while a PR is awaiting review.
-6. Buddy verifies patch-note status: only changes merged to main are "shipped"; open PRs are "ready for review"; proposals remain proposals.
+4. **Before non-documentation implementation, ask the owner "Can we do this work?"** The request must include the user benefit, exact scope, affected components/workstreams, risk, tests, rollback and policy dependencies. Wait for explicit approval; approval applies only to the described scope.
+5. Changes affecting shared interfaces/data, multiple workstreams, auth/security/privacy, workflows/infrastructure, providers/playlists, compatibility, cost or ongoing maintenance require an enhanced cross-impact request and explicit approval before implementation.
+6. After approval, direct-to-main is preferred for bounded, tested and documented changes when repository controls permit it. PRs are not the default. Serialize writes, verify current main, run checks, commit atomically, read back the diff, inspect CI and update patch notes. If direct publication is blocked, stop and ask before creating a PR. Never bypass branch protection.
+7. Documentation-only maintenance remains autonomous within the established exact allowlist. Production/provider calls, playlist writes, deployments, credentials, destructive data changes and irreversible operations still require separate explicit authorization.
+8. **Issue #219 overrides all of the above:** while the Spotify compliance hold is active, no runtime/source/test/workflow changes, provider calls, workflow dispatches, playlist writes, credential changes, canonical/generated data changes or retention/deletion changes. Workers may continue only the read-only assessment/design/documentation permitted by that issue. Its completion does not itself authorize implementation.
+9. Buddy verifies patch-note accuracy: only committed changes on main are "shipped"; unmerged work is not shipped; tests are not live operational verification.
 
 ---
 
