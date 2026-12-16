@@ -1,3 +1,11 @@
+# Current checkpoint — 2026-12-16
+
+The repository's active mainline is being reconciled after the owner moved the dated archive off the active branch. The archive remains strictly read-only. A documentation-contract CI failure on `cd90658237f9dcf4293ed15ada32ca73f17d5fc0` was traced to a same-directory Markdown link in `project/DOCUMENTATION_RULES.md` line 141 incorrectly using a root-prefixed path. The link was corrected in commit `471d31ba0e9a4ef664ab1d13cf8d4bb9a0220c9c` and read back successfully. Follow-up Daily curator tests [#49797691645](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49797691645) and security scan [#49797691619](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49797691619) were in progress at the time of the checkpoint; no green result is assumed.
+
+Buddy's Dec 16 report-bearing run is pending (last completed run/result was Dec 15). Do not treat the prior handoff or stale branch state as current. After today's Buddy report, continue the maintained-file/workflow and technical-guide semantic audit, reconcile the policy issue and patch-note wording, and complete the repository-only fresh-session simulation. See [ACTIVE_SESSION_BRIEF.md](../../ACTIVE_SESSION_BRIEF.md) and [ACTIONS.md](ACTIONS.md) for exact evidence.
+
+---
+
 ## 2026-12-14 — Post-merge continuity and successor reconciliation
 
 Current main is 97613c59523ae1ad13b1182002e49bed4100bf85. Recovery PRs #210, #211 and #212 are merged. PR #209 remains open/draft and Jockey-owned; its head is 4 ahead / 24 behind current main, although recorded PR-head Daily and security checks (#49141991429, #49141991442) passed. Do not edit or merge it.
