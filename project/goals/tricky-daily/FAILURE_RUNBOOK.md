@@ -37,6 +37,10 @@ If the captured Last.fm code is:
 - **11 or 16:** transient provider/service failure; bounded backoff is appropriate, but do not publish a low-quality fallback set.
 - **No JSON code / HTML / empty body:** record HTTP status and body classification only; escalate as an upstream or edge restriction without guessing.
 
+### Independent Spotify preflight evidence
+
+Read-only live preflight [#49730221691](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49730221691) succeeded on December 16 after the repeated 403 cycle failures. Its compile step, central broker token acquisition, live Spotify authentication/Tricky Daily access check, and no-mutation assertion all passed. This is additional evidence against a general broker-token or basic playlist-access failure. It does not test Last.fm and does not prove that every Spotify endpoint used by the full cycle is healthy; it is not a rotation or playlist-write verification.
+
 ## Standard diagnostic procedure
 
 1. Open the newest failed run of **SHIT — Tricky Daily Midnight Cycle**. Record run ID, event, schedule cron, commit SHA, job ID, failing step and UTC/Eastern timestamps.
