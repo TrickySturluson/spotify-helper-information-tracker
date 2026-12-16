@@ -265,3 +265,12 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - A fresh compare after the additional mainline documentation commits shows branch `fix/daily-lastfm-http-diagnostics-2026-12-16` at 4 ahead / 11 behind current main, diverged from merge base `b4e3a669f317c4fcfc1a7987d5cb9342cddb9cca`. PR #213 is still open/draft and currently not mergeable. Its body and FAILURE_RUNBOOK.md were corrected; no branch history was rewritten.
 - The latest-main push triggered Daily curator tests #49769719899 and public repository security scan #49769719651; both were in progress at this checkpoint. These are mainline documentation-commit checks, not checks for the stale PR head.
 - Next owner action: start from current main and carry the small diagnostic + pacing patch forward without force-pushing the stale branch; obtain exact-head CI on the current-main continuation. Keep PR #213 intact and draft.
+
+
+## 2026-12-16 — Fresh current-main Daily diagnostic continuation opened
+
+- Preserved stale PR #213 and its branch; current comparison was 4 ahead / 13 behind and non-mergeable. No force-push or history rewrite.
+- Carried the two-file diagnostic + pacing patch to fresh branch `fix/daily-lastfm-diagnostics-mainline-2026-12-16`, created from current main `c2c6586d6435d98e503cea4c05b55d46d62bd5c3`.
+- Opened draft PR [#214](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/214), head `36dd983f0843aedf45dfa36cc59141e4a52e3e32`. It includes provider-specific Last.fm HTTPError diagnostics, safe body-code/message parsing, API-key redaction, 1.1-second inter-request pacing, and regression tests.
+- Exact-head CI started: Daily curator tests #49769868373, Mobile Auth Broker Tests #49769868292, public repository security scan #49769868278. All three were in progress at this checkpoint; do not report them passed until their conclusions are checked.
+- PR #214 remains draft and is the active current-main continuation. PR #213 remains preserved historical draft. No live workflow dispatch, Spotify/Last.fm write, playlist mutation, credential change, or deployment occurred.
