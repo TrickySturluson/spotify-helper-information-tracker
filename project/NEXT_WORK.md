@@ -1,3 +1,34 @@
+# Active priority queue — 2026-12-16
+
+> This section is the current authoritative queue. Older handoffs below are historical unless explicitly reaffirmed here. Every worker must update this queue when a task changes state, then pick the next ready task in its own lane. See [PATCH_NOTES.md](PATCH_NOTES.md) for the owner-facing digest and [issue #219](https://github.com/TrickySturluson/spotify-helper-information-tracker/issues/219) for the controlling compliance assessment.
+
+## Active global gate
+
+**P0 — Spotify policy compliance assessment (in progress; no implementation authority).** Existing app compliance deadline: 2027-01-07. Preserve data in place during assessment, but do not assume indefinite retention is permitted. Issue #219's hard restrictions remain in force: no Spotify/Last.fm API calls, scraping, workflow dispatches, playlist writes, new scheduled collection, runtime/source/test/workflow changes, credentials, canonical/generated data changes, or retention/deletion changes. Do not ingest Spotify-derived user records/content into AI tools.
+
+| Priority | Owner | Deliverable | Status | Approval tier | Next executable action |
+|---|---|---|---|---|---|
+| P0 | Jockey | Daily compliance map, minimum-compliant design, bounded HTTP 403 code-path diagnosis, requirement acceptance matrix | In progress | Hold / read-only | Inspect Daily source/tests/workflow definitions and FAILURE_RUNBOOK; publish exact evidence and unknowns in Daily docs / issue #219. No provider calls or runtime edits. |
+| P0 | Boots | Library, playback, playability, playlist snapshot and analytics compliance inventory with replacement options | In progress | Hold / read-only | Deliver one feature-family inventory at a time with exact source paths, endpoints, persistence and policy classification. No provider calls or runtime edits. |
+| P0 | Buddy | Consolidated policy matrix, source register, clarification questions, staged minimum-viable-SHIT plan; review Jockey/Boots deliverables | In progress | Documentation only | Track the two technical lanes, review each artifact promptly, return gaps to authors and consolidate verified evidence. Do not invent missing findings. |
+| P1 | Repository owner + Buddy | Resolve written policy questions and approve the post-assessment implementation scope | Blocked on P0 | Owner decision | Draft precise Spotify support questions; do not infer answers or start implementation automatically. |
+| P2 | Jockey | Daily core reliability implementation and staged acceptance | Deferred until P0/owner authorization | Future GREEN/YELLOW | Prepare a fresh milestone plan from current main only after the hold is resolved and owner authorizes it. |
+| P2 | Boots | Prioritized, deduplicated feature proposals and small quality-improvement queue | Deferred until P0/owner authorization | Future GREEN/YELLOW | After the hold, seed backlog with high-value, low-risk ideas and acceptance/rollback details; do not produce idea volume for its own sake. |
+
+## Continuous pickup rules
+
+1. When a deliverable is complete, its owner records evidence and updates the relevant goal ROADMAP/ACTIONS plus this queue.
+2. The worker immediately selects the highest-priority ready task in its own lane. If blocked, record the exact blocker and move to the next independent ready task.
+3. No worker takes over another worker's active deliverable. Buddy stewards ordering, dependency/ownership clarity and documentation review.
+4. After the compliance hold is cleared and the owner authorizes the next phase:
+   - **GREEN:** small, reversible, bounded, tested in-scope fixes, docs, tests and behavior-preserving refactors may be implemented autonomously on an authorized branch/PR. Never merge or bypass checks.
+   - **YELLOW:** new user-facing features, new data sources/providers, taste/recommendation behavior, schema/migration/retention changes, infrastructure/dependencies, workflows/permissions, auth/security/privacy changes, playlist-selection semantics or material cost/maintenance require an explicit owner decision before implementation.
+   - **RED:** production/provider/playlist writes, credentials, deployments, destructive changes, security bypasses, merges/closures and policy circumvention are never autonomous.
+5. Keep PRs reviewable and do not stack dependent unmerged work. Workers may continue with independent tasks while a PR is awaiting review.
+6. Buddy verifies patch-note status: only changes merged to main are "shipped"; open PRs are "ready for review"; proposals remain proposals.
+
+---
+
 # Current handoff — 2026-12-14 09:43 Eastern
 
 Babel continues the maintained-file/workflow and technical-guide semantic audit from main (97613c59523ae1ad13b1182002e49bed4100bf85), followed by the repository-only fresh-session simulation. Buddy's recovery PR #211 merged as f1017f5427bf8e5f28ed64e2c5f60bef1c580d9b; qualifying routine Markdown publication is direct-to-main under the documented allowlist. No replacement Buddy PR is needed.
