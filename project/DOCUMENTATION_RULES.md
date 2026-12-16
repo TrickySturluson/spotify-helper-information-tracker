@@ -125,3 +125,12 @@ Before publishing, ChatGPT and Buddy must inspect the complete proposed change; 
 Buddy is an autonomous documentation publisher within the exact allowlist above. It may not directly change tests, source/scripts, workflows, dependencies, configuration, generated/canonical data, or any non-Markdown file. Out-of-scope code may be proposed in a PR, but Buddy must not approve, mark ready, close, merge, or self-merge it.
 
 ChatGPT may continue other explicitly authorized SHIT workstreams while Babel proceeds in parallel. Buddy remains focused on Babel. Every active workstream must maintain its roadmap and action log in the same session and obey its own safety and authorization boundaries. Routine documentation updates do not require user review; report material publications and blockers. The user retains authority over operational changes and any expansion of this policy.
+
+
+## Owner-approved implementation handshake and direct-to-main publication
+
+For non-documentation implementation, follow [the Change Authorization & Direct-to-Main Policy](CHANGE_AUTHORIZATION_POLICY.md). The responsible worker must first ask **"Can we do this work?"** with the concrete scope, user benefit, impact surface, risks, tests, rollback, and policy dependencies, then wait for explicit owner approval. Cross-workstream or shared-contract changes require an enhanced impact map. Approval is task- and scope-specific; stop and ask again if the impact expands.
+
+After approval, direct-to-main is preferred for bounded, tested, documented work when repository controls permit it; a PR is not the default. Serialize writes, verify current main and file SHAs, run relevant checks, publish an atomic commit, read it back, inspect CI, and update workstream docs and patch notes. If direct publication is blocked, stop and ask before choosing a PR. Never bypass branch protections or required checks. Documentation-only work remains autonomous only within its established allowlist.
+
+Separate production/provider actions, playlist writes, deployments, credentials, destructive changes and irreversible data operations still need separate explicit authorization. Stricter workstream holds override this policy. Issue #219's current compliance hold continues to prohibit runtime/source/test/workflow changes and provider/playlist operations until resolved; this policy does not lift it.
