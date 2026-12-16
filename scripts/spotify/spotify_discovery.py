@@ -9,6 +9,7 @@ import json
 import math
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import defaultdict
@@ -114,8 +115,33 @@ def _lastfm_similar(seed, api_key, limit=SIMILAR_PER_SEED):
         LASTFM_URL + "?" + urllib.parse.urlencode(params),
         headers={"User-Agent": "TrickyLastFM/1.0 (discovery curator)"},
     )
-    with urllib.request.urlopen(request, timeout=25) as response:
-        payload = json.loads(response.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(request, timeout=25) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as error:
+        # Last.fm errors used to escape as an unlabelled urllib exception,
+        # making scheduled Daily failures indistinguishable from Spotify 403s.
+        # Keep diagnostics provider-specific without ever echoing the request URL
+        # (which contains the API key) or arbitrary response fields.
+        provider_code = None
+        provider_message = None
+        try:
+            error_payload = json.loads(error.read().decode("utf-8", errors="replace"))
+            if isinstance(error_payload, dict):
+                raw_code = error_payload.get("error")
+                if isinstance(raw_code, (int, str)) and str(raw_code).isdigit():
+                    provider_code = str(raw_code)
+                raw_message = error_payload.get("message")
+                if isinstance(raw_message, str):
+                    provider_message = " ".join(raw_message.split())[:160]
+        except (TypeError, ValueError, UnicodeDecodeError):
+            pass
+        detail = f"Last.fm error {provider_code}" if provider_code else "provider error body unavailable"
+        if provider_message:
+            detail += f": {provider_message}"
+        raise RuntimeError(
+            f"Last.fm similar-artist lookup failed (HTTP {error.code}; {detail})."
+        ) from None
     if "error" in payload:
         raise RuntimeError("Last.fm similar-artist lookup failed: " + str(payload.get("message", payload["error"])))
     rows = (payload.get("similarartists") or {}).get("artist") or []
