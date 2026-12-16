@@ -1,0 +1,63 @@
+# Tricky Daily — automated-run failure and recovery guide
+
+**Owner:** whichever worker is currently assigned Tricky Daily (currently Jockey).  
+**Purpose:** diagnose failed scheduled rotations from evidence, make bounded repairs, and leave the next Daily owner able to repeat the process without chat history.
+
+## Current incident: repeated HTTP 403 during the cycle
+
+Verified GitHub Actions evidence:
+
+- Scheduled run [#49405133049](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49405133049) failed.
+- Scheduled run [#49412441579](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49412441579) failed.
+- Both completed the compile/full-test step successfully.
+- Both passed Last.fm key presence validation and the schedule gate.
+- Both passed central broker access-token acquisition.
+- Both failed in the `Cycle Tricky Daily` step with only `HTTP Error 403: Forbidden`.
+- Neither failure reached a verified playlist update. Do not count either as a successful cycle.
+
+### Working diagnosis (not yet conclusively confirmed)
+
+The maintained Spotify client in `scripts/spotify/spotify_playlist_manager.py` catches Spotify `urllib.error.HTTPError` responses and converts them into provider/method-specific `ManagerError` messages. By contrast, `scripts/spotify/spotify_discovery.py::_lastfm_similar()` calls Last.fm directly with `urllib.request.urlopen()` and, on current main at the time of this investigation, allowed raw `HTTPError` exceptions to escape. The Daily recommendation builder calls this similarity lookup.
+
+Therefore the generic raw urllib 403 strongly points to the direct Last.fm similarity request, rather than the broker token step or a normal Spotify API request. The actual Last.fm response body/code was not captured in the failed runs, so this is a strong working diagnosis, not proof of the exact Last.fm cause. Do not assume the 403 means an invalid API key, rate limit, IP block, or any particular Last.fm error code.
+
+A diagnostic implementation was prepared on branch `fix/daily-lastfm-http-diagnostics-2026-12-16` and draft PR [#213](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/213). It reads a safe JSON error code/message from an HTTPError body when available and avoids logging the request URL (which contains the API key). Its regression test uses a synthetic error-code-29 response; that test fixture is not evidence that the production incident returned code 29. Check branch ancestry and exact-head CI before reusing or publishing it. Do not force-push or blindly merge the stale branch.
+
+## Standard diagnostic procedure
+
+1. Open the newest failed run of **SHIT — Tricky Daily Midnight Cycle**. Record run ID, event, schedule cron, commit SHA, job ID, failing step and UTC/Eastern timestamps.
+2. Fetch the complete failing job log. Determine whether failure occurred before the schedule gate, during broker token acquisition, or inside the cycle. Do not conflate these layers.
+3. If the broker step passed, record only that a broker token was issued. Never print, copy, or inspect the token. This does not prove every Spotify endpoint is healthy.
+4. Identify the external request that raised the error. Spotify requests through `spotify_playlist_manager.Spotify.call()` should produce a sanitized Spotify-specific `ManagerError` including method/path/status. A raw urllib `HTTPError` in the discovery path points toward direct Last.fm access, but confirm the call path from source and stack/typed diagnostics.
+5. For Last.fm, capture only HTTP status, safe provider error code/message, and a sanitized operation label. Never log the full request URL, query string, API key, authorization header, or raw environment.
+6. Distinguish HTTP status from Last.fm's JSON `error` code. If the body is empty, HTML, malformed JSON, or unreadable, say so explicitly; do not invent a provider code.
+7. Do not blindly retry 403 responses. Retry only documented transient failures with bounded backoff. If the provider indicates a permanent credential/configuration restriction, stop and report the precise remediation without exposing secret values.
+8. If the failure is Spotify-specific, inspect the sanitized endpoint/status and the manager's existing cooldown/auth behavior. Do not request reauthorization solely because a Daily step failed after broker token acquisition.
+9. Re-run focused unit tests and the full Daily curator CI on the exact candidate commit. Keep the playlist unchanged during diagnostics.
+10. Record diagnosis, exact fix, tests, CI run IDs, and post-fix scheduled-run evidence in this file and the Daily ACTIONS log.
+
+## Safe fallback and fail-closed policy
+
+- Current Daily recommendation generation requires Last.fm similarity data unless an explicit similar-artist result set is supplied. Do not simply swallow a Last.fm 403 and continue with an empty candidate pool.
+- Any fallback must be deliberately designed and tested (for example, a bounded, freshness-aware cached similarity set with provenance and expiry). It must still satisfy exact 60-track count, valid/unique Spotify track URIs, exclusion/whitelist rules, and minimum quality requirements.
+- If a safe fallback cannot produce a valid set, fail closed and leave the live playlist untouched. Never publish a degraded or incomplete set silently.
+- Never bypass blacklist/removal controls, artist/track uniqueness, staging, backup, same-day idempotency, lock/authorization, or post-write read-back.
+- A passing CI run, a broker token, a candidate preview, or a successful preflight is not proof that the live playlist rotated.
+
+## Publication and live verification
+
+- Routine bounded, tested, reversible Daily source/test/runbook fixes may be committed directly to `main` under the current root `AGENTS.md` controlled direct-to-main policy. Serialize main writes, fetch the live main head immediately before publishing, inspect the complete diff, run relevant tests, read changed files back, and verify exact-head CI.
+- If direct publication is blocked or checks fail, use a reviewable PR. Never bypass branch protection, rewrite history, force-push, or merge/approve/mark-ready a PR without separate authorization.
+- Do not dispatch a production Daily workflow or make Spotify/Last.fm writes without explicit owner authorization. The December 16 investigation authorization covers read-only diagnosis and safe code/tests/docs, not a live playlist cycle.
+- A Daily run is only operationally proven when a scheduled run completes its accepted cycle, verifies exactly 60 unique valid tracks and description, persists matching state/audit, and independent Spotify read-back confirms the result.
+
+## Handoff checklist for every future Daily owner
+
+- [ ] Read this runbook, the Daily ROADMAP, README, ACTIONS, cycle guide and current root AGENTS.md.
+- [ ] Confirm current main, current Daily workflow YAML, current source and tests.
+- [ ] Inspect latest scheduled run and distinguish schedule gate, broker, provider discovery, Spotify API, staging, write acceptance and read-back.
+- [ ] Classify each blocker: safe self-repair, peer-owned handoff, owner approval/credentials, or external provider.
+- [ ] Attempt safe in-scope repairs; verify them with tests and exact-head CI.
+- [ ] Update this runbook and ACTIONS with the diagnosis and repeatable fix.
+- [ ] Keep live playlist writes separately gated until explicitly authorized.
+- [ ] Never report the system fixed based only on CI or an automation run completing.
