@@ -1,4 +1,5 @@
 import json
+from io import BytesIO
 import tempfile
 import unittest
 from datetime import date
@@ -83,6 +84,35 @@ class DiscoveryScoringTests(unittest.TestCase):
         self.assertEqual(discovery.TARGET_SIZE, 30)
         self.assertEqual(discovery.MIN_MATCHES, 20)
         self.assertGreaterEqual(discovery.DISCOVERY_ARTISTS, 60)
+
+    def test_lastfm_http_error_is_provider_specific_and_does_not_expose_api_key(self):
+        body = json.dumps({"error": 29, "message": "Rate limit exceeded"}).encode("utf-8")
+        error = discovery.urllib.error.HTTPError(
+            discovery.LASTFM_URL, 403, "Forbidden", {}, BytesIO(body)
+        )
+        with patch.object(discovery.urllib.request, "urlopen", side_effect=error):
+            with self.assertRaisesRegex(
+                RuntimeError,
+                r"Last.fm similar-artist lookup failed \(HTTP 403; Last.fm error 29: Rate limit exceeded\)",
+            ) as raised:
+                discovery._lastfm_similar({"artist": "Example Artist"}, "test-secret-api-key")
+        self.assertNotIn("test-secret-api-key", str(raised.exception))
+        self.assertNotIn("api_key=", str(raised.exception))
+
+    def test_lastfm_similar_artist_requests_are_spaced_to_avoid_bursts(self):
+        profiles = {
+            "a": {"artist": "Seed A", "plays": 100, "status": "matched", "genres": ["rock"]},
+            "b": {"artist": "Seed B", "plays": 80, "status": "matched", "genres": ["pop"]},
+        }
+        with patch.object(discovery, "_lastfm_similar", return_value=[]) as lookup:
+            with patch.object(discovery.time, "sleep") as sleep:
+                discovery.discover_similar_artists(
+                    profiles, "test-key", today=date(2026, 10, 30), seed_limit=2
+                )
+        self.assertEqual(lookup.call_count, 2)
+        self.assertEqual(sleep.call_count, 2)
+        self.assertTrue(all(call.args == (discovery.LASTFM_REQUEST_INTERVAL_SECONDS,) for call in sleep.call_args_list))
+        self.assertGreaterEqual(discovery.LASTFM_REQUEST_INTERVAL_SECONDS, 1.0)
 
     def test_similar_artists_rank_consensus_above_alphabetical_ties(self):
         profiles = {
