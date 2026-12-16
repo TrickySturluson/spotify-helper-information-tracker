@@ -1,3 +1,12 @@
+## 2026-12-16 — Spotify Developer Policy compliance hold
+
+- Added a dedicated policy-compliance goal and source-audited review of Spotify's Developer Terms (last updated 2026-12-08) and Developer Policy (effective 2027-01-07).
+- Identified high-risk SHIT surfaces: reference-library snapshots and canonical Library writes, market-aware playability observations, Daily catalogue search and playlist automation, discovery intake, playlist controls/feedback, and scheduled workflows.
+- Decision: do not build the proposed 30-minute Spotify recently-played importer or add new Spotify-derived persistent content/AI processing pending written Spotify clarification. Keep Last.fm scrobbles and independent-provider enrichment distinct.
+- No Spotify API calls, playlist writes, workflow dispatches, credential changes, data deletion, or workflow-trigger/permission changes were performed. Existing Spotify-connected schedules have not been disabled and may still run; a separate owner-reviewed operational decision is required.
+- The source audit's commit-diff response surfaced existing Spotify-derived record fields in the AI review context; no live Spotify API request was made. Recorded as a possible AI-tool handling concern; avoid content-bearing record retrieval pending clarification.
+- Buddy's Dec 16 daily run was pending at 05:43 Eastern; last completed report was Dec 15, run/result `eea78435-eaa4-8330-82da-19c7bd1c7557`.
+
 ## 2026-11-09 UTC — Consolidate auth integration and close superseded drafts
 
 - Merged current `main` ancestry into the integrated PR #188 branch and retargeted PR #188 directly to `main`. GitHub now reports zero commits behind and the PR is mergeable; it remains draft pending keyring provisioning and deployment review.
