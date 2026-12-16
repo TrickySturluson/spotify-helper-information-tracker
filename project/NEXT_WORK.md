@@ -13,17 +13,17 @@
 **P2 — Contained feature delivery.** Boots may autonomously build useful, reversible, self-contained features in its own lane and push directly to main after tests. Any feature that may affect another feature, shared contract/process, provider behavior, user data, security, or production operation must first ask the owner "Can we do this work?" with an impact map and rollback. Do not let safe independent features stall behind compliance research.
 
 
-## Continuous pickup and implementation authorization
+## Continuous pickup and delivery rules
 
-1. When a deliverable is complete, its owner records evidence and updates the relevant goal ROADMAP/ACTIONS plus this queue.
-2. The worker immediately selects the highest-priority ready task in its own lane. If blocked, record the exact blocker and move to the next independent ready task.
-3. No worker takes over another worker's active deliverable. Buddy stewards ordering, dependency/ownership clarity and documentation review.
-4. **Before non-documentation implementation, ask the owner "Can we do this work?"** The request must include the user benefit, exact scope, affected components/workstreams, risk, tests, rollback and policy dependencies. Wait for explicit approval; approval applies only to the described scope.
-5. Changes affecting shared interfaces/data, multiple workstreams, auth/security/privacy, workflows/infrastructure, providers/playlists, compatibility, cost or ongoing maintenance require an enhanced cross-impact request and explicit approval before implementation.
-6. After approval, direct-to-main is preferred for bounded, tested and documented changes when repository controls permit it. PRs are not the default. Serialize writes, verify current main, run checks, commit atomically, read back the diff, inspect CI and update patch notes. If direct publication is blocked, stop and ask before creating a PR. Never bypass branch protection.
-7. Documentation-only maintenance remains autonomous within the established exact allowlist. Production/provider calls, playlist writes, deployments, credentials, destructive data changes and irreversible operations still require separate explicit authorization.
-8. **Issue #219 overrides all of the above:** while the Spotify compliance hold is active, no runtime/source/test/workflow changes, provider calls, workflow dispatches, playlist writes, credential changes, canonical/generated data changes or retention/deletion changes. Workers may continue only the read-only assessment/design/documentation permitted by that issue. Its completion does not itself authorize implementation.
-9. Buddy verifies patch-note accuracy: only committed changes on main are "shipped"; unmerged work is not shipped; tests are not live operational verification.
+1. Each worker owns its assigned lane, updates its own goal README/ROADMAP/ACTIONS, and records concrete evidence in this queue and PATCH_NOTES.
+2. After a deliverable, immediately select the highest-priority ready task in that lane. If blocked, record the exact blocker and move to another independent task. Do not take over another worker's active task.
+3. **Contained features are autonomous:** useful, reversible, self-contained improvements may be implemented, tested and pushed directly to main without asking for individual approval, provided they do not affect other features, shared contracts/processes, security/privacy, user data, provider behavior, production operations or ongoing cost.
+4. **Cross-impact work requires owner approval:** if a change may affect another feature or shared process, ask "Can we do this work?" with the affected areas, dependencies, compatibility, tests, rollout and rollback. Research/design may continue while waiting; implementation must wait.
+5. **Spotify compliance exception:** the owner has explicitly authorized all three workers to research, design, implement, test and publish changes necessary to make SHIT compliant, including cross-cutting source/test/workflow/schema/storage safeguards and compliant feature replacements. Do not wait for another approval solely because necessary compliance work affects multiple areas. The previous issue #219 implementation hold is superseded for this purpose.
+6. **Separate operational boundary:** no live provider calls/writes, playlist writes, deployments, credential operations, purchases or other external side effects without separate explicit authorization. Do not feed Spotify Content or Spotify-derived user records into AI tools. Preserve data only where demonstrably compliant; any policy-required deletion must be narrow and documented with its exact basis.
+7. Direct-to-main is preferred for autonomous contained work and authorized compliance work when repository controls permit. Serialize writes, verify current main, run relevant checks, publish atomic commits, read back exact diffs, inspect CI, and update patch notes. If direct publication is blocked, stop and report; never bypass branch protections or silently create a PR as fallback.
+8. Buddy reviews queue/patch-note quality and coordinates policy evidence, but does not grant owner approval outside the standing compliance mandate.
+9. Patch notes must distinguish committed/shipped work, work in progress, owner decisions still needed, and blocked work. Tests do not establish live provider acceptance or production operation.
 
 ---
 
