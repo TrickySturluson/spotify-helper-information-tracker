@@ -30,3 +30,10 @@
 ## 2026-12-16 — Feature survival report
 
 An initial owner-facing feature survival and recovery report is published at [FEATURE_SURVIVAL_REPORT.md](FEATURE_SURVIVAL_REPORT.md). The report is explicitly provisional until Jockey and Boots complete their source-level workaround deep dives and Buddy independently reviews the results. The current phase is report/design only; no data deletion, migration, workflow disabling or live provider operation is authorized by this report request.
+
+
+## 2026-12-16 — Buddy independent policy review
+
+The initial feature matrix received a clause-level precision pass against Spotify's current official [Developer Policy](https://developer.spotify.com/policy) and [Developer Terms](https://developer.spotify.com/terms). The report now distinguishes the Policy III.9 own-playlist metadata transfer allowance from Terms IV.3.1's persistent-storage restriction, and separates independent Last.fm listening analytics from Spotify-derived analytics prohibited by Policy III.13.
+
+**Current next action:** inspect the live Jockey and Boots lane deliverables after their scheduled runs; independently challenge classifications and workaround fidelity, then publish the integrated matrix. Do not claim final consolidation while either technical report is missing.
