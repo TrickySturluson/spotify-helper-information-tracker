@@ -157,3 +157,13 @@
 - Changes: refreshed ACTIVE_SESSION_BRIEF, LOOSE_ENDS, NEXT_WORK, this log, and the Maintainability & Documentation ROADMAP/ACTIONS. No source, tests, workflows, provider data, generated data, playlists, or peer-owned resources changed.
 - Verification: files read back after publication; no manual workflow dispatch. Exact CI triggered by the documentation commits must be inspected when available.
 - Next: continue source-to-guide audit and fresh-session simulation; peers must reconcile their own post-merge prompts/run results.
+
+
+## 2026-12-16 — Owner authorizes autonomous contained features and compliance implementation
+
+- Replaced per-feature PR/approval overhead with autonomous contained delivery: useful, reversible, isolated improvements can be pushed directly to main by the lane owner after tests and documentation. Cross-impact changes still require the owner's "Can we do this work?" approval.
+- Owner granted standing authority for cross-cutting repository/code/workflow changes necessary to make SHIT compliant with Spotify Developer Policy/Terms. Workers must research task-specific policy blockers, implement compliant safeguards/replacements, and not wait for a second approval solely because compliance changes span workstreams. Live provider operations, playlist writes, deployments, credentials and other external side effects remain separately gated.
+- Created the Spotify Policy Compliance workstream and updated issue #219 to require implementation, not just assessment. Initial source review identified persistent Spotify snapshots/catalogues, playback-derived analytics, feedback observation, Spotify-linked Library records, and agent/assistant classification as critical areas.
+- Identified that the repository is public while its workflows/source indicate it persists Spotify-derived snapshots, backups, feedback and linked Library/playability observations. Recorded the need for an owner decision on repository visibility; no visibility change or data inspection/deletion was performed.
+- Daily's separate Last.fm API Pro failure had already been repaired on main by local genre-weighted discovery; current roadmap records a verified rotation and a duplicate-trigger incident subsequently contained by restoring verify-only.
+- Canonical operating policy: project/CHANGE_AUTHORIZATION_POLICY.md. Compliance evidence: project/goals/spotify-policy-compliance/POLICY_MATRIX.md. Issue #219 remains the coordinating audit/implementation thread.
