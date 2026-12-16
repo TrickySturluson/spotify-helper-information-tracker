@@ -23,3 +23,12 @@
 - This Daily-specific replacement does not resolve the separate general-discovery `artist.getSimilar` call still present in `scripts/spotify/spotify_discovery.py`.
 - Sources: Last.fm's Nov 26 update https://www.reddit.com/r/lastfm/comments/1y5yhq8/api_update_pro_will_not_be_required_to_use/ ; official Spotify policy/terms are separately mapped in POLICY_MATRIX.md.
 - No additional live provider call or playlist write was performed during this compliance review.
+
+
+## 2026-12-16 — Owner-requested feature survival and workaround deep dive
+
+- Added `FEATURE_SURVIVAL_REPORT.md` as the initial owner-facing feature-by-feature survival/recovery register.
+- Updated all three worker assignments: Jockey owns Tricky Daily; Boots owns Library/playback/playability/analytics/general discovery; Buddy owns independent review and consolidation.
+- Immediate run requests were accepted as inline runs, not background executions. The next scheduled worker runs remain enabled; do not report the deep dive complete until their actual deliverables are inspected.
+- Reporting phase boundary: no data deletion/migration, workflow disabling, playlist changes, live provider calls/writes, deployment or credential changes as part of the report.
+- Status: initial evidence captured; trio technical reports and independent review pending.
