@@ -48,3 +48,8 @@ See [LOOSE_ENDS.md](../LOOSE_ENDS.md) for unresolved work and verification block
 | Library Confidence Verification | [ROADMAP](library-confidence-verification/ROADMAP.md) | [README](library-confidence-verification/README.md) | [ACTIONS](library-confidence-verification/ACTIONS.md) |
 
 Every goal folder must contain all three files: `ROADMAP.md`, `README.md`, and `ACTIONS.md`. Roadmaps are maintained plans, READMEs are design/scope references, and ACTIONS are dated evidence logs. Record verified outcomes separately from plans and hypotheses; link to PRs, commits, workflow runs, and reports. Never store credentials or private account data here.
+
+
+## Spotify Developer Policy Compliance
+
+[Spotify Developer Policy Compliance](spotify-policy-compliance/README.md) tracks the cross-cutting review of Spotify API use, persistent Spotify-derived data, AI-assisted tooling, scheduled workflows, and written clarification required before affected features resume.
