@@ -1,6 +1,6 @@
 {
-  "action": "verify-only",
+  "action": "stage-only",
   "force": true,
-  "reason": "Return the manual test trigger to read-only verification mode after the user-authorized 2026-11-20 Tricky Daily rotation. Do not replace tracks or update the description.",
-  "verification_attempt": "2026-11-20-post-refresh-read-only-verification"
+  "reason": "User-authorized live validation of Tricky Daily local genre discovery; build and durably verify a 60-track test stage without writing to Spotify.",
+  "verification_attempt": "2026-12-16-local-genre-discovery-stage-only"
 }
