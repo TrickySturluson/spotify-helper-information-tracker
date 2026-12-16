@@ -1,3 +1,11 @@
+## 2026-12-16 — Spotify discovery policy hold
+
+- Spotify catalogue search and Spotify-ID candidate intake are in scope for the cross-cutting Developer Terms/Policy review.
+- Do not add new Spotify-derived candidate content or send Spotify Content to AI tools while written clarification is pending.
+- Keep candidate exposure separate from Last.fm scrobbles, playback, likes/saves, and explicit rejection.
+- No candidate records, workflows, Spotify playlists, or provider state were changed.
+- Next: written Spotify clarification; continue independent-provider discovery only where terms permit.
+
 # Discovery & Recommendations — Actions & Evidence
 
 Newest entries first. Record verified outcomes separately from plans, assumptions and unverified artifacts.
