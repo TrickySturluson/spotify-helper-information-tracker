@@ -56,6 +56,22 @@ Each entry should answer: **what changed, why it matters, and how we know**. Kee
 
 **Evidence:** `project/CHANGE_AUTHORIZATION_POLICY.md`, `AGENTS.md`, `project/DOCUMENTATION_RULES.md`, `project/NEXT_WORK.md`; worker automation instructions updated in this session. These are process/authority changes, not a claim that SHIT is already compliant.
 
+## 2026-12-16 — Tricky Daily discovery and rotation recovery
+
+### Shipped / operationally verified
+
+- Daily's Last.fm similarity dependency was replaced with local genre-weighted discovery from committed artist profiles and Spotify genre-filtered Search. The Last.fm API's new free-key restrictions had caused HTTP 403 / error 33 on `artist.getSimilar`; Daily no longer requires LASTFM_API_KEY.
+- Spotify Search pagination was corrected to the current maximum page size of 10.
+- Main implementation commits: [4683311](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/468331169cc67a939b858036efcc02f0d547f1d4) and [da83fed](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/da83fed72bca53887091389af1a3e8c9c5b87da3).
+- The roadmap records 576 tests passing, broker/security checks passing, a stage-only 60-track validation, and an owner-authorized live 60-track rotation with independent read-back verification.
+
+### Incident / safeguard
+
+- A second same-day rotation occurred after a stale-tree documentation publication restored a test trigger to `cycle` and rolled back current Daily state. The trigger was reset to `verify-only` in [3610bfd](https://github.com/TrickySturluson/spotify-helper-information-tracker/commit/3610bfd50756d5707995c9eb9a913b058b293556).
+- This demonstrates why all direct-main writes must use the latest tree, compare-and-swap updates, serialized publication and post-write read-back. The current trigger is verify-only; do not run another live cycle without fresh explicit operational authorization.
+
+**Evidence:** [Daily roadmap](goals/tricky-daily/ROADMAP.md) and [Daily action log](goals/tricky-daily/ACTIONS.md). This Daily recovery does not establish Spotify policy compliance; its persistent Spotify state and scheduled assistant-like behavior remain under the compliance review.
+
 ## Ready for review
 
 _No entries currently recorded here. Workers should add a concise item when a reviewable PR is ready, including its PR link, user benefit, tests and known limitations._
