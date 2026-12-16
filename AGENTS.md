@@ -66,35 +66,3 @@ Update the relevant roadmap and action log whenever status changes. Update the w
 Update all affected documentation in the same session. Verify changed links and file paths where practical. Record exact tests and failures, the commit/PR/workflow evidence, whether changes are published, remaining uncertainty, and the next executable action. A task is not complete until its documentation and handoff are current.
 
 See [the documentation index](docs/README.md) for navigation and [the project-wide roadmap](project/ROADMAP.md) for cross-workstream priorities.
-
-
-## Controlled direct-to-main policy — owner authorized 2026-12-16
-
-This policy supersedes any conflicting requirement that every routine implementation change must use a pull request. It does not weaken the hard safety boundaries below. The goal is to remove unnecessary PR/branch overhead while keeping changes scoped, tested, auditable, and recoverable.
-
-### Publication model
-
-- Routine, bounded, reversible changes may be committed directly to `main` by the worker that owns the work, but only when the connected GitHub capability permits the write without bypassing repository controls.
-- A PR is still required for high-risk, cross-cutting, security-sensitive, destructive, ambiguous, or insufficiently tested changes; for work needing human review; or whenever direct publication is blocked.
-- Never weaken or bypass branch protection, rulesets, required checks, reviews, or repository permissions to make a direct push work. If GitHub rejects a direct write, fall back to a reviewable PR or report the exact blocker.
-- Never force-push, rewrite history, amend another worker's commit, or overwrite unreviewed work.
-- Keep commits small, atomic, and descriptive. For multi-file changes, prefer one atomic Git tree/commit/ref update where the available GitHub capability supports it. Verify the base SHA immediately before publication and verify the resulting main SHA afterward. If main advanced unexpectedly, rebase/rebuild from the new head; do not force the update.
-- Serialize writes to main. Before publishing, inspect the latest main head and recent commits for active worker changes. If another worker is publishing or a race is detected, pause the write, reconcile, and retry from the new head. Do not run competing publication operations in parallel.
-- Run the narrowest relevant tests plus applicable lint/type checks before publishing. If tests cannot run, are unavailable, or fail, do not publish code changes; diagnose and self-repair within scope or use a PR clearly marked as unverified only when a review is needed to resolve the blocker.
-- After publication, fetch the changed files back, verify the commit and exact diff, inspect relevant CI, and report commit SHA, tests, CI run IDs/status, and remaining uncertainty. A successful API write is not proof of correctness.
-- If a direct commit breaks checks, stop further dependent publication, diagnose the offending commit, and revert only when the revert is safe and within authority. Never conceal failures.
-
-### Worker write scopes
-
-- **Buddy — Babel/documentation:** may directly publish verified documentation-only Markdown within its existing allowlist: `docs/**`, `project/**`, and root `AGENTS.md`. No application code, workflow logic, dependencies, generated/canonical data, provider operations, or peer-owned implementation.
-- **Jockey — priority engineering:** may directly publish bounded, tested, reversible changes within its assigned priority workstream (currently Tricky Daily) when all relevant checks pass. No production Spotify/Last.fm/playlist writes, credential changes, workflow permission changes, deployments, or canonical/generated user-data writes.
-- **Boots — general engineering:** may directly publish bounded, tested, reversible changes within its assigned general-engineering workstream after the documentation-first priority gate is cleared. It must not take over Buddy or Jockey ownership.
-- Each worker may repair its own changes. Cross-worker issues require an evidence-backed handoff to the owning worker; do not edit another worker's scope or impersonate its identity.
-
-### Changes that remain gated
-
-Require a PR and/or explicit owner approval before changing production/provider behavior, playlist contents, canonical or generated user data, authentication or credentials, repository permissions, branch protection/rulesets, security controls, workflow triggers/permissions, dependency manifests, deployment configuration, destructive migrations, irreversible operations, or major architecture. No worker may merge, approve, mark ready, close, delete, or self-merge a PR unless separately authorized.
-
-### Audit and recovery
-
-Every direct publication must have a durable workstream ACTIONS/roadmap update where applicable, a clear commit message, exact test evidence, post-write read-back, and CI status. Keep existing PRs and historical branches intact; do not automatically merge, close, or discard them as part of this policy transition. Existing PR #213 remains review-gated unless the owner separately authorizes a disposition.

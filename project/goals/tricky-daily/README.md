@@ -29,10 +29,6 @@ This workspace owns Tricky Daily candidate generation, playlist publication, cyc
 | Automated workflows | .github/workflows/spotify-daily-*.yml |
 | Regression coverage | tests/test_spotify_daily_*.py |
 
-## Operational failure handling
-
-Read [FAILURE_RUNBOOK.md](FAILURE_RUNBOOK.md) whenever a scheduled Daily run fails, before attempting recovery, or when taking over Daily ownership. It records the current HTTP 403 investigation, provider-diagnostic procedure, safe fallback policy, and the evidence required to declare recovery. The runbook is maintained by the current Daily owner and must be updated with every material diagnosis or repair.
-
 ## How to resume safely
 1. Read the Daily roadmap, action history, and current project handoff.
 2. Read the Daily TODO and cycle guide; inspect the current implementation and tests rather than assuming the docs reflect current main.
