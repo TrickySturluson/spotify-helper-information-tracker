@@ -18,7 +18,7 @@ Each entry should answer: **what changed, why it matters, and how we know**. Kee
 ## Since last review
 
 - The trio now has a shared next-task pickup and owner-approval workflow: workers ask before implementation, then prefer tested direct-to-main commits within the approved scope. This is a governance change, not a SHIT runtime feature.
-- A compliance hold remains active. Autonomous implementation is not enabled until the owner resolves the hold and authorizes the next phase.
+- The owner has granted autonomous authority for contained features and cross-cutting repository changes necessary for Spotify compliance. Live provider operations and playlist writes remain separately gated.
 
 ## 2026-12-16 — Work queue and approval workflow
 
@@ -81,6 +81,14 @@ _No entries currently recorded here. Workers should add a concise item when a re
 _Workers add only meaningful milestones, not routine status pings. Link the canonical project roadmap and action log._
 
 ## Needs owner decision
+
+### Needs owner decision — public repository exposure
+
+- The GitHub repository is currently public. Its workflows/source indicate that it stores Spotify-derived playlist snapshots/catalogues, playlist backups, feedback state and Spotify-linked Library/playability records. The audit has not opened those records.
+- Public visibility may expose Spotify-derived content/Personal Data to third parties and is a material compliance risk. Changing visibility would affect collaborators, Actions, GitHub App access and external links, so it is not being changed autonomously.
+- **Decision requested:** approve or decline making the repository private as an immediate containment measure while the team completes the data-provenance and retention audit.
+- Evidence and caveats: [Spotify compliance matrix](goals/spotify-policy-compliance/POLICY_MATRIX.md). No visibility change has been made.
+
 
 _Only decisions that genuinely require owner approval belong here. Each entry must state the exact decision and the consequence of either choice._
 
