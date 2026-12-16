@@ -42,6 +42,7 @@ Every maintained guide in `docs/` is listed below. Use the workstream roadmap an
 - [Repository file index](REPOSITORY_FILE_INDEX.md) — maintained code, workflows, data families, source-of-truth boundaries and verified inventory method.
 - [Code documentation standard](CODE_DOCUMENTATION.md) — file overviews, module docstrings, inline documentation and automated enforcement.
 - [Public repository privacy](PUBLIC_REPOSITORY_PRIVACY.md) — published personal data, secret boundaries and repository exposure risks.
+- [Spotify Developer Policy review](SPOTIFY_DEVELOPER_POLICY_REVIEW.md) — current Terms, 2027 policy restrictions, SHIT data-flow inventory, and required compliance decisions.
 - [Spotify API operations](SPOTIFY_API_OPERATIONS.md) — authentication, permissions, API behavior, token handling and cloud-operation constraints.
 - [Authentication Management & Recovery](../project/goals/mobile-cloud-operation/README.md) — SHIT-wide auth health, automatic token rotation, failure diagnosis, owner-consented OAuth recovery and security boundaries.
 - [GitHub Actions workflow catalogue](WORKFLOWS.md) — all 22 workflows, triggers, permissions, credentials, writes and operational boundaries.
