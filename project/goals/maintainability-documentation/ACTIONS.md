@@ -687,3 +687,14 @@ Newest entries first. Record verified outcomes separately from plans, assumption
 - **Execution:** an immediate Buddy run was requested after reactivation. Its result and any draft PR/CI evidence must be checked separately; automation acceptance is not proof of completion.
 - **Verification:** all five changed files were read back from GitHub. The branch compares as 5 commits ahead and 0 behind `main`; the complete PR diff contains only the five allowlisted Markdown files and 30 additions/14 deletions. Draft PR [#201](https://github.com/TrickySturluson/spotify-helper-information-tracker/pull/201) is open and mergeable. The public security scan and Daily curator tests were triggered by the PR and were still in progress at the last status check. No runtime, workflow, credential, provider, Library, or Spotify changes were made.
 - **Next:** wait for both PR #201 checks to finish, independently review their results and the final PR head, and keep the PR draft pending that review. Verify the Buddy automation's next scheduled execution separately. Boots is intentionally deferred.
+
+
+## 2026-12-16 — Repaired documentation-contract link failure
+
+- Current main before repair: `cd90658237f9dcf4293ed15ada32ca73f17d5fc0`.
+- Daily curator tests run [#49794219715](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49794219715) failed 1 of 576 tests in `test_all_markdown_local_links_resolve`.
+- Root cause: `project/DOCUMENTATION_RULES.md` line 141 linked to `project/CHANGE_AUTHORIZATION_POLICY.md` as though the link were root-relative. The correct same-directory target is `CHANGE_AUTHORIZATION_POLICY.md`.
+- Corrected the Markdown link in commit `471d31ba0e9a4ef664ab1d13cf8d4bb9a0220c9c`; read-back confirmed the exact line and new blob SHA.
+- New mainline Daily curator tests [#49797691645](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49797691645) and security scan [#49797691619](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49797691619) were in progress at checkpoint. No test pass is claimed yet.
+- No source, tests, workflows, archive files, Spotify-derived records, provider operations, playlists, credentials or deployments were changed.
+- Next: inspect exact-main CI; continue the maintained-file/workflow semantic audit after Buddy's Dec 16 report-bearing run is verified.
