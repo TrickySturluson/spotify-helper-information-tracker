@@ -1,6 +1,6 @@
 {
-  "action": "stage-only",
+  "action": "cycle",
   "force": true,
-  "reason": "User-authorized live validation after applying Spotify Search's 10-result maximum; build and durably verify a 60-track test stage without writing to Spotify.",
-  "verification_attempt": "2026-12-16-local-genre-discovery-limit-10-stage-only"
+  "reason": "User-authorized Tricky Daily live rotation after successful local-genre stage-only validation: 60 valid unique Spotify track URIs and 60 distinct artists.",
+  "verification_attempt": "2026-12-16-live-rotation-after-genre-stage-success"
 }
