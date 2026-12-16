@@ -293,3 +293,10 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - The exact same source/test contents passed on PR-head commit `36dd983f0843aedf45dfa36cc59141e4a52e3e32`: Daily curator tests #49769868373, Mobile Auth Broker Tests #49769868292, and public security scan #49769868278 all succeeded.
 - No new main-push workflow runs were visible for commit #6eb0077 at the time of verification. Do not claim post-push mainline CI passed until observed. PR #214 remains open/draft as an audit trail; PR #213 remains preserved stale history. Neither was merged.
 - This improves diagnostics and future request pacing; it does not prove an already-suspended Last.fm key is restored or that the live Daily cycle now succeeds. No production workflow was dispatched and no Spotify/Last.fm write or playlist mutation occurred.
+
+
+## 2026-12-16 — Post-push mainline Daily test verification
+
+- Mainline Daily curator tests [#49770385455](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49770385455) passed on the direct implementation commit `6eb0077f8eab46c5ddec5f8c965279a2fae2944b`. This is the post-push mainline test result for the exact code/test change.
+- The corresponding public repository security scan [#49770385311](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49770385311) remained in progress at the latest check. Do not claim security verification complete until its final result is read.
+- The live scheduled Daily cycle has not yet been verified after the fix. The next scheduled cycle's sanitized Last.fm error (if any) will determine whether the API key is suspended, rate-limited, or affected by another upstream issue. No manual production cycle was dispatched.
