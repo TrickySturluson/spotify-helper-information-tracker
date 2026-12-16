@@ -1,3 +1,31 @@
+# Current continuity checkpoint — 2026-12-16 07:32 Eastern
+
+> Verified against current main after the owner moved the dated archive off the active branch. This checkpoint supersedes older current-state claims below where they conflict. The dated archive remains owner-controlled and strictly read-only.
+
+## Current main and CI
+- Current main: `471d31ba0e9a4ef664ab1d13cf8d4bb9a0220c9c`.
+- Owner's preceding commit `cd90658237f9dcf4293ed15ada32ca73f17d5fc0` ("Move dated preservation archive off active main branch") removed the archive marker from active main. No archive path was read or modified during this session.
+- On parent commit `cd90658`, Daily curator tests run [#49794219715](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49794219715) failed 1 of 576 tests. The exact failure was a broken relative link in `project/DOCUMENTATION_RULES.md` line 141: it pointed to `project/CHANGE_AUTHORIZATION_POLICY.md` from within `project/`.
+- Fixed only that link to `(CHANGE_AUTHORIZATION_POLICY.md)` in commit `471d31ba0e9a4ef664ab1d13cf8d4bb9a0220c9c`; read-back confirmed the corrected line and blob SHA `bfa4e0722e17426b4c89c18b93e019df3b9992b3`.
+- New exact-main runs are in progress: Daily curator tests [#49797691645](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49797691645), public security scan [#49797691619](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49797691619). Do not claim success until both finish.
+- No other files were changed by the link repair. No Spotify/Last.fm calls, playlist writes, workflow dispatches, deployments, credentials or user data were touched.
+
+## Worker coordination — December 16
+- Buddy automation `6aed3a70baf88191ab1dbfaa8f7dba91`: enabled; last completed report-bearing run/result `eea78435-eaa4-8330-82da-19c7bd1c7557` (Dec 15). **Pending today's Eastern run**; scheduled for 09:00 Eastern. Do not attribute the Dec 15 report to Dec 16.
+- Boots automation `Automation_2e1357c87e688191829bd2380047f46d`: enabled; last run/result `88698a8f-50ec-8325-bed5-b7cbcbb904ab` completed Dec 15. Previous report was read-only and flagged stale handoff state; new prompt was updated Dec 16, but no run under the updated prompt is yet verified.
+- Jockey automation `6af1645551a48191900c77833073fdfd`: enabled; last run/result `c5de716d-b52c-8325-b46c-289b55a866c9` completed Dec 15. Previous report flagged stale references to merged PR #212; new prompt was updated Dec 16, but no run under the updated prompt is yet verified.
+- PR #216 and #217 remain open/draft although their Tricky Daily implementation commits are already on main; do not merge them. PR #218 remains open/draft. Issue #219 is the active compliance coordination issue.
+- **Policy-documentation mismatch to reconcile:** issue #219's description still contains the former assessment-only ban on runtime/workflow changes, while current `CHANGE_AUTHORIZATION_POLICY.md` and the active queue explicitly authorize necessary compliance implementation. Buddy owns issue/matrix consolidation; reconcile wording without changing the separate ban on live provider/playlist operations, deployments or credentials.
+
+## Next executable actions
+1. Check exact-head CI for `471d31b`; diagnose only if it fails.
+2. On/after Buddy's scheduled Dec 16 run, verify run/result ID match and inspect its report and publication evidence before a full documentation audit.
+3. Inspect fresh Boots/Jockey runs against their updated prompts; preserve their lane ownership and do not touch their branches/PRs.
+4. Have Buddy reconcile issue #219, PATCH_NOTES and old handoff language with the current authority; keep the Feature Survival & Recovery Report provisional until all lane reports are reviewed.
+5. Continue owner-approved work without touching the dated archive or Spotify-derived user records.
+
+---
+
 # Current continuity checkpoint — 2026-12-16 06:45 Eastern
 
 > Governance update published on current main. This checkpoint supersedes older approval/autonomy wording below where they conflict.
