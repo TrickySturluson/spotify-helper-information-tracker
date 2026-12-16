@@ -1,6 +1,6 @@
 {
   "action": "stage-only",
   "force": true,
-  "reason": "User-authorized live validation of Tricky Daily local genre discovery; build and durably verify a 60-track test stage without writing to Spotify.",
-  "verification_attempt": "2026-12-16-local-genre-discovery-stage-only"
+  "reason": "User-authorized live validation after applying Spotify Search's 10-result maximum; build and durably verify a 60-track test stage without writing to Spotify.",
+  "verification_attempt": "2026-12-16-local-genre-discovery-limit-10-stage-only"
 }
