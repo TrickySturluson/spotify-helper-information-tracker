@@ -32,6 +32,8 @@ TARGET_SIZE = 30
 MIN_MATCHES = 20
 SEED_ARTISTS = 24
 SIMILAR_PER_SEED = 20
+# Last.fm asks API clients to avoid sustained bursts of several requests per second.
+LASTFM_REQUEST_INTERVAL_SECONDS = 1.1
 DISCOVERY_ARTISTS = 300
 DAILY_INITIAL_ARTIST_BATCH = 80
 TRACKS_PER_ARTIST = 10
@@ -195,7 +197,7 @@ def discover_similar_artists(profiles, api_key, today=None, seed_limit=SEED_ARTI
             if previous is None or match > previous:
                 evidence["matches"][seed_name] = match
             evidence["seed_strength"] = max(evidence["seed_strength"], seed_strength)
-        time.sleep(0.18)
+        time.sleep(LASTFM_REQUEST_INTERVAL_SECONDS)
 
     ranked = []
     for evidence in found.values():
