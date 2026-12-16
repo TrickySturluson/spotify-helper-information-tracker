@@ -98,3 +98,16 @@ Require a PR and/or explicit owner approval before changing production/provider 
 ### Audit and recovery
 
 Every direct publication must have a durable workstream ACTIONS/roadmap update where applicable, a clear commit message, exact test evidence, post-write read-back, and CI status. Keep existing PRs and historical branches intact; do not automatically merge, close, or discard them as part of this policy transition. Existing PR #213 remains review-gated unless the owner separately authorizes a disposition.
+
+
+## Owner-approved implementation handshake — 2026-12-16 (supersedes conflicting autonomy wording above)
+
+The current change authorization model is defined in [project/CHANGE_AUTHORIZATION_POLICY.md](project/CHANGE_AUTHORIZATION_POLICY.md). Workers must ask **"Can we do this work?"** and receive explicit owner approval before any non-documentation implementation that changes source, tests, runtime behavior, data contracts, dependencies, workflows, configuration, or user-visible behavior. The request must state scope, user benefit, affected areas, risk, tests, rollback, and policy/authorization dependencies. Approval applies only to the described scope; materially expanded scope requires renewed approval.
+
+For work likely to affect shared interfaces, schemas/data, auth/security/privacy, workflows/infrastructure, providers/playlists, multiple workstreams, compatibility, costs, or maintenance burden, use the enhanced cross-impact request with affected owners/components, dependencies, migration/rollout, verification and rollback. Do not begin implementation while awaiting approval.
+
+After approval, **direct-to-main is the preferred default** for bounded, tested, documented changes when repository permissions and branch protections allow it. PRs are not required by default. Re-read current main, serialize writes, run required checks, publish small atomic commits, read back the diff, inspect CI, and update canonical docs and patch notes. If direct publication is rejected, stop and ask whether the owner wants a PR; never bypass controls or automatically create a PR as fallback.
+
+Documentation-only maintenance remains autonomous within the exact existing allowlist. A task approval does not authorize separate live provider operations, playlist writes, deployments, credentials, destructive data changes, or other irreversible operations; those need separate explicit authorization. No approval permits policy circumvention, security bypass, or PR self-merging.
+
+**Active override:** issue #219's compliance hold remains stricter and continues to prohibit runtime/source/test/workflow changes, provider calls, workflow dispatches, playlist writes, credentials, canonical/generated data changes and retention/deletion changes. This new handshake does not lift that hold. Workers may continue only the read-only assessment/design/documentation allowed by issue #219 until the owner resolves the hold and authorizes implementation.
