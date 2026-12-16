@@ -15,6 +15,9 @@ Centralized Spotify authentication is now the sole focused engineering priority 
 
 Each major SHIT objective has its own folder containing its scope, design decisions, current state, actions taken, verification evidence, and next steps.
 
+
+- [Spotify Policy Compliance](spotify-policy-compliance/README.md) — feature-by-feature assessment, official policy matrix, compliance redesign and implementation plan for the January 7, 2027 requirements.
+
 ## Cross-project status
 
 **Current coordination priority: Babel documentation completion remains active.** The user has explicitly authorized Authentication Management & Recovery to proceed in parallel; this does not reopen unrelated feature work. Other non-documentation goal workspaces retain their documented feature actions until separately authorized. See [the current handoff](../NEXT_WORK.md), [the documentation roadmap](maintainability-documentation/ROADMAP.md), and [the mobile cloud operation roadmap](mobile-cloud-operation/ROADMAP.md).
