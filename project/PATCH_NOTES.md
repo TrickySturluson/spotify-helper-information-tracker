@@ -43,7 +43,7 @@ Each entry should answer: **what changed, why it matters, and how we know**. Kee
 
 - **Change authorization policy:** [project/CHANGE_AUTHORIZATION_POLICY.md](CHANGE_AUTHORIZATION_POLICY.md) now defines the "Can we do this work?" handshake, enhanced approval for cross-area impact, direct-to-main as the preferred post-approval route, and separate approval for operational side effects.
 - **Current restriction:** issue #219 still blocks implementation/runtime/provider activity. This process change does not lift that hold.
-- **Verification:** policy document and repository instructions published to main; automation prompts are being aligned. No runtime behavior, provider operation or playlist state was changed.
+- **Verification:** policy document and repository instructions published to main; Buddy, Jockey and Boots automation prompts have been updated to follow this policy. No runtime behavior, provider operation or playlist state was changed.
 
 ## Ready for review
 
