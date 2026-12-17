@@ -167,3 +167,19 @@ The public Developer Community contains staff guidance that III.3 can apply even
 5. **After policy resolution:** define a minimum compliant Daily scope, test it with synthetic fixtures, then separately request operational authorization for any live Spotify validation. Do not treat CI, token issuance, preflight or a staged plan as a live rotation.
 
 **Current bottom line:** Daily's independent discovery intelligence and 60-track planning capability are recoverable. Fully automatic Spotify curation, durable Spotify playlist history, and Spotify-derived feedback analytics are not currently cleared. The realistic near-term route is to preserve the independent planner and let the user perform the Spotify-side operation manually while the narrow API and retention questions are answered.
+
+## 2026-12-17 — additional Spotify moderator guidance on Policy III.3
+
+A public Spotify Developer Community thread published December 10 and answered by Spotify moderator **ThePodFather** on December 11 addresses a closely related assistant-classification scenario:
+
+- [Personal assistant app with Spotify playback: allowed under the updated Policy?](https://community.spotify.com/forum/en/discussion/7565488/personal-assistant-app-with-spotify-playback-allowed-under-the-updated-policy)
+- The question described a personal assistant app whose Spotify feature was user-initiated search and playback in the user's own account.
+- The Spotify moderator replied that Policy III.3 applies to the assistant itself, not only to assistants that control Spotify by voice or gesture, and said a personal assistant app with a Spotify feature would fall under III.3.
+
+**Evidence level:** this is public guidance from a Spotify moderator, not a formal written determination for SHIT, not an application-specific pre-approval, and not a change to the published policy text. It is stronger than community speculation but should not be represented as a binding answer to every deterministic automation scenario.
+
+**Daily implication:** a user-initiated API call or removal of voice/gesture control should not be assumed to cure an III.3 problem if Spotify classifies the surrounding product as an agent or assistant. The moderator's example is an AI/personal assistant app; it does not conclusively decide whether a deterministic, owner-only playlist curator with no conversational interface is itself an "agent or assistant." That exact SHIT classification remains **CLARIFICATION REQUIRED**. Policy III.14 and Terms IV.3.1 remain separate questions even if III.3 does not apply.
+
+**Refined question for Spotify:** "For a private, single-user, non-commercial SDA consisting of deterministic scheduled code that selects tracks and manages only its owner's playlist, with no conversational interface, generative AI, voice/gesture control, or third-party users, is the SDA itself an 'agent or assistant' under Developer Policy III.3? Does requiring the owner to initiate and approve every individual playlist operation change that classification? Separately, does an external AI assistant invoking the SDA make the SDA itself an assistant, or is classification based on the SDA's own user-facing functionality?"
+
+Do not treat this moderator response as permission to resume automated Spotify operations. The conservative interim design remains an independent local planner with manual Spotify UI handoff while written clarification is pending.
