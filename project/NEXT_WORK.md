@@ -13,6 +13,12 @@
 **P2 — Contained feature delivery.** Boots may autonomously build useful, reversible, self-contained features in its own lane and push directly to main after tests. Any feature that may affect another feature, shared contract/process, provider behavior, user data, security, or production operation must first ask the owner "Can we do this work?" with an impact map and rollback. Do not let safe independent features stall behind compliance research.
 
 
+## 2026-12-17 — Buddy consolidation checkpoint
+
+Jockey's [Tricky Daily survival report](goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md) and Boots' [Library/playback survival report](goals/spotify-policy-compliance/BOOTS_LIBRARY_SURVIVAL_REPORT.md) are now present on main and independently reviewed. Buddy published the integrated [Feature Survival & Recovery Report](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md) with the consolidated status matrix, narrow unrecoverable register, clarification questions and fidelity/replacement architecture. This is a completed assessment artifact, not Spotify approval, implementation completion or a compliance certification. No provider operations, workflow dispatches, playlist changes or data operations were performed.
+
+**Current Buddy next action:** maintain the official policy source/decision register and track written clarification questions; do not take over Jockey's Daily or Boots' Library implementation lanes. Jockey and Boots retain ownership of their respective redesign/implementation tasks. Policy effective date for existing applications: 2027-01-07.
+
 ## Continuous pickup and delivery rules
 
 1. Each worker owns its assigned lane, updates its own goal README/ROADMAP/ACTIONS, and records concrete evidence in this queue and PATCH_NOTES.
