@@ -15,6 +15,13 @@ Owner-facing rolling digest of meaningful SHIT improvements. This is deliberatel
 
 Each entry should answer: **what changed, why it matters, and how we know**. Keep technical details in the linked goal documentation, issues, PRs and action logs.
 
+## 2026-12-17 — Feature survival assessment consolidated
+
+- **Shipped / documentation published:** Buddy independently reviewed Jockey's Tricky Daily and Boots' Library/playback/playability/analytics survival reports and consolidated them into [FEATURE_SURVIVAL_REPORT.md](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md). The matrix separates recoverable independent capabilities from Spotify operations requiring written clarification and the narrow Policy III.13 analytics/AI-ingestion no-route findings.
+- **Key preservation outcome:** Last.fm historical analytics, independent metadata/identity, local ranking, user-authored preferences and human-guided playlist planning remain viable redesign targets. Spotify playback-derived metrics are not reconstructed from Last.fm. Daily Spotify Search/write/snapshot paths and persistent Spotify catalogue/playability records remain clarification-required.
+- **Evidence:** Jockey report commit `1b78aed43fc7bbb9f988a532fd13fee2e0afe412`; Boots report commit `1a1f1f875caea4c96f96ba6dae3946a87de25730`; Buddy consolidated report commit `c43fe345f517f8b8069f7b3134ec3483e4d03766`. Follow-on README/roadmap/action/handoff commits are in main history.
+- **Not claimed:** Spotify approval, full policy compliance, runtime implementation, data migration/deletion, workflow disablement or live provider verification.
+
 ## Since last review
 
 - The trio now has a shared next-task pickup and owner-approval workflow: workers ask before implementation, then prefer tested direct-to-main commits within the approved scope. This is a governance change, not a SHIT runtime feature.
