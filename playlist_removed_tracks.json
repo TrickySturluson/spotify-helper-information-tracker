@@ -1922,6 +1922,39 @@
             "Nawather"
           ],
           "album": "Wasted Years"
+        },
+        {
+          "uri": "spotify:track:7gis4m2Zz1Y4c8RPVO36tE",
+          "name": "Werewolves of London - 2007 Remaster",
+          "artists": [
+            "Warren Zevon"
+          ],
+          "album": "Halloween",
+          "source": "manual removal detected by Tricky Daily live reconciliation",
+          "detected_at": "2026-12-17T11:31:22.109684+00:00",
+          "last_present_cycle": "2026-12-16T10:28:20.120662+00:00"
+        },
+        {
+          "uri": "spotify:track:083uu1WzTuFa1c9Yx0ay0n",
+          "name": "Mind Down",
+          "artists": [
+            "Jeffrey Alexander and the Heavy Lidders"
+          ],
+          "album": "Mind Down",
+          "source": "manual removal detected by Tricky Daily live reconciliation",
+          "detected_at": "2026-12-17T11:31:22.109684+00:00",
+          "last_present_cycle": "2026-12-16T10:28:20.120662+00:00"
+        },
+        {
+          "uri": "spotify:track:4xAeGuaLgULyL6FxBt3JD6",
+          "name": "North Hollywood Microwaves",
+          "artists": [
+            "Pink Mountaintops"
+          ],
+          "album": "North Hollywood Microwaves",
+          "source": "manual removal detected by Tricky Daily live reconciliation",
+          "detected_at": "2026-12-17T11:31:22.109684+00:00",
+          "last_present_cycle": "2026-12-16T10:28:20.120662+00:00"
         }
       ],
       "whitelisted": []
