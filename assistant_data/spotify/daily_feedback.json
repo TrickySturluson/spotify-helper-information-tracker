@@ -18832,11 +18832,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "2026-12-17T11:31:22.109684+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-12-16T10:28:20.120662+00:00"
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-12-16T10:28:20.226519+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-17T11:31:51.775719+00:00"
+      "lastfm_observed_at": "2026-12-17T11:31:51.775719+00:00",
+      "last_removed_at": "2026-12-17T11:31:22.109684+00:00"
     },
     "spotify:track:1zU2HyUoWzQd9Cr5YozZBK": {
       "uri": "spotify:track:1zU2HyUoWzQd9Cr5YozZBK",
@@ -18887,11 +18895,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "2026-12-17T11:31:22.109684+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-12-16T10:28:20.120662+00:00"
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-12-16T10:28:20.226519+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-17T11:31:51.775721+00:00"
+      "lastfm_observed_at": "2026-12-17T11:31:51.775721+00:00",
+      "last_removed_at": "2026-12-17T11:31:22.109684+00:00"
     },
     "spotify:track:5MSKQlRJKEHwyKNa8CPG86": {
       "uri": "spotify:track:5MSKQlRJKEHwyKNa8CPG86",
@@ -18942,11 +18958,19 @@
         }
       ],
       "playback_observations": [],
-      "removal_events": [],
+      "removal_events": [
+        {
+          "at": "2026-12-17T11:31:22.109684+00:00",
+          "reason": "user_removed",
+          "source": "daily_snapshot_reconciliation",
+          "last_present_cycle": "2026-12-16T10:28:20.120662+00:00"
+        }
+      ],
       "liked_at_add": false,
       "last_added_at": "2026-12-16T10:28:20.226519+00:00",
       "lastfm_post_add_scrobbles": 0,
-      "lastfm_observed_at": "2026-12-17T11:31:51.775724+00:00"
+      "lastfm_observed_at": "2026-12-17T11:31:51.775724+00:00",
+      "last_removed_at": "2026-12-17T11:31:22.109684+00:00"
     },
     "spotify:track:2zWXr42iQfJdGkBBwAxeow": {
       "uri": "spotify:track:2zWXr42iQfJdGkBBwAxeow",
@@ -21422,5 +21446,5 @@
       "file_present": false
     }
   },
-  "updated_at": "2026-12-17T11:31:51.775832+00:00"
+  "updated_at": "2026-12-17T13:31:29.005287+00:00"
 }
