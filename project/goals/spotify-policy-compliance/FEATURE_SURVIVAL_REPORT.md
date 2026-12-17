@@ -1,3 +1,108 @@
+# Integrated consolidation — 2026-12-17
+
+**Review status:** Both lane reports received and independently reviewed. This supersedes the provisional-status statement below, but does not mean Spotify has approved any proposed architecture or that SHIT is compliant.
+
+**Evidence:** Jockey report [JOCKEY_TRICKY_DAILY_REPORT.md](JOCKEY_TRICKY_DAILY_REPORT.md), observed blob 99cd2a5d44f67626047bf5f330b7140da84fe52c; peer run reports commit 1b78aed43fc7bbb9f988a532fd13fee2e0afe412. Boots report [BOOTS_LIBRARY_SURVIVAL_REPORT.md](BOOTS_LIBRARY_SURVIVAL_REPORT.md), blob 0af8931d3fbdc3414358e3e93a112f2ae6902d1b; peer run reports commit 1a1f1f875caea4c96f96ba6dae3946a87de25730. Both reports are present on main. Both peer automations produced matching run/result IDs and successful completed runs on December 16.
+
+## Executive conclusion
+
+**SHIT's capabilities are not all lost.** The best defensible recovery is a provenance-separated architecture: independent Last.fm history where its own access terms permit it; independently sourced metadata and identifiers; local computation over those independent inputs; and a manual Spotify UI handoff for uncertain Spotify catalogue/playlist operations. Private, local, owner-only, user-triggered, ephemeral or non-commercial operation is not a blanket exemption.
+
+The clearest no-route findings are narrow: Spotify-derived listening analytics and playback-progress analytics, because Policy III.13 expressly prohibits analysis of Spotify Content/Service for derived listenership metrics, functionality, usage statistics and user profiles. This does **not** make independent Last.fm analytics unrecoverable.
+
+## Consolidated feature matrix
+
+Each row has exactly one current status. Status describes the capability/implementation under published terms, not a permanent retirement decision.
+
+| Feature or subfeature | Status | What survives / what is blocked |
+|---|---|---|
+| Last.fm historical scrobbles and independent listening-time analytics | **VIABLE WITH CONDITIONS** | Preserve distinct Last.fm provenance subject to Last.fm terms, access and retention limits. It is not Spotify playback evidence. |
+| Local artist/track familiarity, rankings and taste trends from Last.fm | **VIABLE WITH CONDITIONS** | Local computation survives when inputs are genuinely Last.fm-derived or independently sourced. Never blend Spotify likes, playlist exposure or playback samples. |
+| Daily genre-weighted candidate discovery | **RECOVERABLE BY REDESIGN** | Local genre/profile ranking, diversity and exclusions can operate over independent profiles. Spotify Search resolution and persisted Spotify URI are separate unresolved operations. |
+| Daily Spotify exact-match resolver | **CLARIFICATION REQUIRED** | Jockey identifies returned track name, first artist name and URI as consumed fields. Automated access/collection under III.14 and assistant classification under III.3 need written interpretation. Manual Spotify search is the conservative fallback. |
+| Daily unique-track/artist diversity and retry logic | **RECOVERABLE BY REDESIGN** | Retain local selection constraints over independent identities such as MBIDs and independently sourced ISRCs; do not make Spotify URI the durable canonical key without a permitted basis. |
+| User-authored whitelist, blacklist and explicit preferences | **VIABLE WITH CONDITIONS** | Independently authored local preferences can remain. Do not infer preferences from automated Spotify removals or liked-state observations while those reads are unresolved. |
+| Automatic Liked Songs observation and Spotify-derived feedback | **CLARIFICATION REQUIRED** | Spotify account/liked-state reads, persistence and preference inference engage III.13/III.14 and IV.3.1. Replace with explicit user feedback and independent Last.fm evidence. |
+| Daily playlist publish, reorder, append, replace and description mutation | **CLARIFICATION REQUIRED** | Automated assistant-controlled API writes engage III.3/III.14. A user-mediated Spotify UI handoff preserves curation without assuming permission for automation. |
+| Daily scheduled cycle, catch-up, idempotency and automatic read-back | **CLARIFICATION REQUIRED** | Local scheduling/planning can survive; scheduled Spotify reads/writes remain uncertain under III.3/III.14. Engineering correctness is not policy permission. |
+| Daily before/after snapshots, staging, backups and removal history | **CLARIFICATION REQUIRED** | Rollback value is real, but persistent Spotify Content storage is restricted by IV.3.1. III.9's own-playlist metadata transfer allowance does not clearly authorize indefinite snapshots/backups. |
+| Daily description rotation | **CLARIFICATION REQUIRED** | API write/read-back remains in the uncertain automated-management boundary; historical descriptions in snapshots add retention concerns. |
+| Daily recommendation memory | **RECOVERABLE BY REDESIGN** | Keep independent candidate identity, explicit feedback and Last.fm outcomes. Spotify URI, liked state, snapshot references and Spotify-derived trend fields are not cleared for durable retention. Jockey found no call sites for record_recommendations or record_publication_verified; integration is unverified. |
+| Daily post-cycle feedback observer | **CLARIFICATION REQUIRED** | Spotify liked-state observation/persistence is unresolved/high-risk; Last.fm-only observation and explicit local feedback are separable replacements. |
+| Daily snapshot refresh and removal detection | **CLARIFICATION REQUIRED** | Scheduled GET-only collection still faces III.14 and IV.3.1; read-only does not mean permitted. User-authored local removal state is separable. |
+| Canonical song/artist/album Library identity | **RECOVERABLE BY REDESIGN** | Preserve entity model, MusicBrainz identities and independently sourced ISRCs. Separate Spotify aliases/observations; mixed rows are not wholly independent. |
+| Spotify reference catalogue of account playlists/items | **CLARIFICATION REQUIRED** | III.9 may permit transfer of own-playlist metadata, but account-wide collection, item-level content, snapshots and retention remain unresolved under IV.3.1/III.14. |
+| Spotify playability by market and historical availability | **CLARIFICATION REQUIRED** | Current lookup, scheduled refresh and durable market observations are not clearly permitted. Manual UI verification is the conservative fallback. |
+| Spotify playback tracker/progress sampling | **NO REALISTIC ROUTE CURRENTLY KNOWN** | Its purpose is to analyze Spotify playback state and derive listening intervals. III.13 directly blocks that purpose; local-only/export processing does not change source or purpose. |
+| Spotify-derived track/artist/day/month playback analytics | **NO REALISTIC ROUTE CURRENTLY KNOWN** | Same III.13 blocker. Preserve distinct Last.fm analytics rather than reconstructing Spotify metrics from it. |
+| Independent metadata enrichment and freshness planner | **VIABLE WITH CONDITIONS** | Continue only with independently obtained fields, provider terms, rate limits and field-level provenance. Do not use Spotify-derived identifiers/metadata as laundering inputs. |
+| General similar-artist discovery via Last.fm artist.getSimilar | **RECOVERABLE BY REDESIGN** | The no-paid route cannot rely on the newly restricted free-key method. Replace with local similarity over independent artist profiles and open/independent metadata. Last.fm data access remains subject to its own terms. |
+| Playlist-fit scoring from Spotify playlist contents | **RECOVERABLE BY REDESIGN** | Rebuild from independent tags/descriptors and explicit user preferences. Do not score or train on Spotify playlist content under III.13. |
+| Playlist sequencing/change planning | **RECOVERABLE BY REDESIGN** | Keep algorithms over independent metadata and user instructions; output a proposed plan without ingesting Spotify snapshots. |
+| Spotify Search/catalogue matching for general discovery | **CLARIFICATION REQUIRED** | Automated catalogue access/collection needs interpretation under III.14; manual Spotify UI lookup is the conservative fallback. |
+| Spotify authentication, identity/preflight and scheduled health checks | **CLARIFICATION REQUIRED** | Minimal user-initiated operation may differ from background assistant access, but no blanket exemption is written. Persisted identity data also needs V.7–8 lifecycle controls. |
+| AI ingestion of Spotify Content or Spotify-derived user records | **NO REALISTIC ROUTE CURRENTLY KNOWN** | Terms IV.2.1/IV.4 and Policy III.14 restrict AI ingestion. This review uses only source, schemas, policy text, documentation and synthetic fixtures. |
+| Spotify metadata/cover-art display | **VIABLE WITH CONDITIONS** | Only for a compliant SDA use and with Policy II.4 attribution/link-back; no standalone metadata service. Persistent local catalogues remain separately restricted. |
+| Spotify-branded Wrapped recap | **RECOVERABLE BY REDESIGN** | Use a distinct name and independent Last.fm/local data. Policy VI.3 reserves “Wrapped”; an independent year-in-review is viable. |
+| Spotify Soloist as a playback replacement | **UNAFFECTED** | Soloist is a headless playback client, not a replacement for playlist discovery, persistent archives, analytics or playlist management. |
+
+## Independent challenge and reconciliation
+
+1. **Daily is not fully independent end-to-end.** Local genre ranking, deduplication, artist diversity and explicit local preference rules are salvageable; Spotify Search resolution, URI persistence, scheduled API reads/writes, feedback observation and snapshots are not cleared.
+2. **Daily recommendation memory is not verified as integrated.** The writer functions exist, but Jockey found no call sites for record_recommendations or record_publication_verified. Design recoverable; operational integration unverified.
+3. **Last.fm analytics are a distinct capability, not a Spotify analytics substitute.** Keep provenance at field/entity level and do not reconstruct Spotify likes, playlist membership or playback events from Last.fm.
+4. **Canonical Library needs field-level separation, not wholesale abandonment.** MusicBrainz/independent identity can remain; Spotify aliases, Spotify-sourced identifiers/metadata, playability observations and derived fields cannot be presumed independent because they share a row.
+5. **Own-playlist transfer is not blanket archive permission.** III.9 is a narrow transfer allowance; IV.3.1 independently restricts persistent copies. Interaction is unresolved.
+6. **Personal/private/local/user-triggered/ephemeral are not standalone exemptions.** They may affect the factual analysis but do not erase source/purpose restrictions.
+7. **Last.fm free API restrictions are a separate provider constraint**, not a Spotify rule. The no-paid redesign must not rely on a free-key method that is no longer available.
+
+## Genuinely unrecoverable register (narrow)
+
+These labels apply to the exact Spotify-derived capability, not the broader user need:
+
+- **Spotify-derived listening-time/progress metrics and profiles:** III.13. Local and export-based processing were considered and do not change source/purpose. Independent Last.fm analytics remain viable.
+- **AI ingestion of Spotify Content/derived records:** Terms IV.2.1/IV.4 and Policy III.14. A private repository, local model or relabeling does not make ingestion permissible under published wording.
+
+No other feature is placed in this register. Playlist history, catalogue matching, playability, Daily curation, Library identity and recommendations remain clarification-required or recoverable by redesign.
+
+## Written Spotify clarification questions
+
+1. **III.3 — private owner-operated tool:** Does a deterministic, single-user, non-public SDA that schedules/performs playlist curation/API operations qualify as an agent or assistant even without conversational/AI decision-making? What interaction boundary would make it permissible?
+2. **III.14 — normal Web API calls:** Are ordinary authenticated Web API requests by a user's own SDA—including scheduled polling, search, pagination, identity preflight and read-back—prohibited automated access, or is the rule aimed at scraping/crawling outside documented API operation? Specify allowed request types and triggers.
+3. **III.9 + IV.3.1 — own-playlist archive:** May a user transfer metadata/items for playlists they own into a private tool and retain dated snapshots/history/backups for rollback/personal archival use? Define fields, duration, deletion triggers and item-level coverage.
+4. **III.13 — analytics:** Does III.13 prohibit all derived metrics/profile computation from Spotify Content, including private calculations on a user's own data? Is any personal analytics permitted?
+5. **V.7–8 — lifecycle:** What disconnect/stop-processing and five-day deletion scope applies to caches, logs, backups, derived indexes and provider aliases in a single-user SDA?
+6. **II.4/catalogue search:** May a personal SDA perform user-triggered catalogue search and display minimum returned metadata with attribution/link-back without retaining results beyond the immediate interaction?
+7. **Soloist:** Does Personal-tier Soloist authorize anything beyond headless playback control, and is it relevant to playlist management/catalogue lookup? Do not infer permission from its existence.
+
+A written answer permitting a scoped playlist workflow could change only that operation and only within stated fields/duration. It would not override III.13 or authorize broader retention. A prohibition on personal API automation would shift affected Daily operations to user-mediated redesign.
+
+## Replacement architecture and fidelity
+
+- **Independent intelligence:** Last.fm history where access is available under its terms, MusicBrainz/independently licensed metadata, local similarity, user-authored preferences and synthetic tests.
+- **Canonical identity:** MBIDs and independently sourced ISRCs; field-level provenance; provider aliases isolated from canonical identity.
+- **Planning:** candidate selection, diversity, exclusions, playlist-fit and sequencing operate on independent identities/metadata and explicit instructions; output a human-readable plan.
+- **Spotify interaction:** until written clarification, owner manually searches/reviews/applies the plan in Spotify UI. No automatic reads, search, writes, snapshots or read-back are assumed permitted.
+- **Analytics:** Last.fm-derived metrics remain explicitly Last.fm metrics. Spotify progress/derived listening metrics are not reproduced.
+- **AI boundary:** source code, schemas, policy text, docs and synthetic fixtures only; never Spotify Content/user records.
+
+**Fidelity retained:** historical Last.fm trends, independent identity/enrichment, taste ranking, candidate diversity, local preferences, sequencing and human-guided curation.  
+**Fidelity lost/reduced:** Spotify playback-progress precision, automatic catalogue matching/playability, unattended publication, exact Spotify playlist-state history and automatic Spotify feedback.  
+**Cost:** local code and free independent sources are feasible; Last.fm reads remain subject to its current API access restrictions. No paid API/service is assumed.
+
+## Phase boundary and next actions
+
+This is an assessment/design artifact. No provider calls, workflow dispatches, playlist changes, runtime changes, data deletion/migration, credential changes or deployments were performed. Existing data is not declared compliant merely because it remains untouched.
+
+- **Buddy:** maintain consolidated matrix, source register, decision log, clarification set and cross-lane review.
+- **Jockey:** own Daily implementation/design; do not assume local genre discovery resolves Spotify Search/write concerns.
+- **Boots:** own Library/playback/playability/analytics redesign; preserve field provenance and isolate Spotify aliases.
+- **Owner:** decide whether to submit written Spotify clarification questions and separately authorize any future live operational actions.
+
+**Official sources checked 2026-12-17:** [Spotify Developer Policy](https://developer.spotify.com/policy), [Spotify Developer Terms](https://developer.spotify.com/terms), [Spotify's December 8 announcement](https://developer.spotify.com/blog/2026-12-08-updates-to-spotify-developers). Existing applications must comply from **2027-01-07**. This report is a technical interpretation, not Spotify approval or legal advice.
+
+---
+
 # SHIT Feature Survival & Recovery Report
 
 **Status:** Initial owner-facing report — provisional; Jockey and Boots lane evidence/review still pending  
