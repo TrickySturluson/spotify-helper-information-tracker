@@ -44,3 +44,14 @@
 - Added targeted written questions for Spotify on III.3, III.9 + IV.3.1, III.13, III.14 and immediate-operation state retention.
 - Jockey's and Boots' current technical reports are still pending at this checkpoint. The integrated report remains provisional until both live deliverables are independently reviewed.
 - No Spotify/Last.fm calls, playlist writes, workflow dispatches, data changes, runtime changes or deployments were performed.
+
+
+## 2026-12-17 — Buddy integrated review of Jockey and Boots reports
+
+- Inspected the current mainline Jockey Daily report and Boots Library/playback report; both are committed and present on main. The latest Jockey and Boots automation run/result IDs matched and both runs completed successfully on December 16.
+- Independently reconciled their feature inventories into the consolidated [Feature Survival & Recovery Report](FEATURE_SURVIVAL_REPORT.md), with one status per user-visible capability, a narrow unrecoverable register, fidelity trade-offs, a split replacement architecture, and seven precise written Spotify clarification questions.
+- Challenged several over-broad implications: Daily local genre discovery is not end-to-end independent while Spotify Search/URI resolution remains; recommendation-memory integration is unverified because the peer report found no writer call sites; Last.fm analytics are distinct rather than reconstructed Spotify analytics; mixed Library rows require field-level provenance separation; own-playlist transfer is not blanket persistent-archive permission.
+- Reaffirmed that local/private/user-triggered/ephemeral operation is not a blanket exception. Spotify-derived analytics remain no-route under III.13; independent Last.fm analytics remain viable subject to Last.fm's own terms/access.
+- Official Spotify policy/terms and December 8 announcement were checked again on 2026-12-17. Existing apps must comply by 2027-01-07.
+- No Spotify/Last.fm calls, playlist writes, workflow dispatches, data reads/migrations/deletions, runtime changes, deployments or credential operations were performed.
+- Report status: consolidated and published; not Spotify-approved and not a compliance certification. Next: continue policy source register/clarification tracking while Jockey and Boots own their technical redesign work.
