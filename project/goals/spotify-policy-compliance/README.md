@@ -21,7 +21,7 @@ This authority does not cover live Spotify/Last.fm API calls or writes, live pla
 
 ## Current status
 
-The assessment is underway. The initial source review identifies high-risk areas: scheduled playlist snapshots and feedback observation, Spotify playback-derived analytics, persistent Spotify playlist/catalogue records, and possible classification of SHIT's automation as an agent/assistant. These are risk findings, not final legal conclusions. The official policy and terms are effective 2027-01-07 for existing apps; they are not yet effective on the date of this review.
+Both Jockey and Boots have now published lane reports, and Buddy has independently reviewed them in the integrated [Feature Survival & Recovery Report](FEATURE_SURVIVAL_REPORT.md). The matrix is consolidated but remains a technical assessment, not Spotify approval or a compliance certification. High-risk areas include: scheduled playlist snapshots and feedback observation, Spotify playback-derived analytics, persistent Spotify playlist/catalogue records, and possible classification of SHIT's automation as an agent/assistant. These are risk findings, not final legal conclusions. The official policy and terms are effective 2027-01-07 for existing apps; they are not yet effective on the date of this review.
 
 ## Rules of evidence
 
@@ -36,4 +36,4 @@ Do not treat community discussion as official permission. Do not claim SHIT is c
 
 ## Feature survival report
 
-The initial owner-facing [Feature Survival & Recovery Report](FEATURE_SURVIVAL_REPORT.md) separates the Spotify-dependent implementation from the user-visible capability and records practical redesign candidates. Its classifications are provisional pending Jockey's and Boots' source-level reports and Buddy's independent review. Do not treat an initial risk classification as permission to delete data, disable a workflow or retire a feature.
+The integrated report now reconciles [Jockey's Daily report](JOCKEY_TRICKY_DAILY_REPORT.md) and [Boots' Library/playback report](BOOTS_LIBRARY_SURVIVAL_REPORT.md), challenges their classifications, separates exact Spotify-derived capabilities from recoverable user needs, and records clarification questions plus a narrow unrecoverable register. No report finding authorizes deletion, migration, workflow disabling or live provider operations.
