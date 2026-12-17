@@ -1,6 +1,6 @@
 # Spotify Policy Compliance — Roadmap
 
-**Status:** Active — evidence mapping and compliant redesign underway  
+**Status:** Active — three-lane feature-survival assessment consolidated; compliant redesign and implementation remain underway  
 **Policy deadline:** 2027-01-07 for existing apps
 
 ## Milestones
@@ -11,6 +11,12 @@
 4. **Replacement architecture** — preserve Last.fm as historical listening truth; rebuild Library/metadata on independent sources; use Spotify only for immediate, user-authorized operations if permitted; avoid persistent Spotify Content.
 5. **Implementation and tests** — implement by workstream with synthetic fixtures and exact provenance; direct-to-main where safe and permitted.
 6. **Final verification** — verify workflows, permissions, storage/retention, disconnect behavior, feature availability and all unresolved external decisions. Do not claim compliance until evidence supports it.
+
+## 2026-12-17 — Lane reports consolidated
+
+Jockey's [Daily report](JOCKEY_TRICKY_DAILY_REPORT.md) and Boots' [Library/playback report](BOOTS_LIBRARY_SURVIVAL_REPORT.md) are present on main and have been independently reviewed in [FEATURE_SURVIVAL_REPORT.md](FEATURE_SURVIVAL_REPORT.md). The consolidated matrix distinguishes independent Last.fm capabilities, redesignable local planning, Spotify operations requiring written clarification, and the narrow III.13 analytics/AI-ingestion no-route register. This completes the requested report consolidation, not implementation or compliance verification.
+
+**Next milestone:** preserve the field-level provenance boundaries in the replacement architecture, then review the owner decision on written Spotify clarification. Jockey and Boots retain implementation ownership in their respective lanes.
 
 ## Workstream deliverables
 
