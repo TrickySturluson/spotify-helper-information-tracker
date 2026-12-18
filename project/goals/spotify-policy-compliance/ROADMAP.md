@@ -43,3 +43,10 @@ An initial owner-facing feature survival and recovery report is published at [FE
 The initial feature matrix received a clause-level precision pass against Spotify's current official [Developer Policy](https://developer.spotify.com/policy) and [Developer Terms](https://developer.spotify.com/terms). The report now distinguishes the Policy III.9 own-playlist metadata transfer allowance from Terms IV.3.1's persistent-storage restriction, and separates independent Last.fm listening analytics from Spotify-derived analytics prohibited by Policy III.13.
 
 **Current next action:** inspect the live Jockey and Boots lane deliverables after their scheduled runs; independently challenge classifications and workaround fidelity, then publish the integrated matrix. Do not claim final consolidation while either technical report is missing.
+
+
+## 2026-12-18 — III.3 evidence refinement
+
+Jockey's 2026-12-17 run surfaced public Spotify staff-moderator guidance that III.3 applies to an assistant application itself, not only voice/gesture control. A second staff response declined to classify AI-assisted search/recommendation examples individually and stated III.3 has no written-permission route. Buddy incorporated both into POLICY_MATRIX.md and FEATURE_SURVIVAL_REPORT.md. This is staff guidance, not a formal SHIT-specific determination. The deterministic scheduled curator remains **CLARIFICATION REQUIRED**; conservative redesign must not assume confirmation buttons, one-user use, tier changes or removal of voice resolve the issue.
+
+**Next:** maintain a source/decision register, pursue a precise official clarification channel where available, and review Jockey's independent-planner design without taking over its implementation. The separate per-directory README inventory project remains queued; resume it from a fresh full tracked-tree enumeration and exclude the immutable archive.
