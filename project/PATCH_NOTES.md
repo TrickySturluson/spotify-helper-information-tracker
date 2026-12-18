@@ -106,3 +106,10 @@ _Record the blocker, evidence, what is safe to continue, and the condition that 
 ## Archive
 
 Older dated entries remain here as history. Do not silently rewrite or remove prior patch notes; correct factual errors with a dated clarification.
+
+
+## 2026-12-18 — Spotify III.3 guidance update
+
+- **In progress:** Buddy added two public Spotify staff-moderator responses to the canonical policy matrix and integrated survival report. One states III.3 applies to an assistant itself, not only voice/gesture control; another declines to classify narrow AI-assisted search/recommendation scenarios and says III.3 has no written-permission route.
+- **Interpretation:** this strengthens the conservative interim position but is not a formal SHIT-specific determination. SHIT's deterministic scheduled curator remains **CLARIFICATION REQUIRED**. Do not treat one-user scope, confirmation buttons, Personal tier or removal of voice as a demonstrated exemption.
+- **No operational changes:** no provider access, Spotify Content inspection, playlist modification, workflow dispatch, data migration/deletion, deployment or credential operation.
