@@ -1,76 +1,8 @@
 {
   "version": 1,
-  "captured_at": "2026-12-17T13:31:28.955764+00:00",
-  "playlist_count": 64,
+  "captured_at": "2026-12-18T12:48:23.337183+00:00",
+  "playlist_count": 15,
   "playlists": [
-    {
-      "id": "4HzqY9iy04M1EVSF5kcD64",
-      "name": ". . .",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAA0fWRjnajcW/+621stz3Zqjj6FeEi",
-      "item_count": 191,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:37:08.699497+00:00",
-      "captured_at": "2026-12-17T13:07:37.082337+00:00",
-      "record_path": "assistant_data/spotify/playlists/4HzqY9iy04M1EVSF5kcD64.json",
-      "changed": false
-    },
-    {
-      "id": "6GIs0muDzu8JeS1MxdZ4hz",
-      "name": "10/10",
-      "owner": {
-        "id": "1293417139",
-        "display_name": "Payneless"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAOE2tfsqbarr7NX5HcpYiMoYRgsms",
-      "item_count": 33,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:28:52.984169+00:00",
-      "captured_at": "2026-12-17T13:07:36.338249+00:00",
-      "record_path": "assistant_data/spotify/playlists/6GIs0muDzu8JeS1MxdZ4hz.json",
-      "changed": false
-    },
-    {
-      "id": "6qZUFv76oSarnzMRqeMqc3",
-      "name": "2026/12/02",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAABQ//fm6H5okmMk51/iSD/sCe5aua",
-      "item_count": 1045,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-03T07:23:25.374616+00:00",
-      "captured_at": "2026-12-17T13:07:36.301570+00:00",
-      "record_path": "assistant_data/spotify/playlists/6qZUFv76oSarnzMRqeMqc3.json",
-      "changed": false
-    },
-    {
-      "id": "39Iv5k5sZ1CrBPjWUZzpB7",
-      "name": "888",
-      "owner": {
-        "id": "filipmit",
-        "display_name": "filipmit"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAU613YsypX9eCNPGSUMUBoKxoFSjh",
-      "item_count": 106,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:28:52.696576+00:00",
-      "captured_at": "2026-12-17T13:07:36.335525+00:00",
-      "record_path": "assistant_data/spotify/playlists/39Iv5k5sZ1CrBPjWUZzpB7.json",
-      "changed": false
-    },
     {
       "id": "70s94R5XfF7EHJ7T9cF4Hz",
       "name": ";ljk ;",
@@ -84,59 +16,8 @@
       "item_count": 6,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:10.759059+00:00",
-      "captured_at": "2026-12-17T13:07:37.092175+00:00",
+      "captured_at": "2026-12-18T12:47:50.077013+00:00",
       "record_path": "assistant_data/spotify/playlists/70s94R5XfF7EHJ7T9cF4Hz.json",
-      "changed": false
-    },
-    {
-      "id": "0O9ojSstxwa5vQy2V7pO2x",
-      "name": "=^=",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAURAbitlmyTbdbXv3QfdyqjDtwiVL",
-      "item_count": 60,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:37:09.296127+00:00",
-      "captured_at": "2026-12-17T13:07:37.087812+00:00",
-      "record_path": "assistant_data/spotify/playlists/0O9ojSstxwa5vQy2V7pO2x.json",
-      "changed": false
-    },
-    {
-      "id": "1fbEa8ROPKZN1dkgij9M31",
-      "name": "A Tricky Life",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAADVU9X5ChGbDIlytCI4kSLfNNyKtu",
-      "item_count": 6,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-03T07:23:26.419761+00:00",
-      "captured_at": "2026-12-17T13:07:36.339358+00:00",
-      "record_path": "assistant_data/spotify/playlists/1fbEa8ROPKZN1dkgij9M31.json",
-      "changed": false
-    },
-    {
-      "id": "6ZsqAs5OnRMVudhfB2QzTx",
-      "name": "All Time",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAA6KRtBw0n+hN9CcnrbKrvT8ul4cvJ",
-      "item_count": 51,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:49.937345+00:00",
-      "captured_at": "2026-12-17T13:07:36.864204+00:00",
-      "record_path": "assistant_data/spotify/playlists/6ZsqAs5OnRMVudhfB2QzTx.json",
       "changed": false
     },
     {
@@ -152,7 +33,7 @@
       "item_count": 17,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:11.024918+00:00",
-      "captured_at": "2026-12-17T13:07:37.092721+00:00",
+      "captured_at": "2026-12-18T12:47:50.077660+00:00",
       "record_path": "assistant_data/spotify/playlists/0up7QOuebKfpL52Lkv57iG.json",
       "changed": false
     },
@@ -169,42 +50,8 @@
       "item_count": 9,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:09.946533+00:00",
-      "captured_at": "2026-12-17T13:07:37.090154+00:00",
+      "captured_at": "2026-12-18T12:47:50.074609+00:00",
       "record_path": "assistant_data/spotify/playlists/4tn53u9giOW4exRSHM9S2Q.json",
-      "changed": false
-    },
-    {
-      "id": "4Ccwf3QRr8HfSsK48pTuBI",
-      "name": "Bleeding Dying Hoarse",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAE+F+fFNb5dqLKPrxRVnA9XMmmESo",
-      "item_count": 10,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-09T16:21:56.423383+00:00",
-      "captured_at": "2026-12-17T13:07:36.341135+00:00",
-      "record_path": "assistant_data/spotify/playlists/4Ccwf3QRr8HfSsK48pTuBI.json",
-      "changed": false
-    },
-    {
-      "id": "4diIlnF8BlgoJrwUfejf49",
-      "name": "Booze or Boos!",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAABF+ZZgThQ2U81E2Bvf+t+lj1X6oNN",
-      "item_count": 92,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-03T14:16:29.223773+00:00",
-      "captured_at": "2026-12-17T13:07:36.342907+00:00",
-      "record_path": "assistant_data/spotify/playlists/4diIlnF8BlgoJrwUfejf49.json",
       "changed": false
     },
     {
@@ -220,25 +67,8 @@
       "item_count": 92,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:29:45.614749+00:00",
-      "captured_at": "2026-12-17T13:07:49.914083+00:00",
+      "captured_at": "2026-12-18T12:48:04.108243+00:00",
       "record_path": "assistant_data/spotify/playlists/5DjXZzcWUsRT1c7X3jNIqX.json",
-      "changed": false
-    },
-    {
-      "id": "43OGTiXjftiA4Rfjpd4WKz",
-      "name": "calcifer? you’re being so obedient",
-      "owner": {
-        "id": "39m3jcexad7382euzzgk1t6ny",
-        "display_name": "saraya ⋆˚࿔"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAQ0cYoNboJauVdR3bwYzC9c99VPEm",
-      "item_count": 52,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:29:04.268781+00:00",
-      "captured_at": "2026-12-17T13:07:36.919394+00:00",
-      "record_path": "assistant_data/spotify/playlists/43OGTiXjftiA4Rfjpd4WKz.json",
       "changed": false
     },
     {
@@ -254,7 +84,7 @@
       "item_count": 3,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:11.793211+00:00",
-      "captured_at": "2026-12-17T13:07:49.912528+00:00",
+      "captured_at": "2026-12-18T12:48:04.106233+00:00",
       "record_path": "assistant_data/spotify/playlists/09xTFE86ySsLDlUor57oxj.json",
       "changed": false
     },
@@ -267,115 +97,13 @@
       },
       "public": true,
       "collaborative": false,
-      "snapshot_id": "AABt41Vm8xux/zn70QtSZX5pANGW1++w",
-      "item_count": 2270,
+      "snapshot_id": "AABt+PSLRZXE5V1AJ7JRxILjFiJIgsZH",
+      "item_count": 2257,
       "items_accessible": true,
-      "last_items_accessible_at": "2026-12-17T13:07:49.744161+00:00",
-      "captured_at": "2026-12-17T13:07:49.744148+00:00",
+      "last_items_accessible_at": "2026-12-18T12:48:03.894955+00:00",
+      "captured_at": "2026-12-18T12:48:03.894946+00:00",
       "record_path": "assistant_data/spotify/playlists/6c6Ra1iI1JjhADV2gnT7p6.json",
       "changed": true
-    },
-    {
-      "id": "5ldEH1DIttBpwfDHCK0cH9",
-      "name": "DnD",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAADSGZqzGVaIkayJXtZdv/ezkKEX5M",
-      "item_count": 10,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-20T15:28:53.577351+00:00",
-      "captured_at": "2026-12-17T13:07:36.859663+00:00",
-      "record_path": "assistant_data/spotify/playlists/5ldEH1DIttBpwfDHCK0cH9.json",
-      "changed": false
-    },
-    {
-      "id": "1DfldKacNIZzRc1wvUbd7a",
-      "name": "Feeling GirlyPoP",
-      "owner": {
-        "id": "j4ap8wdi5zww8osq6loz4s1nz",
-        "display_name": "Trin;p"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAOAUpSUA0nTtP9Lc4y6HmapEx+Kie",
-      "item_count": 92,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:28:56.266288+00:00",
-      "captured_at": "2026-12-17T13:07:36.881820+00:00",
-      "record_path": "assistant_data/spotify/playlists/1DfldKacNIZzRc1wvUbd7a.json",
-      "changed": false
-    },
-    {
-      "id": "6s5BBWS2DrarnwfTp0KxNx",
-      "name": "Flight playlist",
-      "owner": {
-        "id": "12121841084",
-        "display_name": "JmanBarbarian"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAACLJpzE5/zec5tGloZu91+v/SZTBIo",
-      "item_count": 177,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:28:55.351106+00:00",
-      "captured_at": "2026-12-17T13:07:36.871930+00:00",
-      "record_path": "assistant_data/spotify/playlists/6s5BBWS2DrarnwfTp0KxNx.json",
-      "changed": false
-    },
-    {
-      "id": "5oaemzgKQVvRm044eoELf8",
-      "name": "For Stream",
-      "owner": {
-        "id": "31lioq5gzi2wek7odayjya7dlbna",
-        "display_name": "Kathereal"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAN2WmZkGU/5U1xfsvb0/K6nd/9uToO",
-      "item_count": 3435,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-16T02:21:27.922750+00:00",
-      "captured_at": "2026-12-17T13:07:36.950119+00:00",
-      "record_path": "assistant_data/spotify/playlists/5oaemzgKQVvRm044eoELf8.json",
-      "changed": false
-    },
-    {
-      "id": "5wRSUXlFbT8EX9p1kfa6GG",
-      "name": "FUCK YOU",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAUgMJlaLErE3w+kyK5omee9YbKl5e",
-      "item_count": 21,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:56.819074+00:00",
-      "captured_at": "2026-12-17T13:07:36.908245+00:00",
-      "record_path": "assistant_data/spotify/playlists/5wRSUXlFbT8EX9p1kfa6GG.json",
-      "changed": false
-    },
-    {
-      "id": "2VV3P1FkFgPloylv3FVN75",
-      "name": "Girly Pop ✨",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAFZEAyOnwCpCt3SBWk3xpecPDW28+",
-      "item_count": 17,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:52.661040+00:00",
-      "captured_at": "2026-12-17T13:07:36.880528+00:00",
-      "record_path": "assistant_data/spotify/playlists/2VV3P1FkFgPloylv3FVN75.json",
-      "changed": false
     },
     {
       "id": "2ObNqlwaAvu4VpUVydWlYW",
@@ -390,76 +118,8 @@
       "item_count": 1,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:13.227279+00:00",
-      "captured_at": "2026-12-17T13:07:49.920885+00:00",
+      "captured_at": "2026-12-18T12:48:04.116521+00:00",
       "record_path": "assistant_data/spotify/playlists/2ObNqlwaAvu4VpUVydWlYW.json",
-      "changed": false
-    },
-    {
-      "id": "5uekshuTjqgJ0A6AVNfhgP",
-      "name": "Hated",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAMn4wqNnRZd6/MRYGHPSUHSKDNShZ",
-      "item_count": 30,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:51.705525+00:00",
-      "captured_at": "2026-12-17T13:07:36.876327+00:00",
-      "record_path": "assistant_data/spotify/playlists/5uekshuTjqgJ0A6AVNfhgP.json",
-      "changed": false
-    },
-    {
-      "id": "5STPnvDqoU9Uc0qtlQsBRE",
-      "name": "Headache Headspace",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAF3fIZhpbdPLWjVH3hL0oh+upK30+",
-      "item_count": 11,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:52.393620+00:00",
-      "captured_at": "2026-12-17T13:07:36.879906+00:00",
-      "record_path": "assistant_data/spotify/playlists/5STPnvDqoU9Uc0qtlQsBRE.json",
-      "changed": false
-    },
-    {
-      "id": "4b8bnocxVCRuPNFKIfffCU",
-      "name": "Hear Me",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAABxB/fUCw8eE+HvD1mN82Fak1MKah",
-      "item_count": 1,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:48.367073+00:00",
-      "captured_at": "2026-12-17T13:07:36.859240+00:00",
-      "record_path": "assistant_data/spotify/playlists/4b8bnocxVCRuPNFKIfffCU.json",
-      "changed": false
-    },
-    {
-      "id": "3XQz9AyZP6ADcr9i8iBaVx",
-      "name": "Hell",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAhs1n8wdRSU2OkAnyvEAZEoafRPF8",
-      "item_count": 1388,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:37:06.743654+00:00",
-      "captured_at": "2026-12-17T13:07:37.048648+00:00",
-      "record_path": "assistant_data/spotify/playlists/3XQz9AyZP6ADcr9i8iBaVx.json",
       "changed": false
     },
     {
@@ -475,7 +135,7 @@
       "item_count": 82,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-08T18:29:29.170666+00:00",
-      "captured_at": "2026-12-17T13:07:37.093751+00:00",
+      "captured_at": "2026-12-18T12:47:50.079053+00:00",
       "record_path": "assistant_data/spotify/playlists/4uj6bJgjBtW7r91ognROc7.json",
       "changed": false
     },
@@ -492,127 +152,8 @@
       "item_count": 3,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:09.654245+00:00",
-      "captured_at": "2026-12-17T13:07:37.089725+00:00",
+      "captured_at": "2026-12-18T12:47:50.073751+00:00",
       "record_path": "assistant_data/spotify/playlists/3tyyzePtZplN4Ezifl9Zyc.json",
-      "changed": false
-    },
-    {
-      "id": "3QOXoyzMgmR11E3uApwAXV",
-      "name": "I'll kill you",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAChoNrsFInqK6aRge4fPsmZzY9qlN",
-      "item_count": 3,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:57.776109+00:00",
-      "captured_at": "2026-12-17T13:07:36.915517+00:00",
-      "record_path": "assistant_data/spotify/playlists/3QOXoyzMgmR11E3uApwAXV.json",
-      "changed": false
-    },
-    {
-      "id": "4PlyPb9mptoHrMTb6KSka1",
-      "name": "IDON'TWANTTODIEYET",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAH/mccakLhR1mNRisV0V/gfHh1bIy",
-      "item_count": 21,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:50.697434+00:00",
-      "captured_at": "2026-12-17T13:07:36.867828+00:00",
-      "record_path": "assistant_data/spotify/playlists/4PlyPb9mptoHrMTb6KSka1.json",
-      "changed": false
-    },
-    {
-      "id": "2B3Ie8mcurQaou0BxPBuFe",
-      "name": "JUNKER Q",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAEmLrInj/Zv1thVkyKrBOxSXzEws5",
-      "item_count": 16,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:37:07.549978+00:00",
-      "captured_at": "2026-12-17T13:07:37.079309+00:00",
-      "record_path": "assistant_data/spotify/playlists/2B3Ie8mcurQaou0BxPBuFe.json",
-      "changed": false
-    },
-    {
-      "id": "0hdqYliqXPsvGEvlC63VnR",
-      "name": "Keep Hearing",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAM1Wi0vlvbjeykePoWDS4S1bo7WpB",
-      "item_count": 46,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:37:07.788788+00:00",
-      "captured_at": "2026-12-17T13:07:37.080137+00:00",
-      "record_path": "assistant_data/spotify/playlists/0hdqYliqXPsvGEvlC63VnR.json",
-      "changed": false
-    },
-    {
-      "id": "1Da4M4osxPQ9Undfxz7KOh",
-      "name": "Killer songs to Slay/Die to",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAD0yv4/WcEhIH9I91Nun6j4zBJuBz",
-      "item_count": 14,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:48.019441+00:00",
-      "captured_at": "2026-12-17T13:07:36.857993+00:00",
-      "record_path": "assistant_data/spotify/playlists/1Da4M4osxPQ9Undfxz7KOh.json",
-      "changed": false
-    },
-    {
-      "id": "3N0CIzW2q9EQ7K3wdBRjPv",
-      "name": "Kiss Up",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAACIftakcxiujNspi90UDFNZ50sCAh",
-      "item_count": 5,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:37:09.514230+00:00",
-      "captured_at": "2026-12-17T13:07:37.089275+00:00",
-      "record_path": "assistant_data/spotify/playlists/3N0CIzW2q9EQ7K3wdBRjPv.json",
-      "changed": false
-    },
-    {
-      "id": "10oSwSqfz6NKpdqveJRD1N",
-      "name": "Late night",
-      "owner": {
-        "id": "j4ap8wdi5zww8osq6loz4s1nz",
-        "display_name": "Trin;p"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAACEhm2PoOu62FkWVcgHJA6G6ZvKKqH",
-      "item_count": 486,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:29:01.489754+00:00",
-      "captured_at": "2026-12-17T13:07:36.896258+00:00",
-      "record_path": "assistant_data/spotify/playlists/10oSwSqfz6NKpdqveJRD1N.json",
       "changed": false
     },
     {
@@ -628,93 +169,8 @@
       "item_count": 5,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:13.390817+00:00",
-      "captured_at": "2026-12-17T13:07:49.921291+00:00",
+      "captured_at": "2026-12-18T12:48:04.116944+00:00",
       "record_path": "assistant_data/spotify/playlists/0SM5JuDrYQMPIcOM5CGrHo.json",
-      "changed": false
-    },
-    {
-      "id": "43GBDM9QGiRColXN05iHal",
-      "name": "Living in this Life",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAREaSb0573awLTyTLZ4SkF7tkRgOj",
-      "item_count": 48,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:37:08.909918+00:00",
-      "captured_at": "2026-12-17T13:07:37.086363+00:00",
-      "record_path": "assistant_data/spotify/playlists/43GBDM9QGiRColXN05iHal.json",
-      "changed": false
-    },
-    {
-      "id": "6gaTNs2hbW1kMvBSq0PGDG",
-      "name": "meow mix by meowballz",
-      "owner": {
-        "id": "ilsobhl12cfanr7lwofztvsd0",
-        "display_name": "iKleins"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAACFsA3bvAXdKnRf4t4lh/MlFWY9ck",
-      "item_count": 5,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:28:54.129298+00:00",
-      "captured_at": "2026-12-17T13:07:36.870803+00:00",
-      "record_path": "assistant_data/spotify/playlists/6gaTNs2hbW1kMvBSq0PGDG.json",
-      "changed": false
-    },
-    {
-      "id": "52fTS7KOWFC6HvQNiNIOsF",
-      "name": "Mom’s fav rap",
-      "owner": {
-        "id": "laurelree",
-        "display_name": "laurelree"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAANXOhYsdKAJljrS/c2wgsfIniPo+T",
-      "item_count": 34,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-26T16:56:06.639506+00:00",
-      "captured_at": "2026-12-17T13:07:36.339985+00:00",
-      "record_path": "assistant_data/spotify/playlists/52fTS7KOWFC6HvQNiNIOsF.json",
-      "changed": false
-    },
-    {
-      "id": "7yQNzIwGXyEfjKwMbUcYYq",
-      "name": "Motion",
-      "owner": {
-        "id": "laydros",
-        "display_name": "Jason Hamilton"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAOGarRl3dL+Egq1FViPlU4zAmFnIF",
-      "item_count": 22,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:28:53.909076+00:00",
-      "captured_at": "2026-12-17T13:07:36.863208+00:00",
-      "record_path": "assistant_data/spotify/playlists/7yQNzIwGXyEfjKwMbUcYYq.json",
-      "changed": false
-    },
-    {
-      "id": "1aG27IbNdaUcyAkkfpwpMn",
-      "name": "Nathan's Christmas Vol. ∞",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAACoa+eRtUDNk6wPBUOaXo/Y1/uMFS",
-      "item_count": 54,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:50.520939+00:00",
-      "captured_at": "2026-12-17T13:07:36.866369+00:00",
-      "record_path": "assistant_data/spotify/playlists/1aG27IbNdaUcyAkkfpwpMn.json",
       "changed": false
     },
     {
@@ -730,76 +186,8 @@
       "item_count": 4,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:10.062603+00:00",
-      "captured_at": "2026-12-17T13:07:37.090660+00:00",
+      "captured_at": "2026-12-18T12:47:50.075277+00:00",
       "record_path": "assistant_data/spotify/playlists/27W6XAOB0y8rOVs1sEM1qU.json",
-      "changed": false
-    },
-    {
-      "id": "0XybIFtyBNGcPQV4hKpjrl",
-      "name": "Recs",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAEG+qr4C7wDiikzWcIjTo0VOgV9o5",
-      "item_count": 13,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:50.189807+00:00",
-      "captured_at": "2026-12-17T13:07:36.865626+00:00",
-      "record_path": "assistant_data/spotify/playlists/0XybIFtyBNGcPQV4hKpjrl.json",
-      "changed": false
-    },
-    {
-      "id": "1xp9Nsr1Q92gFHTSPaTUjT",
-      "name": "rirus 2023 wrapped",
-      "owner": {
-        "id": "19be8sn6c79xp2ubwx2chgeuj",
-        "display_name": "RiRu"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAABERKuhPDSSSeIDkZ5/2JXq7ClJ0m",
-      "item_count": 100,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:29:03.876913+00:00",
-      "captured_at": "2026-12-17T13:07:36.916295+00:00",
-      "record_path": "assistant_data/spotify/playlists/1xp9Nsr1Q92gFHTSPaTUjT.json",
-      "changed": false
-    },
-    {
-      "id": "0VdggmUS2v9YwRvbL2wJb8",
-      "name": "Serving Cunt",
-      "owner": {
-        "id": "zxorxr8z18w9pa2lawmpwacod",
-        "display_name": "Grass"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAeypkJ36cTXxGgEePgpE7teMYbY3y",
-      "item_count": 106,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:29:03.321897+00:00",
-      "captured_at": "2026-12-17T13:07:36.912845+00:00",
-      "record_path": "assistant_data/spotify/playlists/0VdggmUS2v9YwRvbL2wJb8.json",
-      "changed": false
-    },
-    {
-      "id": "4aLdllLgRPh5vKOznkC97D",
-      "name": "SHITting grounds",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAABKl5iY20PaP/J24KSSeWLfYIUaNS",
-      "item_count": 25,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-02T10:39:07.431225+00:00",
-      "captured_at": "2026-12-17T13:07:36.341833+00:00",
-      "record_path": "assistant_data/spotify/playlists/4aLdllLgRPh5vKOznkC97D.json",
       "changed": false
     },
     {
@@ -815,7 +203,7 @@
       "item_count": 23,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:12.191671+00:00",
-      "captured_at": "2026-12-17T13:07:49.916365+00:00",
+      "captured_at": "2026-12-18T12:48:04.111017+00:00",
       "record_path": "assistant_data/spotify/playlists/36yV3rN8VqwAKm8ZBp28Zb.json",
       "changed": false
     },
@@ -832,229 +220,8 @@
       "item_count": 11,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:10.269971+00:00",
-      "captured_at": "2026-12-17T13:07:37.091112+00:00",
+      "captured_at": "2026-12-18T12:47:50.075783+00:00",
       "record_path": "assistant_data/spotify/playlists/2ICCklgbF6cg0q5p4xAHKi.json",
-      "changed": false
-    },
-    {
-      "id": "388CR6TFu3pZZGlMsAXlEy",
-      "name": "Social anxiety",
-      "owner": {
-        "id": "bellabellabelle",
-        "display_name": "bellabellabelle"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAW0K1zuvfdIVvbhWmdnqyxEMsPyNG",
-      "item_count": 54,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:37:07.335517+00:00",
-      "captured_at": "2026-12-17T13:07:37.077490+00:00",
-      "record_path": "assistant_data/spotify/playlists/388CR6TFu3pZZGlMsAXlEy.json",
-      "changed": false
-    },
-    {
-      "id": "7L2rSp4SuohBEyNxEtAurx",
-      "name": "Somber Party",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAC48xNNUuBQ8xhWMsWTSWS8KxMAWX",
-      "item_count": 10,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-20T15:28:53.345508+00:00",
-      "captured_at": "2026-12-17T13:07:36.858671+00:00",
-      "record_path": "assistant_data/spotify/playlists/7L2rSp4SuohBEyNxEtAurx.json",
-      "changed": false
-    },
-    {
-      "id": "2aUwIY4RlFfKyrhxjCvGnl",
-      "name": "Swallow Rocks",
-      "owner": {
-        "id": "21gwpnqhwfsyhknhmrvc5rbbq",
-        "display_name": "Lettuce"
-      },
-      "public": false,
-      "collaborative": false,
-      "snapshot_id": "AAAADjOpl2Z8D7FTlIhWNqTti8uTzcQ0",
-      "item_count": 180,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:28:51.780107+00:00",
-      "captured_at": "2026-12-17T13:07:36.330788+00:00",
-      "record_path": "assistant_data/spotify/playlists/2aUwIY4RlFfKyrhxjCvGnl.json",
-      "changed": false
-    },
-    {
-      "id": "24DRwQJlzcXYm6fKH770Ty",
-      "name": "This.",
-      "owner": {
-        "id": "pwve15qncbs18wqsauomqczhm",
-        "display_name": "𝐌𝐞𝐨𝐰 ♡."
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAABu432sRyPYFMQKHJu3aY1qx6UilnW",
-      "item_count": 119,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:29:02.334027+00:00",
-      "captured_at": "2026-12-17T13:07:36.909501+00:00",
-      "record_path": "assistant_data/spotify/playlists/24DRwQJlzcXYm6fKH770Ty.json",
-      "changed": false
-    },
-    {
-      "id": "5meDjtqrqOe5oHpvZGWRMz",
-      "name": "To 11",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAGrAUJRB1IVCBjOauxfECd9hZbVLj",
-      "item_count": 16,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:48.898294+00:00",
-      "captured_at": "2026-12-17T13:07:36.860334+00:00",
-      "record_path": "assistant_data/spotify/playlists/5meDjtqrqOe5oHpvZGWRMz.json",
-      "changed": false
-    },
-    {
-      "id": "7pV0AvO89TBM9Jsyo4tgNl",
-      "name": "Travel ",
-      "owner": {
-        "id": "j4ap8wdi5zww8osq6loz4s1nz",
-        "display_name": "Trin;p"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAABV7rk9VpG2OLsNwl4a4KYaeRMPMdU",
-      "item_count": 351,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-11T23:33:02.033786+00:00",
-      "captured_at": "2026-12-17T13:07:36.885836+00:00",
-      "record_path": "assistant_data/spotify/playlists/7pV0AvO89TBM9Jsyo4tgNl.json",
-      "changed": false
-    },
-    {
-      "id": "3Py0bGiIJQHtirIbhwLpdG",
-      "name": "TRICK& 131",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAW3pzPenSjGXb9xuxbnNs9VEMF14A",
-      "item_count": 82,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:51.155894+00:00",
-      "captured_at": "2026-12-17T13:07:36.868855+00:00",
-      "record_path": "assistant_data/spotify/playlists/3Py0bGiIJQHtirIbhwLpdG.json",
-      "changed": false
-    },
-    {
-      "id": "7ktZCiqIBwsOPWShhqLzRi",
-      "name": "Tricky 2023 Wrapped",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAABGT6855v40EPCpkq018e4XQRM7PO",
-      "item_count": 100,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:58.764183+00:00",
-      "captured_at": "2026-12-17T13:07:36.921227+00:00",
-      "record_path": "assistant_data/spotify/playlists/7ktZCiqIBwsOPWShhqLzRi.json",
-      "changed": false
-    },
-    {
-      "id": "4yUVHSMQySfWeEowfIMcx7",
-      "name": "Tricky Daily",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAo/lSz4jHB5cjt7z4yI0o0+W2jnZN",
-      "item_count": 60,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-17T13:07:36.853561+00:00",
-      "captured_at": "2026-12-17T13:31:28.955764+00:00",
-      "record_path": "assistant_data/spotify/playlists/4yUVHSMQySfWeEowfIMcx7.json",
-      "changed": false
-    },
-    {
-      "id": "1C6heonV5mxcBwNpmOGMjC",
-      "name": "uh",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAABLJPLnfJi5oISDPuUAWcqpzy2eMt",
-      "item_count": 2,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:56.626518+00:00",
-      "captured_at": "2026-12-17T13:07:36.907640+00:00",
-      "record_path": "assistant_data/spotify/playlists/1C6heonV5mxcBwNpmOGMjC.json",
-      "changed": false
-    },
-    {
-      "id": "0co3cJkCBANbHlMTxMnAmS",
-      "name": "Vibing",
-      "owner": {
-        "id": "logandevgames",
-        "display_name": "logandevgames"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAV9mIsqgoYyrr8ZhqILdzicuWVI0S",
-      "item_count": 79,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:28:53.640868+00:00",
-      "captured_at": "2026-12-17T13:07:36.861156+00:00",
-      "record_path": "assistant_data/spotify/playlists/0co3cJkCBANbHlMTxMnAmS.json",
-      "changed": false
-    },
-    {
-      "id": "3VCP3OvTTY4tCE8cR7SXYZ",
-      "name": "winter",
-      "owner": {
-        "id": "31rwaawurduphtuirdlvzgq5fanu",
-        "display_name": "ItsHighNoon"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAABp7G2EZe4ZwSBsY7LziJg72kXTy7W",
-      "item_count": 23,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-12-08T18:29:28.522133+00:00",
-      "captured_at": "2026-12-17T13:07:37.036569+00:00",
-      "record_path": "assistant_data/spotify/playlists/3VCP3OvTTY4tCE8cR7SXYZ.json",
-      "changed": false
-    },
-    {
-      "id": "6zATzTjlOTxtMLM1cC9MQX",
-      "name": "Wrapped 2024",
-      "owner": {
-        "id": "a_thought",
-        "display_name": "Tricky Sturluson"
-      },
-      "public": true,
-      "collaborative": false,
-      "snapshot_id": "AAAAA9Bc78kqVDGz/BrjGbN0k/tUw7DX",
-      "item_count": 100,
-      "items_accessible": true,
-      "last_items_accessible_at": "2026-11-01T04:36:52.245649+00:00",
-      "captured_at": "2026-12-17T13:07:36.877641+00:00",
-      "record_path": "assistant_data/spotify/playlists/6zATzTjlOTxtMLM1cC9MQX.json",
       "changed": false
     },
     {
@@ -1070,7 +237,7 @@
       "item_count": 4,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:10.504958+00:00",
-      "captured_at": "2026-12-17T13:07:37.091709+00:00",
+      "captured_at": "2026-12-18T12:47:50.076488+00:00",
       "record_path": "assistant_data/spotify/playlists/4lwoL79floIi7Yptos6Xt8.json",
       "changed": false
     },
@@ -1087,7 +254,7 @@
       "item_count": 141,
       "items_accessible": true,
       "last_items_accessible_at": "2026-11-01T04:37:13.031813+00:00",
-      "captured_at": "2026-12-17T13:07:49.917847+00:00",
+      "captured_at": "2026-12-18T12:48:04.112880+00:00",
       "record_path": "assistant_data/spotify/playlists/2dXmAFyjrI8TMmea1OILCX.json",
       "changed": false
     }
