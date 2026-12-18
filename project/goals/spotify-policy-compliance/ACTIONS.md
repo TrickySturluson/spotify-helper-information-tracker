@@ -55,3 +55,12 @@
 - Official Spotify policy/terms and December 8 announcement were checked again on 2026-12-17. Existing apps must comply by 2027-01-07.
 - No Spotify/Last.fm calls, playlist writes, workflow dispatches, data reads/migrations/deletions, runtime changes, deployments or credential operations were performed.
 - Report status: consolidated and published; not Spotify-approved and not a compliance certification. Next: continue policy source register/clarification tracking while Jockey and Boots own their technical redesign work.
+
+
+## 2026-12-18 — III.3 staff-guidance source-register update
+
+- Reviewed Jockey's latest live run/result b6bce93a-c030-8331-94dd-f2ffadd32f52 (completed 2026-12-17; matching result ID) and its new finding from Spotify moderator ThePodFather.
+- Added the public staff-moderator response to the integrated report and policy matrix: https://community.spotify.com/forum/en/discussion/7565488/personal-assistant-app-with-spotify-playback-allowed-under-the-updated-policy.
+- Added the separate AI-assisted search/recommendation response: https://community.spotify.com/forum/en/discussion/7565501/clarification-ai-assisted-search-input-versus-prohibited-ai-assistants-under-policy-iii-3. Spotify staff declined to classify the scenarios individually and stated III.3 has no written-permission route.
+- Classification refinement: “III.3 only covers voice/gesture control” is no longer a viable reading. SHIT's exact deterministic scheduled curator remains **CLARIFICATION REQUIRED**; staff guidance is not a formal SHIT-specific determination. Conservative interim design should not rely on one-user scope, confirmation UI, tier, or removal of voice as a cure.
+- No provider/user data was accessed; no live operations, playlist changes, data migration/deletion, workflow dispatch, deployment or credentials were touched.
