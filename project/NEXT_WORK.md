@@ -492,3 +492,13 @@ Before handing off, update this file and the project log with:
 - Current Booze removal history has 3 records (Shakira “She Wolf”; The Prodigy “Voodoo People - Pendulum Mix”; Yeah Yeah Yeahs “Heads Will Roll - A-Trak Remix”). None overlaps the 15 additions in the last batch. The earlier batch predated this guard, so do not imply it was filtered at add time.
 - CI triggered on commits above; verify final run #41415730381 before marking complete. Next: run current read-only feedback report / preview and inspect live removal + whitelist counts.
 
+
+
+## 2026-12-18 — Buddy policy evidence handoff
+
+- **Buddy:** incorporated new public Spotify staff-moderator guidance on Policy III.3 into the canonical Feature Survival Report and Policy Matrix. Staff guidance says III.3 applies to an assistant itself, not only voice/gesture control; a separate response declined to classify narrow AI-assisted search/recommendation examples and stated there is no written-permission route under III.3. This is not a formal SHIT-specific determination.
+- **Jockey:** latest completed run/result b6bce93a-c030-8331-94dd-f2ffadd32f52; owns Daily independent-planner investigation. Do not take over its implementation.
+- **Boots:** latest completed run/result 1678f844-a6c4-8329-9c54-106a8fa08611; owns Library field-level provenance/independent-source architecture. Do not take over its implementation.
+- **Decision status:** SHIT's deterministic scheduled curator remains CLARIFICATION REQUIRED. Do not assume single-user scope, manual confirmation, Personal tier or removal of voice makes an assistant-like Spotify feature permissible.
+- **Next Buddy task:** continue policy source/decision register and written clarification route research; separately resume directory README coverage from a fresh full tracked-tree inventory, excluding all archive paths.
+- No provider calls/writes, Spotify-derived user-record inspection, playlist changes, workflow dispatch, data migration/deletion, deployment or credential operation occurred.
