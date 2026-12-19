@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "captured_at": "2026-12-19T12:10:49.378098+00:00",
+  "captured_at": "2026-12-19T12:34:36.610472+00:00",
   "playlist_count": 64,
   "playlists": [
     {
@@ -985,9 +985,9 @@
       "item_count": 60,
       "items_accessible": true,
       "last_items_accessible_at": "2026-12-19T12:10:11.597836+00:00",
-      "captured_at": "2026-12-19T12:10:11.597830+00:00",
+      "captured_at": "2026-12-19T12:34:36.610472+00:00",
       "record_path": "assistant_data/spotify/playlists/4yUVHSMQySfWeEowfIMcx7.json",
-      "changed": true
+      "changed": false
     },
     {
       "id": "1C6heonV5mxcBwNpmOGMjC",
