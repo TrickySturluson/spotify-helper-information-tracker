@@ -1,0 +1,87 @@
+name: SHIT Workflow Control
+run-name: SHIT workflow control — issue #${{ github.event.issue.number }}
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: read
+  id-token: write
+  issues: write
+
+jobs:
+  control:
+    if: >-
+      github.repository == 'TrickySturluson/spotify-helper-information-tracker' &&
+      github.event.issue.user.login == 'TrickySturluson' &&
+      !github.event.issue.pull_request &&
+      github.event.issue.title == '[SHIT workflow control]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate owner command and call the broker
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          BROKER_URL: https://shit-auth-broker.trickysturluson.workers.dev
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+
+          if [[ "$ISSUE_TITLE" != "[SHIT workflow control]" ]]; then
+            echo "Not a SHIT workflow-control command."
+            exit 1
+          fi
+
+          jq -e '
+            type == "object" and
+            .schema == "shit.workflow-control.v1" and
+            (.operation == "list" or .operation == "status" or .operation == "enable" or .operation == "disable") and
+            (if .operation == "list"
+             then (.workflow == null or .workflow == "")
+             else (.workflow | type == "string" and test("^[A-Za-z0-9_.-]+\\.ya?ml$"; "i"))
+             end) and
+            ((keys - ["schema", "operation", "workflow"]) | length == 0)
+          ' <<< "$ISSUE_BODY" >/dev/null
+
+          payload="$(jq -c --argjson issueNumber "$ISSUE_NUMBER" '. + {issueNumber: $issueNumber}' <<< "$ISSUE_BODY")"
+          oidc_token="$(
+            curl --fail --silent --show-error --connect-timeout 10 --max-time 20 \
+              -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+              "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=shit-workflow-admin" |
+              jq -er '.value'
+          )"
+
+          result="$(
+            curl --fail --silent --show-error --connect-timeout 10 --max-time 45 \
+              -X POST "${BROKER_URL}/internal/workflow-admin" \
+              -H "Authorization: Bearer ${oidc_token}" \
+              -H "Content-Type: application/json" \
+              --data-binary "${payload}"
+          )"
+          jq -e '.ok == true' <<< "$result" >/dev/null
+
+          pretty_result="$(jq '.' <<< "$result")"
+          comment_body="$(printf 'SHIT workflow-control command completed successfully.\n\n```json\n%s\n```' "$pretty_result")"
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/issues/${ISSUE_NUMBER}/comments" -f body="$comment_body"
+          gh api --method PATCH "repos/${GITHUB_REPOSITORY}/issues/${ISSUE_NUMBER}" -f state=closed
+
+          {
+            echo "## SHIT workflow control"
+            echo
+            echo 'Command completed successfully.'
+            echo
+            echo '```json'
+            echo "$pretty_result"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+# FILE OVERVIEW
+# Purpose: One-shot, owner-authenticated command bridge from the connected GitHub app to SHIT Auth Broker.
+# Trigger: Owner-created issue with the exact title [SHIT workflow control].
+# Commands: list, status, enable, disable; workflow names are validated by the broker against the repo inventory.
+# Credentials: GitHub Actions OIDC only; the broker holds the GitHub App private key and installation token.
+# Safety: Exact repository/owner/workflow identity, strict JSON schema, replay claim, fixed broker URL,
+#         and a protected control workflow. No arbitrary GitHub API proxy, secrets, PR merge, or playlist access.
