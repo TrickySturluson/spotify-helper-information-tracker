@@ -140,5 +140,29 @@ Still pending:
 - No production deployment, owner-consented OAuth authorization, central credential initialization, or playlist operation has been performed. The owner separately provisioned the encryption keyring secret; no secret value was read.
 
 
+## Owner-authenticated GitHub Actions control bridge
+
+The workflow-control bridge provides a free invocation path from the connected ChatGPT GitHub app without requiring a custom MCP connection or a paid ChatGPT workspace. ChatGPT creates a one-shot issue with the exact title `[SHIT workflow control]`; the default-branch workflow validates the owner-authored command and obtains a GitHub Actions OIDC token for the dedicated audience `shit-workflow-admin`. The broker verifies the exact repository, owner, workflow identity, event type, and first run attempt before using the existing GitHub App installation to perform a workflow operation.
+
+Supported operations are `list`, `status`, `enable`, and `disable` for workflow files in this repository. The control workflow itself is protected from being disabled. The broker validates the requested filename against GitHub's workflow inventory, uses a short-lived installation token, verifies the resulting state after enable/disable, and claims each issue number in the existing transactional OAuth-state Durable Object to reject replay. The workflow posts the JSON result to the issue and closes it after success. The issue and Actions run provide the audit trail.
+
+Command issue body examples:
+
+```json
+{"schema":"shit.workflow-control.v1","operation":"list"}
+```
+
+```json
+{"schema":"shit.workflow-control.v1","operation":"status","workflow":"babel-ai-continuation.yml"}
+```
+
+```json
+{"schema":"shit.workflow-control.v1","operation":"disable","workflow":"babel-ai-continuation.yml"}
+```
+
+Only the exact repository owner may create actionable commands. The broker accepts only the dedicated workflow's OIDC identity and owner-originated `issues` events. No GitHub installation token, private key, Spotify credential, arbitrary API path, playlist operation, secret mutation, PR merge, or repository-protection change is exposed to ChatGPT. The bridge is separate from Spotify OAuth and playlist controls.
+
+**Deployment status:** the implementation is on the review branch/PR and is not yet active in production. The workflow file must be merged to the default branch, then the owner-only broker deployment workflow must deploy the updated Worker. Verify a read-only `list` or `status` command before using `enable` or `disable`. Do not disable the legacy Babel workflow until the owner explicitly requests that action.
+
 The broker never unlocks or edits playlists. Do not merge, deploy, or perform production cutover until the owner has completed the external setup and the remaining acceptance and rollback checks are reviewed.
 
