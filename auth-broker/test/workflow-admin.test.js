@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { generateKeyPairSync, sign } from "node:crypto";
-import { handleRequest } from "../src/index.js";
+import { handleRequest, OAuthStateStore } from "../src/index.js";
 
 const REPOSITORY = "TrickySturluson/spotify-helper-information-tracker";
 const WORKFLOW_REF = REPOSITORY + "/.github/workflows/shit-workflow-control.yml@refs/heads/main";
@@ -165,4 +165,41 @@ test("workflow admin endpoint rejects missing OIDC identity and malformed comman
   const malformed = await handleRequest(request({ ...validBody, workflow: "../secrets.yml" }), env);
   assert.equal(malformed.status, 400);
   assert.deepEqual(await malformed.json(), { error: "invalid_request" });
+});
+
+test("OAuth-state workflow command claims are atomic and reject replay", async () => {
+  const values = new Map();
+  let transactionTail = Promise.resolve();
+  let alarm = null;
+  const storage = {
+    get: async (key) => values.get(key),
+    put: async (key, value) => values.set(key, value),
+    delete: async (key) => values.delete(key),
+    getAlarm: async () => alarm,
+    setAlarm: async (value) => { alarm = value; },
+    transaction: (callback) => {
+      const current = transactionTail.then(() => callback({
+        get: async (key) => values.get(key),
+        put: async (key, value) => values.set(key, value),
+        delete: async (key) => values.delete(key),
+      }));
+      transactionTail = current.catch(() => {});
+      return current;
+    },
+    list: async ({ prefix }) => new Map([...values].filter(([key]) => key.startsWith(prefix))),
+  };
+  const store = new OAuthStateStore({ storage });
+  const makeClaim = () => new Request("https://oauth-state.internal/claim", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      key: "oauth:workflow-admin:42",
+      value: { operation: "disable", workflow: "babel-ai-continuation.yml" },
+      ttl: 900,
+    }),
+  });
+  const responses = await Promise.all([store.fetch(makeClaim()), store.fetch(makeClaim())]);
+  const results = await Promise.all(responses.map((item) => item.json()));
+  assert.deepEqual(results.map((item) => item.value).sort(), [false, true]);
+  assert.ok(alarm > Date.now());
 });
