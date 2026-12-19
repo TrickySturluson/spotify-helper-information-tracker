@@ -141,6 +141,11 @@ test("workflow admin endpoint disables only a known workflow and verifies the ne
     assert.equal(replay.status, 409);
     assert.deepEqual(await replay.json(), { error: "command_replayed" });
     assert.equal(githubCalls.length, beforeReplay);
+
+    const wrongEventToken = makeJwt(oidcPair.privateKey, { ...claims, event_name: "workflow_dispatch" });
+    const wrongEvent = await handleRequest(request({ ...body, issueNumber: 43 }, wrongEventToken), env);
+    assert.equal(wrongEvent.status, 401);
+    assert.deepEqual(await wrongEvent.json(), { error: "unauthorized" });
   } finally {
     globalThis.fetch = originalFetch;
   }
