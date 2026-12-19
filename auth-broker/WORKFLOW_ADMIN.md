@@ -50,7 +50,7 @@ The issue number is injected by the workflow and is not supplied by ChatGPT. Suc
 - No dispatch, cancel, rerun, secrets, repository settings, branch protections, PR merge, Spotify credentials, or playlist operations.
 - No GitHub App token, private key, or other credential is returned to ChatGPT.
 - State-changing operations are performed only in response to an explicit owner request in the active conversation.
-- The issue and Actions run provide the audit record; Cloudflare logs contain only operation metadata and fixed error classifications.
+- The issue and Actions run provide the audit record; Cloudflare logs contain only fixed failure classifications and never record successful operation payloads.
 
 ## Deployment and acceptance
 
