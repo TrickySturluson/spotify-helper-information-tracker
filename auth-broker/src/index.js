@@ -5,6 +5,9 @@ export { SpotifyRefreshLease, SpotifyCredentialStore };
 const OWNER = "TrickySturluson";
 const REPOSITORY = "spotify-helper-information-tracker";
 const AUTH_WORKFLOW = "spotify-auth-health-check.yml";
+const WORKFLOW_ADMIN_FILE = "shit-workflow-control.yml";
+const WORKFLOW_ADMIN_REF = `${OWNER}/${REPOSITORY}/.github/workflows/${WORKFLOW_ADMIN_FILE}@refs/heads/main`;
+const WORKFLOW_ADMIN_AUDIENCE = "shit-workflow-admin";
 const REQUIRED_SCOPES = [
   "user-read-private",
   "user-library-read",
@@ -142,6 +145,7 @@ async function stateGet(env, key) { return stateCall(env, "get", { key }); }
 async function statePut(env, key, value, ttl) { return stateCall(env, "put", { key, value, ttl }); }
 async function stateDelete(env, key) { return stateCall(env, "delete", { key }); }
 async function stateConsume(env, key) { return stateCall(env, "consume", { key }); }
+async function stateClaim(env, key, value, ttl = SESSION_TTL) { return stateCall(env, "claim", { key, value, ttl }); }
 async function statePutSpotify(env, key, value, activeKey, activeValue, ttl) {
   return stateCall(env, "put-spotify", { key, value, activeKey, activeValue, ttl });
 }
@@ -163,6 +167,22 @@ export class OAuthStateStore {
     const storage = this.ctx.storage;
     const now = Date.now();
     const path = new URL(request.url).pathname;
+
+    if (path === "/claim") {
+      if (typeof input.key !== "string" || !input.key.startsWith("oauth:workflow-admin:")) {
+        return Response.json({ value: false });
+      }
+      const ttl = Math.max(1, Math.min(Number(input.ttl) || 1, SESSION_TTL));
+      const expiresAt = now + ttl * 1000;
+      const claimed = await storage.transaction(async () => {
+        const current = await storage.get(input.key);
+        if (current && current.expiresAt > now) return false;
+        await storage.put(input.key, { value: input.value, expiresAt });
+        return true;
+      });
+      if (claimed) await this.scheduleCleanup(expiresAt);
+      return Response.json({ value: claimed });
+    }
 
     if (path === "/put" || path === "/put-spotify") {
       const ttl = Math.max(1, Math.min(Number(input.ttl) || 1, SESSION_TTL));
@@ -655,6 +675,140 @@ async function credentialStoreReady(env) {
 }
 
 async function handleBrokerRefresh(request, env) {
+
+async function handleWorkflowAdmin(request, env) {
+  const json = (body, status = 200) => response(JSON.stringify(body), status, {
+    "Content-Type": "application/json; charset=utf-8",
+  });
+  if (request.method !== "POST") return json({ error: "not_found" }, 404);
+  if (!env.OAUTH_STATE || !env.AUTH_RATE_LIMITER) return json({ error: "control_plane_unavailable" }, 503);
+  const contentType = request.headers.get("Content-Type") || "";
+  if (!contentType.toLowerCase().startsWith("application/json")) return json({ error: "invalid_request" }, 415);
+  const declaredLength = Number(request.headers.get("Content-Length") || 0);
+  if (declaredLength > 4096) return json({ error: "invalid_request" }, 413);
+  let input;
+  try {
+    const raw = await request.text();
+    if (raw.length > 4096) return json({ error: "invalid_request" }, 413);
+    input = JSON.parse(raw);
+  } catch {
+    return json({ error: "invalid_request" }, 400);
+  }
+  const allowedKeys = new Set(["schema", "operation", "workflow", "issueNumber"]);
+  if (
+    !input || typeof input !== "object" || Array.isArray(input) ||
+    Object.keys(input).some((key) => !allowedKeys.has(key)) ||
+    input.schema !== "shit.workflow-control.v1" ||
+    !["list", "status", "enable", "disable"].includes(input.operation) ||
+    !Number.isSafeInteger(input.issueNumber) || input.issueNumber < 1 ||
+    (input.operation === "list"
+      ? input.workflow !== undefined && input.workflow !== null && input.workflow !== ""
+      : typeof input.workflow !== "string" || !/^[A-Za-z0-9_.-]+\.ya?ml$/i.test(input.workflow))
+  ) return json({ error: "invalid_request" }, 400);
+
+  try {
+    const clientIp = request.headers.get("CF-Connecting-IP") || "unknown";
+    await rateLimit(request, env, "workflow-admin", clientIp);
+  } catch {
+    return json({ error: "rate_limited" }, 429);
+  }
+
+  const authorization = request.headers.get("Authorization") || "";
+  const match = authorization.match(/^Bearer ([A-Za-z0-9._-]+)$/);
+  if (!match) return json({ error: "unauthorized" }, 401);
+  let identity;
+  try {
+    identity = await verifyActionsOidc(match[1], {
+      allowedWorkflowRefs: [WORKFLOW_ADMIN_REF],
+      audience: WORKFLOW_ADMIN_AUDIENCE,
+    });
+  } catch {
+    return json({ error: "unauthorized" }, 401);
+  }
+  if (identity.actorId !== "337022631" || identity.workflowRef !== WORKFLOW_ADMIN_REF || identity.runAttempt !== "1") {
+    return json({ error: "unauthorized" }, 401);
+  }
+
+  try {
+    const claimed = await stateClaim(
+      env,
+      `oauth:workflow-admin:${input.issueNumber}`,
+      { operation: input.operation, workflow: input.workflow || null, runId: identity.runId },
+      SESSION_TTL,
+    );
+    if (claimed !== true) return json({ error: "command_replayed" }, 409);
+
+    const token = await installationToken(env);
+    const listing = await githubApi(
+      `/repos/${OWNER}/${REPOSITORY}/actions/workflows?per_page=100`,
+      token,
+    );
+    if (!listing || !Array.isArray(listing.workflows) || listing.total_count > 100) {
+      return json({ error: "workflow_inventory_unavailable" }, 502);
+    }
+    const workflows = listing.workflows.filter((item) =>
+      item && typeof item.path === "string" &&
+      item.path.startsWith(".github/workflows/") &&
+      /\.ya?ml$/i.test(item.path)
+    );
+    if (input.operation === "list") {
+      const result = workflows.map(({ id, name, path, state }) => ({ id, name, path, state }));
+      console.info({
+        event: "shit_workflow_admin_action",
+        operation: "list",
+        issue_number: input.issueNumber,
+        run_id: identity.runId,
+        workflow_count: result.length,
+      });
+      return json({ ok: true, issueNumber: input.issueNumber, operation: "list", workflows: result });
+    }
+
+    const expectedPath = `.github/workflows/${input.workflow}`;
+    if (input.workflow === WORKFLOW_ADMIN_FILE) return json({ error: "control_workflow_is_protected" }, 403);
+    const matches = workflows.filter((item) => item.path === expectedPath);
+    if (matches.length !== 1) return json({ error: "unknown_or_ambiguous_workflow" }, 404);
+    const selected = matches[0];
+
+    if (input.operation === "enable" || input.operation === "disable") {
+      await githubApi(
+        `/repos/${OWNER}/${REPOSITORY}/actions/workflows/${selected.id}/${input.operation}`,
+        token,
+        "PUT",
+      );
+    }
+    const current = input.operation === "status"
+      ? selected
+      : await githubApi(`/repos/${OWNER}/${REPOSITORY}/actions/workflows/${selected.id}`, token);
+    const expectedState = input.operation === "enable" ? "active" : input.operation === "disable" ? "disabled_manually" : null;
+    if (expectedState && current?.state !== expectedState) {
+      return json({ error: "workflow_state_verification_failed", expectedState, actualState: current?.state || null }, 502);
+    }
+    const result = {
+      id: current.id,
+      name: current.name,
+      path: current.path,
+      state: current.state,
+    };
+    console.info({
+      event: "shit_workflow_admin_action",
+      operation: input.operation,
+      workflow: result.path,
+      workflow_state: result.state,
+      issue_number: input.issueNumber,
+      run_id: identity.runId,
+    });
+    return json({ ok: true, issueNumber: input.issueNumber, operation: input.operation, workflow: result });
+  } catch (error) {
+    console.error({
+      event: "shit_workflow_admin_failed",
+      issue_number: input.issueNumber,
+      run_id: identity.runId,
+      error_class: error instanceof BrokerError ? "BrokerError" : "UnexpectedError",
+    });
+    return json({ error: "workflow_admin_failed" }, 502);
+  }
+}
+
   if (request.method !== "POST") return response("Not found.", 404, { "Content-Type": "text/plain; charset=utf-8" });
   if (env.SPOTIFY_OAUTH_ENABLED !== "true") {
     return response(JSON.stringify({ error: "broker_not_activated" }), 503, { "Content-Type": "application/json" });
@@ -780,6 +934,7 @@ export async function handleRequest(request, env) {
     }
     diagnosticStage = "broker.route_dispatch";
     if (url.pathname.startsWith("/internal/refresh-lock/")) return await handleRefreshLock(request, env, url);
+    if (url.pathname === "/internal/workflow-admin") return await handleWorkflowAdmin(request, env);
     if (url.pathname === "/internal/spotify/refresh") return await handleBrokerRefresh(request, env);
 
     if (url.pathname === "/" && request.method === "GET") {
