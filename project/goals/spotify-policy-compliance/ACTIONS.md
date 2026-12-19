@@ -64,3 +64,12 @@
 - Added the separate AI-assisted search/recommendation response: https://community.spotify.com/forum/en/discussion/7565501/clarification-ai-assisted-search-input-versus-prohibited-ai-assistants-under-policy-iii-3. Spotify staff declined to classify the scenarios individually and stated III.3 has no written-permission route.
 - Classification refinement: “III.3 only covers voice/gesture control” is no longer a viable reading. SHIT's exact deterministic scheduled curator remains **CLARIFICATION REQUIRED**; staff guidance is not a formal SHIT-specific determination. Conservative interim design should not rely on one-user scope, confirmation UI, tier, or removal of voice as a cure.
 - No provider/user data was accessed; no live operations, playlist changes, data migration/deletion, workflow dispatch, deployment or credentials were touched.
+
+
+## 2026-12-19 — Independent-source identity boundary review
+
+- Rechecked Spotify's current official Developer Policy and Developer Terms on 2026-12-19. Policy remains effective for existing apps on 2027-01-07; Terms remain last updated 2026-12-08.
+- Added Spotify staff-moderator guidance from 2026-12-10: rankings based only on a developer's own non-Spotify data are not covered, but tracks identified through Spotify still count as Spotify data (https://community.spotify.com/forum/en/discussion/comment/7567310). This is public staff guidance, not formal SHIT-specific approval.
+- Tightened the integrated architecture: provenance must survive entity resolution and joins. Independent Last.fm/metadata scoring does not confer independent provenance on Spotify-returned track identities or metadata. Keep Spotify catalogue resolution separate from independent ranking/history; do not feed Spotify-resolved candidates into durable taste profiles or analytics.
+- Existing feature statuses are unchanged; the implementation conditions on independent discovery and analytics are narrower. Immediate Spotify catalogue resolution remains clarification-required under III.3/III.14; retention remains unresolved under III.9/Terms IV.3.1.
+- No Spotify Content or user records were opened. No provider calls, playlist writes, workflow dispatches, data migration/deletion, runtime changes, deployments or credential operations occurred.
