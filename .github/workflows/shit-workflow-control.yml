@@ -25,13 +25,13 @@ jobs:
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           ISSUE_TITLE: ${{ github.event.issue.title }}
-          BROKER_URL: https://shit-auth-broker.trickysturluson.workers.dev
+          BROKER_URL: ${{ vars.BROKER_BASE_URL }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
 
-          if [[ "$ISSUE_TITLE" != "[SHIT workflow control]" ]]; then
-            echo "Not a SHIT workflow-control command."
+          if [[ "$ISSUE_TITLE" != "[SHIT workflow control]" || -z "$BROKER_URL" ]]; then
+            echo "Not a valid SHIT workflow-control command or broker URL is missing."
             exit 1
           fi
 
