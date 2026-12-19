@@ -16,12 +16,21 @@ Supported request bodies:
 
 ```json
 {"schema":"shit.workflow-control.v1","operation":"list"}
+```
+
+```json
 {"schema":"shit.workflow-control.v1","operation":"status","workflow":"babel-ai-continuation.yml"}
+```
+
+```json
 {"schema":"shit.workflow-control.v1","operation":"enable","workflow":"babel-ai-continuation.yml"}
+```
+
+```json
 {"schema":"shit.workflow-control.v1","operation":"disable","workflow":"babel-ai-continuation.yml"}
 ```
 
-The issue number is injected by the workflow and is not supplied by ChatGPT. Successful requests receive a JSON result comment and the issue is closed. Failed requests remain open with a failed Actions run for diagnosis.
+The issue number is injected by the workflow and is not supplied by ChatGPT. Successful requests receive a JSON result comment and the issue is closed. Failed requests remain open with a failed Actions run for diagnosis. The SHIT repository is public, so command issues, result comments, and Actions logs are publicly visible; command payloads must contain only workflow operation metadata and must never contain secrets or credentials.
 
 ## Trust chain
 
