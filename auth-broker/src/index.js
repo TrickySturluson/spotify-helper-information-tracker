@@ -723,7 +723,7 @@ async function handleWorkflowAdmin(request, env) {
   } catch {
     return json({ error: "unauthorized" }, 401);
   }
-  if (identity.actorId !== "337022631" || identity.workflowRef !== WORKFLOW_ADMIN_REF || identity.runAttempt !== "1") {
+  if (identity.actorId !== "337022631" || identity.workflowRef !== WORKFLOW_ADMIN_REF || identity.eventName !== "issues" || identity.runAttempt !== "1") {
     return json({ error: "unauthorized" }, 401);
   }
 
