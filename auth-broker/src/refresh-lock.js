@@ -78,6 +78,7 @@ export async function verifyActionsOidc(token, {
     repository: claims.repository,
     workflowRef: claims.workflow_ref,
     actorId: String(claims.actor_id || ""),
+    eventName: claims.event_name,
     runId: claims.run_id,
     runAttempt: claims.run_attempt,
   });
