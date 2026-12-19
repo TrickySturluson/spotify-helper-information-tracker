@@ -173,7 +173,7 @@ The desired end state is a system that continuously monitors auth, refreshes and
 
 **Current boundary:** the bridge manages workflow inventory and enabled/disabled state across this repository, except its own control workflow. It does not expose arbitrary GitHub REST calls, repository secrets, playlist controls, PR merges, branch-protection bypass, or credential management. ChatGPT must still act on the owner's explicit instruction for each state-changing command.
 
-**Invocation protocol:** create an issue titled `[SHIT workflow control]` with a JSON body such as `{"schema":"shit.workflow-control.v1","operation":"status","workflow":"babel-ai-continuation.yml"}`. The bridge returns its result as an issue comment and closes successful command issues. See [auth-broker/WORKFLOW_ADMIN.md](../../../auth-broker/WORKFLOW_ADMIN.md).
+**Invocation protocol:** create an issue titled `[SHIT workflow control]` with a JSON body such as `{"schema":"shit.workflow-control.v1","operation":"status","workflow":"babel-ai-continuation.yml"}`. The bridge returns its result as an issue comment and closes successful command issues. Because the repository is public, command issues, result comments, and Actions logs are publicly visible; never include secrets. See [auth-broker/WORKFLOW_ADMIN.md](../../../auth-broker/WORKFLOW_ADMIN.md).
 
 ---
 
