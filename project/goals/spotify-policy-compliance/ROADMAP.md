@@ -50,3 +50,12 @@ The initial feature matrix received a clause-level precision pass against Spotif
 Jockey's 2026-12-17 run surfaced public Spotify staff-moderator guidance that III.3 applies to an assistant application itself, not only voice/gesture control. A second staff response declined to classify AI-assisted search/recommendation examples individually and stated III.3 has no written-permission route. Buddy incorporated both into POLICY_MATRIX.md and FEATURE_SURVIVAL_REPORT.md. This is staff guidance, not a formal SHIT-specific determination. The deterministic scheduled curator remains **CLARIFICATION REQUIRED**; conservative redesign must not assume confirmation buttons, one-user use, tier changes or removal of voice resolve the issue.
 
 **Next:** maintain a source/decision register, pursue a precise official clarification channel where available, and review Jockey's independent-planner design without taking over its implementation. The separate per-directory README inventory project remains queued; resume it from a fresh full tracked-tree enumeration and exclude the immutable archive.
+
+
+## 2026-12-19 — Independent-source identity boundary refinement
+
+A 2026-12-10 Spotify staff-moderator response says rankings built only from a developer's own non-Spotify data are not covered by Spotify's terms, but tracks identified through Spotify still count as Spotify data: https://community.spotify.com/forum/en/discussion/comment/7567310. This is public staff guidance, not formal SHIT-specific approval.
+
+Buddy added the finding to the integrated report and policy matrix. The replacement architecture must preserve provenance through entity resolution and joins: independent Last.fm/local scores do not make Spotify-returned identifiers or metadata independent. Keep Spotify catalogue resolution separate from independent ranking and historical analytics; do not feed Spotify-resolved candidates into durable taste profiles. Existing statuses are unchanged; implementation conditions are tightened. III.3/III.14 catalogue access and III.9/Terms IV.3.1 retention remain unresolved.
+
+Official Policy and Terms were rechecked on 2026-12-19; no policy change or SHIT-specific written determination was found. No Spotify Content/user records were accessed, and no provider or production operations were performed.
