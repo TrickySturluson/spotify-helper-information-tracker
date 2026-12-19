@@ -162,7 +162,7 @@ The desired end state is a system that continuously monitors auth, refreshes and
 - [x] Require the exact repository, owner account ID, dedicated workflow ref, `issues` event, dedicated OIDC audience, and first workflow-run attempt.
 - [x] Add transactional issue-number replay claims in the existing OAuth-state Durable Object and rate-limit the route.
 - [x] Restrict commands to `list`, `status`, `enable`, and `disable`; resolve requested files against GitHub's actual workflow inventory and protect the control workflow itself.
-- [x] Verify workflow state after enable/disable and write a redacted structured audit record; the issue and Actions run retain the human-readable command/result.
+- [x] Verify workflow state after enable/disable; the issue and Actions run retain the command/result audit record without logging successful operation payloads in Cloudflare.
 - [x] Add unit coverage for owner OIDC identity, workflow state read-back, malformed commands, and replay rejection.
 - [ ] Review the implementation and pass the auth-broker test suite, including the new workflow-admin tests.
 - [ ] Merge the reviewed PR only after CI and owner review.
