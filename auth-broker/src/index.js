@@ -674,8 +674,6 @@ async function credentialStoreReady(env) {
   }
 }
 
-async function handleBrokerRefresh(request, env) {
-
 async function handleWorkflowAdmin(request, env) {
   const json = (body, status = 200) => response(JSON.stringify(body), status, {
     "Content-Type": "application/json; charset=utf-8",
@@ -808,6 +806,8 @@ async function handleWorkflowAdmin(request, env) {
     return json({ error: "workflow_admin_failed" }, 502);
   }
 }
+
+async function handleBrokerRefresh(request, env) {
 
   if (request.method !== "POST") return response("Not found.", 404, { "Content-Type": "text/plain; charset=utf-8" });
   if (env.SPOTIFY_OAUTH_ENABLED !== "true") {
