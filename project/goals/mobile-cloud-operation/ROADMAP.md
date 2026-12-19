@@ -152,6 +152,22 @@ The desired end state is a system that continuously monitors auth, refreshes and
 - **Central Auth Gate:** shared preflight dependency for Spotify workflows. The broker must become the sole refresh-token holder and refresher; workflows receive only short-lived access tokens after OIDC authorization. No per-job refresh fan-out or direct refresh-token secret reads.
 - **Control plane separation:** GitHub issue commands are a separate remote operations interface. They are not the purpose of this auth workstream and must never bypass manager controls.
 
+## M6 — ChatGPT-callable remote workflow administration (future follow-on)
+
+**Status: planned; blocked on a supported ChatGPT-to-service invocation path.** The existing SHIT Auth Broker GitHub App already requests repository-scoped `Actions: write`, but the currently connected ChatGPT GitHub tools do not expose GitHub's workflow enable/disable operation, and the deployed broker has no workflow-administration endpoint. Do not treat the existing permission as proof that ChatGPT can invoke it.
+
+- [ ] Establish a supported, authenticated way for ChatGPT to invoke a narrowly scoped SHIT workflow-control service (for example, a supported custom connector/MCP integration). Validate that the chosen integration is actually callable from ChatGPT before building backend-only functionality.
+- [ ] Design a separate owner-authenticated control-plane route; do not overload Spotify OAuth or expose a general-purpose GitHub API proxy.
+- [ ] Restrict operations to an explicit workflow-ID/file allowlist and the single repository. Initially manage only `.github/workflows/babel-ai-continuation.yml` as the pilot.
+- [ ] Require fresh owner session authorization, CSRF/replay protection, rate limits, explicit operation intent and redacted audit records. Never expose installation tokens, app keys or other credentials to ChatGPT or the browser.
+- [ ] Support read-only status first, then narrowly scoped enable/disable operations only after the security review and owner approval. Preserve the workflow file and its history; do not delete or rewrite workflow definitions as a substitute for disabling them.
+- [ ] Test disabled/enabled read-back against GitHub, deny unauthenticated/non-owner/unknown-workflow requests, and prove no other workflow or repository resource can be changed.
+- [ ] Keep this control plane separate from Spotify credential custody and playlist management. It must not unlock playlists, dispatch arbitrary workflows, change secrets, merge PRs, or bypass repository protections.
+
+**Dependency:** no implementation should be considered complete until both the ChatGPT invocation surface and the secured backend are independently demonstrated. Until then, workflow administration remains a manual GitHub Actions operation.
+
+---
+
 ## Known risks and constraints
 
 - A refresh token rejected with `invalid_grant` cannot be revived by refreshing again; owner consent is mandatory.
