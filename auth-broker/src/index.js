@@ -751,13 +751,6 @@ async function handleWorkflowAdmin(request, env) {
     );
     if (input.operation === "list") {
       const result = workflows.map(({ id, name, path, state }) => ({ id, name, path, state }));
-      console.info({
-        event: "shit_workflow_admin_action",
-        operation: "list",
-        issue_number: input.issueNumber,
-        run_id: identity.runId,
-        workflow_count: result.length,
-      });
       return json({ ok: true, issueNumber: input.issueNumber, operation: "list", workflows: result });
     }
 
@@ -787,14 +780,6 @@ async function handleWorkflowAdmin(request, env) {
       path: current.path,
       state: current.state,
     };
-    console.info({
-      event: "shit_workflow_admin_action",
-      operation: input.operation,
-      workflow: result.path,
-      workflow_state: result.state,
-      issue_number: input.issueNumber,
-      run_id: identity.runId,
-    });
     return json({ ok: true, issueNumber: input.issueNumber, operation: input.operation, workflow: result });
   } catch (error) {
     console.error({
