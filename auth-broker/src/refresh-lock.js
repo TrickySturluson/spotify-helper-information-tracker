@@ -2,6 +2,7 @@ const ISSUER = "https://token.actions.githubusercontent.com";
 const AUDIENCE = "shit-spotify-refresh-lock";
 const REPOSITORY = "TrickySturluson/spotify-helper-information-tracker";
 const OWNER_ID = "337022631";
+const WORKFLOW_ADMIN_REF = `${REPOSITORY}/.github/workflows/shit-workflow-control.yml@refs/heads/main`;
 const MAX_TOKEN_AGE = 300;
 const LEASE_TTL_MS = 120_000;
 
@@ -66,7 +67,7 @@ export async function verifyActionsOidc(token, {
     (ownerActor || claims.workflow_ref === authHealthRef);
   const standardEvent = ["push", "schedule"].includes(claims.event_name) || ownerWorkflowDispatch;
   const ownerIssueEvent = claims.event_name === "issues" && ownerActor &&
-    [playlistControlRef, greatMigrationRef].includes(claims.workflow_ref);
+    [playlistControlRef, greatMigrationRef, WORKFLOW_ADMIN_REF].includes(claims.workflow_ref);
   const ownerCommentEvent = claims.event_name === "issue_comment" && ownerActor &&
     claims.workflow_ref === playlistControlRef;
   if (claims.ref !== "refs/heads/main" || !(standardEvent || ownerIssueEvent || ownerCommentEvent)) {
