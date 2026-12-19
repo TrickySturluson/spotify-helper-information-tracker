@@ -1,1 +1,1 @@
-{"album_ids":[],"artist":"Lull","evidence":{},"id":"name:72d8b6c962b5ceebe2bf","identity":{"artist_mbid":null,"identity_quality":"name_fallback"},"schema_version":1}
+{"album_ids":["album:2f628fa78cb63e5415ef"],"artist":"Lull","evidence":{},"id":"name:72d8b6c962b5ceebe2bf","identity":{"artist_mbid":null,"identity_quality":"name_fallback"},"schema_version":1}
