@@ -42,6 +42,7 @@ test("OIDC verifier accepts a signed, exact repository/workflow identity", async
   const identity = await verifyActionsOidc(token, { fetchImpl, now, allowedWorkflowRefs: [claims.workflow_ref] });
   assert.equal(identity.repository, claims.repository);
   assert.equal(identity.actorId, "337022631");
+  assert.equal(identity.eventName, "workflow_dispatch");
   assert.equal(identity.runId, "123456");
 });
 
