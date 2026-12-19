@@ -726,6 +726,11 @@ async function handleWorkflowAdmin(request, env) {
   if (identity.actorId !== "337022631" || identity.workflowRef !== WORKFLOW_ADMIN_REF || identity.eventName !== "issues" || identity.runAttempt !== "1") {
     return json({ error: "unauthorized" }, 401);
   }
+  try {
+    await rateLimit(request, env, "workflow-admin-owner", identity.actorId);
+  } catch {
+    return json({ error: "rate_limited" }, 429);
+  }
 
   try {
     const claimed = await stateClaim(
