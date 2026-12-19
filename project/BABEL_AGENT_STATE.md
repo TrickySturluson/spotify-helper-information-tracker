@@ -9,7 +9,7 @@ branch: babel/agent-progress (legacy Codex branch; separate from current Buddy b
 trigger: workflow YAML declares a six-hour schedule, manual dispatch, and push to babel/dispatch-* when .github/babel/dispatch.json changes; repository-level enabled/disabled state not confirmed
 publication: legacy dedicated branch and one reviewable pull request; never auto-merge
 scope: documentation, continuity records, and narrowly scoped documentation-contract tests only
-last_result: scheduled runs #44808721608 (2026-11-20) and #44878119328 (2026-11-21) passed preflight, then Codex agent failed with API quota exceeded; validation/publisher skipped; no candidate patch or PR; no manual dispatch by ChatGPT Buddy
+last_result: scheduled run #50514201120 (run #87, 2026-12-19, main commit 04173665b2a464bf243eed6b9d05ff3661f6eea2) passed preflight, then legacy Codex agent failed with API quota exceeded; validation/publisher skipped; no candidate patch or PR; current ChatGPT Buddy is a separate automation and completed its own 2026-12-19 run
 completion_rule: all Maintainability & Documentation roadmap acceptance criteria plus a successful cold-start simulation, with exact test and workflow evidence
 
 ## Operating contract
@@ -41,6 +41,16 @@ completion_rule: all Maintainability & Documentation roadmap acceptance criteria
 - `preflight`: success. The agent job checked out the latest source on `ubuntu-24.04`; its `drop-sudo` isolation successfully restricted `/run/snapd-snap.socket`. Codex then returned `Quota exceeded. Check your plan and billing details.`
 - `validate` and `publish`: skipped. No candidate patch, `babel/agent-progress` branch, or Buddy PR was produced.
 - **Conclusion:** the Ubuntu runner compatibility workaround is verified, but the two latest scheduled runs still failed with API quota exceeded before validation/publication. No manual retry is authorized; do not ask the user to fund API usage or weaken the sandbox to `unsafe`. If scheduled Codex attempts are unwanted, the repository owner must disable the workflow in GitHub Actions; Buddy must not change workflow settings or logic.
+
+
+## Latest observed legacy workflow run — 2026-12-19
+
+- Scheduled workflow run [#50514201120](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/50514201120) (workflow run number 87) ran on main commit `04173665b2a464bf243eed6b9d05ff3661f6eea2`.
+- Job results: `preflight` succeeded; `agent` failed; `validate` and `publish` were skipped.
+- The agent job checked out the latest mainline source on Ubuntu 24.04 and entered the Codex action. The log then reported `Quota exceeded. Check your plan and billing details.`; the action exited non-zero. This is an API quota/billing blocker, not evidence of a recurrence of the earlier Ubuntu 26.04 `drop-sudo` failure.
+- No agent patch was produced, no continuation branch or PR was published, and no validation or publication ran.
+- This is the legacy repository-hosted Codex experiment, **not the current ChatGPT Buddy automation**. The current Buddy automation independently completed its December 19 run (automation run `65f79cab-56d8-8320-aa0c-c8668ec257a3`) and published documentation updates to main.
+- Do not retry this legacy workflow until the owner explicitly reauthorizes the Codex experiment and confirms its API quota is available. Do not change workflow permissions, sandboxing, triggers, or billing configuration as a workaround.
 
 ## Recovery
 
