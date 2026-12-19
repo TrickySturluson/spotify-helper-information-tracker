@@ -174,10 +174,10 @@ export class OAuthStateStore {
       }
       const ttl = Math.max(1, Math.min(Number(input.ttl) || 1, SESSION_TTL));
       const expiresAt = now + ttl * 1000;
-      const claimed = await storage.transaction(async () => {
-        const current = await storage.get(input.key);
+      const claimed = await storage.transaction(async (txn) => {
+        const current = await txn.get(input.key);
         if (current && current.expiresAt > now) return false;
-        await storage.put(input.key, { value: input.value, expiresAt });
+        await txn.put(input.key, { value: input.value, expiresAt });
         return true;
       });
       if (claimed) await this.scheduleCleanup(expiresAt);
@@ -741,7 +741,7 @@ async function handleWorkflowAdmin(request, env) {
       `/repos/${OWNER}/${REPOSITORY}/actions/workflows?per_page=100`,
       token,
     );
-    if (!listing || !Array.isArray(listing.workflows) || listing.total_count > 100) {
+    if (!listing || typeof listing.total_count !== "number" || !Array.isArray(listing.workflows) || listing.total_count > 100) {
       return json({ error: "workflow_inventory_unavailable" }, 502);
     }
     const workflows = listing.workflows.filter((item) =>
