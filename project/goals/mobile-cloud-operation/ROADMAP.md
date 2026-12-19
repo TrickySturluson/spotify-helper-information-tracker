@@ -152,19 +152,28 @@ The desired end state is a system that continuously monitors auth, refreshes and
 - **Central Auth Gate:** shared preflight dependency for Spotify workflows. The broker must become the sole refresh-token holder and refresher; workflows receive only short-lived access tokens after OIDC authorization. No per-job refresh fan-out or direct refresh-token secret reads.
 - **Control plane separation:** GitHub issue commands are a separate remote operations interface. They are not the purpose of this auth workstream and must never bypass manager controls.
 
-## M6 — ChatGPT-callable remote workflow administration (future follow-on)
+## M6 — ChatGPT-callable remote workflow administration
 
-**Status: planned; blocked on a supported ChatGPT-to-service invocation path.** The existing SHIT Auth Broker GitHub App already requests repository-scoped `Actions: write`, but the currently connected ChatGPT GitHub tools do not expose GitHub's workflow enable/disable operation, and the deployed broker has no workflow-administration endpoint. Do not treat the existing permission as proof that ChatGPT can invoke it.
+**Status: implementation in review branch; not merged or deployed.** A free invocation route has been identified using the already-connected GitHub app: ChatGPT can create an owner-authored command issue, GitHub Actions receives the `issues.opened` event, and the default-branch control workflow calls the existing SHIT Auth Broker with a dedicated GitHub Actions OIDC audience. This avoids requiring a Business workspace or custom MCP connection.
 
-- [ ] Establish a supported, authenticated way for ChatGPT to invoke a narrowly scoped SHIT workflow-control service (for example, a supported custom connector/MCP integration). Validate that the chosen integration is actually callable from ChatGPT before building backend-only functionality.
-- [ ] Design a separate owner-authenticated control-plane route; do not overload Spotify OAuth or expose a general-purpose GitHub API proxy.
-- [ ] Restrict operations to an explicit workflow-ID/file allowlist and the single repository. Initially manage only `.github/workflows/babel-ai-continuation.yml` as the pilot.
-- [ ] Require fresh owner session authorization, CSRF/replay protection, rate limits, explicit operation intent and redacted audit records. Never expose installation tokens, app keys or other credentials to ChatGPT or the browser.
-- [ ] Support read-only status first, then narrowly scoped enable/disable operations only after the security review and owner approval. Preserve the workflow file and its history; do not delete or rewrite workflow definitions as a substitute for disabling them.
-- [ ] Test disabled/enabled read-back against GitHub, deny unauthenticated/non-owner/unknown-workflow requests, and prove no other workflow or repository resource can be changed.
-- [ ] Keep this control plane separate from Spotify credential custody and playlist management. It must not unlock playlists, dispatch arbitrary workflows, change secrets, merge PRs, or bypass repository protections.
+- [x] Confirm the connected GitHub app exposes issue creation, which can serve as the command invocation surface without adding a ChatGPT connector.
+- [x] Reuse the existing repository-scoped GitHub App `Actions: write` permission; do not create a second GitHub App or expose installation tokens.
+- [x] Add a separate `/internal/workflow-admin` route, distinct from Spotify OAuth and refresh-token routes.
+- [x] Require the exact repository, owner account ID, dedicated workflow ref, `issues` event, dedicated OIDC audience, and first workflow-run attempt.
+- [x] Add transactional issue-number replay claims in the existing OAuth-state Durable Object and rate-limit the route.
+- [x] Restrict commands to `list`, `status`, `enable`, and `disable`; resolve requested files against GitHub's actual workflow inventory and protect the control workflow itself.
+- [x] Verify workflow state after enable/disable and write a redacted structured audit record; the issue and Actions run retain the human-readable command/result.
+- [x] Add unit coverage for owner OIDC identity, workflow state read-back, malformed commands, and replay rejection.
+- [ ] Review the implementation and pass the auth-broker test suite, including the new workflow-admin tests.
+- [ ] Merge the reviewed PR only after CI and owner review.
+- [ ] Deploy through the existing owner-only broker deployment workflow; no production deployment is authorized by this implementation request alone.
+- [ ] From ChatGPT, create a read-only `list` or `status` command issue and verify the result comment and workflow state.
+- [ ] After read-only acceptance, test `disable`/read-back and `enable`/read-back on a safe, non-critical test workflow before using this for the legacy Babel workflow.
+- [ ] Expand to additional run-management operations (dispatch/cancel) only after separate design and explicit owner approval.
 
-**Dependency:** no implementation should be considered complete until both the ChatGPT invocation surface and the secured backend are independently demonstrated. Until then, workflow administration remains a manual GitHub Actions operation.
+**Current boundary:** the bridge manages workflow inventory and enabled/disabled state across this repository, except its own control workflow. It does not expose arbitrary GitHub REST calls, repository secrets, playlist controls, PR merges, branch-protection bypass, or credential management. ChatGPT must still act on the owner's explicit instruction for each state-changing command.
+
+**Invocation protocol:** create an issue titled `[SHIT workflow control]` with a JSON body such as `{"schema":"shit.workflow-control.v1","operation":"status","workflow":"babel-ai-continuation.yml"}`. The bridge returns its result as an issue comment and closes successful command issues. See [auth-broker/WORKFLOW_ADMIN.md](../../../auth-broker/WORKFLOW_ADMIN.md).
 
 ---
 
