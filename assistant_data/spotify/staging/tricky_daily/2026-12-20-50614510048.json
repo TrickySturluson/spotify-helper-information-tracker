@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+  "playlist_name": "Tricky Daily",
+  "cycle_date_eastern": "2026-12-20",
+  "run_id": "50614510048",
+  "created_at": "2026-12-20T10:41:02.871193+00:00",
+  "prewrite_snapshot_id": "AAAAp8aZybEDm47TEGArhdgkbfhrQT5g",
+  "prewrite_uris": [
+    "spotify:track:5vPUv0xziXbV4lnWeVNXNq",
+    "spotify:track:1LzNfuep1bnAUR9skqdHCK",
+    "spotify:track:0R7BWzdXe7BVtGgFV6jqay",
+    "spotify:track:5ghIJDpPoe3CfHMGu71E6T",
+    "spotify:track:0mflMxspEfB0VbI1kyLiAv",
+    "spotify:track:58ge6dfP91o9oXMzq3XkIS",
+    "spotify:track:20I8RduZC2PWMWTDCZuuAN",
+    "spotify:track:6dBUzqjtbnIa1TwYbyw5CM",
+    "spotify:track:1gihuPhrLraKYrJMAEONyc",
+    "spotify:track:4o0LyB69tylqDG6eTGhmig",
+    "spotify:track:0DiWol3AO6WpXZgp0goxAV",
+    "spotify:track:0lHAMNU8RGiIObScrsRgmP",
+    "spotify:track:79BY6QNQu7FeL6DnaKu5wT",
+    "spotify:track:60wwxj6Dd9NJlirf84wr2c",
+    "spotify:track:5CahX1tdgNxy4jVfAsfMuE",
+    "spotify:track:2uUObl8xSnD26Q5TFpPcZl",
+    "spotify:track:2jWPOjPQW9CGG0UvmX93J3",
+    "spotify:track:1WSLBpA1f6GPg5ulJMutUJ",
+    "spotify:track:3ZDmGtCtyS1FHWPkKMA6aX",
+    "spotify:track:7wVoMo4soZJGNQKQ6iDYD4",
+    "spotify:track:0rxq7GMqxyeZODrkuymNgx",
+    "spotify:track:5mc6EyF1OIEOhAkD0Gg9Lc",
+    "spotify:track:6R1lKtITVkOQkqo9pANPkL",
+    "spotify:track:3icILkEkTKNPaPQ5usTbsw",
+    "spotify:track:6Q5uDNuuFYa8ToL3CCoHPC",
+    "spotify:track:43oBNdp6W1Z9YDu1svX1hl",
+    "spotify:track:0DwClY2t9YAWHBROMIgrXb",
+    "spotify:track:1j8z4TTjJ1YOdoFEDwJTQa",
+    "spotify:track:4PwWESSlTwzvw9B7bmtTLS",
+    "spotify:track:4IU1RL4BKvFyXtbTwaHAvW",
+    "spotify:track:2uXlHCUbq9OMUwx3hrk06o",
+    "spotify:track:4xF4ZBGPZKxECeDFrqSAG4",
+    "spotify:track:0JJP0IS4w0fJx01EcrfkDe",
+    "spotify:track:33iv3wnGMrrDugd7GBso1z",
+    "spotify:track:2TOk6rdQpUccAN3vtyEkRh",
+    "spotify:track:6oxlPfsMk7hU9fenojv2Gl",
+    "spotify:track:6TVYE6kxTBLa915fZ6p6FU",
+    "spotify:track:7CZRkyH6etAoNoNqQsPVkq",
+    "spotify:track:3ZW2RHQOad8xwHeg4W6vKS",
+    "spotify:track:4V0RTn3KAHMqgceb17jOo7",
+    "spotify:track:69blFWk1ujbkq0KZb0UxHH",
+    "spotify:track:1OO1X6kLZkQgx8ARk9pPc8",
+    "spotify:track:7byRkalsZIRNCvCWLE2sYD",
+    "spotify:track:6dWilYAxP2aJbTTt0UsatK",
+    "spotify:track:5wQnmLuC1W7ATsArWACrgW",
+    "spotify:track:1Ht4XEstL329bcdPPxlacN",
+    "spotify:track:1Q4CSIY7FrUxQXWKm608DK",
+    "spotify:track:5ZaD8A3o8BfYkmVu2R1ihD",
+    "spotify:track:4YhxpX4HRa7zXmJOISaAIQ",
+    "spotify:track:1kkejsa2wy9miDgRSnmh0u",
+    "spotify:track:0cAZ4KxwHNcVOgBksEEa1u",
+    "spotify:track:3jNGbX6nmhdSksKhfV7kfm",
+    "spotify:track:5WFEtL4VDv8ADlKdO6WpUR",
+    "spotify:track:6k2URB3iN3cOJctw7bw47t",
+    "spotify:track:7hZfBSSnG2gDNJ8Uyz2yiU",
+    "spotify:track:0nOpfXqDi4JYXMUhg8QFS1",
+    "spotify:track:6yoO4qOe99eo3GCeZz3GcQ",
+    "spotify:track:5VkAS5dMtussZvZ5JplMyw",
+    "spotify:track:7E0kLOQUdAyCOOBSBRcL0j",
+    "spotify:track:7AW4x1b6XGxMwIhibrXwQQ"
+  ],
+  "target_uris": [
+    "spotify:track:6K4t31amVTZDgR3sKmwUJJ",
+    "spotify:track:6YUTL4dYpB9xZO5qExPf05",
+    "spotify:track:0nrRP2bk19rLc0orkWPQk2",
+    "spotify:track:2W1bWV7CpqITZHt5bKbqU6",
+    "spotify:track:1gBE5VFTBWJlB1pTtsqIfR",
+    "spotify:track:6rsFrWFjrThEAe3M2uvFiO",
+    "spotify:track:0TJGtmXgPxI2BZNYhcxxwY",
+    "spotify:track:6Mc3kLhgKWaHR9nK9WfDrR",
+    "spotify:track:6J2M8oarDOtXQEMi35JDmt",
+    "spotify:track:7uRvgfdoUShAD6JtkFpazm",
+    "spotify:track:0MZGwYb5mTATbmoi671wEg",
+    "spotify:track:6FPZlhHqrtCi3C4IBCHAy6",
+    "spotify:track:3iU2qsthCTo5EeTE03l3Si",
+    "spotify:track:14AyWf6y7KlWWLfAjdKMKI",
+    "spotify:track:1yjY7rpaAQvKwpdUliHx0d",
+    "spotify:track:1kjBncIJpH1miWAtffzBdE",
+    "spotify:track:4nwjvcUjV7cexhwA40Bh5i",
+    "spotify:track:51un1T7WnRbyjWdj3sPTiu",
+    "spotify:track:43wyD78YuaQwskCeYuDkDQ",
+    "spotify:track:4UQq8vAlxZVGGgE8oP2kLO",
+    "spotify:track:6YfeKSMKCVPCcBqsJXpxDl",
+    "spotify:track:0eXCqALSMefDGcKZJPhgWe",
+    "spotify:track:4BFLFhKvrJEpIPlngI3oKH",
+    "spotify:track:2zGIJoCMOEyv5PgMhWQgMH",
+    "spotify:track:1zNXF2svmdlNxfS5XeNUgr",
+    "spotify:track:25VBSxpZDaYFif7pYVpUdO",
+    "spotify:track:7B8SS0aj4uWcJwohbYVLyt",
+    "spotify:track:5chxlAbO2VZD2U09a7zhHu",
+    "spotify:track:11SuWzuFrXCRCjwu70AyMr",
+    "spotify:track:3fpWAoZkdi9kGHvL71VZak",
+    "spotify:track:5QaAhmunshR31rlntMBPYS",
+    "spotify:track:4u3HVjPxuv9wQK9Jol0FtX",
+    "spotify:track:3falHLrKYG49C48SO67XGY",
+    "spotify:track:6AO5XFr9pER5oxoRGWSCZH",
+    "spotify:track:12JX5SKT2i473KOzfbaFxS",
+    "spotify:track:2siK9WCDeMdqKYkBcsMvOn",
+    "spotify:track:1SiQ3jxhBYa0lPJOXja9zN",
+    "spotify:track:3Zwu2K0Qa5sT6teCCHPShP",
+    "spotify:track:56GSL1Va96fNOHVXJKgtTJ",
+    "spotify:track:2cXNpMnbtNqbcUquOGtPpy",
+    "spotify:track:0n6vwCULNCxXwd2fNtHbVT",
+    "spotify:track:31S9HhKbDkT6PYxXIaDYSs",
+    "spotify:track:6sFm48BLTBw6mBbyqrg1mX",
+    "spotify:track:1HjtNn3i9a5ExnHhsYHbSq",
+    "spotify:track:7CdXGbIxSmmDb0I0gBiaU3",
+    "spotify:track:0dmnJhCGrSmd2rO8HzAORU",
+    "spotify:track:6RFlMAdzuEshGFDSpbb85e",
+    "spotify:track:5gXDWlVjGM8IHlfqUqGI5e",
+    "spotify:track:6swrQgGXvAd7aRAdC1mbmU",
+    "spotify:track:1iwdShJw541cLZsmmUlBPG",
+    "spotify:track:7j31rVgGX9Q2blT92VBEA0",
+    "spotify:track:3C1EYaVbypqBlN9vx1oQcd",
+    "spotify:track:1lFuSUoCZ0Ormy24zWmuqG",
+    "spotify:track:00XPoZ4xLhNov4FlQhSZgW",
+    "spotify:track:0dAwpDLZS8cny3QdW28T8S",
+    "spotify:track:3XIZ6LtgBf2zPkx4aSsePL",
+    "spotify:track:6Hgoq8EvqLuopp69ToqFOB",
+    "spotify:track:1Drsmi1Y44V1mpS0Ty1yBZ",
+    "spotify:track:47oS7xB31QQUyPCgHpM3VZ",
+    "spotify:track:1VXu0l60UkpybzcyX38pzc"
+  ],
+  "candidate_tracks": [
+    {
+      "artist": "Tame Impala",
+      "track": "The Less I Know The Better",
+      "uri": "spotify:track:6K4t31amVTZDgR3sKmwUJJ",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Calvin Harris",
+      "track": "Summer",
+      "uri": "spotify:track:6YUTL4dYpB9xZO5qExPf05",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Avicii",
+      "track": "Wake Me Up",
+      "uri": "spotify:track:0nrRP2bk19rLc0orkWPQk2",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Amparanoia",
+      "track": "Andaluces de Jaén",
+      "uri": "spotify:track:2W1bWV7CpqITZHt5bKbqU6",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Babylon Zoo",
+      "track": "Spaceman",
+      "uri": "spotify:track:1gBE5VFTBWJlB1pTtsqIfR",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Daufødt",
+      "track": "Heksesangen",
+      "uri": "spotify:track:6rsFrWFjrThEAe3M2uvFiO",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Hedone",
+      "track": "Nie Wiem Jak Jest",
+      "uri": "spotify:track:0TJGtmXgPxI2BZNYhcxxwY",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Lucifr",
+      "track": "Klytie",
+      "uri": "spotify:track:6Mc3kLhgKWaHR9nK9WfDrR",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Год Змеи",
+      "track": "Узелки",
+      "uri": "spotify:track:6J2M8oarDOtXQEMi35JDmt",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Lelo",
+      "track": "No contempt",
+      "uri": "spotify:track:7uRvgfdoUShAD6JtkFpazm",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "LUCKI",
+      "track": "Leave Her",
+      "uri": "spotify:track:0MZGwYb5mTATbmoi671wEg",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Lyrical Lemonade",
+      "track": "Tree On The Hill (Lunch Break Freestyle)",
+      "uri": "spotify:track:6FPZlhHqrtCi3C4IBCHAy6",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Noah Kahan",
+      "track": "Doors",
+      "uri": "spotify:track:3iU2qsthCTo5EeTE03l3Si",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "The Lumineers",
+      "track": "Ophelia",
+      "uri": "spotify:track:14AyWf6y7KlWWLfAjdKMKI",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Paramore",
+      "track": "Still into You",
+      "uri": "spotify:track:1yjY7rpaAQvKwpdUliHx0d",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Henry Hugo",
+      "track": "Got My Yesterdays",
+      "uri": "spotify:track:1kjBncIJpH1miWAtffzBdE",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Laufey",
+      "track": "Lover Girl",
+      "uri": "spotify:track:4nwjvcUjV7cexhwA40Bh5i",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Blind Faith",
+      "track": "Battle of Evermore",
+      "uri": "spotify:track:51un1T7WnRbyjWdj3sPTiu",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Elvis Costello",
+      "track": "Days",
+      "uri": "spotify:track:43wyD78YuaQwskCeYuDkDQ",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Kenya Grace",
+      "track": "Strangers",
+      "uri": "spotify:track:4UQq8vAlxZVGGgE8oP2kLO",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Sara Kays",
+      "track": "Remember That Night?",
+      "uri": "spotify:track:6YfeKSMKCVPCcBqsJXpxDl",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "The Monkees",
+      "track": "Gravy",
+      "uri": "spotify:track:0eXCqALSMefDGcKZJPhgWe",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Theresa Andersson",
+      "track": "Na Na Na - Empty Heart",
+      "uri": "spotify:track:4BFLFhKvrJEpIPlngI3oKH",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Tori Amos",
+      "track": "Crucify",
+      "uri": "spotify:track:2zGIJoCMOEyv5PgMhWQgMH",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Norah Jones",
+      "track": "Don't Know Why",
+      "uri": "spotify:track:1zNXF2svmdlNxfS5XeNUgr",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Thames Quartet",
+      "track": "Silent Night",
+      "uri": "spotify:track:25VBSxpZDaYFif7pYVpUdO",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "The Corner Booth Trio",
+      "track": "We Wish You a Merry Christmas",
+      "uri": "spotify:track:7B8SS0aj4uWcJwohbYVLyt",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "The Blank Tapes",
+      "track": "Warble Madness",
+      "uri": "spotify:track:5chxlAbO2VZD2U09a7zhHu",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Boys Age",
+      "track": "Incarnation-Aliases/Anahita",
+      "uri": "spotify:track:11SuWzuFrXCRCjwu70AyMr",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Free Weed",
+      "track": "Special Sandwich",
+      "uri": "spotify:track:3fpWAoZkdi9kGHvL71VZak",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "The Bobby Fuller Four",
+      "track": "I Fought the Law",
+      "uri": "spotify:track:5QaAhmunshR31rlntMBPYS",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "His Name Is Alive",
+      "track": "Are You Comin' Down This Weekend?",
+      "uri": "spotify:track:4u3HVjPxuv9wQK9Jol0FtX",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Crater",
+      "track": "Unearth",
+      "uri": "spotify:track:3falHLrKYG49C48SO67XGY",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Disco Ocultista",
+      "track": "While the Fairy",
+      "uri": "spotify:track:6AO5XFr9pER5oxoRGWSCZH",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Kato Hideki",
+      "track": "Zone I",
+      "uri": "spotify:track:12JX5SKT2i473KOzfbaFxS",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Marco Ragni",
+      "track": "Lilac Noon",
+      "uri": "spotify:track:2siK9WCDeMdqKYkBcsMvOn",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Surrism",
+      "track": "Revoloinstrumentalism - Original Mix",
+      "uri": "spotify:track:1SiQ3jxhBYa0lPJOXja9zN",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Fall Out Boy",
+      "track": "Thnks fr th Mmrs",
+      "uri": "spotify:track:3Zwu2K0Qa5sT6teCCHPShP",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Inner Wave",
+      "track": "Lethologica",
+      "uri": "spotify:track:56GSL1Va96fNOHVXJKgtTJ",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Leopold and His Fiction",
+      "track": "It's How I Feel (Free)",
+      "uri": "spotify:track:2cXNpMnbtNqbcUquOGtPpy",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Radstewart",
+      "track": "Arabesque Bedouin",
+      "uri": "spotify:track:0n6vwCULNCxXwd2fNtHbVT",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "(DOLCH)",
+      "track": "Nacht",
+      "uri": "spotify:track:31S9HhKbDkT6PYxXIaDYSs",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Big City Orchestra",
+      "track": "PZM In Tube On Amp",
+      "uri": "spotify:track:6sFm48BLTBw6mBbyqrg1mX",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "György Ligeti",
+      "track": "Fünf Stücke pour piano à quatre mains: III. Három Lakodalmi tánc: No. 1, kapuban a szekér",
+      "uri": "spotify:track:1HjtNn3i9a5ExnHhsYHbSq",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Mr. Marvin",
+      "track": "Entity - Fitzcarraldo ... Extasy Of Love",
+      "uri": "spotify:track:7CdXGbIxSmmDb0I0gBiaU3",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Post Moves",
+      "track": "Disaster",
+      "uri": "spotify:track:0dmnJhCGrSmd2rO8HzAORU",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Ryan Louder",
+      "track": "Marmalade (Classical Instrumental)",
+      "uri": "spotify:track:6RFlMAdzuEshGFDSpbb85e",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "SeamLess Beat",
+      "track": "Axion",
+      "uri": "spotify:track:5gXDWlVjGM8IHlfqUqGI5e",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Sebastián Escofet",
+      "track": "Vibe Minimo",
+      "uri": "spotify:track:6swrQgGXvAd7aRAdC1mbmU",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "sevenism",
+      "track": "Fake Recording (for 17)",
+      "uri": "spotify:track:1iwdShJw541cLZsmmUlBPG",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "My Chemical Romance",
+      "track": "Teenagers",
+      "uri": "spotify:track:7j31rVgGX9Q2blT92VBEA0",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Blue Foundation",
+      "track": "As I Moved On - Run Jeremy Bands 12\" of Pleasure Mix",
+      "uri": "spotify:track:3C1EYaVbypqBlN9vx1oQcd",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Jesse Ruins",
+      "track": "ILAifS - Schwartz Brotchen Dubmix",
+      "uri": "spotify:track:1lFuSUoCZ0Ormy24zWmuqG",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Letting Up Despite Great Faults",
+      "track": "Pretend",
+      "uri": "spotify:track:00XPoZ4xLhNov4FlQhSZgW",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Once Grace Forever",
+      "track": "Flower",
+      "uri": "spotify:track:0dAwpDLZS8cny3QdW28T8S",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Sameblod",
+      "track": "Yukimi",
+      "uri": "spotify:track:3XIZ6LtgBf2zPkx4aSsePL",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Sun Glitters",
+      "track": "㊆㊆",
+      "uri": "spotify:track:6Hgoq8EvqLuopp69ToqFOB",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "The Sugarcubes",
+      "track": "Motorcrash",
+      "uri": "spotify:track:1Drsmi1Y44V1mpS0Ty1yBZ",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "Jamiroquai",
+      "track": "Canned Heat",
+      "uri": "spotify:track:47oS7xB31QQUyPCgHpM3VZ",
+      "artist_diversity_fallback": false
+    },
+    {
+      "artist": "The Long Faces",
+      "track": "Jane!",
+      "uri": "spotify:track:1VXu0l60UkpybzcyX38pzc",
+      "artist_diversity_fallback": false
+    }
+  ],
+  "target_description": "Familiar names. Unexpected detours",
+  "backup_path": "playlist_backups/20261220T104102095815Z_4yUVHSMQySfWeEowfIMcx7.json",
+  "status": "staged_before_spotify_write",
+  "stage_mode": "production",
+  "payload_sha256": "92c797376c1a93563b2d9251900f168604980cb9da2879fc4aff85a0b7489a6f"
+}
