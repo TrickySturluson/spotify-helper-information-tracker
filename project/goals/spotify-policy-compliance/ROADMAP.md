@@ -59,3 +59,9 @@ A 2026-12-10 Spotify staff-moderator response says rankings built only from a de
 Buddy added the finding to the integrated report and policy matrix. The replacement architecture must preserve provenance through entity resolution and joins: independent Last.fm/local scores do not make Spotify-returned identifiers or metadata independent. Keep Spotify catalogue resolution separate from independent ranking and historical analytics; do not feed Spotify-resolved candidates into durable taste profiles. Existing statuses are unchanged; implementation conditions are tightened. III.3/III.14 catalogue access and III.9/Terms IV.3.1 retention remain unresolved.
 
 Official Policy and Terms were rechecked on 2026-12-19; no policy change or SHIT-specific written determination was found. No Spotify Content/user records were accessed, and no provider or production operations were performed.
+
+
+
+## 2026-12-20 — Boots workflow evidence integrated
+
+Reviewed Boots' 2026-12-19 source-only verification and added its precise distinctions to FEATURE_SURVIVAL_REPORT.md. The reference-library workflow is a scheduled/manual/self-triggering collector that persists Spotify-derived snapshots even though it does not mutate Spotify playlists; the weekly freshness review is a separate local-only planner with zero provider requests/writes. The playback tracker and analytics builder confirm the narrow III.13 no-route finding. Existing classifications are unchanged. Next: continue source-register maintenance and pursue written clarification for III.3/III.14 and III.9 + IV.3.1. No records or provider operations were accessed or performed.
