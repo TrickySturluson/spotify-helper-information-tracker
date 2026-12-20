@@ -502,3 +502,9 @@ Before handing off, update this file and the project log with:
 - **Decision status:** SHIT's deterministic scheduled curator remains CLARIFICATION REQUIRED. Do not assume single-user scope, manual confirmation, Personal tier or removal of voice makes an assistant-like Spotify feature permissible.
 - **Next Buddy task:** continue policy source/decision register and written clarification route research; separately resume directory README coverage from a fresh full tracked-tree inventory, excluding all archive paths.
 - No provider calls/writes, Spotify-derived user-record inspection, playlist changes, workflow dispatch, data migration/deletion, deployment or credential operation occurred.
+
+
+
+## 2026-12-20 — Spotify compliance evidence checkpoint
+
+Buddy integrated Boots' 2026-12-19 source-only workflow verification into the canonical feature survival report and compliance goal roadmap/action log. Important correction: the reference-library workflow does not write to Spotify playlists but does collect and persist Spotify-derived snapshot/Library evidence; the weekly freshness review is a distinct local-only planner with zero provider requests/writes. The playback tracker/analytics builder confirm the narrow III.13 blocker. Existing statuses are unchanged. See [the integrated survival report](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md). No Spotify records were opened and no provider or production operation was performed.
