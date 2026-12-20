@@ -38965,14 +38965,6 @@
         "album": "Plan"
       },
       {
-        "uri": "spotify:track:5ra1fUnQvEXyukbU89XfNZ",
-        "name": "choice",
-        "artists": [
-          "bifff"
-        ],
-        "album": "choice"
-      },
-      {
         "uri": "spotify:track:4FKKPDNAIdORZzoAvNdqVD",
         "name": "This One",
         "artists": [
@@ -39140,14 +39132,6 @@
           "Marci"
         ],
         "album": "Mask Lady and Late Night Girl"
-      },
-      {
-        "uri": "spotify:track:1DzrnUJSdmxi3SlEpcGHQb",
-        "name": "Bad Apple",
-        "artists": [
-          "Sailor Honeymoon"
-        ],
-        "album": "The Worst of Sailor Honeymoon"
       },
       {
         "uri": "spotify:track:02diG318QeMzYdHExiAUXN",
@@ -39341,6 +39325,14 @@
           "Bobbing"
         ],
         "album": "Fortunes"
+      },
+      {
+        "uri": "spotify:track:1DzrnUJSdmxi3SlEpcGHQb",
+        "name": "Bad Apple",
+        "artists": [
+          "Sailor Honeymoon"
+        ],
+        "album": "The Worst of Sailor Honeymoon"
       },
       {
         "uri": "spotify:track:0YQgSn0JB2t4s8osXbfzy2",
@@ -40023,6 +40015,14 @@
           "YOKO.T"
         ],
         "album": "Black Sun"
+      },
+      {
+        "uri": "spotify:track:5ra1fUnQvEXyukbU89XfNZ",
+        "name": "choice",
+        "artists": [
+          "bifff"
+        ],
+        "album": "choice"
       },
       {
         "uri": "spotify:track:6KAJhqcG441zyXsJ8qoB8F",
@@ -82430,11 +82430,11 @@
       },
       {
         "uri": "spotify:track:6hd1EIB3Cmh4QKQFXfOc7R",
-        "name": "Imperial",
+        "name": "imperial. []",
         "artists": [
           "j^p^n"
         ],
-        "album": "Prodigal"
+        "album": "[ prodigal ]"
       },
       {
         "uri": "spotify:track:717oIEvyJYF6Gnj90vBtYX",
@@ -87625,6 +87625,14 @@
           "Cil"
         ],
         "album": "don't hold me accountable"
+      },
+      {
+        "uri": "spotify:track:0o9WRqoymETn1VlCqMc5Lo",
+        "name": "Cool Cool Kids",
+        "artists": [
+          "Rec Hall"
+        ],
+        "album": "You Know Where To Find Me"
       }
     ],
     "4uj6bJgjBtW7r91ognROc7": [
@@ -100307,7 +100315,7 @@
       }
     ]
   },
-  "seeded_from_reference_library_at": "2026-12-19T12:10:09.943930+00:00",
+  "seeded_from_reference_library_at": "2026-12-20T12:19:00.894259+00:00",
   "seeded_playlist_count": 0,
   "daily_cycle_marker": "2026-12-20T10:41:11.216645+00:00",
   "daily_cycle_playlist_id": "4yUVHSMQySfWeEowfIMcx7"

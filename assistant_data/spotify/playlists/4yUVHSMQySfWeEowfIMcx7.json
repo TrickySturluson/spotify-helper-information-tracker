@@ -1,826 +1,441 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-19T12:34:36.610472+00:00",
+  "captured_at": "2026-12-20T12:19:02.497984+00:00",
   "id": "4yUVHSMQySfWeEowfIMcx7",
   "name": "Tricky Daily",
-  "description": "At least the music&#x27;s good.",
+  "description": "Familiar names. Unexpected detours",
   "owner": {
     "id": "a_thought",
     "display_name": "Tricky Sturluson"
   },
   "public": true,
   "collaborative": false,
-  "snapshot_id": "AAAAp8aZybEDm47TEGArhdgkbfhrQT5g",
+  "snapshot_id": "AAAAqbMIsnmFgFztbA7ymrU6tNEj5S1M",
   "total_items_reported": 60,
   "item_count_fetched": 60,
   "items_accessible": true,
   "items_error": null,
-  "last_items_accessible_at": "2026-12-19T12:10:11.597836+00:00",
-  "items_snapshot_id": "AAAAp8aZybEDm47TEGArhdgkbfhrQT5g",
+  "last_items_accessible_at": "2026-12-20T12:19:02.497987+00:00",
+  "items_snapshot_id": "AAAAqbMIsnmFgFztbA7ymrU6tNEj5S1M",
   "playability_market": "from_token",
   "playability_market_context": "spotify_user_account_country",
   "items": [
     {
       "position": 0,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "5vPUv0xziXbV4lnWeVNXNq",
-      "uri": "spotify:track:5vPUv0xziXbV4lnWeVNXNq",
-      "name": "Roommates",
+      "id": "6K4t31amVTZDgR3sKmwUJJ",
+      "uri": "spotify:track:6K4t31amVTZDgR3sKmwUJJ",
+      "name": "The Less I Know The Better",
       "artists": [
-        "Malcolm Todd"
+        "Tame Impala"
       ],
       "artist_ids": [
-        "7eKkW1zo5uzW8kUntiiBvz"
+        "5INjqkS1o8h1imAzPqGZBb"
       ],
-      "album": "Sweet Boy",
-      "album_id": "2jX6yKrWw9bY7JAYHhhtqZ",
-      "duration_ms": 214504,
+      "album": "Currents",
+      "album_id": "79dL7FLiJFOO0EoehUHQBv",
+      "duration_ms": 216320,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597558+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497771+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "USSM12306219"
+        "isrc": "AUUM71500303"
       },
       "available_markets_count": 0
     },
     {
       "position": 1,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "1LzNfuep1bnAUR9skqdHCK",
-      "uri": "spotify:track:1LzNfuep1bnAUR9skqdHCK",
-      "name": "Fade Into You",
-      "artists": [
-        "Mazzy Star"
-      ],
-      "artist_ids": [
-        "37w38cCSGgKLdayTRjna4W"
-      ],
-      "album": "So Tonight That I Might See",
-      "album_id": "5K18gTgac0q6Jma5HkV1vA",
-      "duration_ms": 295600,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597581+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USCA29300105"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 2,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "0R7BWzdXe7BVtGgFV6jqay",
-      "uri": "spotify:track:0R7BWzdXe7BVtGgFV6jqay",
-      "name": "D>E>A>T>H>M>E>T>A>L",
-      "artists": [
-        "Panchiko"
-      ],
-      "artist_ids": [
-        "4KEHIUSoWCcqrk8AddTE1O"
-      ],
-      "album": "D>E>A>T>H>M>E>T>A>L",
-      "album_id": "2jU2aMrXPNNeSGJqWRNoIY",
-      "duration_ms": 261849,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597589+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "GBEF30000001"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 3,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "5ghIJDpPoe3CfHMGu71E6T",
-      "uri": "spotify:track:5ghIJDpPoe3CfHMGu71E6T",
-      "name": "Smells Like Teen Spirit",
-      "artists": [
-        "Nirvana"
-      ],
-      "artist_ids": [
-        "6olE6TJLqED3rqDCT0FyPh"
-      ],
-      "album": "Nevermind (Remastered)",
-      "album_id": "2guirTSEqLizK7j9i1MTTZ",
-      "duration_ms": 301920,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597598+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USGF19942501"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 4,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "0mflMxspEfB0VbI1kyLiAv",
-      "uri": "spotify:track:0mflMxspEfB0VbI1kyLiAv",
-      "name": "Stick Season",
-      "artists": [
-        "Noah Kahan"
-      ],
-      "artist_ids": [
-        "2RQXRUsr4IW1f3mKyKsy4B"
-      ],
-      "album": "Stick Season",
-      "album_id": "50ZenUP4O2Q5eCy2NRNvuz",
-      "duration_ms": 182346,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597605+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USUM72212470"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 5,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "58ge6dfP91o9oXMzq3XkIS",
-      "uri": "spotify:track:58ge6dfP91o9oXMzq3XkIS",
-      "name": "505",
-      "artists": [
-        "Arctic Monkeys"
-      ],
-      "artist_ids": [
-        "7Ln80lUS6He07XvHI8qqHH"
-      ],
-      "album": "Favourite Worst Nightmare (Standard Version)",
-      "album_id": "6rsQnwaoJHxXJRCDBPkBRw",
-      "duration_ms": 253586,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597613+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "GBCEL0700074"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 6,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "20I8RduZC2PWMWTDCZuuAN",
-      "uri": "spotify:track:20I8RduZC2PWMWTDCZuuAN",
-      "name": "Take Me Out",
-      "artists": [
-        "Franz Ferdinand"
-      ],
-      "artist_ids": [
-        "0XNa1vTidXlvJ2gHSsRi4A"
-      ],
-      "album": "Franz Ferdinand",
-      "album_id": "0vi5ePiEHrGZJF7QhnDW2z",
-      "duration_ms": 237026,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597618+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "GBCEL0300192"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 7,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "6dBUzqjtbnIa1TwYbyw5CM",
-      "uri": "spotify:track:6dBUzqjtbnIa1TwYbyw5CM",
-      "name": "Lovers Rock",
-      "artists": [
-        "TV Girl"
-      ],
-      "artist_ids": [
-        "0Y6dVaC9DZtPNH4591M42W"
-      ],
-      "album": "French Exit",
-      "album_id": "4Hai0uVzRbyTSaTPzxTY4e",
-      "duration_ms": 213920,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597627+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USHM21438143"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 8,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "1gihuPhrLraKYrJMAEONyc",
-      "uri": "spotify:track:1gihuPhrLraKYrJMAEONyc",
-      "name": "Feel So Close - Radio Edit",
+      "id": "6YUTL4dYpB9xZO5qExPf05",
+      "uri": "spotify:track:6YUTL4dYpB9xZO5qExPf05",
+      "name": "Summer",
       "artists": [
         "Calvin Harris"
       ],
       "artist_ids": [
         "7CajNmpbOovFoOoasH2HaY"
       ],
-      "album": "18 Months",
-      "album_id": "7w19PFbxAjwZ7UVNp9z0uT",
-      "duration_ms": 206413,
+      "album": "Motion",
+      "album_id": "48zisMeiXniWLzOQghbPqS",
+      "duration_ms": 222533,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597633+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497783+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "GBARL1100748"
+        "isrc": "GBARL1400296"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 2,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "0nrRP2bk19rLc0orkWPQk2",
+      "uri": "spotify:track:0nrRP2bk19rLc0orkWPQk2",
+      "name": "Wake Me Up",
+      "artists": [
+        "Avicii"
+      ],
+      "artist_ids": [
+        "1vCWHaC5f2uS3yhpwWbIA6"
+      ],
+      "album": "True",
+      "album_id": "2H6i2CrWgXE1HookLu8Au0",
+      "duration_ms": 247426,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497787+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "SEUM71301326"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 3,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "2W1bWV7CpqITZHt5bKbqU6",
+      "uri": "spotify:track:2W1bWV7CpqITZHt5bKbqU6",
+      "name": "Andaluces de Jaén",
+      "artists": [
+        "Amparanoia"
+      ],
+      "artist_ids": [
+        "23xlCr6Espgfu0IQExvjU6"
+      ],
+      "album": "Jaén Canta a Jaén",
+      "album_id": "1mlA72Czgxf7s92bH7TLS0",
+      "duration_ms": 156973,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497792+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "ES8082200205"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 4,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "1gBE5VFTBWJlB1pTtsqIfR",
+      "uri": "spotify:track:1gBE5VFTBWJlB1pTtsqIfR",
+      "name": "Spaceman",
+      "artists": [
+        "Babylon Zoo"
+      ],
+      "artist_ids": [
+        "3k7uMwc8FLJmH8RHMh2HF8"
+      ],
+      "album": "that's pop! 100 hits",
+      "album_id": "6GUtvSFzsCTVH6DEkMsidJ",
+      "duration_ms": 242493,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497797+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBAYE9500084"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 5,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "6rsFrWFjrThEAe3M2uvFiO",
+      "uri": "spotify:track:6rsFrWFjrThEAe3M2uvFiO",
+      "name": "Heksesangen",
+      "artists": [
+        "Daufødt"
+      ],
+      "artist_ids": [
+        "0lYwNo6c3pXmv6ZQDkuEMt"
+      ],
+      "album": "Aromaterapi",
+      "album_id": "1U35f1HgFNbcEFwoBkIJHM",
+      "duration_ms": 29772,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497801+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "NOFYF2203030"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 6,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "0TJGtmXgPxI2BZNYhcxxwY",
+      "uri": "spotify:track:0TJGtmXgPxI2BZNYhcxxwY",
+      "name": "Nie Wiem Jak Jest",
+      "artists": [
+        "Hedone"
+      ],
+      "artist_ids": [
+        "6V5i3nKQb9azqjqdCLlQFJ"
+      ],
+      "album": "Nie Wiem Jak Jest",
+      "album_id": "1Uig3kPBac2evCmgptNdn1",
+      "duration_ms": 192346,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497804+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "PL30O2400603"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 7,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "6Mc3kLhgKWaHR9nK9WfDrR",
+      "uri": "spotify:track:6Mc3kLhgKWaHR9nK9WfDrR",
+      "name": "Klytie",
+      "artists": [
+        "Lucifr"
+      ],
+      "artist_ids": [
+        "2tbzqgruYSo9g0RwN1SxIs"
+      ],
+      "album": "HELIOS",
+      "album_id": "5ofvLYqHmChb5oaYGMWzCZ",
+      "duration_ms": 140800,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497810+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTB72239688"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 8,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "6J2M8oarDOtXQEMi35JDmt",
+      "uri": "spotify:track:6J2M8oarDOtXQEMi35JDmt",
+      "name": "Узелки",
+      "artists": [
+        "Год Змеи"
+      ],
+      "artist_ids": [
+        "0fAGaMCteyWA9Z5lWhKgXM"
+      ],
+      "album": "Кинич Ахау",
+      "album_id": "2Y0MmKj2YtOJ8JI6HQK8zH",
+      "duration_ms": 187901,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497814+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "AEA2M2447759"
       },
       "available_markets_count": 0
     },
     {
       "position": 9,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "4o0LyB69tylqDG6eTGhmig",
-      "uri": "spotify:track:4o0LyB69tylqDG6eTGhmig",
-      "name": "Fire for You",
-      "artists": [
-        "Cannons"
-      ],
-      "artist_ids": [
-        "7FtCyCJCJaxabYO7Uyda5B"
-      ],
-      "album": "Shadows",
-      "album_id": "0pMkbror5DyuBSl5yeUYTn",
-      "duration_ms": 231825,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597640+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USSM12004811"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 10,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "0DiWol3AO6WpXZgp0goxAV",
-      "uri": "spotify:track:0DiWol3AO6WpXZgp0goxAV",
-      "name": "One More Time",
-      "artists": [
-        "Daft Punk"
-      ],
-      "artist_ids": [
-        "4tZwfgrHOc3mvqYlEYSvVi"
-      ],
-      "album": "Discovery",
-      "album_id": "2noRn2Aes5aoNVsU6iWThc",
-      "duration_ms": 320357,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597645+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "GBDUW0000053"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 11,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "0lHAMNU8RGiIObScrsRgmP",
-      "uri": "spotify:track:0lHAMNU8RGiIObScrsRgmP",
-      "name": "Titanium (feat. Sia)",
-      "artists": [
-        "David Guetta",
-        "Sia"
-      ],
-      "artist_ids": [
-        "1Cs0zKBU1kc0i8ypK3B9ai",
-        "5WUlDfRSoLAfcVSX1WnrxN"
-      ],
-      "album": "Nothing but the Beat 2.0",
-      "album_id": "5aprcHwM1KJhaY9Kbxkfkn",
-      "duration_ms": 245040,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597651+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "GB28K1100036"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 12,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "79BY6QNQu7FeL6DnaKu5wT",
-      "uri": "spotify:track:79BY6QNQu7FeL6DnaKu5wT",
-      "name": "Take Me (To The Moon)",
-      "artists": [
-        "Ian Asher",
-        "D A N N Y"
-      ],
-      "artist_ids": [
-        "5IrxhrMyvZxzgPYrC9j2km",
-        "7KJl61Du3pfjssBcrUrHwc"
-      ],
-      "album": "Take Me (To The Moon)",
-      "album_id": "5pYUwZlijJaJy19kAcRTi0",
-      "duration_ms": 158629,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597657+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "CA5KR2656341"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 13,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "60wwxj6Dd9NJlirf84wr2c",
-      "uri": "spotify:track:60wwxj6Dd9NJlirf84wr2c",
-      "name": "Clarity",
-      "artists": [
-        "Zedd",
-        "Foxes"
-      ],
-      "artist_ids": [
-        "2qxJFvFYMEDqd7ui6kSAcq",
-        "7qRll6DYV06u2VuRPAVqug"
-      ],
-      "album": "Clarity",
-      "album_id": "7juWTdmjo0vYywWu8HiQxs",
-      "duration_ms": 271426,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597662+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USUM71210662"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 14,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "5CahX1tdgNxy4jVfAsfMuE",
-      "uri": "spotify:track:5CahX1tdgNxy4jVfAsfMuE",
-      "name": "Red Bell - Live",
-      "artists": [
-        "Freshfabrik"
-      ],
-      "artist_ids": [
-        "32QIQ9Kzj9gHlkWKls28WB"
-      ],
-      "album": "Certificado+, Vol. 1",
-      "album_id": "10R5I3NVGNK5tyLlj3e5zn",
-      "duration_ms": 28840,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597667+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "HUB281201109"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 15,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "2uUObl8xSnD26Q5TFpPcZl",
-      "uri": "spotify:track:2uUObl8xSnD26Q5TFpPcZl",
-      "name": "Zarrafe (Giraffe)",
-      "artists": [
-        "Mirza"
-      ],
-      "artist_ids": [
-        "3ACV6bXrR7iLFVS3Y1McUH"
-      ],
-      "album": "Lost",
-      "album_id": "1WdZuRpAekqcbZqnzq7liw",
-      "duration_ms": 269301,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597672+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "ushm21250702"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 16,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "2jWPOjPQW9CGG0UvmX93J3",
-      "uri": "spotify:track:2jWPOjPQW9CGG0UvmX93J3",
-      "name": "So Long Desire - Hads Lamour Remix",
-      "artists": [
-        "Nelson Can",
-        "Hads Lamour"
-      ],
-      "artist_ids": [
-        "5pYHnsao4ARhkpGvHGTgHP",
-        "2fcfmvN1bMGcKPVMQKvAj9"
-      ],
-      "album": "Solo Desire: Remixed Together, Vol. 4 (Electricks)",
-      "album_id": "65pmQy40mi4kv86j1ikXQm",
-      "duration_ms": 223290,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597677+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "GBZ522020446"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 17,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "1WSLBpA1f6GPg5ulJMutUJ",
-      "uri": "spotify:track:1WSLBpA1f6GPg5ulJMutUJ",
-      "name": "Intro",
-      "artists": [
-        "Painted Flowers"
-      ],
-      "artist_ids": [
-        "0bhFPHum4CYqnxyIGHb7sX"
-      ],
-      "album": "River Song",
-      "album_id": "4f3eLEi0nt6Ehe8vD7JzWh",
-      "duration_ms": 78592,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597680+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "QZNWR2048644"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 18,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "3ZDmGtCtyS1FHWPkKMA6aX",
-      "uri": "spotify:track:3ZDmGtCtyS1FHWPkKMA6aX",
-      "name": "Careless City",
-      "artists": [
-        "The Triffids"
-      ],
-      "artist_ids": [
-        "2kTn692duPSkqN6czSilyk"
-      ],
-      "album": "The Early Cassettes",
-      "album_id": "21dLrBk3T1sFWTcmvFhrrc",
-      "duration_ms": 225333,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597683+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "GBCEL1000157"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 19,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "7wVoMo4soZJGNQKQ6iDYD4",
-      "uri": "spotify:track:7wVoMo4soZJGNQKQ6iDYD4",
-      "name": "Kill the Director",
-      "artists": [
-        "The Wombats"
-      ],
-      "artist_ids": [
-        "0Ya43ZKWHTKkAbkoJJkwIB"
-      ],
-      "album": "Post-Britpop",
-      "album_id": "0RWaxFg4iTZ3zRcWoW0wfy",
-      "duration_ms": 161560,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597686+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "GBFTG0300126"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 20,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "0rxq7GMqxyeZODrkuymNgx",
-      "uri": "spotify:track:0rxq7GMqxyeZODrkuymNgx",
-      "name": "Скорость света",
-      "artists": [
-        "Корсика"
-      ],
-      "artist_ids": [
-        "3SMBhb2mYnt0lR2T2Yai9M"
-      ],
-      "album": "Рок фестиваль, Vol. 2",
-      "album_id": "2oejgW3CBglvqKzA7B90Hs",
-      "duration_ms": 187320,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597689+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "QZ5FN1876175"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 21,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "5mc6EyF1OIEOhAkD0Gg9Lc",
-      "uri": "spotify:track:5mc6EyF1OIEOhAkD0Gg9Lc",
-      "name": "Closer",
-      "artists": [
-        "Nine Inch Nails"
-      ],
-      "artist_ids": [
-        "0X380XXQSNBYuleKzav5UO"
-      ],
-      "album": "The Downward Spiral (Deluxe Edition)",
-      "album_id": "5I7lLu8xXJfGRdFUqHaLQU",
-      "duration_ms": 373306,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597694+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USIR19400529"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 22,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "6R1lKtITVkOQkqo9pANPkL",
-      "uri": "spotify:track:6R1lKtITVkOQkqo9pANPkL",
-      "name": "Chasing",
+      "id": "7uRvgfdoUShAD6JtkFpazm",
+      "uri": "spotify:track:7uRvgfdoUShAD6JtkFpazm",
+      "name": "No contempt",
       "artists": [
         "Lelo"
       ],
       "artist_ids": [
         "6RcgNRwyY9YNTXd9luk8JW"
       ],
-      "album": "Chasing",
-      "album_id": "4zBw84dwCvnnzlhVS6Uo7Z",
-      "duration_ms": 169016,
+      "album": "No contempt",
+      "album_id": "2ZWeOztBLqZK4OoSiTWQkW",
+      "duration_ms": 132000,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597699+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497818+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "QZJ842402538"
+        "isrc": "QZK6L2483093"
       },
       "available_markets_count": 0
     },
     {
-      "position": 23,
-      "added_at": "2026-12-19T10:32:43Z",
+      "position": 10,
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "3icILkEkTKNPaPQ5usTbsw",
-      "uri": "spotify:track:3icILkEkTKNPaPQ5usTbsw",
-      "name": "New Drank",
+      "id": "0MZGwYb5mTATbmoi671wEg",
+      "uri": "spotify:track:0MZGwYb5mTATbmoi671wEg",
+      "name": "Leave Her",
       "artists": [
         "LUCKI"
       ],
       "artist_ids": [
         "5tQMB0cuNXdCtzovGt55uD"
       ],
-      "album": "New Drank",
-      "album_id": "0tQDck9jmRmZNuXh1j3wJI",
-      "duration_ms": 88893,
+      "album": "Leave Her",
+      "album_id": "1kLl5rrXewZ0SP0wcNSWcc",
+      "duration_ms": 137026,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597702+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497847+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "USUYG1421520"
+        "isrc": "USUYG1424391"
       },
       "available_markets_count": 0
     },
     {
-      "position": 24,
-      "added_at": "2026-12-19T10:32:43Z",
+      "position": 11,
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "6Q5uDNuuFYa8ToL3CCoHPC",
-      "uri": "spotify:track:6Q5uDNuuFYa8ToL3CCoHPC",
-      "name": "Poison Tree",
+      "id": "6FPZlhHqrtCi3C4IBCHAy6",
+      "uri": "spotify:track:6FPZlhHqrtCi3C4IBCHAy6",
+      "name": "Tree On The Hill (Lunch Break Freestyle)",
       "artists": [
-        "Grouper"
+        "Lyrical Lemonade",
+        "Nino Paid"
       ],
       "artist_ids": [
-        "31uyAcnY0kjjKKIQZMKX4i"
+        "3VrGfWE8YdYMK4ySpnE0ly",
+        "0WqsT2a4CBuQ0LC7vrJD0H"
       ],
-      "album": "Inca Ore / Grouper",
-      "album_id": "2oztVYt7jDJBTysn00vM6E",
-      "duration_ms": 196893,
+      "album": "Tree On The Hill (Lunch Break Freestyle)",
+      "album_id": "52xvSVWdjkBlJbctNBiH5q",
+      "duration_ms": 100871,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597705+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497853+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "QMFMF2125817"
+        "isrc": "USSM12501923"
       },
       "available_markets_count": 0
     },
     {
-      "position": 25,
-      "added_at": "2026-12-19T10:32:43Z",
+      "position": 12,
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "43oBNdp6W1Z9YDu1svX1hl",
-      "uri": "spotify:track:43oBNdp6W1Z9YDu1svX1hl",
-      "name": "3am",
+      "id": "3iU2qsthCTo5EeTE03l3Si",
+      "uri": "spotify:track:3iU2qsthCTo5EeTE03l3Si",
+      "name": "Doors",
       "artists": [
-        "Loe Shimmy",
-        "Don Toliver"
+        "Noah Kahan"
       ],
       "artist_ids": [
-        "6UIpxj5ggLdOebFVCOxVax",
-        "4Gso3d4CscCijv0lmajZWs"
+        "2RQXRUsr4IW1f3mKyKsy4B"
       ],
-      "album": "Rockstar Junkie",
-      "album_id": "5yKyv50gYG4q6S2ti49XID",
-      "duration_ms": 136127,
+      "album": "The Great Divide",
+      "album_id": "2fnkyn9EybagIoFJ7a13oz",
+      "duration_ms": 231086,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597709+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497858+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "QZS7J2539332"
+        "isrc": "USUM72512347"
       },
       "available_markets_count": 0
     },
     {
-      "position": 26,
-      "added_at": "2026-12-19T10:32:43Z",
+      "position": 13,
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "0DwClY2t9YAWHBROMIgrXb",
-      "uri": "spotify:track:0DwClY2t9YAWHBROMIgrXb",
-      "name": "Ho Hey",
+      "id": "14AyWf6y7KlWWLfAjdKMKI",
+      "uri": "spotify:track:14AyWf6y7KlWWLfAjdKMKI",
+      "name": "Ophelia",
       "artists": [
         "The Lumineers"
       ],
       "artist_ids": [
         "16oZKvXb6WkQlVAjwo2Wbg"
       ],
-      "album": "The Lumineers",
-      "album_id": "2MTEiVNgRgIvVIrJAqHNBu",
-      "duration_ms": 163133,
+      "album": "Cleopatra",
+      "album_id": "26HAAGfOhnc0CqqcHoaQGD",
+      "duration_ms": 160097,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597712+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497863+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "USDMG1260805"
+        "isrc": "USDMG1673802"
       },
       "available_markets_count": 0
     },
     {
-      "position": 27,
-      "added_at": "2026-12-19T10:32:43Z",
+      "position": 14,
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "1j8z4TTjJ1YOdoFEDwJTQa",
-      "uri": "spotify:track:1j8z4TTjJ1YOdoFEDwJTQa",
-      "name": "Ain't It Fun",
+      "id": "1yjY7rpaAQvKwpdUliHx0d",
+      "uri": "spotify:track:1yjY7rpaAQvKwpdUliHx0d",
+      "name": "Still into You",
       "artists": [
         "Paramore"
       ],
@@ -829,465 +444,55 @@
       ],
       "album": "Paramore",
       "album_id": "4sgYpkIASM1jVlNC8Wp9oF",
-      "duration_ms": 296520,
+      "duration_ms": 216013,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597715+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497865+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "USAT21300009"
+        "isrc": "USAT21300012"
       },
       "available_markets_count": 0
     },
     {
-      "position": 28,
-      "added_at": "2026-12-19T10:32:43Z",
+      "position": 15,
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "4PwWESSlTwzvw9B7bmtTLS",
-      "uri": "spotify:track:4PwWESSlTwzvw9B7bmtTLS",
-      "name": "anything",
-      "artists": [
-        "Adrianne Lenker"
-      ],
-      "artist_ids": [
-        "4aKWmkWAKviFlyvHYPTNQY"
-      ],
-      "album": "songs",
-      "album_id": "2Qt8Z1LB3Fsrf6nhBNsvUJ",
-      "duration_ms": 202047,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597718+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "GBAFL2000252"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 29,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "4IU1RL4BKvFyXtbTwaHAvW",
-      "uri": "spotify:track:4IU1RL4BKvFyXtbTwaHAvW",
-      "name": "Ventura Highway",
-      "artists": [
-        "America",
-        "George Martin"
-      ],
-      "artist_ids": [
-        "35U9lQaRWSQISxQAB94Meo",
-        "4Fgf6RvuWpiwDXSE7Vammx"
-      ],
-      "album": "Homecoming",
-      "album_id": "7eqBAR9pblivMBOI70q2um",
-      "duration_ms": 211680,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597721+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USWB19901795"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 30,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "2uXlHCUbq9OMUwx3hrk06o",
-      "uri": "spotify:track:2uXlHCUbq9OMUwx3hrk06o",
-      "name": "Riptide",
-      "artists": [
-        "Vance Joy"
-      ],
-      "artist_ids": [
-        "10exVja0key0uqUkk6LJRT"
-      ],
-      "album": "Dream Your Life Away (Deluxe Edition)",
-      "album_id": "2biVG6BYnVVSwLYd1OjbPT",
-      "duration_ms": 204280,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597724+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "AULI01385760"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 31,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "4xF4ZBGPZKxECeDFrqSAG4",
-      "uri": "spotify:track:4xF4ZBGPZKxECeDFrqSAG4",
-      "name": "snowfall",
-      "artists": [
-        "Øneheart",
-        "reidenshi"
-      ],
-      "artist_ids": [
-        "0dgJbQ0bKPyUXco8hEXN7X",
-        "6SdlxyPsQ3B0yYncFmDULP"
-      ],
-      "album": "snowfall",
-      "album_id": "4NRsGHlWBTl4rdLcq8CKcH",
-      "duration_ms": 124065,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597729+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "QM3DF2191341"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 32,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "0JJP0IS4w0fJx01EcrfkDe",
-      "uri": "spotify:track:0JJP0IS4w0fJx01EcrfkDe",
-      "name": "Dear Maria, Count Me In",
-      "artists": [
-        "All Time Low"
-      ],
-      "artist_ids": [
-        "46gyXjRIvN1NL1eCB8GBxo"
-      ],
-      "album": "So Wrong, It's Right",
-      "album_id": "0H4ELcHequ3OligrjWfrZP",
-      "duration_ms": 182826,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597732+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USHR20747017"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 33,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "33iv3wnGMrrDugd7GBso1z",
-      "uri": "spotify:track:33iv3wnGMrrDugd7GBso1z",
-      "name": "My Own Worst Enemy",
-      "artists": [
-        "Lit"
-      ],
-      "artist_ids": [
-        "5mgr0FFpvy267wKVAYg8qp"
-      ],
-      "album": "A Place In The Sun",
-      "album_id": "3w5Uz3q4SJze14P60ZChsp",
-      "duration_ms": 169026,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597736+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USRC19808159"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 34,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "2TOk6rdQpUccAN3vtyEkRh",
-      "uri": "spotify:track:2TOk6rdQpUccAN3vtyEkRh",
-      "name": "Thank U - Remix",
-      "artists": [
-        "Alanis Morissette"
-      ],
-      "artist_ids": [
-        "6ogn9necmbUdCppmNnGOdi"
-      ],
-      "album": "ZUHAUSE - 90's",
-      "album_id": "1BW3nF7hR1kbc4eHgJVd0y",
-      "duration_ms": 258773,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597739+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USMV29800119"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 35,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "6oxlPfsMk7hU9fenojv2Gl",
-      "uri": "spotify:track:6oxlPfsMk7hU9fenojv2Gl",
-      "name": "Owl in the Parlour",
-      "artists": [
-        "Cathal Coughlan"
-      ],
-      "artist_ids": [
-        "5bH10AS61OHo7F4UxSaGSp"
-      ],
-      "album": "Owl in the Parlour",
-      "album_id": "1ygeFhhUcjNkdzy0w2x8Kb",
-      "duration_ms": 255111,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597744+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "UKYBD2000020"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 36,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "6TVYE6kxTBLa915fZ6p6FU",
-      "uri": "spotify:track:6TVYE6kxTBLa915fZ6p6FU",
-      "name": "Story Of A Child",
+      "id": "1kjBncIJpH1miWAtffzBdE",
+      "uri": "spotify:track:1kjBncIJpH1miWAtffzBdE",
+      "name": "Got My Yesterdays",
       "artists": [
         "Henry Hugo"
       ],
       "artist_ids": [
         "61wsg6fBMnbqsyKSNULlGP"
       ],
-      "album": "Apokryphus",
-      "album_id": "7annSmBCN4wcr2U3Qlmuak",
-      "duration_ms": 327893,
+      "album": "Songs of Faith and Despair",
+      "album_id": "3QzXG4zsJ78Noc8Sk9pder",
+      "duration_ms": 265614,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597747+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497868+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "GBKPL0920260"
+        "isrc": "GBKPL1253838"
       },
       "available_markets_count": 0
     },
     {
-      "position": 37,
-      "added_at": "2026-12-19T10:32:43Z",
+      "position": 16,
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "7CZRkyH6etAoNoNqQsPVkq",
-      "uri": "spotify:track:7CZRkyH6etAoNoNqQsPVkq",
-      "name": "Beautiful Sound",
-      "artists": [
-        "Jack Ladder"
-      ],
-      "artist_ids": [
-        "7nMCtlEV4oVcC7cAN2MlLn"
-      ],
-      "album": "Hurtsville",
-      "album_id": "4BKGsc9bsJEAjkdvQCgLvQ",
-      "duration_ms": 301453,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597750+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "AUQE01001650"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 38,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "3ZW2RHQOad8xwHeg4W6vKS",
-      "uri": "spotify:track:3ZW2RHQOad8xwHeg4W6vKS",
-      "name": "Becoming",
-      "artists": [
-        "Jodi Phillis"
-      ],
-      "artist_ids": [
-        "1UpH2zjbSIut9XW7ahh41k"
-      ],
-      "album": "Becoming",
-      "album_id": "7ndROxOKH4mB1XePFuPV6j",
-      "duration_ms": 168252,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597753+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "AUOLW1800007"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 39,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "4V0RTn3KAHMqgceb17jOo7",
-      "uri": "spotify:track:4V0RTn3KAHMqgceb17jOo7",
-      "name": "Hard To Grasp",
-      "artists": [
-        "Leanne Harte"
-      ],
-      "artist_ids": [
-        "0skv6ryBtctfLAKKZo5wzN"
-      ],
-      "album": "Leanne Harte",
-      "album_id": "5qgg2dXA5HezZqAfJmeDUT",
-      "duration_ms": 282786,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597756+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "FR6V80611701"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 40,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "69blFWk1ujbkq0KZb0UxHH",
-      "uri": "spotify:track:69blFWk1ujbkq0KZb0UxHH",
-      "name": "Wish I Was In New Orleans",
-      "artists": [
-        "Peter Head"
-      ],
-      "artist_ids": [
-        "7yhBCSmDniPGrD8PFG6qMS"
-      ],
-      "album": "In The Key Of Night",
-      "album_id": "6jdPlnEIwZ40b106U2d7L3",
-      "duration_ms": 209986,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597759+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USA2P1191762"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 41,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "1OO1X6kLZkQgx8ARk9pPc8",
-      "uri": "spotify:track:1OO1X6kLZkQgx8ARk9pPc8",
-      "name": "Bioluminescent",
-      "artists": [
-        "Rae Spoon"
-      ],
-      "artist_ids": [
-        "507TICFblljsw2Nbk7wXbx"
-      ],
-      "album": "Bioluminescent",
-      "album_id": "2EFHICX0awzcha5owmNTSv",
-      "duration_ms": 164906,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597764+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "CA5LW1800007"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 42,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "7byRkalsZIRNCvCWLE2sYD",
-      "uri": "spotify:track:7byRkalsZIRNCvCWLE2sYD",
-      "name": "Bolt",
-      "artists": [
-        "RM Hubbert"
-      ],
-      "artist_ids": [
-        "6CTfJQCh41MSUkUDjBhol8"
-      ],
-      "album": "Breaks & Bone",
-      "album_id": "7fZOBeZhWA3QkWDZkkZuML",
-      "duration_ms": 155880,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597767+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "GBCGR1326002"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 43,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "6dWilYAxP2aJbTTt0UsatK",
-      "uri": "spotify:track:6dWilYAxP2aJbTTt0UsatK",
+      "id": "4nwjvcUjV7cexhwA40Bh5i",
+      "uri": "spotify:track:4nwjvcUjV7cexhwA40Bh5i",
       "name": "Lover Girl",
       "artists": [
         "Laufey"
@@ -1295,13 +500,13 @@
       "artist_ids": [
         "7gW0r5CkdEUMm42w9XpyZO"
       ],
-      "album": "Lover Girl",
-      "album_id": "6Qj5rkXFYGlCe7X6VqqoRS",
+      "album": "A Matter of Time",
+      "album_id": "5rMOCuiWWbEBcHaKM69Hmv",
       "duration_ms": 164400,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597770+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497871+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -1311,13 +516,974 @@
       "available_markets_count": 0
     },
     {
-      "position": 44,
-      "added_at": "2026-12-19T10:32:43Z",
+      "position": 17,
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "5wQnmLuC1W7ATsArWACrgW",
-      "uri": "spotify:track:5wQnmLuC1W7ATsArWACrgW",
-      "name": "Welcome to the Black Parade",
+      "id": "51un1T7WnRbyjWdj3sPTiu",
+      "uri": "spotify:track:51un1T7WnRbyjWdj3sPTiu",
+      "name": "Battle of Evermore",
+      "artists": [
+        "Blind Faith"
+      ],
+      "artist_ids": [
+        "5GUVj2b1lJ4DolQyHlzyaO"
+      ],
+      "album": "Lord Of The Rings - The Ultimate Fantasy Playlist",
+      "album_id": "1aWKOb79Imb2KUPK34L4fB",
+      "duration_ms": 247866,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497873+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "UKDNQ1535741"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 18,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "43wyD78YuaQwskCeYuDkDQ",
+      "uri": "spotify:track:43wyD78YuaQwskCeYuDkDQ",
+      "name": "Days",
+      "artists": [
+        "Elvis Costello"
+      ],
+      "artist_ids": [
+        "2BGRfQgtzikz1pzAD0kaEn"
+      ],
+      "album": "Throwback Acoustic",
+      "album_id": "4taFa9DcUxbPK3KxqSTgQK",
+      "duration_ms": 296800,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497876+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USWB10108023"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 19,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "4UQq8vAlxZVGGgE8oP2kLO",
+      "uri": "spotify:track:4UQq8vAlxZVGGgE8oP2kLO",
+      "name": "Strangers",
+      "artists": [
+        "Kenya Grace"
+      ],
+      "artist_ids": [
+        "7uMDnSZyUYNBPLhPMNuaM2"
+      ],
+      "album": "Pop Sanctuary",
+      "album_id": "3QSE5Rn9llCCeqpKCm2T1y",
+      "duration_ms": 172964,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497878+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USWB12305048"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 20,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "6YfeKSMKCVPCcBqsJXpxDl",
+      "uri": "spotify:track:6YfeKSMKCVPCcBqsJXpxDl",
+      "name": "Remember That Night?",
+      "artists": [
+        "Sara Kays"
+      ],
+      "artist_ids": [
+        "7Lk9V7E1u5gqSHmtcKlOqH"
+      ],
+      "album": "Best 20s Songs",
+      "album_id": "03cnRI31HB7gldrY3qchkT",
+      "duration_ms": 227186,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497880+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAT22007230"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 21,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "0eXCqALSMefDGcKZJPhgWe",
+      "uri": "spotify:track:0eXCqALSMefDGcKZJPhgWe",
+      "name": "Gravy",
+      "artists": [
+        "The Monkees"
+      ],
+      "artist_ids": [
+        "320EPCSEezHt1rtbfwH6Ck"
+      ],
+      "album": "Head (Deluxe Edition)",
+      "album_id": "1woBAkVQTk3WG2LmWzdffe",
+      "duration_ms": 6666,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497885+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRH10285314"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 22,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "4BFLFhKvrJEpIPlngI3oKH",
+      "uri": "spotify:track:4BFLFhKvrJEpIPlngI3oKH",
+      "name": "Na Na Na - Empty Heart",
+      "artists": [
+        "Theresa Andersson"
+      ],
+      "artist_ids": [
+        "5jKJR6tGtn5xrkgOWeZzuO"
+      ],
+      "album": "I the River",
+      "album_id": "5WXWiQ4hb51oJeyjenCUh1",
+      "duration_ms": 202453,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497888+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USBAS0800403"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 23,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "2zGIJoCMOEyv5PgMhWQgMH",
+      "uri": "spotify:track:2zGIJoCMOEyv5PgMhWQgMH",
+      "name": "Crucify",
+      "artists": [
+        "Tori Amos"
+      ],
+      "artist_ids": [
+        "1KsASRNugxU85T0u6zSg32"
+      ],
+      "album": "What Can I Do: 90's Pop Classics",
+      "album_id": "3X8SaKprjLn0m2w8tkIjb7",
+      "duration_ms": 268813,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497891+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USATL0200472"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 24,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "1zNXF2svmdlNxfS5XeNUgr",
+      "uri": "spotify:track:1zNXF2svmdlNxfS5XeNUgr",
+      "name": "Don't Know Why",
+      "artists": [
+        "Norah Jones"
+      ],
+      "artist_ids": [
+        "2Kx7MNY7cI1ENniW7vT30N"
+      ],
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
+      "duration_ms": 186251,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497894+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USBN20100529"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 25,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "25VBSxpZDaYFif7pYVpUdO",
+      "uri": "spotify:track:25VBSxpZDaYFif7pYVpUdO",
+      "name": "Silent Night",
+      "artists": [
+        "Thames Quartet"
+      ],
+      "artist_ids": [
+        "1R7RKpGGSeqK8pSBK79w7T"
+      ],
+      "album": "Silent Night",
+      "album_id": "103crj7lihLZ9eBeWQxUUT",
+      "duration_ms": 211525,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497896+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZAKB2526501"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 26,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "7B8SS0aj4uWcJwohbYVLyt",
+      "uri": "spotify:track:7B8SS0aj4uWcJwohbYVLyt",
+      "name": "We Wish You a Merry Christmas",
+      "artists": [
+        "The Corner Booth Trio"
+      ],
+      "artist_ids": [
+        "6ALUb9jkrDpLSnIeDLBSax"
+      ],
+      "album": "We Wish You a Merry Christmas",
+      "album_id": "7q3eVyorarJ5tAyevuMesk",
+      "duration_ms": 166281,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497898+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "SE5IB2613755"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 27,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "5chxlAbO2VZD2U09a7zhHu",
+      "uri": "spotify:track:5chxlAbO2VZD2U09a7zhHu",
+      "name": "Warble Madness",
+      "artists": [
+        "The Blank Tapes"
+      ],
+      "artist_ids": [
+        "4kLghk5JYytUN7lrgg4I1z"
+      ],
+      "album": "Sun's Too Bright",
+      "album_id": "2u0I6Sy8dS0q3rHeKriCRu",
+      "duration_ms": 30170,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497901+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QMPKX1445392"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 28,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "11SuWzuFrXCRCjwu70AyMr",
+      "uri": "spotify:track:11SuWzuFrXCRCjwu70AyMr",
+      "name": "Incarnation-Aliases/Anahita",
+      "artists": [
+        "Boys Age"
+      ],
+      "artist_ids": [
+        "5ub3FIyxtEth9Z9CIq2j9l"
+      ],
+      "album": "All In 1 Black Opal",
+      "album_id": "4X1HW0TMfQhcfP4NAtM71M",
+      "duration_ms": 242033,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497903+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZS672257534"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 29,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "3fpWAoZkdi9kGHvL71VZak",
+      "uri": "spotify:track:3fpWAoZkdi9kGHvL71VZak",
+      "name": "Special Sandwich",
+      "artists": [
+        "Free Weed"
+      ],
+      "artist_ids": [
+        "6Faoj5h2jMC1mqhGlqmyWb"
+      ],
+      "album": "Song Challenge 2018-2019",
+      "album_id": "6N45508yRDqSPWDcmY6a9i",
+      "duration_ms": 28363,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497905+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZNWZ2142092"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 30,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "5QaAhmunshR31rlntMBPYS",
+      "uri": "spotify:track:5QaAhmunshR31rlntMBPYS",
+      "name": "I Fought the Law",
+      "artists": [
+        "The Bobby Fuller Four"
+      ],
+      "artist_ids": [
+        "5XoM6cP8fQykllfuK5V5TR"
+      ],
+      "album": "60s: The Collection",
+      "album_id": "7bOpDYnq8C7YrGejuG0feO",
+      "duration_ms": 138600,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497907+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USRH10721902"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 31,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "4u3HVjPxuv9wQK9Jol0FtX",
+      "uri": "spotify:track:4u3HVjPxuv9wQK9Jol0FtX",
+      "name": "Are You Comin' Down This Weekend?",
+      "artists": [
+        "His Name Is Alive"
+      ],
+      "artist_ids": [
+        "4LMQqMZYbFJgvxBOzshZVL"
+      ],
+      "album": "Always Stay Sweet",
+      "album_id": "31Ne7kRAa0M156FCmzAc4O",
+      "duration_ms": 18066,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497909+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBAFL9100038"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 32,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "3falHLrKYG49C48SO67XGY",
+      "uri": "spotify:track:3falHLrKYG49C48SO67XGY",
+      "name": "Unearth",
+      "artists": [
+        "Crater"
+      ],
+      "artist_ids": [
+        "5BE2thxoKn9GABgMVwY8VY"
+      ],
+      "album": "Unearth",
+      "album_id": "07zWSB5SHg9XHDmV9pOuoX",
+      "duration_ms": 351859,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497911+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "ushm91771176"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 33,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "6AO5XFr9pER5oxoRGWSCZH",
+      "uri": "spotify:track:6AO5XFr9pER5oxoRGWSCZH",
+      "name": "While the Fairy",
+      "artists": [
+        "Disco Ocultista"
+      ],
+      "artist_ids": [
+        "3I6U2StnI2Nf5olEoKJ7ZG"
+      ],
+      "album": "Okupace",
+      "album_id": "41WuINwu8ULBZv5J6TYWKY",
+      "duration_ms": 27386,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497915+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "CZAC22102415"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 34,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "12JX5SKT2i473KOzfbaFxS",
+      "uri": "spotify:track:12JX5SKT2i473KOzfbaFxS",
+      "name": "Zone I",
+      "artists": [
+        "Kato Hideki"
+      ],
+      "artist_ids": [
+        "0BMNpulvnesKv3C9KcQRIG"
+      ],
+      "album": "Turbulent Zone",
+      "album_id": "2dnHe6qIUbXjQ5hOXCYj1C",
+      "duration_ms": 202951,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497919+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZHN72032553"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 35,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "2siK9WCDeMdqKYkBcsMvOn",
+      "uri": "spotify:track:2siK9WCDeMdqKYkBcsMvOn",
+      "name": "Lilac Noon",
+      "artists": [
+        "Marco Ragni"
+      ],
+      "artist_ids": [
+        "3hWLKb0VTuVfHGdu1smPb8"
+      ],
+      "album": "Lilac Days",
+      "album_id": "4XxCTYlJmCfiDWHbTpP2UQ",
+      "duration_ms": 246754,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497921+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "ushm81247504"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 36,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "1SiQ3jxhBYa0lPJOXja9zN",
+      "uri": "spotify:track:1SiQ3jxhBYa0lPJOXja9zN",
+      "name": "Revoloinstrumentalism - Original Mix",
+      "artists": [
+        "Surrism"
+      ],
+      "artist_ids": [
+        "5nKhhLpauKeHJfvWZVnazl"
+      ],
+      "album": "If I Appear As A God, You Will Be No More Than I",
+      "album_id": "1SYQyISPJdA09Up3ZjHk9j",
+      "duration_ms": 344000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497924+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "GBKQU1616342"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 37,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "3Zwu2K0Qa5sT6teCCHPShP",
+      "uri": "spotify:track:3Zwu2K0Qa5sT6teCCHPShP",
+      "name": "Thnks fr th Mmrs",
+      "artists": [
+        "Fall Out Boy"
+      ],
+      "artist_ids": [
+        "4UXqAaa6dQYAk18Lv7PEgX"
+      ],
+      "album": "Infinity On High",
+      "album_id": "0hHopYqXhuvYSHtVyrcb1g",
+      "duration_ms": 203506,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497926+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM70700326"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 38,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "56GSL1Va96fNOHVXJKgtTJ",
+      "uri": "spotify:track:56GSL1Va96fNOHVXJKgtTJ",
+      "name": "Lethologica",
+      "artists": [
+        "Inner Wave"
+      ],
+      "artist_ids": [
+        "6AQEfqGPSxZX0nJVonYxi6"
+      ],
+      "album": "Sun Transmission",
+      "album_id": "6lEl81s3Mqx6kfltKmvfjU",
+      "duration_ms": 22390,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497928+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCABY1478495"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 39,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "2cXNpMnbtNqbcUquOGtPpy",
+      "uri": "spotify:track:2cXNpMnbtNqbcUquOGtPpy",
+      "name": "It's How I Feel (Free)",
+      "artists": [
+        "Leopold and His Fiction"
+      ],
+      "artist_ids": [
+        "2W5wABLNgrre5orFJogc7H"
+      ],
+      "album": "It's How I Feel (Free)",
+      "album_id": "2AO0C4EO9Bz5dQMsG4Cn96",
+      "duration_ms": 251160,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497931+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZ2P21600042"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 40,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "0n6vwCULNCxXwd2fNtHbVT",
+      "uri": "spotify:track:0n6vwCULNCxXwd2fNtHbVT",
+      "name": "Arabesque Bedouin",
+      "artists": [
+        "Radstewart"
+      ],
+      "artist_ids": [
+        "5GAGiyfsdWFz8teMe64Ezu"
+      ],
+      "album": "Alcopopular 6: Highway to the Velodrome",
+      "album_id": "3J5S8A727xW5nXYHshBbPL",
+      "duration_ms": 189344,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497933+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "FR4GL1043422"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 41,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "31S9HhKbDkT6PYxXIaDYSs",
+      "uri": "spotify:track:31S9HhKbDkT6PYxXIaDYSs",
+      "name": "Nacht",
+      "artists": [
+        "(DOLCH)"
+      ],
+      "artist_ids": [
+        "6YNWGMoDrfiytbfkFQ6yix"
+      ],
+      "album": "Nacht",
+      "album_id": "5BhMWRW7aT8qAQyzXxEFSG",
+      "duration_ms": 19665,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497935+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "DENI12100277"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 42,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "6sFm48BLTBw6mBbyqrg1mX",
+      "uri": "spotify:track:6sFm48BLTBw6mBbyqrg1mX",
+      "name": "PZM In Tube On Amp",
+      "artists": [
+        "Big City Orchestra"
+      ],
+      "artist_ids": [
+        "3WrLKOMad53oKPBLnvXtI5"
+      ],
+      "album": "Greatest Hits And Test Tones",
+      "album_id": "4EnKoRxlBSuoOXaVzlKLBQ",
+      "duration_ms": 9760,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497937+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US4C80400258"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 43,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "1HjtNn3i9a5ExnHhsYHbSq",
+      "uri": "spotify:track:1HjtNn3i9a5ExnHhsYHbSq",
+      "name": "Fünf Stücke pour piano à quatre mains: III. Három Lakodalmi tánc: No. 1, kapuban a szekér",
+      "artists": [
+        "György Ligeti",
+        "Dimitri Vassilakis",
+        "Sébastien Vichard"
+      ],
+      "artist_ids": [
+        "1zb5zmIuX2lTbzcn7YeQlg",
+        "61MM2iytOTtiMD0S578iUa",
+        "77jNXyexgSm7HjpPoHcqdQ"
+      ],
+      "album": "Ligeti",
+      "album_id": "2AL8ddd5zmIYWUrCSmoaiu",
+      "duration_ms": 24826,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497941+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "FR50X2399321"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 44,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "7CdXGbIxSmmDb0I0gBiaU3",
+      "uri": "spotify:track:7CdXGbIxSmmDb0I0gBiaU3",
+      "name": "Entity - Fitzcarraldo ... Extasy Of Love",
+      "artists": [
+        "Mr. Marvin"
+      ],
+      "artist_ids": [
+        "2dxcBbu4f9RoqwAA6ymule"
+      ],
+      "album": "Gli Anni D'oro - House",
+      "album_id": "475Mw4w4atZ48zeEvELsYr",
+      "duration_ms": 433049,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497944+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "IT00G9100581"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 45,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "0dmnJhCGrSmd2rO8HzAORU",
+      "uri": "spotify:track:0dmnJhCGrSmd2rO8HzAORU",
+      "name": "Disaster",
+      "artists": [
+        "Post Moves"
+      ],
+      "artist_ids": [
+        "5ZEnjR9FTdB2IQZZInL8Ww"
+      ],
+      "album": "Mystery World Science Show",
+      "album_id": "62gMIDRA6AEypgrnQUbPkS",
+      "duration_ms": 128080,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497946+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US25X2000834"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 46,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "6RFlMAdzuEshGFDSpbb85e",
+      "uri": "spotify:track:6RFlMAdzuEshGFDSpbb85e",
+      "name": "Marmalade (Classical Instrumental)",
+      "artists": [
+        "Ryan Louder"
+      ],
+      "artist_ids": [
+        "5HPwatSqOTAzNE9NXCgNRB"
+      ],
+      "album": "Would You Ever (Classical Instrumentals)",
+      "album_id": "47m3g615HX7HWffRDrhAPr",
+      "duration_ms": 187250,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497948+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM6P41707667"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 47,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "5gXDWlVjGM8IHlfqUqGI5e",
+      "uri": "spotify:track:5gXDWlVjGM8IHlfqUqGI5e",
+      "name": "Axion",
+      "artists": [
+        "SeamLess Beat"
+      ],
+      "artist_ids": [
+        "5pilFGwQry1KTt31BO5vOA"
+      ],
+      "album": "Clubbers Culture: Ambient & Chill Out Selection",
+      "album_id": "6HT8gn5UHkBD1ZuYU8XlaQ",
+      "duration_ms": 261583,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497952+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US83Z1507216"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 48,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "6swrQgGXvAd7aRAdC1mbmU",
+      "uri": "spotify:track:6swrQgGXvAd7aRAdC1mbmU",
+      "name": "Vibe Minimo",
+      "artists": [
+        "Sebastián Escofet"
+      ],
+      "artist_ids": [
+        "4YufEYOotwxOrZxtzdPgS3"
+      ],
+      "album": "Una Flor en el Barro",
+      "album_id": "0LXFgFSXPscGcNkKnDafJT",
+      "duration_ms": 22050,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497954+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "ARJ432300084"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 49,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "1iwdShJw541cLZsmmUlBPG",
+      "uri": "spotify:track:1iwdShJw541cLZsmmUlBPG",
+      "name": "Fake Recording (for 17)",
+      "artists": [
+        "sevenism"
+      ],
+      "artist_ids": [
+        "44vR1rYUxb5tnXqqXOcGFg"
+      ],
+      "album": "Lake Side Drift",
+      "album_id": "6vGxEjXjNBcyBoPORgvpBv",
+      "duration_ms": 15018,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-20T12:19:02.497956+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZ22B1983460"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 50,
+      "added_at": "2026-12-20T10:41:07Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "7j31rVgGX9Q2blT92VBEA0",
+      "uri": "spotify:track:7j31rVgGX9Q2blT92VBEA0",
+      "name": "Teenagers",
       "artists": [
         "My Chemical Romance"
       ],
@@ -1326,453 +1492,277 @@
       ],
       "album": "The Black Parade",
       "album_id": "0FZK97MXMm5mUQ8mtudjuK",
-      "duration_ms": 311106,
+      "duration_ms": 161920,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597773+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497959+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "USRE10602613"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 45,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "1Ht4XEstL329bcdPPxlacN",
-      "uri": "spotify:track:1Ht4XEstL329bcdPPxlacN",
-      "name": "Rain Cloud",
-      "artists": [
-        "The Blank Tapes"
-      ],
-      "artist_ids": [
-        "4kLghk5JYytUN7lrgg4I1z"
-      ],
-      "album": "Landfair",
-      "album_id": "29zmaev8Kz50KNuu0EbHYY",
-      "duration_ms": 242413,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597776+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "QZNWX2310881"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 46,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "1Q4CSIY7FrUxQXWKm608DK",
-      "uri": "spotify:track:1Q4CSIY7FrUxQXWKm608DK",
-      "name": "I Fought the Law",
-      "artists": [
-        "The Bobby Fuller Four"
-      ],
-      "artist_ids": [
-        "5XoM6cP8fQykllfuK5V5TR"
-      ],
-      "album": "Blues Rock 50",
-      "album_id": "2srLVKeCbthrYVlh7d5J9s",
-      "duration_ms": 138360,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597779+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "USRH10721938"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 47,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "5ZaD8A3o8BfYkmVu2R1ihD",
-      "uri": "spotify:track:5ZaD8A3o8BfYkmVu2R1ihD",
-      "name": "Moment 90",
-      "artists": [
-        "Lull"
-      ],
-      "artist_ids": [
-        "749NYjdBbuLCymn83mV3HA"
-      ],
-      "album": "Moments",
-      "album_id": "4GHuz5fPhtgYxkedWLwalc",
-      "duration_ms": 24373,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597784+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "US2649840390"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 48,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "4YhxpX4HRa7zXmJOISaAIQ",
-      "uri": "spotify:track:4YhxpX4HRa7zXmJOISaAIQ",
-      "name": "20 Transmissions from the 20th Century: 2. —",
-      "artists": [
-        "Simon McCorry"
-      ],
-      "artist_ids": [
-        "6CqRkabFkqYucbSgtxQ2Cx"
-      ],
-      "album": "20 Transmissions from the 20th Century",
-      "album_id": "5UXC0CE0vebwPe3BfyHL9K",
-      "duration_ms": 19130,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597787+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "UKLSS2000006"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 49,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "1kkejsa2wy9miDgRSnmh0u",
-      "uri": "spotify:track:1kkejsa2wy9miDgRSnmh0u",
-      "name": "Save the Birds",
-      "artists": [
-        "His Name Is Alive"
-      ],
-      "artist_ids": [
-        "4LMQqMZYbFJgvxBOzshZVL"
-      ],
-      "album": "Home Is in Your Head",
-      "album_id": "7I0VFFotoizHk2FoNP3V9F",
-      "duration_ms": 23826,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597793+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "GBAFL9100051"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 50,
-      "added_at": "2026-12-19T10:32:43Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "0cAZ4KxwHNcVOgBksEEa1u",
-      "uri": "spotify:track:0cAZ4KxwHNcVOgBksEEa1u",
-      "name": "Astéroide amoureux",
-      "artists": [
-        "Alain Markusfeld"
-      ],
-      "artist_ids": [
-        "24SwObyMbfIWJILaPfI7kh"
-      ],
-      "album": "Asteroide vagabond",
-      "album_id": "2rvrT8rnw1gToZ6XlrWPVM",
-      "duration_ms": 333400,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597796+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "FR9W12028021"
+        "isrc": "USRE10602912"
       },
       "available_markets_count": 0
     },
     {
       "position": 51,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "3jNGbX6nmhdSksKhfV7kfm",
-      "uri": "spotify:track:3jNGbX6nmhdSksKhfV7kfm",
-      "name": "TRK#17",
+      "id": "3C1EYaVbypqBlN9vx1oQcd",
+      "uri": "spotify:track:3C1EYaVbypqBlN9vx1oQcd",
+      "name": "As I Moved On - Run Jeremy Bands 12\" of Pleasure Mix",
       "artists": [
-        "Betty Goes A Go-Go"
+        "Blue Foundation"
       ],
       "artist_ids": [
-        "2s2HImuy5OmgOo2k6Ioix8"
+        "1FWybrAwiSa0zKibdLfZZr"
       ],
-      "album": "Patchwork",
-      "album_id": "1kbfoER5FfTEwNsuYYbZTu",
-      "duration_ms": 26329,
+      "album": "House Classics: The Full 12\"/LP Versions (Remixes)",
+      "album_id": "4Em7z1KIhEGGR2O5aFWKtc",
+      "duration_ms": 200520,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597804+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497961+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "SEYOK1320984"
+        "isrc": "DKABA0307305"
       },
       "available_markets_count": 0
     },
     {
       "position": 52,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "5WFEtL4VDv8ADlKdO6WpUR",
-      "uri": "spotify:track:5WFEtL4VDv8ADlKdO6WpUR",
-      "name": "Idle Hands",
+      "id": "1lFuSUoCZ0Ormy24zWmuqG",
+      "uri": "spotify:track:1lFuSUoCZ0Ormy24zWmuqG",
+      "name": "ILAifS - Schwartz Brotchen Dubmix",
       "artists": [
-        "Harlem River Drive"
+        "Jesse Ruins"
       ],
       "artist_ids": [
-        "45Pzx73HkhMnPWBC2YeTv6"
+        "4cVI7xtgY25KP4nrPThYWX"
       ],
-      "album": "Funk Phenomena",
-      "album_id": "0kJEOtBdT6p0IJGyiBOamN",
-      "duration_ms": 509466,
+      "album": "The Other Type Of Heartless",
+      "album_id": "7BMcfsGGwl8v8ZHFDFuirl",
+      "duration_ms": 202153,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597807+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497964+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "USRH11000215"
+        "isrc": "TCJPC1575748"
       },
       "available_markets_count": 0
     },
     {
       "position": 53,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "6k2URB3iN3cOJctw7bw47t",
-      "uri": "spotify:track:6k2URB3iN3cOJctw7bw47t",
-      "name": "Star Power - Single Edit",
+      "id": "00XPoZ4xLhNov4FlQhSZgW",
+      "uri": "spotify:track:00XPoZ4xLhNov4FlQhSZgW",
+      "name": "Pretend",
       "artists": [
-        "Jeffrey Alexander and the Heavy Lidders",
-        "Chris Forsyth"
+        "Letting Up Despite Great Faults"
       ],
       "artist_ids": [
-        "0SDbj8D06SiMx8ehLGguM4",
-        "2WEGGlb0R1izEtTE5YTaTc"
+        "0xTjrY68V2oc6mOUKXBvv8"
       ],
-      "album": "Counting Up and Down",
-      "album_id": "3I207KLyy9xzWJraMJAxF7",
-      "duration_ms": 360532,
+      "album": "Letting Up Despite Great Faults (15th Anniversary Extended)",
+      "album_id": "4g6byeGHM9Zr0PCeUB9zj9",
+      "duration_ms": 28860,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597810+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497967+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "USA2B2318138"
+        "isrc": "USFZ92400013"
       },
       "available_markets_count": 0
     },
     {
       "position": 54,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "7hZfBSSnG2gDNJ8Uyz2yiU",
-      "uri": "spotify:track:7hZfBSSnG2gDNJ8Uyz2yiU",
-      "name": "Natten den lange",
+      "id": "0dAwpDLZS8cny3QdW28T8S",
+      "uri": "spotify:track:0dAwpDLZS8cny3QdW28T8S",
+      "name": "Flower",
       "artists": [
-        "Ole Devil Music"
+        "Once Grace Forever"
       ],
       "artist_ids": [
-        "5f4vCyyU9YzkIAmXRxSE8c"
+        "3MOOYyasFjPsRlgDp4HTPC"
       ],
-      "album": "Until Dawn",
-      "album_id": "4DpAX8Vd0XRMtpjOGdxdb3",
-      "duration_ms": 153808,
+      "album": "Flower",
+      "album_id": "6mi1ljBuE4ng1QTjBfLlZS",
+      "duration_ms": 291095,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597813+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497969+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "NO2GY1801020"
+        "isrc": "ushm21944429"
       },
       "available_markets_count": 0
     },
     {
       "position": 55,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "0nOpfXqDi4JYXMUhg8QFS1",
-      "uri": "spotify:track:0nOpfXqDi4JYXMUhg8QFS1",
-      "name": "Reality",
+      "id": "3XIZ6LtgBf2zPkx4aSsePL",
+      "uri": "spotify:track:3XIZ6LtgBf2zPkx4aSsePL",
+      "name": "Yukimi",
       "artists": [
-        "Second Hand"
+        "Sameblod"
       ],
       "artist_ids": [
-        "6iiWHoSAQURVSHTrraHQCb"
+        "5Pwugyh6wmED7I7lNttujX"
       ],
-      "album": "Spaced Out: The Story of Mushroom Records",
-      "album_id": "4DE0HDX3Y3hdOcW9w6AGZU",
-      "duration_ms": 494533,
+      "album": "Braided Memos",
+      "album_id": "2aSdOtLQq7SITOsQiZiKS2",
+      "duration_ms": 166278,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597816+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497972+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "GBBLY1603370"
+        "isrc": "SE4IK1400107"
       },
       "available_markets_count": 0
     },
     {
       "position": 56,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "6yoO4qOe99eo3GCeZz3GcQ",
-      "uri": "spotify:track:6yoO4qOe99eo3GCeZz3GcQ",
-      "name": "Vota Ubu",
+      "id": "6Hgoq8EvqLuopp69ToqFOB",
+      "uri": "spotify:track:6Hgoq8EvqLuopp69ToqFOB",
+      "name": "㊆㊆",
       "artists": [
-        "Vanishing Twin"
+        "Sun Glitters"
       ],
       "artist_ids": [
-        "4idG41ELGGRKuiHLc3VLc5"
+        "4KEI2PqhlvbAdqlolRTTrp"
       ],
-      "album": "Dream By Numbers",
-      "album_id": "1WnASpyrk4NGPzJjkew7w5",
-      "duration_ms": 197066,
+      "album": "SSoofftt TToouucchh",
+      "album_id": "3UAyHP6BQgINTXeEAtetAw",
+      "duration_ms": 26666,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597819+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497974+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "QZK6H2286823"
+        "isrc": "FRIDO2010337"
       },
       "available_markets_count": 0
     },
     {
       "position": 57,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "5VkAS5dMtussZvZ5JplMyw",
-      "uri": "spotify:track:5VkAS5dMtussZvZ5JplMyw",
-      "name": "It’s Time For Two",
+      "id": "1Drsmi1Y44V1mpS0Ty1yBZ",
+      "uri": "spotify:track:1Drsmi1Y44V1mpS0Ty1yBZ",
+      "name": "Motorcrash",
       "artists": [
-        "Boys Age"
+        "The Sugarcubes"
       ],
       "artist_ids": [
-        "5ub3FIyxtEth9Z9CIq2j9l"
+        "1G0Xwj8mza6b03iYkVdzDP"
       ],
-      "album": "Mechanical Cabaret",
-      "album_id": "6iG9QEO7najWS4z0Gtp1F6",
-      "duration_ms": 150746,
+      "album": "True Originals",
+      "album_id": "4ztAKvtgweq0ke0gxts7dP",
+      "duration_ms": 142173,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597822+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497976+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "QZS642221831"
+        "isrc": "USEE18800004"
       },
       "available_markets_count": 0
     },
     {
       "position": 58,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "7E0kLOQUdAyCOOBSBRcL0j",
-      "uri": "spotify:track:7E0kLOQUdAyCOOBSBRcL0j",
-      "name": "Transit",
+      "id": "47oS7xB31QQUyPCgHpM3VZ",
+      "uri": "spotify:track:47oS7xB31QQUyPCgHpM3VZ",
+      "name": "Canned Heat",
       "artists": [
-        "Free Weed"
+        "Jamiroquai"
       ],
       "artist_ids": [
-        "6Faoj5h2jMC1mqhGlqmyWb"
+        "6J7biCazzYhU3gM9j1wfid"
       ],
-      "album": "Transit Tracker",
-      "album_id": "6fnCnigSjHqRgsmo7xqrIu",
-      "duration_ms": 300000,
+      "album": "Synkronized",
+      "album_id": "17XrgcYNbKz2oTNm6kwVwv",
+      "duration_ms": 331760,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597825+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497978+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "QZNWW2090834"
+        "isrc": "GBBBL9902068"
       },
       "available_markets_count": 0
     },
     {
       "position": 59,
-      "added_at": "2026-12-19T10:32:43Z",
+      "added_at": "2026-12-20T10:41:07Z",
       "added_by": "a_thought",
       "type": "track",
-      "id": "7AW4x1b6XGxMwIhibrXwQQ",
-      "uri": "spotify:track:7AW4x1b6XGxMwIhibrXwQQ",
-      "name": "Wai Ki Kill",
+      "id": "1VXu0l60UkpybzcyX38pzc",
+      "uri": "spotify:track:1VXu0l60UkpybzcyX38pzc",
+      "name": "Jane!",
       "artists": [
-        "Mrs. Magician"
+        "The Long Faces"
       ],
       "artist_ids": [
-        "7z1QgLoFoyVn2Ra22w8Wzo"
+        "1DhiWyne1hHwVHTti49o40"
       ],
-      "album": "B Sides",
-      "album_id": "7rH7tqnxAMOuu8tIN6BBjJ",
-      "duration_ms": 20453,
+      "album": "Jane!",
+      "album_id": "1bqHCacLF0YxfNyI7IYezm",
+      "duration_ms": 186986,
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-19T12:10:11.597827+00:00",
+      "playability_checked_at": "2026-12-20T12:19:02.497981+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
-        "isrc": "USA2Z1311335"
+        "isrc": "QZDA51891902"
       },
       "available_markets_count": 0
     }
