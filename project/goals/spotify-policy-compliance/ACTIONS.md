@@ -73,3 +73,13 @@
 - Tightened the integrated architecture: provenance must survive entity resolution and joins. Independent Last.fm/metadata scoring does not confer independent provenance on Spotify-returned track identities or metadata. Keep Spotify catalogue resolution separate from independent ranking/history; do not feed Spotify-resolved candidates into durable taste profiles or analytics.
 - Existing feature statuses are unchanged; the implementation conditions on independent discovery and analytics are narrower. Immediate Spotify catalogue resolution remains clarification-required under III.3/III.14; retention remains unresolved under III.9/Terms IV.3.1.
 - No Spotify Content or user records were opened. No provider calls, playlist writes, workflow dispatches, data migration/deletion, runtime changes, deployments or credential operations occurred.
+
+
+
+## 2026-12-20 — Independent workflow verification reviewed
+
+- Reviewed Boots' 2026-12-19 source-level checkpoint and reconciled it into the integrated report.
+- Confirmed the distinction between `.github/workflows/spotify-reference-library.yml` (scheduled/manual/self-triggering; token acquisition; snapshot verification/removal comparison; repository writes) and `.github/workflows/library-freshness-review.yml` (weekly local-only report; read-only repository permissions; zero provider requests/writes).
+- Clarified that “does not mutate Spotify playlists” is not equivalent to “does not persist Spotify Content.” The reference-library collector remains **CLARIFICATION REQUIRED** under Policy III.9/III.14 and Terms IV.3.1.
+- Confirmed source-level playback path: `scripts/spotify/spotify_playback_tracker.py` polls `/v1/me/player`; `scripts/analytics/build_playback_analytics.py` derives track/artist/day/month metrics. The narrow Spotify-derived analytics no-route classification remains **NO REALISTIC ROUTE CURRENTLY KNOWN** under III.13.
+- No source status changed. No Spotify-derived user records or generated data were opened; no workflow/provider/playlist/data/deployment/credential operation occurred.
