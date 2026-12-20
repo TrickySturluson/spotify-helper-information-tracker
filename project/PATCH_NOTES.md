@@ -113,3 +113,11 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **In progress:** Buddy added two public Spotify staff-moderator responses to the canonical policy matrix and integrated survival report. One states III.3 applies to an assistant itself, not only voice/gesture control; another declines to classify narrow AI-assisted search/recommendation scenarios and says III.3 has no written-permission route.
 - **Interpretation:** this strengthens the conservative interim position but is not a formal SHIT-specific determination. SHIT's deterministic scheduled curator remains **CLARIFICATION REQUIRED**. Do not treat one-user scope, confirmation buttons, Personal tier or removal of voice as a demonstrated exemption.
 - **No operational changes:** no provider access, Spotify Content inspection, playlist modification, workflow dispatch, data migration/deletion, deployment or credential operation.
+
+
+
+## 2026-12-20 — Compliance workflow evidence refined
+
+- **Documentation updated:** Buddy integrated Boots' source-level workflow verification into the [Feature Survival & Recovery Report](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md), goal roadmap and action log.
+- **Why it matters:** clarified that the reference-library workflow persists Spotify-derived snapshot evidence despite not mutating Spotify playlists; distinguished it from the local-only freshness review; and reconfirmed the playback analytics III.13 boundary.
+- **Status:** documentation-only, classifications unchanged. No Spotify Content/user records, provider calls, workflow dispatches, playlist operations, data migration/deletion, deployment or credential operation. No tests/CI claimed.
