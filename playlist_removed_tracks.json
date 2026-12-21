@@ -3965,6 +3965,30 @@
             "Lil Yachty"
           ],
           "album": "Never Said Goodbye (feat. Lil Yachty)"
+        },
+        {
+          "uri": "spotify:track:4R4ugHkIGi42Hw5CllOVFB",
+          "name": "Strict Machine",
+          "artists": [
+            "Cutouts"
+          ],
+          "album": "Horsehair"
+        },
+        {
+          "uri": "spotify:track:33OVfxBgjRJryL7NExSKHz",
+          "name": "Broadway Star",
+          "artists": [
+            "Spell Book"
+          ],
+          "album": "Spell Book EP"
+        },
+        {
+          "uri": "spotify:track:1ao8MeEaKX3E0MtXb5xVTK",
+          "name": "Chicken",
+          "artists": [
+            "jo from school"
+          ],
+          "album": "Grace, Flair and Distance"
         }
       ]
     },
