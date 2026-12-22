@@ -127,3 +127,10 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Documentation shipped:** added folder-specific READMEs for `.github/babel/`, `docs/operations/`, `auth-broker/src/`, and `auth-broker/test/`; each was read back and matched. Universal per-directory README requirements and the immutable `project/archive/**` exclusion are now explicit in the governing documentation rules, Buddy guide and repository file index.
 - **Compliance evidence:** revalidated the current official Spotify Policy/Terms and added a dated source note to the [integrated survival report](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md). Issue #219 has the evidence update.
 - **Remaining:** complete non-truncated subtree inventory, review generated-data cleanup behavior, publish a machine-checkable coverage inventory, and extend the documentation contract. No 100% coverage or CI success is claimed. No provider, user-data, workflow, deployment or credential operations were performed.
+
+
+## 2026-12-22 — Boots Library compliance revalidation
+
+- Added a dated supplement to the Boots lane survival report, commit `36b988ddac19bfc9d49d444e65ad27e398c60636`.
+- Reconfirmed the Policy III.13 blocker for Spotify-derived playback analytics and unresolved III.14 / III.9 / Terms IV.3.1 boundaries for API collection and persistent snapshots/playability observations.
+- Distinguished scheduled Spotify reference-library persistence from the local-only freshness planner. No workflow, runtime behavior, stored data, credentials or provider state was changed. No CI result claimed.
