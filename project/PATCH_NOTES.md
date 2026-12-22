@@ -121,3 +121,9 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Documentation updated:** Buddy integrated Boots' source-level workflow verification into the [Feature Survival & Recovery Report](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md), goal roadmap and action log.
 - **Why it matters:** clarified that the reference-library workflow persists Spotify-derived snapshot evidence despite not mutating Spotify playlists; distinguished it from the local-only freshness review; and reconfirmed the playback analytics III.13 boundary.
 - **Status:** documentation-only, classifications unchanged. No Spotify Content/user records, provider calls, workflow dispatches, playlist operations, data migration/deletion, deployment or credential operation. No tests/CI claimed.
+
+## 2026-12-22 — Buddy policy and directory-documentation progress
+
+- **Documentation shipped:** added folder-specific READMEs for `.github/babel/`, `docs/operations/`, `auth-broker/src/`, and `auth-broker/test/`; each was read back and matched. Universal per-directory README requirements and the immutable `project/archive/**` exclusion are now explicit in the governing documentation rules, Buddy guide and repository file index.
+- **Compliance evidence:** revalidated the current official Spotify Policy/Terms and added a dated source note to the [integrated survival report](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md). Issue #219 has the evidence update.
+- **Remaining:** complete non-truncated subtree inventory, review generated-data cleanup behavior, publish a machine-checkable coverage inventory, and extend the documentation contract. No 100% coverage or CI success is claimed. No provider, user-data, workflow, deployment or credential operations were performed.
