@@ -65,3 +65,9 @@ Official Policy and Terms were rechecked on 2026-12-19; no policy change or SHIT
 ## 2026-12-20 — Boots workflow evidence integrated
 
 Reviewed Boots' 2026-12-19 source-only verification and added its precise distinctions to FEATURE_SURVIVAL_REPORT.md. The reference-library workflow is a scheduled/manual/self-triggering collector that persists Spotify-derived snapshots even though it does not mutate Spotify playlists; the weekly freshness review is a separate local-only planner with zero provider requests/writes. The playback tracker and analytics builder confirm the narrow III.13 no-route finding. Existing classifications are unchanged. Next: continue source-register maintenance and pursue written clarification for III.3/III.14 and III.9 + IV.3.1. No records or provider operations were accessed or performed.
+
+## 2026-12-22 — Boots revalidation
+
+Boots appended a dated revalidation checkpoint to [BOOTS_LIBRARY_SURVIVAL_REPORT.md](BOOTS_LIBRARY_SURVIVAL_REPORT.md), commit `36b988ddac19bfc9d49d444e65ad27e398c60636`. The checkpoint reconfirms the III.13 analytics boundary, the III.14 automated-collection uncertainty, and the III.9 / Terms IV.3.1 storage/retention uncertainty; it also records the reference-library vs local freshness-review workflow distinction. No runtime or stored data was changed.
+
+**Next Boots tasks:** finish schema/source-only field-level provenance joins, then implement the isolated local similarity replacement only if all inputs are demonstrably independent and synthetic tests can enforce that boundary. Do not take over Jockey's Daily planner or Buddy's consolidated policy register.
