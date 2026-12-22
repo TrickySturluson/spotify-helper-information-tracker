@@ -37,3 +37,8 @@ Do not treat community discussion as official permission. Do not claim SHIT is c
 ## Feature survival report
 
 The integrated report now reconciles [Jockey's Daily report](JOCKEY_TRICKY_DAILY_REPORT.md) and [Boots' Library/playback report](BOOTS_LIBRARY_SURVIVAL_REPORT.md), challenges their classifications, separates exact Spotify-derived capabilities from recoverable user needs, and records clarification questions plus a narrow unrecoverable register. No report finding authorizes deletion, migration, workflow disabling or live provider operations.
+
+
+## 2026-12-22 — Boots lane update
+
+Boots' latest Library/playback revalidation is in [BOOTS_LIBRARY_SURVIVAL_REPORT.md](BOOTS_LIBRARY_SURVIVAL_REPORT.md). It preserves the existing survival classifications and adds current policy/workflow evidence plus the next provenance and local-similarity tasks. No user records or provider operations were accessed.
