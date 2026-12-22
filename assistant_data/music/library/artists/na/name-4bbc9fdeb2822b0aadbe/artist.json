@@ -1,1 +1,1 @@
-{"album_ids":[],"artist":"Farmer Dave & The Wizards of the West","evidence":{},"id":"name:4bbc9fdeb2822b0aadbe","identity":{"artist_mbid":null,"identity_quality":"name_fallback"},"schema_version":1}
+{"album_ids":["album:529e0a482d2a7da1a0ed"],"artist":"Farmer Dave & The Wizards of the West","evidence":{},"id":"name:4bbc9fdeb2822b0aadbe","identity":{"artist_mbid":null,"identity_quality":"name_fallback"},"schema_version":1}

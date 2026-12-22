@@ -1,1 +1,1 @@
-{"album_ids":[],"artist":"Catie Turner","evidence":{},"id":"name:f9d470801a8d7f1fcd9b","identity":{"artist_mbid":null,"identity_quality":"name_fallback"},"schema_version":1}
+{"album_ids":["album:0ea486e85bd44da74712"],"artist":"Catie Turner","evidence":{},"id":"name:f9d470801a8d7f1fcd9b","identity":{"artist_mbid":null,"identity_quality":"name_fallback"},"schema_version":1}

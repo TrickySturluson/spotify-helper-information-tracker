@@ -3989,6 +3989,30 @@
             "jo from school"
           ],
           "album": "Grace, Flair and Distance"
+        },
+        {
+          "uri": "spotify:track:7G1OPRTUIxggutXTV79VoU",
+          "name": "Haunt Me",
+          "artists": [
+            "ARK IDENTITY"
+          ],
+          "album": "Haunt Me"
+        },
+        {
+          "uri": "spotify:track:5ZgA6TyOg0CJXlt5S3GHrm",
+          "name": "Repetitions",
+          "artists": [
+            "Vegtable"
+          ],
+          "album": "Repetitions"
+        },
+        {
+          "uri": "spotify:track:4tjU3FbweegHC4T3taQ7RI",
+          "name": "the fatalist",
+          "artists": [
+            "girlhouse"
+          ],
+          "album": "the fatalist"
         }
       ]
     },

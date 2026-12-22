@@ -1,1 +1,1 @@
-{"album_ids":[],"artist":"Deux Trois","evidence":{},"id":"name:3f8f75c7e0a93ad11abd","identity":{"artist_mbid":null,"identity_quality":"name_fallback"},"schema_version":1}
+{"album_ids":["album:efedffc3f46af9dbe38c"],"artist":"Deux Trois","evidence":{},"id":"name:3f8f75c7e0a93ad11abd","identity":{"artist_mbid":null,"identity_quality":"name_fallback"},"schema_version":1}
