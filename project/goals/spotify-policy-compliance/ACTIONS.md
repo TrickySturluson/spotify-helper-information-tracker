@@ -83,3 +83,11 @@
 - Clarified that “does not mutate Spotify playlists” is not equivalent to “does not persist Spotify Content.” The reference-library collector remains **CLARIFICATION REQUIRED** under Policy III.9/III.14 and Terms IV.3.1.
 - Confirmed source-level playback path: `scripts/spotify/spotify_playback_tracker.py` polls `/v1/me/player`; `scripts/analytics/build_playback_analytics.py` derives track/artist/day/month metrics. The narrow Spotify-derived analytics no-route classification remains **NO REALISTIC ROUTE CURRENTLY KNOWN** under III.13.
 - No source status changed. No Spotify-derived user records or generated data were opened; no workflow/provider/playlist/data/deployment/credential operation occurred.
+
+## 2026-12-22 — Boots revalidation checkpoint
+
+- Rechecked the current official Spotify Developer Policy and Developer Terms plus the 2026-12-08 effective-date announcement.
+- Added a dated source/workflow and workaround revalidation supplement to [BOOTS_LIBRARY_SURVIVAL_REPORT.md](BOOTS_LIBRARY_SURVIVAL_REPORT.md), commit `36b988ddac19bfc9d49d444e65ad27e398c60636`.
+- Confirmed from the documented workflow map: reference-library collection persists Spotify-derived snapshot/Library/playability evidence; local freshness review is a distinct no-provider planner. Playback-derived analytics remain directly blocked by III.13.
+- No provider calls/writes, generated-record inspection, workflow dispatch, playlist change, data migration/deletion, deployment, credential operation, or runtime change. No CI pass claimed.
+- Next: field-level provenance join audit (schemas/source only), then synthetic-only local artist similarity design/implementation if isolated and independent.
