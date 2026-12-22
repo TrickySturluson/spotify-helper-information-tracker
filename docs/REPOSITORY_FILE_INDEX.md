@@ -105,3 +105,10 @@ Run from the repository root:
 5. Treat the Git tree as the current path inventory; a documentation entry does not prove the file still exists or behaves as described.
 
 **Current workflow-count note (2026-11-06):** this historical inventory snapshot recorded 17 workflow YAML files. The repository now has 18 after adding `.github/workflows/babel-ai-continuation.yml`; refresh the full committed-tree snapshot during the next structural inventory audit rather than silently rewriting the historical snapshot counts.
+
+
+## Folder landing-page coverage
+
+Every tracked directory in the active `main` tree must have its own `README.md`; this includes nested directories, not just major domains or goal workspaces. Use each folder README as its GitHub landing-page explanation and keep this index focused on repository architecture, file families, ownership, provenance, and inventory instructions. The only excluded tree is the immutable owner-maintained `project/archive/**` preservation area; never write into it.
+
+For a reliable current inventory, read the main branch head, fetch its root Git tree non-recursively, then fetch each directory subtree non-recursively and continue until every subtree is enumerated. Do not use a single recursive Git tree response as proof when GitHub reports `truncated=true`. Derive every directory from tracked tree entries and check for a direct `README.md` child. Record the source commit SHA and counts, and list archive paths separately without modifying them. The documentation contract should fail if any tracked non-archive directory lacks its own README. Generated-data directories require a builder/cleanup safety review before adding a README; never alter generated records to satisfy documentation coverage.
