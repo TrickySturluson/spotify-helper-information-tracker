@@ -698,3 +698,12 @@ Newest entries first. Record verified outcomes separately from plans, assumption
 - New mainline Daily curator tests [#49797691645](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49797691645) and security scan [#49797691619](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/49797691619) were in progress at checkpoint. No test pass is claimed yet.
 - No source, tests, workflows, archive files, Spotify-derived records, provider operations, playlists, credentials or deployments were changed.
 - Next: inspect exact-main CI; continue the maintained-file/workflow semantic audit after Buddy's Dec 16 report-bearing run is verified.
+
+
+## 2026-12-22 — Folder README batch and universal rule
+
+- Verified active main baseline `3bb5f0c2fa88d3548c601bbd04efc854e4149c41` before the batch. Added and read back four folder-specific README files: `.github/babel/README.md` (commit `1b66a7f4f9fe3d02e98e7021dabb0d48a5ce3cff`), `docs/operations/README.md` (`bd4a568a66b105c5a3fea5a76628e1aa9ff5c25c`), `auth-broker/src/README.md` (`19b2dcd6679496ee2b2ea14fbbcac7c132242eb2`), and `auth-broker/test/README.md` (`ac890ae41653f858a7f41d1af73950c1a2846318`). Each complete file was fetched after its write and matched the submitted content.
+- Updated `project/DOCUMENTATION_RULES.md`, `docs/BABEL_CHATGPT_BUDDY.md`, and `docs/REPOSITORY_FILE_INDEX.md` to require a direct README in every tracked directory and exclude the immutable archive. Read-back succeeded for all three.
+- A full inventory is still pending. Root and selected subtrees were inspected non-recursively; recursive output was not used as proof. No directory total or 100% claim is made. No generated-data records, source/runtime files, workflow logic, provider state, archive content, or credentials were modified.
+- Revalidated official Spotify policy/terms and appended a dated evidence addendum to the integrated survival report (commit `f3430b03fbba208b520b41d00df7d73bb3fd3638`); reported the evidence and documentation batch in issue #219.
+- No CI run was returned for the documentation-only push commit sampled. No test pass is claimed.
