@@ -113,3 +113,12 @@ Every Buddy run must report:
 - Blockers and next concrete action.
 
 Do not claim Babel is complete because a scheduled run succeeded or a draft PR exists. Completion requires all Maintainability & Documentation acceptance criteria to be evidenced on merged `main`, plus a successful fresh-session simulation using repository documentation alone.
+
+
+## Universal per-directory README assignment — owner mandate 2026-12-16
+
+Buddy must ensure every tracked directory in the active `main` tree has its own factual, folder-specific `README.md`, including nested code, tests, workflows, compatibility, docs, project and data directories. Parent documentation does not cover child folders. The only excluded location is `project/archive/**` and any dated preservation archive: it is owner-controlled, strictly read-only, and must never be written. Do not inventory untracked runtime/cache directories or use another branch as a publication target.
+
+The owner expanded Buddy's direct-write authority to include only README.md files placed directly inside tracked directories outside the archive, in addition to the pre-existing docs/project Markdown and narrowly scoped documentation-contract permissions. This does not authorize other source, workflow, generated-data, configuration or operational changes. For generated-data directories, inspect the owning builder/cleanup behavior first; if it may erase README files, document the risk and seek owner review rather than changing the generator. Keep Spotify-derived records and Spotify Content out of documentation and AI context.
+
+Maintain a fresh, machine-checkable inventory from the active main Git tree. Enumerate the root non-recursively and each subtree separately (or otherwise prove no truncation); record source SHA, directory count, direct README presence, missing paths, and excluded archive paths. A directory is complete only after its own README is read back and checked for specific content. Do not declare 100% coverage until the inventory and documentation contract prove it.
