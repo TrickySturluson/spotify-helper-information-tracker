@@ -255,3 +255,45 @@ Buddy owns the consolidated question register. Boots' lane-specific questions:
 - [ListenBrainz API documentation](https://listenbrainz.readthedocs.io/en/latest/users/api/core.html)
 - [ListenBrainz history export API](https://listenbrainz.readthedocs.io/en/latest/users/api/export.html)
 - [Last.fm API access update (official support discussion)](https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030)
+
+
+## 2026-12-22 — Boots revalidation checkpoint
+
+**Scope:** Revalidated official policy publication and repository source/workflow contracts. This is a dated supplement; the original field map and status matrix above remain the lane assessment. No Spotify-derived records, snapshots, listening history, cover art, generated Library data, or playback data were opened.
+
+### Current official policy evidence
+
+The current public [Developer Policy](https://developer.spotify.com/policy) and [Developer Terms](https://developer.spotify.com/terms) were rechecked on 2026-12-22. Spotify's 8 December 2026 announcement sets 2027-01-07 as the compliance date for existing apps. The relevant constraints remain:
+
+- Policy III.13 expressly bars analysis of Spotify Content/Service for derived listenership metrics, functionality, usage statistics, user metrics, and user profiles. This is the direct basis for the **NO REALISTIC ROUTE CURRENTLY KNOWN** status for Spotify playback-progress analytics. A local-only computation does not change the source or analytical purpose.
+- Policy III.14 bars automated means to view/access/collect information and AI ingestion. The boundary between ordinary authorized Web API use and prohibited automated collection remains unresolved for the relevant personal SDA scenarios; do not assume scheduled polling is permitted.
+- Terms IV.3.1 restricts persistent copies, storage, aggregation, compilations and databases of Spotify Content, except as strictly necessary for immediate SDA operation with prompt deletion. This continues to make durable catalogue, snapshot and playability-history retention **CLARIFICATION REQUIRED**.
+- Policy III.9 permits transfer of the user's own personal data or own-playlist metadata to another service. It does not expressly settle the exact scope, fields, duration, rollback copies, or interaction with IV.3.1. Do not treat it as blanket authorization for an indefinite local archive.
+- Policy II.4 attribution/link requirements apply where Spotify metadata or cover art is displayed. Correct attribution does not cure prohibited storage or analysis.
+
+The current public terms page returned in this check identifies the 8 December 2026 update. No SHIT-specific written determination was identified. The policy effective date is prospective (2027-01-07); the date does not itself grant a grace period for otherwise prohibited collection or establish that existing persisted content may remain indefinitely.
+
+### Repository evidence and boundaries
+
+The workflow catalogue still identifies:
+- `.github/workflows/spotify-reference-library.yml`: scheduled/manual reference collection, repository writes for Spotify-derived snapshots, Library context and playability observations; it is not a Spotify playlist mutator.
+- `.github/workflows/update.yml`: broad scheduled refresh that includes Spotify reference data and writes repository data outputs.
+- `.github/workflows/library-freshness-review.yml`: local-only freshness planning; the documented behavior is no provider request/write.
+- `scripts/spotify/spotify_reference_library.py`, `scripts/music/music_library.py`, `scripts/spotify/spotify_playback_tracker.py`, and `scripts/analytics/build_playback_analytics.py`: source-level writer/consumer map remains as described above.
+
+The 2026-12-21 mainline retention-risk checkpoint and 2026-12-22 issue activity show that repository data-refresh activity continued after the report's assessment-only baseline. Commit metadata/workflow documentation is not proof of exact record contents or policy permission. This run did not inspect those records, dispatch workflows, or infer that a successful workflow means a compliant retention basis exists.
+
+### Workaround decision refinement
+
+- **Preserve:** Last.fm-origin scrobbles and analytics as a distinct history source; independent MusicBrainz/other independently licensed metadata with per-field provenance; user-authored preferences; local ranking and playlist sequencing over those independent inputs.
+- **Do not reconstruct:** Spotify playback progress, saved/liked state, playlist membership, Spotify IDs, market playability, or Spotify-derived listenership metrics from Last.fm or another source. That would change provenance and meaning rather than preserve the original measurement.
+- **Do not treat as cleared:** user-supplied Spotify exports, local-only processing, ephemeral API responses, or a manually initiated API call. Each remains subject to III.13/III.14/IV.3.1 and the unresolved III.9 boundary.
+- **Best interim user-facing fallback:** independent candidate/sequence plan plus manual Spotify UI search and execution. This retains discovery and planning value but loses automated catalogue matching, live market availability, and transaction rollback.
+
+### Next lane work
+
+1. Finish field-level provenance review using schemas and source code only; specifically identify any Spotify aliases that enter canonical identity or independent analytics joins.
+2. Build the local artist-similarity replacement only from demonstrably independent profile fields and synthetic tests; do not call Last.fm endpoints or use Spotify-derived inputs.
+3. Keep any Spotify storage/deletion or workflow intervention separate from this report until the precise field classes and policy basis are documented; no existing data is altered by this checkpoint.
+
+**Verification:** documentation/source-only review; no provider calls, playlist operations, workflow dispatches, deployments, credential changes, data reads, migrations, deletions, or runtime changes. No CI result is claimed.
