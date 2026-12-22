@@ -422,3 +422,8 @@ Preserve strict safety boundaries: canonical data/provenance remain authoritativ
 
 ## Related records
 [README](README.md) · [ACTIONS](ACTIONS.md) · [Documentation rules](../../DOCUMENTATION_RULES.md) · [Documentation index](../../../docs/README.md)
+
+
+## 2026-12-22 — Universal folder README coverage resumed
+
+**In progress.** Owner mandate requires a folder-specific README in every tracked directory on active main, with only `project/archive/**` excluded and immutable. Four folder guides were added and read back in this batch: `.github/babel/README.md`, `docs/operations/README.md`, `auth-broker/src/README.md`, and `auth-broker/test/README.md`. The governing documentation rules, Buddy guide and repository file index now state the universal requirement and archive boundary. A full directory count is not yet available: a prior recursive tree was truncated, and the current per-subtree inventory remains incomplete. Do not claim 100% coverage. Next: finish complete subtree enumeration, inspect generated-data cleanup behavior before adding any data-family README, then update the machine-checkable inventory and contract with an archive exclusion.
