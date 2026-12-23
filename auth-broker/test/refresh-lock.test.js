@@ -42,6 +42,7 @@ test("OIDC verifier accepts a signed, exact repository/workflow identity", async
   const identity = await verifyActionsOidc(token, { fetchImpl, now, allowedWorkflowRefs: [claims.workflow_ref] });
   assert.equal(identity.repository, claims.repository);
   assert.equal(identity.actorId, "337022631");
+  assert.equal(identity.eventName, "workflow_dispatch");
   assert.equal(identity.runId, "123456");
 });
 
@@ -63,7 +64,7 @@ test("OIDC verifier rejects wrong audience, repository, owner, branch, event, an
   await assert.rejects(verifyActionsOidc(token, { fetchImpl, now, allowedWorkflowRefs: [] }));
 });
 
-test("OIDC verifier allows owner issue events only for the two exact issue-command workflows", async () => {
+test("OIDC verifier allows owner issue events only for the exact issue-command workflows", async () => {
   const pair = generateKeyPairSync("rsa", { modulusLength: 2048 });
   const now = 1_800_000_000;
   const jwk = pair.publicKey.export({ format: "jwk" });
@@ -72,8 +73,9 @@ test("OIDC verifier allows owner issue events only for the two exact issue-comma
   }] }), { status: 200 });
   const playlistRef = "TrickySturluson/spotify-helper-information-tracker/.github/workflows/spotify-playlist-manager.yml@refs/heads/main";
   const migrationRef = "TrickySturluson/spotify-helper-information-tracker/.github/workflows/great-migration.yml@refs/heads/main";
+  const workflowAdminRef = "TrickySturluson/spotify-helper-information-tracker/.github/workflows/shit-workflow-control.yml@refs/heads/main";
   const dailyRef = "TrickySturluson/spotify-helper-information-tracker/.github/workflows/spotify-daily-midnight-cycle.yml@refs/heads/main";
-  for (const [eventName, workflowRef] of [["issues", playlistRef], ["issues", migrationRef], ["issue_comment", playlistRef]]) {
+  for (const [eventName, workflowRef] of [["issues", playlistRef], ["issues", migrationRef], ["issues", workflowAdminRef], ["issue_comment", playlistRef]]) {
     const claims = { ...validClaims(now), aud: "shit-spotify-refresh", event_name: eventName, workflow_ref: workflowRef };
     const identity = await verifyActionsOidc(makeJwt(pair.privateKey, claims), {
       fetchImpl, now, allowedWorkflowRefs: [workflowRef], audience: "shit-spotify-refresh",
