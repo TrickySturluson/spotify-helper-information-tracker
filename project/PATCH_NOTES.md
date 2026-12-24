@@ -140,3 +140,9 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - Updated the integrated [Feature Survival & Recovery Report](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md) with the current official-source delta: 2027-01-07 effective date, AI-assisted development limits, separate Spotify Content/Personal Data lifecycle rules, and limits of Personal-tier/Soloist changes.
 - Existing feature classifications unchanged; five prioritized written clarification questions retained. This is not Spotify approval or a compliance certification.
 - Commit: `e5a107713e2f3c7ff1aee30d548dedf315017695`. Security scan `51601246455` was queued at last inspection; CI verification pending. No provider, playlist, workflow, user-data, credential or deployment operations.
+
+## 2026-12-24 — Boots Library lane revalidation
+
+- **Shipped / documentation:** expanded `BOOTS_LIBRARY_SURVIVAL_REPORT.md` with current-main source and workflow evidence. The daily reference-library workflow is an automated collector that persists Spotify Content; the weekly freshness workflow is a separate local-only, read-only report. Playback sampling flows from `/v1/me/player` to `playback_data/segments.jsonl` and then derived track/artist/day/month analytics. The canonical Library accepts Spotify identifiers in addition to independent identity keys. General discovery still contains Last.fm `artist.getSimilar`.
+- **Next:** field-level provenance map and synthetic-only independent local-similarity design/tests. Spotify catalogue search and snapshot retention remain clarification-gated.
+- **Verification boundary:** docs-only publication at `d7678d9e27c95aaf0f724c7a93bdd0b58c48a0d0`; no provider calls, user-record reads, workflow dispatches, data/runtime changes, deployments or live verification.
