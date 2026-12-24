@@ -98,3 +98,11 @@
 - Added the dated source delta, unchanged status assessment, five prioritized written clarification questions and pre-effective-date owner checkpoint to `FEATURE_SURVIVAL_REPORT.md`.
 - Read back the complete updated report; commit `e5a107713e2f3c7ff1aee30d548dedf315017695`.
 - No Spotify Content/user records were accessed; no provider calls, playlist writes, workflow dispatches/edits, data migration/deletion, deployment or credential operation occurred. Security scan run `51601246455` was queued at check time; no CI success is claimed.
+
+## 2026-12-24 — Boots source/workflow revalidation
+
+- Revalidated Boots' Library lane against current main `247d577db2525efdb989247d580234e05e65c2c7` and appended exact source/workflow evidence to `BOOTS_LIBRARY_SURVIVAL_REPORT.md`.
+- Confirmed the daily `spotify-reference-library.yml` job is an automated Spotify Content collector with repository persistence/commit; its read-only label means no Spotify playlist mutation, not no storage. Separately confirmed `library-freshness-review.yml` is a weekly local-only report workflow that asserts zero provider requests and zero writes.
+- Pinned the `/v1/me/player` → `playback_data/segments.jsonl` → `build_playback_analytics.py` data path and the `MusicLibrary` Spotify-ID acceptance surface. Spotify-derived listening metrics remain blocked by Policy III.13; independent Library identity remains redesignable with strict field-level provenance.
+- General discovery still contains Last.fm `artist.getSimilar`; next design task is local similarity from independently sourced fields only, with synthetic negative tests for Spotify provenance. Spotify Search resolution remains separate and clarification-gated.
+- No user records or Spotify Content were read; no provider calls, workflow dispatches, data changes, runtime changes, deployments or credential operations occurred. Documentation commit: `d7678d9e27c95aaf0f724c7a93bdd0b58c48a0d0`.
