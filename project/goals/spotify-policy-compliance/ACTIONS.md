@@ -91,3 +91,10 @@
 - Confirmed from the documented workflow map: reference-library collection persists Spotify-derived snapshot/Library/playability evidence; local freshness review is a distinct no-provider planner. Playback-derived analytics remain directly blocked by III.13.
 - No provider calls/writes, generated-record inspection, workflow dispatch, playlist change, data migration/deletion, deployment, credential operation, or runtime change. No CI pass claimed.
 - Next: field-level provenance join audit (schemas/source only), then synthetic-only local artist similarity design/implementation if isolated and independent.
+
+## 2026-12-24 — Official-source delta review
+
+- Rechecked the live official Spotify Developer Policy, Version 11 Developer Terms, 8 December 2026 announcement and December 2026 Web API change notes.
+- Added the dated source delta, unchanged status assessment, five prioritized written clarification questions and pre-effective-date owner checkpoint to `FEATURE_SURVIVAL_REPORT.md`.
+- Read back the complete updated report; commit `e5a107713e2f3c7ff1aee30d548dedf315017695`.
+- No Spotify Content/user records were accessed; no provider calls, playlist writes, workflow dispatches/edits, data migration/deletion, deployment or credential operation occurred. Security scan run `51601246455` was queued at check time; no CI success is claimed.
