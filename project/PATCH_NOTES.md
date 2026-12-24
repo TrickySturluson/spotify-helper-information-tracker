@@ -134,3 +134,9 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - Added a dated supplement to the Boots lane survival report, commit `36b988ddac19bfc9d49d444e65ad27e398c60636`.
 - Reconfirmed the Policy III.13 blocker for Spotify-derived playback analytics and unresolved III.14 / III.9 / Terms IV.3.1 boundaries for API collection and persistent snapshots/playability observations.
 - Distinguished scheduled Spotify reference-library persistence from the local-only freshness planner. No workflow, runtime behavior, stored data, credentials or provider state was changed. No CI result claimed.
+
+## 2026-12-24 — Spotify policy source revalidation
+
+- Updated the integrated [Feature Survival & Recovery Report](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md) with the current official-source delta: 2027-01-07 effective date, AI-assisted development limits, separate Spotify Content/Personal Data lifecycle rules, and limits of Personal-tier/Soloist changes.
+- Existing feature classifications unchanged; five prioritized written clarification questions retained. This is not Spotify approval or a compliance certification.
+- Commit: `e5a107713e2f3c7ff1aee30d548dedf315017695`. Security scan `51601246455` was queued at last inspection; CI verification pending. No provider, playlist, workflow, user-data, credential or deployment operations.
