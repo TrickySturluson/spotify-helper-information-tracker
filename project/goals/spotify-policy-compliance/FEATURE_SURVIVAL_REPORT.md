@@ -307,3 +307,45 @@ Official sources rechecked:
 A Spotify staff response in the official developer community on 10 December 2026 further stated that rankings built only from non-Spotify data are not covered by Spotify's terms, while tracks identified through Spotify still count as Spotify data; it also described IV.3.1 as disallowing persistent copies/compilations/databases of Spotify Content. This is useful authoritative written clarification of those examples, but it is not a case-specific approval or blanket interpretation of other API workflows: [staff response](https://community.spotify.com/forum/en/discussion/comment/7567310).
 
 **Review consequence:** the report's core distinctions remain supported. Keep independent Last.fm analytics separate; do not use Spotify-identified track records as supposedly independent ranking inputs. Treat Spotify API search, playlist reads/writes, playability checks, scheduled collection and durable Spotify-derived state as unresolved or blocked according to each matrix row, not as approved merely because calls use the official API or are owner-triggered. No data migration, deletion, workflow change, provider operation, or deployment was performed as part of this revalidation.
+
+
+## Official-source delta revalidation — 2026-12-24
+
+**Review basis:** fresh read of Spotify's current public Developer Policy, Developer Terms and 8 December developer announcement. This is a source revalidation, not legal advice, Spotify approval or a claim of implementation compliance. No Spotify-derived user records, playlist contents, listening history, cover art, snapshots or generated data were opened.
+
+### What is newly confirmed or worth making explicit
+
+1. **The effective-date transition is imminent, not hypothetical.** Spotify's 8 December 2026 announcement says the revised Terms/Policy apply to existing developers from **2027-01-07**, and all existing/new applications must be compliant by then. The current Terms page identifies Version 11, effective 7 January 2027. Treat that date as the operational compliance deadline for existing apps; do not infer a grace period.
+2. **The AI boundary is more precise in the current Terms.** Terms IV.2.4.1 permits Documentation, Sample Materials and APIs from the Spotify Platform in an AI-Assisted Development Tool solely to help develop the SDA, but bars inputting other Spotify Content into such a tool for any purpose. IV.2.4.2 adds session, training and onward-disclosure controls for permitted platform elements. This supports the existing strict boundary: repository source/schema/policy/docs and synthetic fixtures only; no Spotify Content or Spotify-derived user records in AI.
+3. **The data lifecycle is independent of the analytics/automation questions.** Terms IV.3.1 bars persistent copies, storage, aggregation, compilations or databases of Spotify Content except as otherwise provided; temporary storage is limited to what is essential for immediate SDA operation and must be promptly deleted. Terms V.7–8 impose a separate Spotify Personal Data lifecycle, including disconnect/stop-processing and deletion/no-further-processing within five days. These clauses do not establish that every field in SHIT's existing stores is Spotify Personal Data; field-level provenance/classification remains necessary before any retention action.
+4. **Endpoint availability is not a policy exception.** Spotify's December 2026 Web API changelog and Personal-tier access changes may restore access to particular endpoints or user-owned playlist visibility. They do not amend Policy III.3, III.13, III.14 or Terms IV.3.1. A successful API call, quota entitlement or Personal-tier eligibility therefore cannot be treated as permission for automated collection, analysis or persistent archives.
+5. **Soloist does not recover SHIT's blocked analytics/archive capabilities.** Spotify's 8 December announcement introduces Spotify Soloist as an official headless playback client for personal use. It may be relevant to playback control, but it is not an independent source of listening history and does not authorize SHIT to sample playback, derive listenership metrics, archive Spotify Content or automate playlist curation. The existing UNAFFECTED classification is limited to Soloist as a separate playback client; it does not make SHIT's playback tracker unaffected.
+
+### Classification impact
+
+No existing feature status is upgraded or downgraded by this revalidation. In particular:
+
+- Spotify-derived listening analytics and playback-progress analytics remain **NO REALISTIC ROUTE CURRENTLY KNOWN** under Policy III.13.
+- AI ingestion of Spotify Content remains **NO REALISTIC ROUTE CURRENTLY KNOWN** under Policy III.14 and Terms IV.2.4.
+- Ordinary documented API operations versus prohibited automated access remain **CLARIFICATION REQUIRED** under Policy III.14 / Terms IV.2.1; the text still does not clearly distinguish necessary SDA API operation from automated collection.
+- Own-playlist metadata transfer versus persistent personal snapshot/archive storage remains **CLARIFICATION REQUIRED** under Policy III.9 / Terms IV.3.1.
+- Personal-tier access, user initiation, private/single-user deployment, local execution and non-commercial use are not treated as blanket exemptions.
+
+### Written questions to Spotify — priority order
+
+1. **Ordinary API use vs. automated collection:** For a private, single-user SDA, are documented Web API requests initiated by the owner (e.g. one Search request or one playlist read/write needed to execute that owner's explicit command) prohibited by Policy III.14 / Terms IV.2.1, or does the restriction target scraping/crawling and automated collection beyond ordinary SDA operation? Does the answer differ for scheduled polling, GitHub Actions, or an AI-assisted agent executing a multi-step task?
+2. **Agent/assistant scope:** Does Policy III.3 prohibit a deterministic, owner-only automation that executes explicit playlist-management instructions without serving third parties or generating responses with an embedded AI model? If so, is any written-permission route available for this private use case?
+3. **Own-playlist transfer and rollback:** Does Policy III.9 permit exporting the owner's own playlist metadata to a local personal archive, and if so, which fields and retention period are allowed under Terms IV.3.1? Separately, may an SDA hold a minimal before/after transaction state temporarily for immediate rollback, and what deletion interval qualifies as prompt?
+4. **Personal Data lifecycle:** Which OAuth-linked fields in a single-user SDA are Spotify Personal Data for Terms V.7–8, and what exact disconnect/stop-processing event starts the five-day deletion deadline? Does the deadline cover only Personal Data or also other Spotify Content governed by IV.3.1?
+5. **Non-Spotify analytics and Spotify resolution:** Spotify staff previously clarified that rankings based only on non-Spotify data are outside the relevant restrictions, while tracks identified through Spotify still count as Spotify data. Does that distinction permit an independent-source ranking system to present a user a candidate list without programmatic Spotify resolution, and does any subsequent user-operated Spotify UI search change the provenance of the independent ranking itself?
+
+### Required owner/implementation checkpoint before 2027-01-07
+
+The report is a design assessment, not a containment attestation. Current-main history and peer notes have separately flagged that scheduled reference-library and Daily refresh activity continued after the assessment-only report phase. Before the effective date, the owner/coordinator should reconcile production schedules and persistent stores against the current policy, decide the repository visibility/retention questions already recorded in the coordination thread, and ensure each implementation lane has a verified compliant operating mode. This addendum itself changes no runtime, workflow, provider, credential, playlist or data behavior.
+
+### Official sources checked 2026-12-24
+
+- [Spotify Developer Policy](https://developer.spotify.com/policy) — III.3, III.9, III.13 and III.14.
+- [Spotify Developer Terms](https://developer.spotify.com/terms) — Version 11, effective 2027-01-07; IV.2.1, IV.2.4, IV.3.1 and V.7–8.
+- [Spotify developer update, 2026-12-08](https://developer.spotify.com/blog/2026-12-08-updates-to-spotify-developers) — effective date, Personal/Business/Partner tiers and Soloist announcement.
+- [December 2026 Web API changes](https://developer.spotify.com/documentation/web-api/references/changes/december-2026) — endpoint/access changes; availability is not policy permission.
