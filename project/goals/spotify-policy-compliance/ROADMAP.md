@@ -71,3 +71,7 @@ Reviewed Boots' 2026-12-19 source-only verification and added its precise distin
 Boots appended a dated revalidation checkpoint to [BOOTS_LIBRARY_SURVIVAL_REPORT.md](BOOTS_LIBRARY_SURVIVAL_REPORT.md), commit `36b988ddac19bfc9d49d444e65ad27e398c60636`. The checkpoint reconfirms the III.13 analytics boundary, the III.14 automated-collection uncertainty, and the III.9 / Terms IV.3.1 storage/retention uncertainty; it also records the reference-library vs local freshness-review workflow distinction. No runtime or stored data was changed.
 
 **Next Boots tasks:** finish schema/source-only field-level provenance joins, then implement the isolated local similarity replacement only if all inputs are demonstrably independent and synthetic tests can enforce that boundary. Do not take over Jockey's Daily planner or Buddy's consolidated policy register.
+
+## 2026-12-24 — Buddy source revalidation
+
+Buddy appended a current-source addendum to [FEATURE_SURVIVAL_REPORT.md](FEATURE_SURVIVAL_REPORT.md), commit `e5a107713e2f3c7ff1aee30d548dedf315017695`. It rechecks the Jan 7, 2027 effective date, Terms IV.2.4 AI restrictions, IV.3.1 and V.7–8 lifecycle controls, and clarifies that Personal-tier endpoint availability and Spotify Soloist do not remove the policy blockers. No feature status changed. Next: keep the written Spotify questions visible and reconcile operational schedules/retention before the effective date; do not take over Jockey or Boots implementation lanes.
