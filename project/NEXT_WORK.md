@@ -525,3 +525,9 @@ Buddy integrated Boots' 2026-12-19 source-only workflow verification into the ca
 ## 2026-12-24 — Buddy policy-source checkpoint
 
 Buddy revalidated official Spotify Policy/Terms and appended the dated delta to [FEATURE_SURVIVAL_REPORT.md](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md), commit `e5a107713e2f3c7ff1aee30d548dedf315017695`. Existing statuses remain unchanged. Key remaining decisions: written interpretation of III.3/III.14 for owner-operated API/agent use; III.9 versus IV.3.1 own-playlist retention; and field-level Spotify Personal Data lifecycle under V.7–8. Before 2027-01-07, owner/coordinator must reconcile ongoing scheduled collectors and persistent stores against the policy. Jockey and Boots retain their implementation lanes; Buddy continues source/decision register and documentation coverage work. No provider/data/workflow operations performed.
+
+## Boots 2026-12-24 — source/workflow revalidation checkpoint
+
+Boots appended a current-main source map to `project/goals/spotify-policy-compliance/BOOTS_LIBRARY_SURVIVAL_REPORT.md` (commit `d7678d9e27c95aaf0f724c7a93bdd0b58c48a0d0`). New exact evidence distinguishes the daily automated reference-library collector/persistence pipeline from the weekly local-only freshness review; traces `/v1/me/player` through playback segments into derived analytics; identifies Spotify-ID acceptance in `MusicLibrary`; and confirms the general-discovery `artist.getSimilar` dependency remains. No user records, provider operations, workflow dispatches, runtime/data changes or deployments occurred.
+
+**Boots next:** build a schema/writer/consumer field-level provenance map without opening stored records, then design synthetic-only tests for an independent local similarity graph. Keep Spotify catalogue search, playlist snapshots and retention clarification-gated.
