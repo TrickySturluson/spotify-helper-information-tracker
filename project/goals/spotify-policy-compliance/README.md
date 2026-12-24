@@ -42,3 +42,7 @@ The integrated report now reconciles [Jockey's Daily report](JOCKEY_TRICKY_DAILY
 ## 2026-12-22 — Boots lane update
 
 Boots' latest Library/playback revalidation is in [BOOTS_LIBRARY_SURVIVAL_REPORT.md](BOOTS_LIBRARY_SURVIVAL_REPORT.md). It preserves the existing survival classifications and adds current policy/workflow evidence plus the next provenance and local-similarity tasks. No user records or provider operations were accessed.
+
+## 2026-12-24 — official-source revalidation
+
+Buddy revalidated Spotify's current Policy, Version 11 Developer Terms and the 2026-12-08 announcement. The integrated report now records the 2027-01-07 effective date, the detailed AI-assisted-development boundary (Terms IV.2.4), separate IV.3.1/V.7–8 retention duties, and why Personal-tier endpoint access or Soloist does not clear SHIT's automation/analytics/archive risks. Existing feature statuses are unchanged. No Spotify-derived records, provider operations, workflow changes or data operations occurred.
