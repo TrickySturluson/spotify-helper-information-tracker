@@ -1,0 +1,494 @@
+{
+  "created_at": "2026-12-25T12:00:21.374251+00:00",
+  "playlist": {
+    "id": "4yUVHSMQySfWeEowfIMcx7",
+    "name": "Tricky Daily",
+    "description": "Today&#x27;s detour starts here.",
+    "snapshot_id": "AAAAsdpk6tGvwEMlCuvOJz312Ei+46PU"
+  },
+  "items": [
+    {
+      "uri": "spotify:track:6K4t31amVTZDgR3sKmwUJJ",
+      "name": "The Less I Know The Better",
+      "artists": [
+        "Tame Impala"
+      ],
+      "album": "Currents"
+    },
+    {
+      "uri": "spotify:track:58ge6dfP91o9oXMzq3XkIS",
+      "name": "505",
+      "artists": [
+        "Arctic Monkeys"
+      ],
+      "album": "Favourite Worst Nightmare (Standard Version)"
+    },
+    {
+      "uri": "spotify:track:20I8RduZC2PWMWTDCZuuAN",
+      "name": "Take Me Out",
+      "artists": [
+        "Franz Ferdinand"
+      ],
+      "album": "Franz Ferdinand"
+    },
+    {
+      "uri": "spotify:track:6YUTL4dYpB9xZO5qExPf05",
+      "name": "Summer",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "album": "Motion"
+    },
+    {
+      "uri": "spotify:track:0nrRP2bk19rLc0orkWPQk2",
+      "name": "Wake Me Up",
+      "artists": [
+        "Avicii"
+      ],
+      "album": "True"
+    },
+    {
+      "uri": "spotify:track:5CahX1tdgNxy4jVfAsfMuE",
+      "name": "Red Bell - Live",
+      "artists": [
+        "Freshfabrik"
+      ],
+      "album": "Certificado+, Vol. 1"
+    },
+    {
+      "uri": "spotify:track:2ywhXACdZJlxJnj3O0PoVi",
+      "name": "Undone",
+      "artists": [
+        "Kim Salmon and the Surrealists"
+      ],
+      "album": "Ya Gotta Let Me Do My Thing"
+    },
+    {
+      "uri": "spotify:track:2uUObl8xSnD26Q5TFpPcZl",
+      "name": "Zarrafe (Giraffe)",
+      "artists": [
+        "Mirza"
+      ],
+      "album": "Lost"
+    },
+    {
+      "uri": "spotify:track:2jWPOjPQW9CGG0UvmX93J3",
+      "name": "So Long Desire - Hads Lamour Remix",
+      "artists": [
+        "Nelson Can",
+        "Hads Lamour"
+      ],
+      "album": "Solo Desire: Remixed Together, Vol. 4 (Electricks)"
+    },
+    {
+      "uri": "spotify:track:1WSLBpA1f6GPg5ulJMutUJ",
+      "name": "Intro",
+      "artists": [
+        "Painted Flowers"
+      ],
+      "album": "River Song"
+    },
+    {
+      "uri": "spotify:track:3ZDmGtCtyS1FHWPkKMA6aX",
+      "name": "Careless City",
+      "artists": [
+        "The Triffids"
+      ],
+      "album": "The Early Cassettes"
+    },
+    {
+      "uri": "spotify:track:7wVoMo4soZJGNQKQ6iDYD4",
+      "name": "Kill the Director",
+      "artists": [
+        "The Wombats"
+      ],
+      "album": "Post-Britpop"
+    },
+    {
+      "uri": "spotify:track:0rxq7GMqxyeZODrkuymNgx",
+      "name": "Скорость света",
+      "artists": [
+        "Корсика"
+      ],
+      "album": "Рок фестиваль, Vol. 2"
+    },
+    {
+      "uri": "spotify:track:7uRvgfdoUShAD6JtkFpazm",
+      "name": "No contempt",
+      "artists": [
+        "Lelo"
+      ],
+      "album": "No contempt"
+    },
+    {
+      "uri": "spotify:track:176LvsOHbOXcgJgBBZ8wgs",
+      "name": "Almost Back",
+      "artists": [
+        "LUCKI"
+      ],
+      "album": "Almost Back"
+    },
+    {
+      "uri": "spotify:track:6Q5uDNuuFYa8ToL3CCoHPC",
+      "name": "Poison Tree",
+      "artists": [
+        "Grouper"
+      ],
+      "album": "Inca Ore / Grouper"
+    },
+    {
+      "uri": "spotify:track:6FPZlhHqrtCi3C4IBCHAy6",
+      "name": "Tree On The Hill (Lunch Break Freestyle)",
+      "artists": [
+        "Lyrical Lemonade",
+        "Nino Paid"
+      ],
+      "album": "Tree On The Hill (Lunch Break Freestyle)"
+    },
+    {
+      "uri": "spotify:track:5sE9XpE2ukIwC2sYhIvUrs",
+      "name": "Made Sum Plans",
+      "artists": [
+        "OsamaSon"
+      ],
+      "album": "Jump Out"
+    },
+    {
+      "uri": "spotify:track:3iU2qsthCTo5EeTE03l3Si",
+      "name": "Doors",
+      "artists": [
+        "Noah Kahan"
+      ],
+      "album": "The Great Divide"
+    },
+    {
+      "uri": "spotify:track:14AyWf6y7KlWWLfAjdKMKI",
+      "name": "Ophelia",
+      "artists": [
+        "The Lumineers"
+      ],
+      "album": "Cleopatra"
+    },
+    {
+      "uri": "spotify:track:1yjY7rpaAQvKwpdUliHx0d",
+      "name": "Still into You",
+      "artists": [
+        "Paramore"
+      ],
+      "album": "Paramore"
+    },
+    {
+      "uri": "spotify:track:4IU1RL4BKvFyXtbTwaHAvW",
+      "name": "Ventura Highway",
+      "artists": [
+        "America",
+        "George Martin"
+      ],
+      "album": "Homecoming"
+    },
+    {
+      "uri": "spotify:track:2TOk6rdQpUccAN3vtyEkRh",
+      "name": "Thank U - Remix",
+      "artists": [
+        "Alanis Morissette"
+      ],
+      "album": "ZUHAUSE - 90's"
+    },
+    {
+      "uri": "spotify:track:6dWilYAxP2aJbTTt0UsatK",
+      "name": "Lover Girl",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "Lover Girl"
+    },
+    {
+      "uri": "spotify:track:6oxlPfsMk7hU9fenojv2Gl",
+      "name": "Owl in the Parlour",
+      "artists": [
+        "Cathal Coughlan"
+      ],
+      "album": "Owl in the Parlour"
+    },
+    {
+      "uri": "spotify:track:7CZRkyH6etAoNoNqQsPVkq",
+      "name": "Beautiful Sound",
+      "artists": [
+        "Jack Ladder"
+      ],
+      "album": "Hurtsville"
+    },
+    {
+      "uri": "spotify:track:3ZW2RHQOad8xwHeg4W6vKS",
+      "name": "Becoming",
+      "artists": [
+        "Jodi Phillis"
+      ],
+      "album": "Becoming"
+    },
+    {
+      "uri": "spotify:track:4V0RTn3KAHMqgceb17jOo7",
+      "name": "Hard To Grasp",
+      "artists": [
+        "Leanne Harte"
+      ],
+      "album": "Leanne Harte"
+    },
+    {
+      "uri": "spotify:track:69blFWk1ujbkq0KZb0UxHH",
+      "name": "Wish I Was In New Orleans",
+      "artists": [
+        "Peter Head"
+      ],
+      "album": "In The Key Of Night"
+    },
+    {
+      "uri": "spotify:track:1OO1X6kLZkQgx8ARk9pPc8",
+      "name": "Bioluminescent",
+      "artists": [
+        "Rae Spoon"
+      ],
+      "album": "Bioluminescent"
+    },
+    {
+      "uri": "spotify:track:7byRkalsZIRNCvCWLE2sYD",
+      "name": "Bolt",
+      "artists": [
+        "RM Hubbert"
+      ],
+      "album": "Breaks & Bone"
+    },
+    {
+      "uri": "spotify:track:0a6wS9ktkUdPOmLf6yHDu6",
+      "name": "Enter the Young",
+      "artists": [
+        "The Association"
+      ],
+      "album": "When You're Young: Songs of Youth"
+    },
+    {
+      "uri": "spotify:track:0eXCqALSMefDGcKZJPhgWe",
+      "name": "Gravy",
+      "artists": [
+        "The Monkees"
+      ],
+      "album": "Head (Deluxe Edition)"
+    },
+    {
+      "uri": "spotify:track:1zNXF2svmdlNxfS5XeNUgr",
+      "name": "Don't Know Why",
+      "artists": [
+        "Norah Jones"
+      ],
+      "album": "Come Away With Me (Super Deluxe Edition)"
+    },
+    {
+      "uri": "spotify:track:3ziEAitg0GZH56fX6CbrDo",
+      "name": "Frosty the Snowman",
+      "artists": [
+        "Seiden Trio"
+      ],
+      "album": "Frosty the Snowman"
+    },
+    {
+      "uri": "spotify:track:25VBSxpZDaYFif7pYVpUdO",
+      "name": "Silent Night",
+      "artists": [
+        "Thames Quartet"
+      ],
+      "album": "Silent Night"
+    },
+    {
+      "uri": "spotify:track:7B8SS0aj4uWcJwohbYVLyt",
+      "name": "We Wish You a Merry Christmas",
+      "artists": [
+        "The Corner Booth Trio"
+      ],
+      "album": "We Wish You a Merry Christmas"
+    },
+    {
+      "uri": "spotify:track:5QaAhmunshR31rlntMBPYS",
+      "name": "I Fought the Law",
+      "artists": [
+        "The Bobby Fuller Four"
+      ],
+      "album": "60s: The Collection"
+    },
+    {
+      "uri": "spotify:track:4YhxpX4HRa7zXmJOISaAIQ",
+      "name": "20 Transmissions from the 20th Century: 2. —",
+      "artists": [
+        "Simon McCorry"
+      ],
+      "album": "20 Transmissions from the 20th Century"
+    },
+    {
+      "uri": "spotify:track:7E49zxgSb7Fe7oekM5WPhH",
+      "name": "Interlude",
+      "artists": [
+        "His Name Is Alive"
+      ],
+      "album": "Someday My Blues Will Cover The Earth (Love And War)"
+    },
+    {
+      "uri": "spotify:track:6AO5XFr9pER5oxoRGWSCZH",
+      "name": "While the Fairy",
+      "artists": [
+        "Disco Ocultista"
+      ],
+      "album": "Okupace"
+    },
+    {
+      "uri": "spotify:track:0QU2IxFodTkleBM9tO3blo",
+      "name": "Exegesis",
+      "artists": [
+        "Farmer Dave & The Wizards of the West"
+      ],
+      "album": "FDWOW"
+    },
+    {
+      "uri": "spotify:track:0pVqAFNW1WuTIAYEQVClvK",
+      "name": "Hoppy's Song",
+      "artists": [
+        "John Clark"
+      ],
+      "album": "Cicadia"
+    },
+    {
+      "uri": "spotify:track:6qzuJto7ys2qcQ70K8jzGy",
+      "name": "Ohkami Sasori Daichi No Kiba",
+      "artists": [
+        "Overhang Party"
+      ],
+      "album": "Live Before And After 2004-2006"
+    },
+    {
+      "uri": "spotify:track:4Em46I7QyM8Q7zqoVpOJRe",
+      "name": "Magnets",
+      "artists": [
+        "Shaman Elephant"
+      ],
+      "album": "Magnets"
+    },
+    {
+      "uri": "spotify:track:0pqnaVrksCOTE5kIt635Yx",
+      "name": "Kerapikonuv Shalaman",
+      "artists": [
+        "Skuliak Maniak"
+      ],
+      "album": "Maniak's Winter Garden With Oil Splash"
+    },
+    {
+      "uri": "spotify:track:3Zwu2K0Qa5sT6teCCHPShP",
+      "name": "Thnks fr th Mmrs",
+      "artists": [
+        "Fall Out Boy"
+      ],
+      "album": "Infinity On High"
+    },
+    {
+      "uri": "spotify:track:0gSNi1CGG7ExDV8UvUsSoj",
+      "name": "Dirty Little Secret",
+      "artists": [
+        "The All-American Rejects"
+      ],
+      "album": "Move Along"
+    },
+    {
+      "uri": "spotify:track:5X4igqgcbXeHGhVG3P3XW9",
+      "name": "Deep Bore Drill Worker",
+      "artists": [
+        "Damaged Bug"
+      ],
+      "album": "Cold Hot Plumbs"
+    },
+    {
+      "uri": "spotify:track:3o7zZKEZ2o7GM7BZj9M7rU",
+      "name": "Late Night Girls",
+      "artists": [
+        "Deux Trois"
+      ],
+      "album": "Late Night Girls"
+    },
+    {
+      "uri": "spotify:track:0M7KcWb97X0IAXt6ayWHaA",
+      "name": "Interim #4",
+      "artists": [
+        "Hala"
+      ],
+      "album": "Songs I Heard On AM580"
+    },
+    {
+      "uri": "spotify:track:59WlzGpIOt24j4WFgtKVRV",
+      "name": "Running On Empty",
+      "artists": [
+        "HONKEYFINGER"
+      ],
+      "album": "Invocation Of The Demon Other"
+    },
+    {
+      "uri": "spotify:track:7hTcxFA8YofZPpY711np63",
+      "name": "How Low",
+      "artists": [
+        "The Boxers"
+      ],
+      "album": "The Boxers"
+    },
+    {
+      "uri": "spotify:track:6jssEp2Vg0NAjqEHHGHzeF",
+      "name": "Fascikulasjon 2",
+      "artists": [
+        "adrian cox & 'lys assia'"
+      ],
+      "album": "Drøm Rart, Lille Venn (Utdrag Fra Dagbok 2014 - 2017)"
+    },
+    {
+      "uri": "spotify:track:1o7UBTIKlyeYvN7bFqJJCT",
+      "name": "Drink of Stars",
+      "artists": [
+        "Aranos"
+      ],
+      "album": "Omen of Good Times"
+    },
+    {
+      "uri": "spotify:track:6oA5tBusuHCdATqIIbvnES",
+      "name": "Space Frog",
+      "artists": [
+        "Jens Buchert"
+      ],
+      "album": "Modern Science"
+    },
+    {
+      "uri": "spotify:track:3zzfSynIqroOsFk7Z9gScU",
+      "name": "Sora No Naka - In The Sky",
+      "artists": [
+        "Minamo"
+      ],
+      "album": "Kuroi Kawa ~ Black River"
+    },
+    {
+      "uri": "spotify:track:2L7ksq1dJEGXwoMt0fqcj8",
+      "name": "42",
+      "artists": [
+        "Noto"
+      ],
+      "album": "Infinity"
+    },
+    {
+      "uri": "spotify:track:25FDizXc8qWTeH0aL9O0wV",
+      "name": "Bardo",
+      "artists": [
+        "Ovvoid"
+      ],
+      "album": "Echo, Ache"
+    },
+    {
+      "uri": "spotify:track:648lHDw6waKwD537ahftnQ",
+      "name": "Long Ride Home (Piano Instrumental)",
+      "artists": [
+        "Ryan Louder"
+      ],
+      "album": "Bad Day (Piano Instrumental)"
+    }
+  ]
+}
