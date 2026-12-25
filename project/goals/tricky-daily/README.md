@@ -51,3 +51,7 @@ A passing unit test does not prove a live Spotify operation. A successful API wr
 ## Execution and finish-line contract
 
 The current ownership, compliance hold, bounded deliverables, implementation gates and operational acceptance criteria are maintained in [EXECUTION_CONTRACT.md](EXECUTION_CONTRACT.md). Read it before starting or resuming Daily work. It separates policy assessment, technical reliability diagnosis, future implementation and separately authorized live acceptance.
+
+## Spotify policy survival assessment — 2026-12-25
+
+The current automated Spotify cycle, Spotify-derived feedback observer and durable playlist snapshots remain **clarification required** or blocked under the policy effective 2027-01-07. The discovery capability itself is recoverable: see [Jockey's 2026-12-25 revalidation and alternatives](../spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REVALIDATION_2026-12-25.md). Recommended fallback is a Last.fm-first local planner with independent metadata and manual Spotify UI handoff. This assessment made no runtime, workflow, provider or user-data changes.
