@@ -106,3 +106,12 @@
 - Pinned the `/v1/me/player` → `playback_data/segments.jsonl` → `build_playback_analytics.py` data path and the `MusicLibrary` Spotify-ID acceptance surface. Spotify-derived listening metrics remain blocked by Policy III.13; independent Library identity remains redesignable with strict field-level provenance.
 - General discovery still contains Last.fm `artist.getSimilar`; next design task is local similarity from independently sourced fields only, with synthetic negative tests for Spotify provenance. Spotify Search resolution remains separate and clarification-gated.
 - No user records or Spotify Content were read; no provider calls, workflow dispatches, data changes, runtime changes, deployments or credential operations occurred. Documentation commit: `d7678d9e27c95aaf0f724c7a93bdd0b58c48a0d0`.
+
+
+## 2026-12-25 — Boots official-policy revalidation
+
+- Re-read the live official Spotify Developer Policy and Version 11 Developer Terms.
+- Added a clause-specific supplement to `BOOTS_LIBRARY_SURVIVAL_REPORT.md` (commit `480ec300dc310ad3d01938aa549f0ff6785aaef8`). It distinguishes explicit Terms IV.2.1.4 playlist-data retrieval/indexing language from the unresolved boundary for ordinary API operations, and keeps III.13 playback analytics blocked.
+- No feature status upgraded. Scheduled reference-library collection is identified as a high-risk automated retrieval/indexing pattern; persistent snapshots remain clarification-gated. The weekly local freshness planner remains unaffected only while zero-provider/zero-write.
+- No Spotify Content/user records, provider calls, workflow dispatch/edit, playlist/data/deployment/credential operation or runtime change. No CI/live verification claimed.
+- Next Boots: schema/writer/consumer field-level provenance map, then synthetic-only independent local-similarity prototype.
