@@ -349,3 +349,24 @@ The report is a design assessment, not a containment attestation. Current-main h
 - [Spotify Developer Terms](https://developer.spotify.com/terms) — Version 11, effective 2027-01-07; IV.2.1, IV.2.4, IV.3.1 and V.7–8.
 - [Spotify developer update, 2026-12-08](https://developer.spotify.com/blog/2026-12-08-updates-to-spotify-developers) — effective date, Personal/Business/Partner tiers and Soloist announcement.
 - [December 2026 Web API changes](https://developer.spotify.com/documentation/web-api/references/changes/december-2026) — endpoint/access changes; availability is not policy permission.
+
+
+## Operational evidence checkpoint — 2026-12-25
+
+**Evidence basis:** current public-main commit metadata and changed-path names only. No record contents are used in this assessment.
+
+After the 2026-12-24 source revalidation, the repository's commit history shows three GitHub Actions-authored updates on 2026-12-25:
+
+- `d2906b8ba940e31d4a9f43411914222d85226317` — “Cycle Tricky Daily playlist state”; changed paths include Daily audit/state and feedback surfaces.
+- `8a0162afa2128bde5592bff8862273304c6b2d67` — “Refresh Spotify reference library and removal feedback”; changed paths include Spotify-linked Library and reference-library surfaces.
+- `be801bd7cf3dd0fe88531373c2cadd5361ab9d66` — “Refresh Tricky Daily snapshot and removal feedback”; changed paths include Spotify playlist/reference state surfaces.
+
+This confirms that automated repository updates to the already-identified Spotify-dependent persistence areas continued on 2026-12-25. It does not classify every field as Spotify Personal Data, prove the precise collection mechanism for every field, or resolve the scope of Policy III.14 / Terms IV.3.1. The finding raises the urgency of operational reconciliation; it does not itself change the feature statuses.
+
+### Review consequence
+
+The report remains an assessment and design artifact, not evidence of operational containment. Before the 2027-01-07 effective date, the owner/coordinator must explicitly reconcile scheduled collection and persistent writes with the current Policy/Terms and separately decide any operational containment. This reporting update does not authorize workflow disabling, schedule changes, provider operations, playlist changes, data migration/deletion, repository visibility changes, deployment or credential changes.
+
+The issue #219 coordination thread records the same evidence and the outstanding coordination boundary: https://github.com/TrickySturluson/spotify-helper-information-tracker/issues/219#issuecomment-8068938957.
+
+**Source recheck:** Spotify Developer Policy (effective 2027-01-07), Developer Terms (last updated 2026-12-08), and the 2026-12-08 developer announcement. No feature status is upgraded or downgraded by this metadata-only checkpoint.
