@@ -154,3 +154,10 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Key finding:** Discovery planning can survive; unattended Spotify search/write, Spotify-derived likes/playback learning, and persistent playlist snapshots are not cleared by current policy. Spotify API operation boundaries remain subject to written clarification.
 - **Evidence:** [Jockey revalidation](goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REVALIDATION_2026-12-25.md). Commit `a8b47082c6a62c44d6add14a08403593f6508779`.
 - **Not claimed:** Spotify approval, compliant runtime, workflow changes, data migration/deletion, or live provider verification.
+
+
+## 2026-12-25 — Boots Library policy revalidation
+
+- **Documentation shipped:** Boots appended a current-source clause review to `BOOTS_LIBRARY_SURVIVAL_REPORT.md` (commit `480ec300dc310ad3d01938aa549f0ff6785aaef8`). Terms IV.2.1.4 expressly includes tools retrieving/duplicating/indexing Spotify Content such as playlist data; the scheduled reference collector is a high-risk automated retrieval/indexing pattern. III.13 remains the explicit blocker for Spotify-derived playback analytics.
+- **Status:** no feature status upgraded; no provider calls, workflow changes, playlist operations, data migration/deletion, deployment, credential operation or runtime change. No CI/live verification claimed.
+- **Next:** Boots owns schema/writer/consumer provenance mapping and synthetic-only independent similarity prototype.
