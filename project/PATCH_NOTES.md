@@ -146,3 +146,11 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Shipped / documentation:** expanded `BOOTS_LIBRARY_SURVIVAL_REPORT.md` with current-main source and workflow evidence. The daily reference-library workflow is an automated collector that persists Spotify Content; the weekly freshness workflow is a separate local-only, read-only report. Playback sampling flows from `/v1/me/player` to `playback_data/segments.jsonl` and then derived track/artist/day/month analytics. The canonical Library accepts Spotify identifiers in addition to independent identity keys. General discovery still contains Last.fm `artist.getSimilar`.
 - **Next:** field-level provenance map and synthetic-only independent local-similarity design/tests. Spotify catalogue search and snapshot retention remain clarification-gated.
 - **Verification boundary:** docs-only publication at `d7678d9e27c95aaf0f724c7a93bdd0b58c48a0d0`; no provider calls, user-record reads, workflow dispatches, data/runtime changes, deployments or live verification.
+
+
+## 2026-12-25 — Tricky Daily compliance revalidation published
+
+- **Shipped / documentation:** Jockey published a refreshed Daily survival assessment and two practical no-paid-service replacements: Last.fm-first local planning with manual Spotify UI handoff, and MusicBrainz-core planning with optional separately sourced ListenBrainz history.
+- **Key finding:** Discovery planning can survive; unattended Spotify search/write, Spotify-derived likes/playback learning, and persistent playlist snapshots are not cleared by current policy. Spotify API operation boundaries remain subject to written clarification.
+- **Evidence:** [Jockey revalidation](goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REVALIDATION_2026-12-25.md). Commit `a8b47082c6a62c44d6add14a08403593f6508779`.
+- **Not claimed:** Spotify approval, compliant runtime, workflow changes, data migration/deletion, or live provider verification.
