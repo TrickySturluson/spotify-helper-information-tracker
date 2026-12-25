@@ -131,3 +131,11 @@ The live-cycle trigger `.github/test-triggers/tricky-daily-live-cycle.json` is n
 
 ## Related records
 [README](README.md) · [ACTIONS](ACTIONS.md) · [Playlist Intelligence umbrella roadmap](../playlist-intelligence/ROADMAP.md) · [Daily cycle guide](../../../docs/TRICKY_DAILY_CYCLE.md) · [Daily backlog](../../../docs/TRICKY_DAILY_TODO.md)
+
+## 2026-12-25 — Policy revalidation and survival design
+
+- Published [Jockey's updated Daily policy revalidation](../spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REVALIDATION_2026-12-25.md), mapping current source/workflow paths, endpoints, persistence, downstream dependencies and user-visible behaviors against Spotify Policy III.3, III.9, III.11, III.13, III.14 and Terms IV.3.1/V.7–8.
+- Recommended survival route: Last.fm-first local planner + user-mediated Spotify UI; MusicBrainz core metadata with optional ListenBrainz is a second no-paid-service architecture. Both avoid Spotify data ingestion and API calls in the planner.
+- Spotify API playlist operations, scheduled assistant-like behavior and temporary retention boundaries remain clarification-required. Spotify-derived playback analytics and durable liked-state recommendation learning have no realistic compliant route currently known.
+- **Phase boundary preserved:** no provider calls, playlist writes, workflow dispatch/disablement, runtime changes, data migration/deletion, deployment or credential action.
+- Next: audit Daily's input-field provenance and build a synthetic-only independent planner prototype after checking shared-contract impact. Buddy owns consolidation and issue #219 integration.
