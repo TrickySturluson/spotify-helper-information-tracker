@@ -531,4 +531,10 @@ Buddy revalidated official Spotify Policy/Terms and appended the dated delta to 
 Boots appended a current-main source map to `project/goals/spotify-policy-compliance/BOOTS_LIBRARY_SURVIVAL_REPORT.md` (commit `d7678d9e27c95aaf0f724c7a93bdd0b58c48a0d0`). New exact evidence distinguishes the daily automated reference-library collector/persistence pipeline from the weekly local-only freshness review; traces `/v1/me/player` through playback segments into derived analytics; identifies Spotify-ID acceptance in `MusicLibrary`; and confirms the general-discovery `artist.getSimilar` dependency remains. No user records, provider operations, workflow dispatches, runtime/data changes or deployments occurred.
 
 **Boots next:** build a schema/writer/consumer field-level provenance map without opening stored records, then design synthetic-only tests for an independent local similarity graph. Keep Spotify catalogue search, playlist snapshots and retention clarification-gated.
-undefined
+
+
+# Jockey handoff — 2026-12-25
+
+Daily's updated policy survival assessment is committed at [JOCKEY_TRICKY_DAILY_REVALIDATION_2026-12-25.md](goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REVALIDATION_2026-12-25.md), commit `a8b47082c6a62c44d6add14a08403593f6508779`. It maps current Daily workflows/endpoints/persistence and documents two no-paid-service alternatives. No runtime/provider/playlist/data operations occurred.
+
+**Next Jockey task:** inspect Daily candidate/profile schemas and code for field-level provenance using source/schema only; design a synthetic-only local planner prototype that rejects Spotify-origin inputs. Before implementation, assess whether the candidate schema or scoring modules are shared; if so, stop and request owner approval. Buddy owns consolidated compliance report and issue #219 integration.
