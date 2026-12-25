@@ -75,3 +75,10 @@ Boots appended a dated revalidation checkpoint to [BOOTS_LIBRARY_SURVIVAL_REPORT
 ## 2026-12-24 — Buddy source revalidation
 
 Buddy appended a current-source addendum to [FEATURE_SURVIVAL_REPORT.md](FEATURE_SURVIVAL_REPORT.md), commit `e5a107713e2f3c7ff1aee30d548dedf315017695`. It rechecks the Jan 7, 2027 effective date, Terms IV.2.4 AI restrictions, IV.3.1 and V.7–8 lifecycle controls, and clarifies that Personal-tier endpoint availability and Spotify Soloist do not remove the policy blockers. No feature status changed. Next: keep the written Spotify questions visible and reconcile operational schedules/retention before the effective date; do not take over Jockey or Boots implementation lanes.
+
+
+## 2026-12-25 — Boots policy revalidation
+
+Boots re-read the current official Policy and Version 11 Terms and appended a clause-specific supplement to [the Library survival report](BOOTS_LIBRARY_SURVIVAL_REPORT.md), commit `480ec300dc310ad3d01938aa549f0ff6785aaef8`. Terms IV.2.1.4 explicitly names tools used to retrieve, duplicate or index Spotify Content including playlist data; application to the scheduled reference-library collector is a high-risk interpretation, not a Spotify-specific determination. III.13 remains the explicit blocker for Spotify-derived listening metrics. No status was upgraded and no operational/data changes were made.
+
+**Next Boots tasks:** finish the schema/writer/consumer provenance map without opening stored records; then prototype local artist similarity from allowlisted independent-source fields with synthetic negative tests. Keep Spotify search/resolution and snapshot retention clarification-gated.
