@@ -327,3 +327,33 @@ The 2026-12-21 mainline retention-risk checkpoint and 2026-12-22 issue activity 
 1. Finish a field-level provenance matrix from schema definitions and writer call sites only, explicitly identifying mixed rows and every consumer without opening stored records.
 2. Design and test (synthetic fixtures only) a local similar-artist replacement with a hard source allowlist that rejects Spotify-derived fields/IDs at ingestion.
 3. Keep Spotify Search/catalogue resolution and snapshot retention as clarification-gated; do not perform provider calls or data operations.
+
+
+## Official policy revalidation — 2026-12-25
+
+**Scope:** Re-read the live official Policy and Version 11 Developer Terms on 2026-12-25. This is a source-text delta check, not a legal opinion or Spotify approval. No Spotify Content, user records, playlist contents, listening history, snapshots or generated Library data were opened.
+
+### Exact clauses that sharpen the Library risk assessment
+
+- **Policy III.13 (explicit):** the current policy still prohibits analysing Spotify Content or the Spotify Service for any purpose, expressly including derived listenership metrics, functionality, usage statistics and user profiles. This continues to support **NO REALISTIC ROUTE CURRENTLY KNOWN** for the Spotify playback tracker and its derived track/artist/day/month listening-time analytics. Local execution, private use and one-off invocation do not change the source or analytic purpose.
+- **Policy III.14 (explicit automated-means / AI prohibition):** unchanged wording prohibits automated means to view, access or collect information and AI ingestion. The exact boundary between ordinary necessary documented API operation and automated collection remains an interpretive question; do not treat successful API access as permission.
+- **Terms IV.2.1.4 (explicit text; application to the collector is an interpretation):** the current Terms expressly include using a robot, spider, site search/retrieval application or other tool to retrieve, duplicate or index any portion of the Spotify Service or Spotify Content, specifically including playlist data. This is more specific than a generic scraping concern. The scheduled reference-library collector's account enumeration, playlist/item retrieval and durable catalogue/snapshot writes are therefore a high-risk automated retrieval/indexing pattern. The report retains **CLARIFICATION REQUIRED** for the user-visible own-playlist transfer/rollback capability, but the current scheduled broad collector must not be described as presumptively permitted merely because it uses documented endpoints or does not mutate Spotify playlists.
+- **Terms IV.3.1–IV.3.2 (explicit):** persistent copies, storage, aggregation, compilations and databases of Spotify Content remain generally prohibited except as otherwise provided; temporary storage must be essential to immediate SDA operation and promptly deleted. Local caching is separately narrow. This continues to block any assumption that dated snapshots, reference catalogues or playability histories may be kept indefinitely.
+- **Terms V.7–V.8 (explicit for Spotify Personal Data):** process Personal Data only as necessary and consistent with permissions; provide disconnect and delete/no longer request or process it within five days after disconnection or a stop-processing instruction. This is a separate lifecycle from IV.3.1; do not assume every Spotify Content field is Personal Data or that the five-day rule grants a five-day general content cache.
+- **Terms IV.2.4 (explicit AI boundary):** only Documentation, Sample Materials and APIs may be supplied to an AI-assisted development tool solely to develop the SDA, subject to immediate-session/no-training/no-further-disclosure controls. Other Spotify Content is excluded. This report's source/schema-only and synthetic-fixture boundary remains mandatory.
+
+### Status and design consequence
+
+No feature status is upgraded. The reference-library collector and persistent snapshots remain **CLARIFICATION REQUIRED** as user-facing capabilities, but their current scheduled collection/indexing implementation has a materially stronger adverse textual basis under Terms IV.2.1.4 and Policy III.14 than the original report's short summary conveyed. Spotify-derived playback analytics remain **NO REALISTIC ROUTE CURRENTLY KNOWN** under III.13. The local-only weekly freshness planner remains **UNAFFECTED** only while it continues to use local structural metadata and make zero provider requests/writes. Independent Last.fm analytics and independent-source Library identity remain viable only with provenance kept separate through joins and candidate resolution.
+
+### Workaround checkpoint
+
+The strongest no-paid replacement remains: Last.fm-only historical listening analysis; independent MusicBrainz identity/metadata; local similarity over independently sourced artist tags/relationships; user-authored preferences; and a manual Spotify UI handoff for catalogue search and playlist edits pending clarification. A Spotify export, user-triggered call, local-only process or short-lived in-memory result is not treated as an exemption. For any proposed minimal transaction buffer, obtain written confirmation of allowed fields and deletion timing before implementation.
+
+### Next Boots work
+
+1. Complete the schema/writer/consumer provenance matrix using source and schema definitions only; identify mixed records without reading stored records.
+2. Build a synthetic-only local-similarity prototype whose input contract accepts only allowlisted independent-source fields and rejects Spotify IDs/metadata.
+3. Keep the reference collector, snapshot retention and Spotify resolution questions visible to Buddy/owner; no operational containment is performed by this documentation checkpoint.
+
+**Actions not performed:** no provider calls/writes, workflow dispatch/edit/disable, playlist operation, data migration/deletion, deployment, credential operation or runtime change. No CI or live verification is claimed.
