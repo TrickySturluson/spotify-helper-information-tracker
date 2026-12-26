@@ -375,3 +375,11 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - Revalidated Spotify's current policy/terms and 2027-01-07 effective date. Recorded staff-moderator guidance that III.3 applies to the assistant itself, not merely voice/gesture control; this is not SHIT-specific approval.
 - Published [JOCKEY_TRICKY_DAILY_REVALIDATION_2026-12-25.md](../spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REVALIDATION_2026-12-25.md), including behavior status matrix, exact workflow/source/endpoint map, two free replacement architectures, rejected shortcuts, implementation effort, tests and five precise clarification questions.
 - No provider calls, workflow dispatch, playlist changes, runtime edits, data migration/deletion, deployment or credential operations. Report is committed documentation only.
+
+
+## 2026-12-26 — Field-level provenance audit
+
+- Published [Jockey's Daily field-provenance audit](../spotify-policy-compliance/JOCKEY_TRICKY_DAILY_PROVENANCE_AUDIT_2026-12-26.md).
+- Confirmed by source inspection: `spotify_daily_playlist.py` consumes `plays`/`last_scrobble` without per-field provenance validation; `discovery_ingestion.py` persists Spotify IDs/URIs and catalogue metadata; Daily feedback and recommendation-memory schemas include distinct but mixed-origin evidence.
+- No Spotify-derived records were opened. No provider calls, tests, runtime edits, workflow changes, playlist writes, migrations or deletions were performed.
+- Next: design and test a synthetic-only independent provenance contract; verify external metadata terms before implementation.
