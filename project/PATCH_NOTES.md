@@ -161,3 +161,10 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Documentation shipped:** Boots appended a current-source clause review to `BOOTS_LIBRARY_SURVIVAL_REPORT.md` (commit `480ec300dc310ad3d01938aa549f0ff6785aaef8`). Terms IV.2.1.4 expressly includes tools retrieving/duplicating/indexing Spotify Content such as playlist data; the scheduled reference collector is a high-risk automated retrieval/indexing pattern. III.13 remains the explicit blocker for Spotify-derived playback analytics.
 - **Status:** no feature status upgraded; no provider calls, workflow changes, playlist operations, data migration/deletion, deployment, credential operation or runtime change. No CI/live verification claimed.
 - **Next:** Boots owns schema/writer/consumer provenance mapping and synthetic-only independent similarity prototype.
+
+
+## 2026-12-26 — Daily provenance audit
+
+- **Shipped / documentation:** Jockey published a field-level audit identifying the provenance-blind Daily feature input contract, persistent Spotify-origin catalogue fields in shared candidate ingestion, and mixed-source feedback/memory schemas. See [Jockey Daily provenance audit](goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_PROVENANCE_AUDIT_2026-12-26.md).
+- **Not changed:** no runtime code, workflow, playlist, credentials, provider operations or user data. No tests run for this documentation-only artifact.
+- **Next:** synthetic-only independent provenance validator/planner design; existing Spotify-origin records remain untouched pending the retention review.
