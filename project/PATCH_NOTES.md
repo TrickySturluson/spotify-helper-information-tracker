@@ -158,7 +158,7 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 
 ## 2026-12-25 — Boots Library policy revalidation
 
-- **Documentation shipped:** Boots appended a current-source clause review to `BOOTS_LIBRARY_SURVIVAL_REPORT.md` (commit `480ec300dc310ad3d01938aa549f0ff6785aaef8`). Terms IV.2.1.4 expressly includes tools retrieving/duplicating/indexing Spotify Content such as playlist data; the scheduled reference collector is a high-risk automated retrieval/indexing pattern. III.13 remains the explicit blocker for Spotify-derived playback analytics.
+- **Documentation shipped:** Boots appended a current-source clause review to `BOOTS_LIBRARY_SURVIVAL_REPORT.md` (commit `480ec300dc310ad3d01938aa549f0ff6785aaef8`). Terms IV.2.4.1 expressly includes tools retrieving/duplicating/indexing Spotify Content such as playlist data; the scheduled reference collector is a high-risk automated retrieval/indexing pattern. III.13 remains the explicit blocker for Spotify-derived playback analytics.
 - **Status:** no feature status upgraded; no provider calls, workflow changes, playlist operations, data migration/deletion, deployment, credential operation or runtime change. No CI/live verification claimed.
 - **Next:** Boots owns schema/writer/consumer provenance mapping and synthetic-only independent similarity prototype.
 
@@ -172,6 +172,6 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 
 - **Shipped / documentation:** published [Boots field-level provenance map](goals/spotify-policy-compliance/BOOTS_LIBRARY_PROVENANCE_MAP_2026-12-26.md), commit `600a7a21167963dd6aaa84d30e0555a132ade795`.
 - **New evidence:** mapped reference playlist/item fields and playability observations from collector writers into persistent paths and MusicLibrary; identified Spotify-ID aliases in canonical identity; traced local playback sampling to derived track/artist/day/month analytics and found additional downstream feedback/memory consumers. Kept the weekly local-only freshness planner distinct.
-- **Assessment:** Spotify playback-derived analytics remain **NO REALISTIC ROUTE CURRENTLY KNOWN** under Policy III.13. Playlist snapshots/playability retention remain **CLARIFICATION REQUIRED** under Terms IV.2.1.4/IV.3.1 and Policy III.14/III.9. Independent Library identity and local similarity remain recoverable only with field-level provenance isolation.
+- **Assessment:** Spotify playback-derived analytics remain **NO REALISTIC ROUTE CURRENTLY KNOWN** under Policy III.13. Playlist snapshots/playability retention remain **CLARIFICATION REQUIRED** under Terms IV.2.4.1/IV.3.1 and Policy III.14/III.9. Independent Library identity and local similarity remain recoverable only with field-level provenance isolation.
 - **Not changed:** no user records or Spotify Content opened; no provider calls, workflow dispatch/edit, playlist changes, runtime code, data migration/deletion, deployments or credentials. No tests, CI, or live verification claimed.
 - **Next:** isolated synthetic-only local similarity scorer; integration into shared discovery/Library remains owner-approval-gated.
