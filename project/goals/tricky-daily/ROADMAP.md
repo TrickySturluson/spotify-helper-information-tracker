@@ -139,3 +139,8 @@ The live-cycle trigger `.github/test-triggers/tricky-daily-live-cycle.json` is n
 - Spotify API playlist operations, scheduled assistant-like behavior and temporary retention boundaries remain clarification-required. Spotify-derived playback analytics and durable liked-state recommendation learning have no realistic compliant route currently known.
 - **Phase boundary preserved:** no provider calls, playlist writes, workflow dispatch/disablement, runtime changes, data migration/deletion, deployment or credential action.
 - Next: audit Daily's input-field provenance and build a synthetic-only independent planner prototype after checking shared-contract impact. Buddy owns consolidation and issue #219 integration.
+
+
+## Compliance provenance checkpoint — 2026-12-26
+
+Jockey's [field-level provenance audit](../spotify-policy-compliance/JOCKEY_TRICKY_DAILY_PROVENANCE_AUDIT_2026-12-26.md) identifies a missing source-validation boundary in `spotify_daily_playlist.py`, durable Spotify catalogue fields in shared discovery ingestion, and mixed-origin Daily feedback/memory schemas. Next: synthetic-only validator/planner contract. No production wiring, workflow, playlist or data changes are authorized in this report phase.
