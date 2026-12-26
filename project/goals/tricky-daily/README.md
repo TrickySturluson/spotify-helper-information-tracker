@@ -55,3 +55,8 @@ The current ownership, compliance hold, bounded deliverables, implementation gat
 ## Spotify policy survival assessment — 2026-12-25
 
 The current automated Spotify cycle, Spotify-derived feedback observer and durable playlist snapshots remain **clarification required** or blocked under the policy effective 2027-01-07. The discovery capability itself is recoverable: see [Jockey's 2026-12-25 revalidation and alternatives](../spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REVALIDATION_2026-12-25.md). Recommended fallback is a Last.fm-first local planner with independent metadata and manual Spotify UI handoff. This assessment made no runtime, workflow, provider or user-data changes.
+
+
+## Field-level provenance audit — 2026-12-26
+
+Jockey's [field-provenance audit](../spotify-policy-compliance/JOCKEY_TRICKY_DAILY_PROVENANCE_AUDIT_2026-12-26.md) found that the current local curator input does not validate per-field provenance, shared candidate ingestion durably stores Spotify-origin catalogue identifiers/metadata, and the feedback/memory schemas mix independent Last.fm with Spotify-origin observations. This is a source/schema finding only; no user records were opened and no runtime or data was changed.
