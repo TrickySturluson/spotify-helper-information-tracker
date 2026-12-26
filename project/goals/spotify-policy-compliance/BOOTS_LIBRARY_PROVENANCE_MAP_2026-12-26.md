@@ -1,0 +1,71 @@
+# Boots — Library / Playback Field-Level Provenance Map
+
+**Prepared:** 2026-12-26  
+**Verified main at start:** `90084321564172c7bb5d0d77fa233dba713fa632`  
+**Scope:** source, schema, workflow and consumer inspection only. No generated records, Spotify Content, playlist contents, snapshots, playback rows, credentials or provider responses were opened. No provider calls, workflow dispatches, data operations or runtime changes.
+
+This is a source-level data-flow map, not a claim that existing stored records are safe to retain. Field names below describe code contracts and writer behavior only.
+
+## 1. End-to-end field lineage
+
+| Feature / status | Source and input | Spotify-derived field family | Persistence / downstream use | Policy basis and disposition |
+|---|---|---|---|---|
+| Reference playlist catalogue and snapshots — **CLARIFICATION REQUIRED** | `scripts/spotify/spotify_reference_library.py`; account playlist enumeration and playlist-item pages via the Spotify playlist manager. | Playlist ID/name/owner/snapshot ID; item position, added-at/added-by, item type, track ID/URI/name, artist names/IDs, album name/ID, duration; market/playability values and checked-at context. | `assistant_data/spotify/playlists.json`, per-playlist JSON, `history/<playlist-id>/*.json`, reference index/catalogue/health files. The workflow commits Spotify and Music Library output. | Terms IV.2.1.4 expressly mentions tools retrieving/duplicating/indexing playlist data; IV.3.1 limits persistent Spotify Content databases; Policy III.14 addresses automated collection. Whether III.9's own-playlist metadata transfer exception permits a narrowly scoped user-directed export/operation is unresolved. Recurring account-wide indexing is high risk, not presumed permitted. |
+| Playability observation — **CLARIFICATION REQUIRED** | `playability_observation()` and `refresh_playability_from_spotify()` in the reference collector; playlist item responses and track availability attributes. | Requested/returned Spotify track ID; linked-from URI/ID; `is_playable`; restriction reason; market; market context; checked-at; playlist/snapshot reference; provider and source labels. | Passed to `MusicLibrary.add_spotify_playability_observation()`; merged into song evidence and persisted by `scripts/music/music_library.py`. Later read by Library health, freshness and resolution consumers. | Terms II definition makes Spotify-supplied metadata/content Spotify Content; IV.3.1/3.2 constrain persistent storage/cache; III.14 makes repeated automated collection risky. A one-off current answer is not assumed exempt. Keep clarification-gated; do not persist/refresh by inference. |
+| Canonical Library identity — **RECOVERABLE BY REDESIGN** | `scripts/music/music_library.py`; ingestion and alias/index logic. | `spotify_id`, `spotify_track_id`, Spotify URI aliases, Spotify artist/album IDs, and Spotify playability evidence can enter otherwise canonical song rows. | `assistant_data/music/library/**` entity records and `library_index.json`; identity lookup can resolve by Spotify ID, MusicBrainz recording MBID, ISRC, or source-track ID. Consumers include health/confidence/freshness, discovery ingestion, playlist-fit and other music analytics. | A canonical row is mixed-source if any retained field originated from Spotify. A MusicBrainz key does not cleanse Spotify-sourced fields. Preserve the independent entity model, but redesign field/alias boundaries so only independently sourced identity and metadata enter the independent canonical core. Spotify aliases/evidence remain segregated pending written interpretation and retention decisions. |
+| Playback sampler — **NO REALISTIC ROUTE CURRENTLY KNOWN** for Spotify-derived metrics | `scripts/spotify/spotify_playback_tracker.py`; polls `GET /v1/me/player` with `user-read-playback-state`. | Current item ID/URI, track/artist/album identity and names, progress position, duration, observation timestamps and derived forward progress. | Appends `playback_data/segments.jsonl`; token cache is separate and sensitive. | Policy III.13 expressly prohibits analysing Spotify Content/Service to create derived listenership metrics, functionality, usage statistics or user profiles. Local sampling and local storage do not change source or analytical purpose. Preserve the *need* for measured duration only if independently measured from a non-Spotify source under its own terms; do not call Last.fm scrobbles exact duration. |
+| Playback analytics — **NO REALISTIC ROUTE CURRENTLY KNOWN** for Spotify-derived metrics | `scripts/analytics/build_playback_analytics.py`; reads segment JSONL. | Track/artist identifiers and names, played milliseconds, date/time buckets, measurement/source labels. | Writes overview, artist, track, monthly, daily and manifest summaries under `assistant_data/playback/`; consumed by listening analytics and recommendation/feedback paths. | Direct downstream analysis of the sampler; Policy III.13 is explicit. Local-only aggregation is still Spotify analysis. A Last.fm-only listening report is a separate capability and must never claim Spotify measurement fidelity. |
+| General similar-artist discovery — **RECOVERABLE BY REDESIGN** | `scripts/spotify/spotify_discovery.py::_lastfm_similar`; Last.fm `artist.getSimilar` plus local profile consumers. | Last.fm response similarity artist names/IDs/weights are Last.fm-origin, not Spotify Content. A separate Spotify search/resolution path may subsequently return Spotify IDs/URIs/names. | Candidate graph feeds discovery/ranking; any later resolver output must not be written back into independent taste/profile fields. | Last.fm API availability is a separate provider constraint: the free-method list after 2026-12-01 excludes `artist.getSimilar`. Spotify policy is not the reason this Last.fm call is blocked. Replace with local similarity over independently sourced tags/genres/relationships; isolate any Spotify search resolution as a separate clarification-gated step. |
+| Weekly Library freshness planner — **UNAFFECTED** while unchanged | `.github/workflows/library-freshness-review.yml`; local structural health, confidence, maintenance preview and freshness planning. | None required by the documented planner; no Spotify endpoint request is part of this workflow. | Read-only reports as 30-day Actions artifacts; explicit assertions include preview mode, no changes, zero provider requests and zero playlist writes. | Keep the zero-provider/zero-write contract. Any later addition of Spotify refresh or persisted Spotify observations changes this assessment and needs a new review. |
+
+## 2. Writer-to-consumer joins that need special care
+
+1. **Collector → MusicLibrary:** the reference collector converts playlist items to canonical-looking song rows and separately sends playability observations to `MusicLibrary`. These are two paths from the same Spotify response. Do not classify the song row as independent merely because its key resolves to a MusicBrainz ID.
+2. **MusicLibrary aliases:** `spotify_ids` is a dedicated index alongside recording MBIDs, ISRCs and source-track IDs. Alias type and field provenance must remain explicit; the presence of independent aliases on the same entity does not make a Spotify alias independently sourced.
+3. **Playback → analytics → feedback:** the playback segment writer is consumed by `build_playback_analytics.py`; search evidence also identifies `scripts/spotify/spotify_daily_feedback.py::observe_playback_segments()` and `scripts/spotify/daily_recommendation_memory.py` as further downstream consumers. Those consumers are in Jockey's Daily lane; this map records the dependency only and does not take ownership or change their files.
+4. **Discovery → Spotify resolver:** Last.fm/local discovery candidates and Spotify-resolved catalogue objects are distinct provenance stages. A candidate must not become an independent taste profile or canonical independent metadata row merely because a later Spotify lookup found it.
+5. **Workflow distinction:** `.github/workflows/spotify-reference-library.yml` runs the collector and repository persistence path. `.github/workflows/library-freshness-review.yml` is a separate local-only preview. The collector's “read-only” means it does not mutate Spotify playlists; it still writes repository snapshots/catalogue/library observations.
+
+## 3. Provenance contract proposed for the independent core
+
+For a future implementation, every field entering independent canonical records should carry or inherit a verifiable source class. Minimum contract:
+
+- `source_provider`: allowlisted independent provider or `user_authored` / `local_computation`.
+- `source_record_id`: identifier native to that provider; never a Spotify ID used as an indirect lookup key.
+- `observed_at`: acquisition time for that provider's field.
+- `license_or_terms_ref`: provider terms/licence identifier or documentation URL recorded by the adapter.
+- `field_path`: exact field provenance, not only row-level `source`.
+- `derivation_inputs`: source field references for calculated values.
+- `confidence`: explicit uncertainty; no implicit promotion of provider alias to canonical identity.
+
+Reject at the independent-core boundary any field with Spotify provider/source labels, Spotify URI/ID syntax, Spotify endpoint provenance, or a derivation chain containing Spotify-origin input. This is a design requirement, not yet an implemented validator. Avoid false claims that string-pattern rejection alone proves independence; provenance must be established at the writer/adapter boundary.
+
+## 4. Alternatives and fidelity
+
+| Candidate | Preserves | Loses / limitation | Cost and privacy |
+|---|---|---|---|
+| Last.fm scrobbles kept as Last.fm history | Historical play counts, artist/track trends, familiarity and user-specific listening patterns present in that source. | Not exact playback duration, Spotify saved state, playlist membership, market availability or proof of a Spotify play. | No paid API needed for existing scrobble data; API method limits/terms still apply. Keep account history private and source-labelled. |
+| MusicBrainz + independently sourced tags/relationships | Recording/release/artist identity, credits/relationships and independent enrichment where fields are available. | Does not provide Spotify catalogue availability or guarantee a complete genre graph. | Public/free service with rate limits and attribution/usage guidance; local cached fields still need MusicBrainz provenance and refresh policy. |
+| Local similarity over independent profiles | Similar-artist ranking, candidate diversity and explainable feature weights. | Quality bounded by completeness and consistency of independent tags/relationships. | No per-query service cost; local compute. Must reject Spotify-derived inputs, including hidden aliases. |
+| User-authored preferences and manual Spotify UI handoff | User intent, exclusions, playlist sequencing plan and final human-controlled execution. | No automated matching, playability check, snapshot rollback or unattended mutation. | No paid service; user retains control. User-provided Spotify exports are not presumed exempt from Spotify restrictions. |
+| Spotify ephemeral/manual API response | Potentially current catalogue/market facts. | No established exemption from III.13/III.14/IV.3.1; no permission inferred from being one-off, local or user-triggered. | Do not implement without written Spotify clarification specifying fields, trigger, purpose, cache and deletion timing. |
+
+## 5. Synthetic-only acceptance tests for a future independent adapter
+
+- Accept MusicBrainz-native IDs, independently sourced ISRCs, Last.fm-native scrobble observations (only in a separate history domain), and explicit user-authored preference records.
+- Reject synthetic rows with `spotify_id`, `spotify_track_id`, `spotify_uri`, Spotify provider labels, Spotify endpoint provenance, playability fields, or Spotify-derived progress/metrics.
+- Reject a mixed derivation where a supposedly independent field's `derivation_inputs` contains a Spotify-origin field.
+- Verify Last.fm plays are never converted into Spotify plays or exact played milliseconds.
+- Verify Spotify catalogue resolver output cannot be persisted into independent taste/profile tables.
+- Verify the freshness planner makes zero provider requests and zero writes.
+- Verify playback analytics clearly identifies source and refuses Spotify-derived input if a future compliant independent analytics module is added.
+
+No tests were run for this documentation-only artifact. These are acceptance criteria for a later isolated implementation.
+
+## 6. Open questions and next decision
+
+1. **Spotify clarification:** Does Policy III.9's allowance for transferring metadata of a user's own playlists to another service permit a single-user Personal-tier SDA to retrieve and temporarily process only the user's own playlist metadata for an explicitly requested operation? Which exact fields, duration, cache, rollback buffer and deletion timing are allowed under Terms IV.3.1 and Policy III.14?
+2. **Spotify clarification:** Is an explicitly user-triggered, non-persistent current-playability lookup via documented Web API permitted under III.14 and IV.3.1, and may the response be displayed only in that immediate session without retaining identifiers or market observations?
+3. **Owner decision remains separate:** public-repository exposure and treatment of existing Spotify-derived persisted records require owner review. This source map does not authorize retention, migration, deletion, repository visibility changes or workflow intervention.
+
+**Next Boots task:** design the local similarity module against a new isolated, allowlisted independent-source input contract using synthetic fixtures only. Before touching shared discovery or canonical Library interfaces, identify the exact shared consumers and stop for owner approval if the change crosses the contained-feature boundary. Do not call Last.fm or Spotify.
