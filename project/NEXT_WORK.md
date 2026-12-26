@@ -542,7 +542,7 @@ Daily's updated policy survival assessment is committed at [JOCKEY_TRICKY_DAILY_
 
 ## 2026-12-25 — Boots Library lane checkpoint
 
-Boots revalidated the official Spotify Policy and Version 11 Terms and updated `project/goals/spotify-policy-compliance/BOOTS_LIBRARY_SURVIVAL_REPORT.md` (commit `480ec300dc310ad3d01938aa549f0ff6785aaef8`). Terms IV.2.1.4 explicitly names tools retrieving/duplicating/indexing Spotify Content, including playlist data; the scheduled reference-library collector is a high-risk automated retrieval/indexing pattern. Policy III.13 remains the explicit blocker for Spotify-derived playback analytics. No status upgraded and no runtime, workflow, provider, playlist, data, deployment or credential operation occurred.
+Boots revalidated the official Spotify Policy and Version 11 Terms and updated `project/goals/spotify-policy-compliance/BOOTS_LIBRARY_SURVIVAL_REPORT.md` (commit `480ec300dc310ad3d01938aa549f0ff6785aaef8`). Terms IV.2.4.1 explicitly names tools retrieving/duplicating/indexing Spotify Content, including playlist data; the scheduled reference-library collector is a high-risk automated retrieval/indexing pattern. Policy III.13 remains the explicit blocker for Spotify-derived playback analytics. No status upgraded and no runtime, workflow, provider, playlist, data, deployment or credential operation occurred.
 
 **Boots next:** (1) complete field-level provenance mapping from schemas, writer call sites and consumers only; (2) implement/test a synthetic-only local artist-similarity prototype with an independent-source allowlist and rejection tests for Spotify provenance. Continue to avoid Jockey's Daily and Buddy's policy-consolidation ownership.
 
