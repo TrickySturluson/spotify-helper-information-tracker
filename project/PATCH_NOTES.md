@@ -168,3 +168,10 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Shipped / documentation:** Jockey published a field-level audit identifying the provenance-blind Daily feature input contract, persistent Spotify-origin catalogue fields in shared candidate ingestion, and mixed-source feedback/memory schemas. See [Jockey Daily provenance audit](goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_PROVENANCE_AUDIT_2026-12-26.md).
 - **Not changed:** no runtime code, workflow, playlist, credentials, provider operations or user data. No tests run for this documentation-only artifact.
 - **Next:** synthetic-only independent provenance validator/planner design; existing Spotify-origin records remain untouched pending the retention review.
+## 2026-12-26 — Boots Library provenance map
+
+- **Shipped / documentation:** published [Boots field-level provenance map](goals/spotify-policy-compliance/BOOTS_LIBRARY_PROVENANCE_MAP_2026-12-26.md), commit `600a7a21167963dd6aaa84d30e0555a132ade795`.
+- **New evidence:** mapped reference playlist/item fields and playability observations from collector writers into persistent paths and MusicLibrary; identified Spotify-ID aliases in canonical identity; traced local playback sampling to derived track/artist/day/month analytics and found additional downstream feedback/memory consumers. Kept the weekly local-only freshness planner distinct.
+- **Assessment:** Spotify playback-derived analytics remain **NO REALISTIC ROUTE CURRENTLY KNOWN** under Policy III.13. Playlist snapshots/playability retention remain **CLARIFICATION REQUIRED** under Terms IV.2.1.4/IV.3.1 and Policy III.14/III.9. Independent Library identity and local similarity remain recoverable only with field-level provenance isolation.
+- **Not changed:** no user records or Spotify Content opened; no provider calls, workflow dispatch/edit, playlist changes, runtime code, data migration/deletion, deployments or credentials. No tests, CI, or live verification claimed.
+- **Next:** isolated synthetic-only local similarity scorer; integration into shared discovery/Library remains owner-approval-gated.
