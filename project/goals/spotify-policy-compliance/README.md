@@ -46,3 +46,6 @@ Boots' latest Library/playback revalidation is in [BOOTS_LIBRARY_SURVIVAL_REPORT
 ## 2026-12-24 — official-source revalidation
 
 Buddy revalidated Spotify's current Policy, Version 11 Developer Terms and the 2026-12-08 announcement. The integrated report now records the 2027-01-07 effective date, the detailed AI-assisted-development boundary (Terms IV.2.4), separate IV.3.1/V.7–8 retention duties, and why Personal-tier endpoint access or Soloist does not clear SHIT's automation/analytics/archive risks. Existing feature statuses are unchanged. No Spotify-derived records, provider operations, workflow changes or data operations occurred.
+## 2026-12-26 — Boots field-level provenance map
+
+Boots published [the Library/Playback Field-Level Provenance Map](BOOTS_LIBRARY_PROVENANCE_MAP_2026-12-26.md). It traces the reference collector, playability observations, canonical Library aliases, playback sampler/analytics, general Last.fm similarity and the local-only freshness planner using source and workflow definitions only. It records writer/consumer joins, mixed-source risks, a proposed independent-core provenance contract and synthetic-only acceptance criteria. No user records or Spotify Content were opened; no runtime, workflow or data operations occurred.
