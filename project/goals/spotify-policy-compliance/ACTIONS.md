@@ -124,3 +124,12 @@
 - **Design:** recorded a field-level independent-source contract and synthetic-only negative tests. No validator or runtime implementation was added in this report phase.
 - **Next:** isolated local similarity prototype using only independently sourced fields; shared discovery and Library interfaces require owner approval if affected.
 - **Boundary:** no Spotify Content/user records, provider calls, workflow dispatch/edit, playlist operation, data migration/deletion, deployment, credential operation or runtime change. Documentation-only; no tests/CI/live verification claimed.
+
+
+## 2026-12-27 — Boots official-policy revalidation
+
+- Re-opened Spotify's live official Developer Policy and Developer Terms. Confirmed Policy effective date remains 2027-01-07 for existing applications; Terms last updated 2026-12-08.
+- Reconfirmed Policy III.3 agent/assistant prohibition; III.9 narrow own-data/own-playlist-metadata transfer exception; III.13 prohibition on Spotify Content/Service analysis for derived metrics/functionality/user metrics; III.14 automated collection restriction. Terms II definition includes metadata, playlists and user data; III.1.1 personal-use licence is conditional on compliance with Policy; III.1.3 limits access to what is necessary for the sole purpose of operating the SDA.
+- Appended a dated checkpoint to `BOOTS_LIBRARY_SURVIVAL_REPORT.md`: statuses unchanged; clarified that private/local/user-triggered operation is not an automatic exception; retained separate Last.fm, independent-metadata, manual-handoff and ephemeral-operation trade-offs; added synthetic test plan, estimates and four targeted Spotify clarification questions.
+- No Spotify-derived records or user files were opened; no provider calls, workflow/source/runtime changes, data operations, credential changes, deployments or live tests occurred. No compliance certification or Spotify approval is claimed.
+- Evidence: official sources https://developer.spotify.com/policy and https://developer.spotify.com/terms; report commit `db3d165dece31b3b67f4410bd1e93c624285d0ea`.
