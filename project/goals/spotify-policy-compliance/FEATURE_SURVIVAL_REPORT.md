@@ -370,3 +370,39 @@ The report remains an assessment and design artifact, not evidence of operationa
 The issue #219 coordination thread records the same evidence and the outstanding coordination boundary: https://github.com/TrickySturluson/spotify-helper-information-tracker/issues/219#issuecomment-8068938957.
 
 **Source recheck:** Spotify Developer Policy (effective 2027-01-07), Developer Terms (last updated 2026-12-08), and the 2026-12-08 developer announcement. No feature status is upgraded or downgraded by this metadata-only checkpoint.
+
+## Official-source and operational revalidation — 2026-12-27
+
+**Review basis:** fresh reads of Spotify's live Developer Policy, Developer Terms and 2026-12-08 announcement, plus public GitHub commit metadata and the current-main source/schema reports. No Spotify-derived records, playlist contents, listening history, snapshots, cover art, generated data or provider responses were opened. No Spotify/Last.fm calls, workflow dispatches, playlist operations, data changes, deployments or credential operations occurred.
+
+### Current policy confirmation
+
+- The live Policy page still states **effective 2027-01-07**. III.3 prohibits creating an agent or assistant; III.13 prohibits analysis of Spotify Content/Service for derived listenership metrics, functionality, usage statistics or user profiles; III.14 prohibits crawling/scraping or otherwise using automated means to view, access or collect information and prohibits AI ingestion.
+- The live Terms page remains **last updated 2026-12-08**. Its definitions include metadata, playlists and Spotify user data within Spotify Content. Terms IV.2.4.1 expressly addresses tools used to retrieve, duplicate or index Spotify Content, including playlist data; IV.3.1 separately restricts persistent copies/storage/aggregation/databases; IV.4 is the distinct AI-Assisted Development Tools section. Policy I.2 and Terms V.7–8 separately govern personal-data disconnect/stop-processing and deletion lifecycle.
+- Spotify's 2026-12-08 announcement confirms existing apps must comply from 2027-01-07. Personal-tier availability, endpoint availability and Spotify Soloist do not create exceptions to III.3/III.13/III.14 or IV.3.1.
+
+### New metadata-only operational signal
+
+Current main is 893b12682384a7f6c8f0add94cee03ebdd1de6d2 (checked 2026-12-27). The latest commit sequence includes further automation-authored updates:
+
+- 59db43f3c2c933f62a477e06745f0461d7209797 — “Cycle Tricky Daily playlist state” (2026-12-27).
+- cf03e354b0c43b1180570fb0014ad687ca95b110 — “Refresh Spotify reference library and removal feedback” (2026-12-27).
+- 893b12682384a7f6c8f0add94cee03ebdd1de6d2 — “Refresh Tricky Daily snapshot and removal feedback” (2026-12-27).
+
+These are commit titles/metadata only. They establish continuing automated repository updates to the same Spotify-dependent storage surfaces already identified by the lane maps; they do not prove the contents or legal classification of every changed field. This increases urgency for owner-led operational reconciliation before 2027-01-07, but does not change any feature status or authorize disabling workflows, deleting/migrating data, changing playlists, or making provider calls.
+
+### Independent review of new lane artifacts
+
+- Jockey's JOCKEY_TRICKY_DAILY_PROVENANCE_AUDIT_2026-12-26.md confirms the Daily scoring consumer accepts generic plays/last_scrobble without field-level provenance validation and that shared discovery ingestion persists Spotify-origin identifiers/metadata. The proposed source-allowlisted synthetic planner is a genuine separation design, not merely relabeling. Daily's local ranking remains recoverable; Spotify search, liked-state feedback and writes remain clarification-gated; Spotify-derived feedback/analytics do not become independent by joining Last.fm fields.
+- Boots' BOOTS_LIBRARY_PROVENANCE_MAP_2026-12-26.md confirms the collector → snapshot/catalogue and playability-observation paths, Spotify aliases in the mixed MusicLibrary, and /v1/me/player → playback segments → analytics/feedback consumers. It correctly keeps the weekly freshness planner distinct only while it remains zero-provider/zero-write. The independent-source local-similarity prototype is not yet evidence of an integrated replacement.
+- No contradictory new evidence supports upgrading or downgrading the consolidated matrix. The exact written questions remain unresolved; no SHIT-specific Spotify approval has been found.
+
+### Inventory limitation — directory README project
+
+An attempted recursive Git tree read at this main SHA returned truncated: true. The response exposed 27,381 tracked blob entries but is explicitly incomplete; therefore its derived directory/readme counts are not valid inventory totals and are not used as a baseline. No archive path was written or inspected through that truncated result. The universal README task remains open until a non-truncated, complete tracked-tree enumeration (or a complete paginated equivalent) establishes the baseline and archive exclusion reliably. No README completion claim is made here.
+
+### Status and next actions
+
+No feature status is changed by this revalidation. The integrated matrix remains the canonical classification; the 2026-12-26 Jockey and Boots provenance maps are accepted as source-level supplements, subject to continued synthetic-only validation. Priority: owner/coordinator must reconcile the ongoing scheduled Spotify-dependent collection and persistence against the January 7 effective date; Jockey should validate its independent planner contract with synthetic fixtures; Boots should complete the standalone independent similarity prototype without shared-contract integration; Buddy should resume the directory inventory only with a complete tree source.
+
+**Official sources checked 2026-12-27:** https://developer.spotify.com/policy ; https://developer.spotify.com/terms ; https://developer.spotify.com/blog/2026-12-08-updates-to-spotify-developers. This is an engineering/policy assessment, not legal advice, written Spotify approval, a compliance certification or live operational verification.
