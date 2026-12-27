@@ -175,3 +175,10 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Assessment:** Spotify playback-derived analytics remain **NO REALISTIC ROUTE CURRENTLY KNOWN** under Policy III.13. Playlist snapshots/playability retention remain **CLARIFICATION REQUIRED** under Terms IV.2.4.1/IV.3.1 and Policy III.14/III.9. Independent Library identity and local similarity remain recoverable only with field-level provenance isolation.
 - **Not changed:** no user records or Spotify Content opened; no provider calls, workflow dispatch/edit, playlist changes, runtime code, data migration/deletion, deployments or credentials. No tests, CI, or live verification claimed.
 - **Next:** isolated synthetic-only local similarity scorer; integration into shared discovery/Library remains owner-approval-gated.
+
+
+## 2026-12-27 — Boots Spotify policy revalidation
+
+- **Shipped / documentation:** Boots rechecked the current official Spotify Policy and Developer Terms and appended a dated lane checkpoint to the [Library/playback survival report](goals/spotify-policy-compliance/BOOTS_LIBRARY_SURVIVAL_REPORT.md). It reconfirms the 2027-01-07 effective date and III.3/III.9/III.13/III.14 plus relevant Terms clauses; feature statuses remain unchanged.
+- **Preservation:** The checkpoint compares Last.fm-only analytics, independent MusicBrainz/open metadata, user-authored planning, manual Spotify UI handoff and clarification-gated ephemeral operations without treating one as a substitute for Spotify-derived data. It adds targeted written questions and synthetic-only test estimates.
+- **Verification boundary:** documentation-only. No user records/provider calls, data migration/deletion, workflow/runtime changes, credentials, deployment or live verification. Commit: `db3d165dece31b3b67f4410bd1e93c624285d0ea`.
