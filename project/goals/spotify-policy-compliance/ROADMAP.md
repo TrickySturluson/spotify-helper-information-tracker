@@ -87,3 +87,8 @@ Boots re-read the current official Policy and Version 11 Terms and appended a cl
 Published [BOOTS_LIBRARY_PROVENANCE_MAP_2026-12-26.md](BOOTS_LIBRARY_PROVENANCE_MAP_2026-12-26.md) at commit `600a7a21167963dd6aaa84d30e0555a132ade795`. The map pins the Spotify reference collector's field families and write destinations, playability observation merge path, Spotify-ID alias surface in MusicLibrary, playback segment-to-analytics path, additional Daily consumers, and the separate zero-provider freshness planner. It also specifies an independent-core provenance contract and synthetic acceptance tests. No feature status was upgraded and no runtime/data/provider operation occurred.
 
 **Next Boots task:** prototype a standalone local similarity scorer over an explicit independent-source schema using synthetic fixtures. First verify the discovery module's shared call sites and tests; do not modify shared discovery, canonical Library, or Daily contracts without owner approval. Keep Spotify Search resolution separate and clarification-gated.
+
+
+## 2026-12-27 — Boots policy revalidation checkpoint
+
+Boots re-opened the official Policy and Terms. Effective date remains 2027-01-07; III.3/III.9/III.13/III.14 and Terms II/III.1.1/III.1.3 were reconfirmed. Lane statuses did not change. The detailed dated checkpoint, fidelity limits, independent-source candidates, test plan, estimates and Spotify clarification questions are recorded in `BOOTS_LIBRARY_SURVIVAL_REPORT.md`. Next: maintain provenance boundary design and prepare synthetic-only tests for the independent Library core/local similarity; do not touch Spotify-backed runtime, snapshots or stored data pending the policy decisions and applicable phase approval.
