@@ -357,3 +357,57 @@ The strongest no-paid replacement remains: Last.fm-only historical listening ana
 3. Keep the reference collector, snapshot retention and Spotify resolution questions visible to Buddy/owner; no operational containment is performed by this documentation checkpoint.
 
 **Actions not performed:** no provider calls/writes, workflow dispatch/edit/disable, playlist operation, data migration/deletion, deployment, credential operation or runtime change. No CI or live verification is claimed.
+
+
+## 2026-12-27 — official-policy revalidation and interpretation checkpoint
+
+**Revalidation date:** 2026-12-27. **Repository head observed before this update:** `710da30d1082765935d4efaa531739ca3947001e`. **Policy effective date remains:** 2027-01-07 for existing applications.
+
+### New primary-source confirmation
+
+The live official [Spotify Developer Policy](https://developer.spotify.com/policy) still states an effective date of 7 January 2027 and contains the relevant prohibitions at III.3, III.9, III.13 and III.14. The official [Developer Terms](https://developer.spotify.com/terms), last updated December 8, 2026, define Spotify Content broadly to include data obtained through the Platform, including metadata, playlists and user data (II); the personal-use licence in III.1.1 is expressly conditional on compliance with the Developer Policy; and the grant in III.1.3 permits access only as necessary for the sole purpose of operating the SDA. These clauses reinforce that “personal”, “private”, “owner-operated” or “local-only” are not standalone exceptions to III.13 or IV.3.1.
+
+The current policy text at III.3 expressly prohibits creating an agent or assistant, including an AI agent or AI assistant. That is a separate application-classification risk from the data-processing restrictions. It remains unresolved whether SHIT's current owner-operated automation is within that definition; there is no SHIT-specific written determination in the evidence reviewed. Do not infer that Personal tier, a private deployment, or ordinary user authorization resolves this question.
+
+### Reconfirmed lane statuses — no status changes
+
+| Behavior | Current status | Revalidation result |
+|---|---|---|
+| Last.fm-origin listening history and independent analytics | **UNAFFECTED** | Remains a separate source and must not be represented as Spotify playback truth. |
+| Local ranking/similarity over independently sourced profiles | **VIABLE WITH CONDITIONS** | Keep every input and persisted field independently sourced; prohibit Spotify-resolved enrichment from flowing back into the independent profile. |
+| MusicBrainz/other independent identity and metadata enrichment | **VIABLE WITH CONDITIONS** | Source terms, rate limits, licences and field-level lineage still apply; a cross-provider lookup cannot cleanse Spotify-origin inputs. |
+| Mixed canonical Library identity and Spotify aliases | **RECOVERABLE BY REDESIGN** | Independent entity core can survive; Spotify aliases/observations must remain segregated pending retention/permission decisions. |
+| Playlist catalogue, snapshots, removals and historical membership | **CLARIFICATION REQUIRED** | III.9's own-playlist metadata transfer exception does not expressly resolve item-level content, automated collection, indefinite archival or IV.3.1 retention. |
+| Playability observations and freshness history from Spotify | **CLARIFICATION REQUIRED** | One-time current response vs persisted/recurring observation remains unresolved; no automated refresh or durable observation is presumed allowed. |
+| Spotify playback-progress and derived listenership analytics | **NO REALISTIC ROUTE CURRENTLY KNOWN** | III.13 explicitly bars analysis of Spotify Content/Service to create derived listenership metrics/functionality/user metrics. Local-only computation, user export and user-triggering do not change that source/purpose. |
+| Last.fm `artist.getSimilar` general discovery call | **RECOVERABLE BY REDESIGN** | This is a Last.fm access-tier/provider issue, not a Spotify policy prohibition; use local similarity over independent profiles or independently licensed/open relationships. |
+| Local-only Library freshness planner | **UNAFFECTED** | Preserve the zero-provider-request, zero-write, preview-only contract. |
+
+### Candidate workarounds and fidelity
+
+- **Last.fm scrobbles + local computation:** best no-paid route for historical listening trends, familiarity and taste evolution. It retains scrobble counts/timestamps but not Spotify play-state, exact playback duration, playlist membership, saved-state or market availability. Do not infer those missing facts.
+- **MusicBrainz and independently licensed open datasets:** best route for recording/release/artist identity and some relationships. No paid service required; API etiquette/rate limits and each dataset's licence must be honoured. It does not provide Spotify catalogue membership, current Spotify playability or account state.
+- **User-provided non-Spotify material:** useful for user-authored tags, preferences, candidate lists and manually maintained planning. A Spotify export remains Spotify-origin material; uploading it, processing locally or keeping it ephemeral does not establish an exception to III.13/IV.3.1.
+- **Ephemeral Spotify API operation:** not accepted as a blanket workaround. Terms IV.3.1 limits temporary storage to what is essential for immediate SDA operation and prompt deletion, but III.13/III.14/III.3 still apply. Only a written answer could settle the exact narrowly scoped scenario.
+- **Manual Spotify UI handoff:** preserves user agency for playlist edits and current availability checks without SHIT collecting/persisting Spotify Content, but loses automated comparison, history and one-click orchestration. It is a practical reduced-scope fallback, not a confirmed policy safe harbour for a prohibited SDA.
+
+### Engineering vs policy blockers
+
+The Last.fm `artist.getSimilar` 403 is an independent provider-access limitation; replacing it with local similarity is engineering/provider redesign, not a Spotify-policy concession. Daily rotation reliability, stale snapshots, API pagination and auth failures are engineering issues and must not be confused with whether the underlying automated feature is permitted. Conversely, passing tests or successful API access cannot cure III.3/III.13/IV.3.1 concerns.
+
+### Tests and implementation estimates (design-only)
+
+- Provenance firewall: synthetic fixtures with source labels; reject Spotify-origin fields from independent Library/profile writers; test mixed-entity joins and alias isolation. Estimate 2–4 engineering days after owner-approved schema plan.
+- Local similarity: deterministic synthetic profiles; compare tag/genre overlap and sparse-data fallback; no provider call in tests. Estimate 1–2 days.
+- Last.fm-only analytics: fixtures with scrobble timestamps; verify all outputs are labelled Last.fm and never claim Spotify playback duration. Estimate 2–3 days, excluding any migration of existing data.
+- Playlist/playability ephemeral boundary: synthetic response fixtures plus tests asserting no durable writes; do not implement production behavior until Spotify clarification and phase approval. Estimate 2–4 days after decision.
+- Snapshot and playback data retention: no data read, copied, deleted or migrated in this checkpoint. Existing-data provenance and retention require a separate narrow assessment; no deletion is authorized by this report.
+
+### Precise clarification questions for Spotify
+
+1. **III.3:** Does a single-owner, private, non-distributed personal utility that uses scheduled GitHub Actions and an owner-controlled backend to perform playlist maintenance and data retrieval constitute an “agent or assistant” under III.3, even when no third-party users are served and no AI model controls Spotify? If yes, is there any permitted non-agent personal SDA architecture for these operations?
+2. **III.9 + IV.3.1:** May an SDA provide an owner-only, explicitly user-initiated export of the user's own playlist metadata, including playlist IDs/names, snapshot identifiers and item-level track/artist metadata, to that same user's private archive? Which fields qualify as “metadata of the user's own playlists”, and what retention, refresh, deletion and transfer limits apply?
+3. **III.14 + IV.3.1:** Are ordinary Web API requests made by a private personal SDA to satisfy an explicit user command distinguished from prohibited automated collection? May any response fields be retained beyond the immediate operation, and if so, for how long and for which exact purposes?
+4. **III.13:** Is any analysis of Spotify playback state, saved state, playlist contents or playability prohibited even when it is solely for the connected user's own private display? The text appears categorical; written confirmation is requested rather than assuming a private-use exception.
+
+**Outcome:** This is a policy revalidation and design checkpoint only. No Spotify/Last.fm calls, user-record reads, workflow changes, source/runtime changes, data operations, credential operations, deployments or live tests were performed. No status was upgraded and no Spotify approval or compliance certification is claimed.
