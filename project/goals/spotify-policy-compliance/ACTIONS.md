@@ -141,3 +141,9 @@
 - Appended the dated revalidation to `JOCKEY_TRICKY_DAILY_REPORT.md`; all Daily statuses remain unchanged. Existing written clarification questions remain open; no SHIT-specific authoritative determination was found in this source check.
 - No Spotify Content/user records were opened; no provider calls, workflow dispatches/edits, runtime changes, playlist operations, data migration/deletion, credential changes or deployments occurred. Documentation-only; no tests, CI or live verification claimed.
 - Official evidence: https://developer.spotify.com/business/documentation/policy and https://developer.spotify.com/personal/documentation/terms.
+
+## 2026-12-28 — Daily workflow activity metadata
+
+- Read-only GitHub Actions metadata shows the Daily midnight-cycle, feedback-observation and snapshot-refresh workflows are all marked active (IDs 403609950, 402605094, 409575617).
+- Recent successful schedule conclusions were recorded for Daily cycle runs 52296790286, 52299852689, 52310052570 and 52314763659; live preflight run 52339616894 and Reference Library run 52339198389 also report success. Only run metadata was read; no logs/artifacts/payloads or Spotify-derived records were opened. Workflow success does not establish playlist mutation, exact live state or policy compliance.
+- This confirms ongoing scheduled activity and makes the owner operational-disposition decision time-sensitive before 2027-01-07. No workflow was disabled/edited and no provider operation was performed by this assessment.
