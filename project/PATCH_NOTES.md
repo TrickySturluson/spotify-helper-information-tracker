@@ -194,3 +194,12 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Evidence:** read-only GitHub Actions metadata shows Daily midnight-cycle, feedback-observation and snapshot-refresh workflows remain active; multiple recent cycle runs, live preflight and reference-library run metadata report success. Exact run IDs are recorded in the Jockey report.
 - **Interpretation limit:** run conclusions are not proof of playlist mutation, exact live state, or Spotify policy compliance. No run logs, artifacts, payloads or Spotify-derived records were inspected.
 - **Not changed:** no workflow edits/disablement, provider calls, playlist operations, runtime changes, data operations, credentials or deployments. This is a report-phase finding requiring owner operational disposition before 2027-01-07.
+
+
+## 2026-12-28 — Boots independent-source evidence update
+
+- **Documentation shipped:** verified current official Spotify Policy/Terms and independent MusicBrainz/ListenBrainz documentation; updated the Boots lane report and compliance work queue.
+- **Evidence:** MusicBrainz non-commercial API access is free with a meaningful User-Agent and a one-request/second ceiling; database licensing distinguishes CC0 core from CC BY-NC-SA supplementary data. ListenBrainz user listen data/text are public CC0, with token-authenticated API access. Neither source may be used to reconstruct Spotify-derived history or state.
+- **Assessment:** Spotify-derived analytics remain blocked by III.13; independent Last.fm analytics remain separate; Spotify snapshots/playability remain clarification-gated. No compliance certification or authoritative SHIT-specific Spotify answer is claimed.
+- **Not changed:** no user records or Spotify Content read, no provider calls, playlist/workflow/runtime changes, data migration/deletion, credentials or deployment. Documentation-only; no tests/CI/live verification claimed.
+- **Next:** standalone synthetic-only local similarity scorer; no shared integration until dependency/ownership review.
