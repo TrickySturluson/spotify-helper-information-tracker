@@ -147,3 +147,13 @@
 - Read-only GitHub Actions metadata shows the Daily midnight-cycle, feedback-observation and snapshot-refresh workflows are all marked active (IDs 403609950, 402605094, 409575617).
 - Recent successful schedule conclusions were recorded for Daily cycle runs 52296790286, 52299852689, 52310052570 and 52314763659; live preflight run 52339616894 and Reference Library run 52339198389 also report success. Only run metadata was read; no logs/artifacts/payloads or Spotify-derived records were opened. Workflow success does not establish playlist mutation, exact live state or policy compliance.
 - This confirms ongoing scheduled activity and makes the owner operational-disposition decision time-sensitive before 2027-01-07. No workflow was disabled/edited and no provider operation was performed by this assessment.
+
+
+## 2026-12-28 — Boots independent-source verification
+
+- Revalidated the live official [Spotify Developer Policy](https://developer.spotify.com/policy) and [Developer Terms](https://developer.spotify.com/terms): effective 2027-01-07; III.13 explicitly bars analysis/derived metrics; Terms IV.3.1 limits persistent Spotify Content storage and IV.4 constrains AI-assisted development inputs. No SHIT-specific authoritative clarification was found.
+- Verified independent-source terms: MusicBrainz API is free for non-commercial use, requires a meaningful User-Agent and max one request/second; its database separates CC0 core data from supplementary CC BY-NC-SA data. ListenBrainz documents token-authenticated APIs and says user listen data/text are public under CC0. These sources are not Spotify substitutes and must retain their own provenance/privacy labels.
+- Corrected evidence quality: a public forum response by a Spotify Star is not authoritative Spotify staff/legal permission. No status is upgraded on that basis.
+- Reaffirmed lane statuses: Last.fm-only analytics UNAFFECTED by Spotify policy; independent metadata VIABLE WITH CONDITIONS; local similarity RECOVERABLE BY REDESIGN; Spotify-derived playback analytics NO REALISTIC ROUTE CURRENTLY KNOWN under III.13; snapshots/playability/API collection CLARIFICATION REQUIRED.
+- Next Boots task: standalone synthetic-only local similarity scorer with independent-field allowlist; do not integrate into shared discovery/Library contracts without first resolving peer ownership and owner approval where required.
+- Report-phase boundary maintained: no Spotify Content/user records, provider calls, workflow/runtime changes, data operations, credentials or deployments. Documentation only; no tests/CI/live verification claimed.
