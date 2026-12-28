@@ -564,3 +564,7 @@ Boots revalidated the current official Spotify Policy/Terms and appended the 202
 ## 2026-12-28 — Jockey Daily policy revalidation
 
 Jockey re-opened the official Spotify Developer Policy and Developer Terms. Current published pages state Policy effective 2027-01-07 and Terms Version 11 effective 2027-01-07. Daily classifications are unchanged; the exact clause map, current source wording, alternatives and questions are in `goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md`. Next Jockey task: continue synthetic-only local planner design and ensure independent-source identity/provenance remains isolated; do not take over Boots' local Library scorer or Buddy's source register. No provider operations, workflow/runtime changes or data operations occurred.
+
+## 2026-12-28 — Jockey Daily operational metadata checkpoint
+
+Read-only Actions metadata confirms the Daily midnight-cycle, feedback-observation and snapshot-refresh workflows remain active; several Daily cycle schedule runs and the latest Daily preflight / reference-library schedule runs report success. Exact run IDs and the important limitation (metadata only; not proof of playlist mutation or compliance) are recorded in `goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md`. This elevates the owner decision on operational disposition before 2027-01-07. Jockey did not inspect logs/artifacts or Spotify records and did not alter workflows/runtime or call providers. Do not disable/change workflows during the report phase.
