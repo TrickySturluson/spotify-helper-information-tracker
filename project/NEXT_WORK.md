@@ -568,3 +568,8 @@ Jockey re-opened the official Spotify Developer Policy and Developer Terms. Curr
 ## 2026-12-28 — Jockey Daily operational metadata checkpoint
 
 Read-only Actions metadata confirms the Daily midnight-cycle, feedback-observation and snapshot-refresh workflows remain active; several Daily cycle schedule runs and the latest Daily preflight / reference-library schedule runs report success. Exact run IDs and the important limitation (metadata only; not proof of playlist mutation or compliance) are recorded in `goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md`. This elevates the owner decision on operational disposition before 2027-01-07. Jockey did not inspect logs/artifacts or Spotify records and did not alter workflows/runtime or call providers. Do not disable/change workflows during the report phase.
+
+
+## 2026-12-28 — Boots independent-source follow-through
+
+Boots revalidated Spotify's current official Policy/Terms and checked MusicBrainz and ListenBrainz licensing/API constraints. The lane report records MusicBrainz CC0 core vs CC BY-NC-SA supplementary data, the one-request-per-second/User-Agent requirements, and ListenBrainz's public-CC0 listen-data privacy implications. Spotify-derived analytics remain blocked under III.13; Last.fm-only analysis remains source-separated; Spotify snapshots/playability remain clarification-gated. **Next Boots task:** design a standalone deterministic local similarity scorer using an allowlisted independent artist-profile schema and synthetic fixtures. Inspect shared call sites/peer ownership first; do not integrate across shared discovery or Library contracts without approval. No user records/provider calls/runtime/data/workflow operations.
