@@ -182,3 +182,9 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Shipped / documentation:** Boots rechecked the current official Spotify Policy and Developer Terms and appended a dated lane checkpoint to the [Library/playback survival report](goals/spotify-policy-compliance/BOOTS_LIBRARY_SURVIVAL_REPORT.md). It reconfirms the 2027-01-07 effective date and III.3/III.9/III.13/III.14 plus relevant Terms clauses; feature statuses remain unchanged.
 - **Preservation:** The checkpoint compares Last.fm-only analytics, independent MusicBrainz/open metadata, user-authored planning, manual Spotify UI handoff and clarification-gated ephemeral operations without treating one as a substitute for Spotify-derived data. It adds targeted written questions and synthetic-only test estimates.
 - **Verification boundary:** documentation-only. No user records/provider calls, data migration/deletion, workflow/runtime changes, credentials, deployment or live verification. Commit: `db3d165dece31b3b67f4410bd1e93c624285d0ea`.
+
+## 2026-12-28 — Jockey Daily policy revalidation
+
+- **Shipped / documentation:** re-opened Spotify's currently published official Developer Policy and Developer Terms; both state the 2027-01-07 effective date (Terms Version 11). Appended the source-level checkpoint to the [Jockey Daily survival report](goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md).
+- **Assessment:** Daily classifications remain unchanged. Independent-source planning is recoverable by redesign; Spotify API-dependent collection/publication/snapshot/feedback paths remain clarification-gated; Spotify-derived listenership analytics remain no realistic route currently known under III.13.
+- **Not changed:** no Spotify Content/user records, provider calls, playlist operations, workflow/runtime changes, data migration/deletion, credentials or deployments. Documentation-only; no tests/CI/live verification claimed.
