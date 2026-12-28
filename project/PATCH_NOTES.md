@@ -188,3 +188,9 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Shipped / documentation:** re-opened Spotify's currently published official Developer Policy and Developer Terms; both state the 2027-01-07 effective date (Terms Version 11). Appended the source-level checkpoint to the [Jockey Daily survival report](goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md).
 - **Assessment:** Daily classifications remain unchanged. Independent-source planning is recoverable by redesign; Spotify API-dependent collection/publication/snapshot/feedback paths remain clarification-gated; Spotify-derived listenership analytics remain no realistic route currently known under III.13.
 - **Not changed:** no Spotify Content/user records, provider calls, playlist operations, workflow/runtime changes, data migration/deletion, credentials or deployments. Documentation-only; no tests/CI/live verification claimed.
+
+## 2026-12-28 — Jockey Daily workflow metadata checkpoint
+
+- **Evidence:** read-only GitHub Actions metadata shows Daily midnight-cycle, feedback-observation and snapshot-refresh workflows remain active; multiple recent cycle runs, live preflight and reference-library run metadata report success. Exact run IDs are recorded in the Jockey report.
+- **Interpretation limit:** run conclusions are not proof of playlist mutation, exact live state, or Spotify policy compliance. No run logs, artifacts, payloads or Spotify-derived records were inspected.
+- **Not changed:** no workflow edits/disablement, provider calls, playlist operations, runtime changes, data operations, credentials or deployments. This is a report-phase finding requiring owner operational disposition before 2027-01-07.
