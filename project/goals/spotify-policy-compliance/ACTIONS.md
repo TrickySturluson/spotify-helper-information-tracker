@@ -133,3 +133,11 @@
 - Appended a dated checkpoint to `BOOTS_LIBRARY_SURVIVAL_REPORT.md`: statuses unchanged; clarified that private/local/user-triggered operation is not an automatic exception; retained separate Last.fm, independent-metadata, manual-handoff and ephemeral-operation trade-offs; added synthetic test plan, estimates and four targeted Spotify clarification questions.
 - No Spotify-derived records or user files were opened; no provider calls, workflow/source/runtime changes, data operations, credential changes, deployments or live tests occurred. No compliance certification or Spotify approval is claimed.
 - Evidence: official sources https://developer.spotify.com/policy and https://developer.spotify.com/terms; report commit `db3d165dece31b3b67f4410bd1e93c624285d0ea`.
+
+## 2026-12-28 — Jockey Daily official-source revalidation
+
+- Re-opened Spotify's currently published official Developer Policy and Developer Terms. The live pages identify Policy effective 2027-01-07 and Developer Terms Version 11 effective 2027-01-07.
+- Reconfirmed III.3 agent/assistant restriction, III.13 Spotify Content/Service analysis restriction, III.14 automated collection wording, Terms IV.3 persistence/temporary-storage constraints and IV.4 AI-assisted development tool boundary. IV.4's limited development-tool allowance for Documentation, Sample Materials and Platform APIs is not permission to input Spotify Content/user records.
+- Appended the dated revalidation to `JOCKEY_TRICKY_DAILY_REPORT.md`; all Daily statuses remain unchanged. Existing written clarification questions remain open; no SHIT-specific authoritative determination was found in this source check.
+- No Spotify Content/user records were opened; no provider calls, workflow dispatches/edits, runtime changes, playlist operations, data migration/deletion, credential changes or deployments occurred. Documentation-only; no tests, CI or live verification claimed.
+- Official evidence: https://developer.spotify.com/business/documentation/policy and https://developer.spotify.com/personal/documentation/terms.
