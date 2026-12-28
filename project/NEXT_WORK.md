@@ -560,3 +560,7 @@ Boots published [BOOTS_LIBRARY_PROVENANCE_MAP_2026-12-26.md](goals/spotify-polic
 ## 2026-12-27 — Boots lane revalidation
 
 Boots revalidated the current official Spotify Policy/Terms and appended the 2026-12-27 checkpoint to `project/goals/spotify-policy-compliance/BOOTS_LIBRARY_SURVIVAL_REPORT.md` (commit `db3d165dece31b3b67f4410bd1e93c624285d0ea`). Statuses unchanged; key distinctions and clarification questions recorded. Next Boots work: continue source-only/synthetic design for independent provenance enforcement and local similarity; do not read user records, run providers, alter production workflows or migrate/delete data. This does not take over Jockey's Daily lane or Buddy's policy-register ownership.
+
+## 2026-12-28 — Jockey Daily policy revalidation
+
+Jockey re-opened the official Spotify Developer Policy and Developer Terms. Current published pages state Policy effective 2027-01-07 and Terms Version 11 effective 2027-01-07. Daily classifications are unchanged; the exact clause map, current source wording, alternatives and questions are in `goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md`. Next Jockey task: continue synthetic-only local planner design and ensure independent-source identity/provenance remains isolated; do not take over Boots' local Library scorer or Buddy's source register. No provider operations, workflow/runtime changes or data operations occurred.
