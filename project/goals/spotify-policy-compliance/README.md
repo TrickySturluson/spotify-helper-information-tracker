@@ -49,3 +49,8 @@ Buddy revalidated Spotify's current Policy, Version 11 Developer Terms and the 2
 ## 2026-12-26 — Boots field-level provenance map
 
 Boots published [the Library/Playback Field-Level Provenance Map](BOOTS_LIBRARY_PROVENANCE_MAP_2026-12-26.md). It traces the reference collector, playability observations, canonical Library aliases, playback sampler/analytics, general Last.fm similarity and the local-only freshness planner using source and workflow definitions only. It records writer/consumer joins, mixed-source risks, a proposed independent-core provenance contract and synthetic-only acceptance criteria. No user records or Spotify Content were opened; no runtime, workflow or data operations occurred.
+
+
+## 2026-12-28 — Boots source revalidation
+
+Boots added current official Spotify Policy/Terms evidence and verified MusicBrainz and ListenBrainz source/licensing constraints in [the lane report](BOOTS_LIBRARY_SURVIVAL_REPORT.md). This adds field-level licensing distinctions and warns that ListenBrainz listen data is public CC0, not private history. No Spotify data, provider operations, runtime changes or data operations occurred.
