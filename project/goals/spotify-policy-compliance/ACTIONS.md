@@ -157,3 +157,10 @@
 - Reaffirmed lane statuses: Last.fm-only analytics UNAFFECTED by Spotify policy; independent metadata VIABLE WITH CONDITIONS; local similarity RECOVERABLE BY REDESIGN; Spotify-derived playback analytics NO REALISTIC ROUTE CURRENTLY KNOWN under III.13; snapshots/playability/API collection CLARIFICATION REQUIRED.
 - Next Boots task: standalone synthetic-only local similarity scorer with independent-field allowlist; do not integrate into shared discovery/Library contracts without first resolving peer ownership and owner approval where required.
 - Report-phase boundary maintained: no Spotify Content/user records, provider calls, workflow/runtime changes, data operations, credentials or deployments. Documentation only; no tests/CI/live verification claimed.
+
+## 2026-12-29 — Boots isolated similarity design
+
+- **Completed (documentation/design only):** Added [BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md](BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md), defining a standalone independent-source artist similarity scorer, strict field-level provenance gate, deterministic tag-overlap ranking, synthetic-only acceptance tests, and a separate shared-integration gate.
+- **Not changed:** `scripts/spotify/spotify_discovery.py`, Last.fm/Spotify access, runtime behavior, workflows, generated data, and provider operations.
+- **Evidence:** commit `967cde790a948c2980f5c18fed0ddf374bf5dd7f`; read-back verified. No tests/CI claimed for this documentation-only artifact.
+- **Next:** re-check latest main and peer/owner overlap, then implement the standalone pure module and synthetic tests only; shared call-site integration remains separately gated.
