@@ -101,3 +101,9 @@ Jockey re-opened the currently published official Spotify Developer Policy and D
 ## 2026-12-28 — Boots independent-source verification
 
 Boots revalidated the live Spotify Policy/Terms and independently checked MusicBrainz and ListenBrainz terms/API constraints. The report now distinguishes MusicBrainz CC0 core data from supplementary CC BY-NC-SA data, records its non-commercial/no-key/one-request-per-second API constraints, and flags ListenBrainz listen data as public CC0 with token-authenticated access and privacy implications. Neither source reconstructs Spotify state. Spotify-derived playback metrics remain blocked under explicit III.13; Last.fm-only analysis remains a distinct unaffected source; playlist snapshots/playability remain clarification-gated. Next: isolated synthetic-only local similarity scorer, with no shared integration until call-site/ownership review.
+
+## 2026-12-29 — Independent similarity scorer design
+
+**Done:** isolated module contract and synthetic test plan documented in [BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md](BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md). The scorer is deliberately separate from Spotify resolution and the existing shared discovery call path.
+
+**Next:** verify current main and lane ownership, then implement pure scoring + synthetic tests without provider access. Do not integrate into shared discovery until a separate impact review confirms consumers and compatibility.
