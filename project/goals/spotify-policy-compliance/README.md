@@ -54,3 +54,7 @@ Boots published [the Library/Playback Field-Level Provenance Map](BOOTS_LIBRARY_
 ## 2026-12-28 — Boots source revalidation
 
 Boots added current official Spotify Policy/Terms evidence and verified MusicBrainz and ListenBrainz source/licensing constraints in [the lane report](BOOTS_LIBRARY_SURVIVAL_REPORT.md). This adds field-level licensing distinctions and warns that ListenBrainz listen data is public CC0, not private history. No Spotify data, provider operations, runtime changes or data operations occurred.
+
+### Boots — latest lane checkpoint (2026-12-29)
+
+Boots' next independent task is the local similar-artist replacement. The isolated design is in [BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md](BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md). It preserves discovery as a capability using independently sourced artist descriptors, not Spotify-derived data or the unavailable Last.fm similarity endpoint. Implementation and synthetic tests are next; shared discovery integration remains separately gated.
