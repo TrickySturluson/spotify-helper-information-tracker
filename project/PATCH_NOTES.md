@@ -211,3 +211,9 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Assessment:** no feature status changed. Spotify-derived listenership analytics remain blocked by III.13; independent Last.fm/MusicBrainz paths remain source-separated; API collection, automated playlist behavior and persistent snapshots remain clarification-gated where documented. Owner operational disposition is time-sensitive before Jan 7.
 - **Not done:** no provider calls, Spotify Content/user-record reads, workflow changes, playlist operations, data migration/deletion, credential operations or deployments. No tests/CI/live verification claimed.
 - **Next:** Buddy to review new lane artifacts, keep the integrated matrix and clarification register synchronized, and retry the README inventory only with a complete tracked-tree enumeration.
+
+## 2026-12-29 — Boots independent similarity design
+
+- **In progress / design published:** Added an isolated, provenance-gated local artist similarity design with deterministic scoring and synthetic-only tests. [Design artifact](goals/spotify-policy-compliance/BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md), commit `967cde790a948c2980f5c18fed0ddf374bf5dd7f`.
+- **Scope boundary:** no runtime integration, provider access, generated-data access, workflow changes, or user-data operations. Documentation-only; no tests or CI claimed.
+- **Next:** implement standalone scorer/tests after latest-main and peer-overlap check; shared call-site changes remain separately gated.
