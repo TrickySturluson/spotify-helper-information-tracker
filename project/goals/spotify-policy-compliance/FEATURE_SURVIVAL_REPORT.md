@@ -406,3 +406,39 @@ An attempted recursive Git tree read at this main SHA returned truncated: true. 
 No feature status is changed by this revalidation. The integrated matrix remains the canonical classification; the 2026-12-26 Jockey and Boots provenance maps are accepted as source-level supplements, subject to continued synthetic-only validation. Priority: owner/coordinator must reconcile the ongoing scheduled Spotify-dependent collection and persistence against the January 7 effective date; Jockey should validate its independent planner contract with synthetic fixtures; Boots should complete the standalone independent similarity prototype without shared-contract integration; Buddy should resume the directory inventory only with a complete tree source.
 
 **Official sources checked 2026-12-27:** https://developer.spotify.com/policy ; https://developer.spotify.com/terms ; https://developer.spotify.com/blog/2026-12-08-updates-to-spotify-developers. This is an engineering/policy assessment, not legal advice, written Spotify approval, a compliance certification or live operational verification.
+
+
+## 2026-12-29 — pre-effective-date operational metadata checkpoint
+
+**Current main reviewed:** `4c658a782d13b2360617fa223caf6386f8009a5c` (2026-12-29). This checkpoint uses commit metadata and path-level workflow history only. No generated records, Spotify Content, playlist contents, snapshots, listening history, logs, artifacts, provider responses or user records were opened.
+
+### Official policy refresh
+
+A fresh public-source search on 2026-12-29 again found Spotify's current [Developer Policy](https://developer.spotify.com/business/documentation/policy), which states an effective date of **2027-01-07**, and [Developer Terms](https://developer.spotify.com/terms), last updated **2026-12-08**. The controlling provisions remain:
+- Policy III.3: prohibition on building an agent or assistant, including an AI agent/assistant.
+- Policy III.13: prohibition on analyzing Spotify Content or the Spotify Service for any purpose, expressly including derived listenership metrics, functionality, usage statistics and user metrics.
+- Policy III.14: prohibition on crawling/scraping or otherwise using automated means to view, access or collect information, and on AI ingestion.
+- Terms IV.2.4.1: improper-use restriction covering tools used to retrieve, duplicate or index Spotify Content, including playlist data.
+- Terms IV.3.1: general prohibition on persistent copies, storage, aggregation and databases of Spotify Content, subject to the narrow immediate-operation temporary-storage provision in IV.3.2.
+- Terms V.7–8: separate lifecycle obligations for Spotify Personal Data.
+
+These are published text. How the clauses apply to each documented Web API operation, exact field, and the owner's private workflow remains an application question where the matrix says clarification is required. No SHIT-specific written approval or authoritative written exception was found. The 2026-12-08 announcement says existing applications must comply from 2027-01-07; this is now nine calendar days away.
+
+### New metadata-only activity signal
+
+The latest main commits are:
+- `e594fcacb81c9879992bce3577db20f48251ae70` — “Stage Tricky Daily payload for 2026-12-29” (2026-12-29).
+- `e76f8f512256777370c995e326760c23dc12063a` — “Preserve Tricky Daily after snapshot for 2026-12-29” (2026-12-29).
+- `4c658a782d13b2360617fa223caf6386f8009a5c` — “Cycle Tricky Daily playlist state” (2026-12-29).
+
+These titles establish continued automated repository activity around Daily staging, snapshot preservation and cycle state. They do **not** establish the exact content of the commits, prove which fields were stored, or independently establish a completed Spotify playlist mutation. The names and sequence increase the urgency of an owner-led operational disposition before 2027-01-07; they do not change the underlying feature classifications or authorize this report to disable workflows, call providers, alter playlists, or migrate/delete data.
+
+### Consolidation review and status
+
+The 2026-12-26 Jockey provenance audit and 2026-12-27 Jockey independent-source research remain consistent with the Daily section of this matrix: independent-source planning is recoverable by redesign; Spotify-derived feedback/listenership analytics remain blocked by III.13; Spotify API collection, snapshots, automated writes and persistence remain clarification-gated under III.3/III.14 and Terms IV.2.4.1/IV.3.1. The 2026-12-26 Boots field-level provenance map and 2026-12-28 Boots revalidation remain consistent: Last.fm-only analytics are source-separated; MusicBrainz core metadata is viable with provenance/licensing/rate-limit controls; local similarity is recoverable by redesign; Spotify-derived playback analytics have no realistic route currently known under III.13; Spotify snapshots and playability observations remain clarification-required. No new peer artifact in the current-main coordination record justifies a status change.
+
+**Owner decision needed outside this report:** explicitly determine the operational disposition of scheduled Spotify-dependent collection, persistence and playlist automation before 2027-01-07. This is not a request to delete data or disable workflows within the report phase. Existing data remains untouched and is not represented as approved for indefinite retention.
+
+**Verification boundary:** documentation-only assessment. No tests or CI were run for this checkpoint; no live Spotify/Last.fm operations or live compliance verification are claimed. The full tracked-directory README inventory remains incomplete because the prior recursive tree response was truncated; no coverage percentage is asserted.
+
+**Sources checked 2026-12-29:** [Spotify Developer Policy](https://developer.spotify.com/business/documentation/policy); [Spotify Developer Terms](https://developer.spotify.com/terms); [Spotify developer announcement, 2026-12-08](https://developer.spotify.com/personal/blog/2026-12-08-updates-to-spotify-developers).
