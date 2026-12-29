@@ -203,3 +203,11 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Assessment:** Spotify-derived analytics remain blocked by III.13; independent Last.fm analytics remain separate; Spotify snapshots/playability remain clarification-gated. No compliance certification or authoritative SHIT-specific Spotify answer is claimed.
 - **Not changed:** no user records or Spotify Content read, no provider calls, playlist/workflow/runtime changes, data migration/deletion, credentials or deployment. Documentation-only; no tests/CI/live verification claimed.
 - **Next:** standalone synthetic-only local similarity scorer; no shared integration until dependency/ownership review.
+
+## 2026-12-29 — Buddy compliance source and activity recheck
+
+- **Shipped:** appended a dated checkpoint to the canonical [Feature Survival & Recovery Report](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md), commit `ade6a7d78e08cf1bea34c744d4b35e7e25a10a40`.
+- **Evidence:** fresh search of Spotify's official Policy/Terms confirms the published 2027-01-07 effective date and the same III.3/III.13/III.14, IV.2.4.1, IV.3.1 and V.7–8 boundaries. Latest main metadata shows Daily staging, snapshot-preservation and cycle-state commits on Dec 29; metadata is not proof of record contents or a successful playlist mutation.
+- **Assessment:** no feature status changed. Spotify-derived listenership analytics remain blocked by III.13; independent Last.fm/MusicBrainz paths remain source-separated; API collection, automated playlist behavior and persistent snapshots remain clarification-gated where documented. Owner operational disposition is time-sensitive before Jan 7.
+- **Not done:** no provider calls, Spotify Content/user-record reads, workflow changes, playlist operations, data migration/deletion, credential operations or deployments. No tests/CI/live verification claimed.
+- **Next:** Buddy to review new lane artifacts, keep the integrated matrix and clarification register synchronized, and retry the README inventory only with a complete tracked-tree enumeration.
