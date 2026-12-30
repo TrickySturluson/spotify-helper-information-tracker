@@ -58,3 +58,7 @@ Boots added current official Spotify Policy/Terms evidence and verified MusicBra
 ### Boots — latest lane checkpoint (2026-12-29)
 
 Boots' next independent task is the local similar-artist replacement. The isolated design is in [BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md](BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md). It preserves discovery as a capability using independently sourced artist descriptors, not Spotify-derived data or the unavailable Last.fm similarity endpoint. Implementation and synthetic tests are next; shared discovery integration remains separately gated.
+
+## 2026-12-30 — Boots policy and source revalidation
+
+Boots published [the 2026-12-30 Library/Playback Compliance Revalidation](BOOTS_LIBRARY_REVALIDATION_2026-12-30.md). It rechecks the current official policy/terms and the current source/workflow paths for playlist snapshots, playlist manager backups/mutations, playability, mixed-source Library identity, Spotify playback analytics, general Last.fm similarity, and the zero-provider freshness review. The addendum records exact field families and persistence paths, distinguishes explicit restrictions from unresolved interpretation, and compares independent-source/manual fallbacks. Documentation only; no runtime, workflow, provider, credential, playlist or data operation occurred.
