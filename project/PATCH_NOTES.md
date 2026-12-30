@@ -217,3 +217,9 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **In progress / design published:** Added an isolated, provenance-gated local artist similarity design with deterministic scoring and synthetic-only tests. [Design artifact](goals/spotify-policy-compliance/BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md), commit `967cde790a948c2980f5c18fed0ddf374bf5dd7f`.
 - **Scope boundary:** no runtime integration, provider access, generated-data access, workflow changes, or user-data operations. Documentation-only; no tests or CI claimed.
 - **Next:** implement standalone scorer/tests after latest-main and peer-overlap check; shared call-site changes remain separately gated.
+
+
+## 2026-12-30 — Jockey Daily compliance evidence update
+
+- Added a metadata-only follow-on audit of Daily snapshot/removal-feedback and feedback-observation commits to the Jockey report; posted the evidence to issue #219.
+- Feature statuses unchanged. No Spotify Content/user records, workflow logs or artifacts were opened; no provider calls, workflow/runtime changes, playlist operations, data migration/deletion, credential changes or deployment. No tests/CI/live verification claimed.
