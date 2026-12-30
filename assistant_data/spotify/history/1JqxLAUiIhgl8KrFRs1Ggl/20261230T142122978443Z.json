@@ -1,0 +1,709 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-30T14:21:22.977722+00:00",
+  "id": "1JqxLAUiIhgl8KrFRs1Ggl",
+  "name": "NYE 2026 AT THE MOODS",
+  "description": "",
+  "owner": {
+    "id": "31pgcdf4birjsahnfrujzlc4ex4e",
+    "display_name": "Andrew Wood"
+  },
+  "public": true,
+  "collaborative": false,
+  "snapshot_id": "AAAAIWdB2Wo28kWDH/cQ89qT8TCsCewX",
+  "total_items_reported": 23,
+  "item_count_fetched": 23,
+  "items_accessible": true,
+  "items_error": null,
+  "last_items_accessible_at": "2026-12-30T14:21:22.977725+00:00",
+  "items_snapshot_id": "AAAAIWdB2Wo28kWDH/cQ89qT8TCsCewX",
+  "playability_market": "from_token",
+  "playability_market_context": "spotify_user_account_country",
+  "items": [
+    {
+      "position": 0,
+      "added_at": "2026-12-28T20:02:15Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "1nU7jUfUP0ZxIm6t5CkJME",
+      "uri": "spotify:track:1nU7jUfUP0ZxIm6t5CkJME",
+      "name": "My Goblin",
+      "artists": [
+        "AILIFDOPA"
+      ],
+      "artist_ids": [
+        "26MXGRtGUZF1lhlnGFwdxc"
+      ],
+      "album": "Exormantis",
+      "album_id": "0z7dEWZAorqatvPKXehTUy",
+      "duration_ms": 237250,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977632+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPZ922013767"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 1,
+      "added_at": "2026-12-30T03:37:17Z",
+      "added_by": "popo.nicholas",
+      "type": "track",
+      "id": "1hqxcdENA1WdZ3fwYxi4W8",
+      "uri": "spotify:track:1hqxcdENA1WdZ3fwYxi4W8",
+      "name": "Elegy for the Rings",
+      "artists": [
+        "Andrew Prahlow"
+      ],
+      "artist_ids": [
+        "0z4uBJEzO1dJy57Qk5UYt8"
+      ],
+      "album": "Outer Wilds: Echoes of the Eye (Original Game Soundtrack)",
+      "album_id": "3mRnCC3DI0SxIy7DtEFvZs",
+      "duration_ms": 120000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977653+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCAFT2180607"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 2,
+      "added_at": "2026-12-28T20:11:04Z",
+      "added_by": "ishan_patel",
+      "type": "track",
+      "id": "1ysL5aXCQvoxUMNxfCPZ80",
+      "uri": "spotify:track:1ysL5aXCQvoxUMNxfCPZ80",
+      "name": "The Bends",
+      "artists": [
+        "Wind Walkers"
+      ],
+      "artist_ids": [
+        "2K2bsaNeuQAFkuVwrrlJe0"
+      ],
+      "album": "What If I Break?",
+      "album_id": "79u3lvbDz2DoOuJ6imUHJc",
+      "duration_ms": 165505,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977657+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QMFME2347712"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 3,
+      "added_at": "2026-12-28T20:11:21Z",
+      "added_by": "ishan_patel",
+      "type": "track",
+      "id": "0KsVdZaoVF8TgMQzIRj5vH",
+      "uri": "spotify:track:0KsVdZaoVF8TgMQzIRj5vH",
+      "name": "Funeral Balloons",
+      "artists": [
+        "Wind Walkers"
+      ],
+      "artist_ids": [
+        "2K2bsaNeuQAFkuVwrrlJe0"
+      ],
+      "album": "I Don't Belong Here",
+      "album_id": "7qYZEoFXuB2AAK99y98l2N",
+      "duration_ms": 200290,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977660+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US5262527376"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 4,
+      "added_at": "2026-12-30T03:40:15Z",
+      "added_by": "popo.nicholas",
+      "type": "track",
+      "id": "5adNBXEoLla10lGJcGzRIL",
+      "uri": "spotify:track:5adNBXEoLla10lGJcGzRIL",
+      "name": "Dracula",
+      "artists": [
+        "Tame Impala"
+      ],
+      "artist_ids": [
+        "5INjqkS1o8h1imAzPqGZBb"
+      ],
+      "album": "Dracula",
+      "album_id": "4c5fV7jRGwwVPYG5IbcCyx",
+      "duration_ms": 205308,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977664+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USQX92505447"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 5,
+      "added_at": "2026-12-28T20:11:33Z",
+      "added_by": "ishan_patel",
+      "type": "track",
+      "id": "0Q7KGor0cF0vO2x2Gs0xyp",
+      "uri": "spotify:track:0Q7KGor0cF0vO2x2Gs0xyp",
+      "name": "The End Aesthetic",
+      "artists": [
+        "Wind Walkers"
+      ],
+      "artist_ids": [
+        "2K2bsaNeuQAFkuVwrrlJe0"
+      ],
+      "album": "The End Aesthetic",
+      "album_id": "3VwIw2ich9nLzzwPBMeU0g",
+      "duration_ms": 232223,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977667+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US5262527267"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 6,
+      "added_at": "2026-12-28T20:18:09Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "5AfpkwxgSyFEC23XGCcMJa",
+      "uri": "spotify:track:5AfpkwxgSyFEC23XGCcMJa",
+      "name": "Instructions",
+      "artists": [
+        "Regina Hardon"
+      ],
+      "artist_ids": [
+        "0u4d1CnvM94IJaE9wS2qLw"
+      ],
+      "album": "Instructions",
+      "album_id": "5O1vI7ccp4E3WOu9XlVu0U",
+      "duration_ms": 242812,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977669+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCAJP2553679"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 7,
+      "added_at": "2026-12-28T20:35:15Z",
+      "added_by": "31dltz3hvhpzsrk75noiwrowwdo4",
+      "type": "track",
+      "id": "3azJifCSqg9fRij2yKIbWz",
+      "uri": "spotify:track:3azJifCSqg9fRij2yKIbWz",
+      "name": "The Color Violet",
+      "artists": [
+        "Tory Lanez"
+      ],
+      "artist_ids": [
+        "2jku7tDXc6XoB6MO2hFuqg"
+      ],
+      "album": "Alone At Prom",
+      "album_id": "5Gm2XKBgnlzd6qTi7LE1z2",
+      "duration_ms": 226466,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977676+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTGW2100275"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 8,
+      "added_at": "2026-12-30T03:40:35Z",
+      "added_by": "popo.nicholas",
+      "type": "track",
+      "id": "13FN8Py6cr12FOOEikPZni",
+      "uri": "spotify:track:13FN8Py6cr12FOOEikPZni",
+      "name": "Doctor Eleven",
+      "artists": [
+        "Dan Romer"
+      ],
+      "artist_ids": [
+        "5ppJZFMF0gAfrHfZTGuHe4"
+      ],
+      "album": "Station Eleven (Music from the HBO Max Limited Series)",
+      "album_id": "7wGWCufaz1H09lwdkJX9Cr",
+      "duration_ms": 247400,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977681+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USKLP2200033"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 9,
+      "added_at": "2026-12-28T20:36:10Z",
+      "added_by": "31dltz3hvhpzsrk75noiwrowwdo4",
+      "type": "track",
+      "id": "0PHrcmOtDE89ew4vVEaD7S",
+      "uri": "spotify:track:0PHrcmOtDE89ew4vVEaD7S",
+      "name": "BANDIT",
+      "artists": [
+        "Don Toliver"
+      ],
+      "artist_ids": [
+        "4Gso3d4CscCijv0lmajZWs"
+      ],
+      "album": "HARDSTONE PSYCHO",
+      "album_id": "0Kzb3u6kMnOJOZXYFSk33F",
+      "duration_ms": 147706,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977684+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USAT22400561"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 10,
+      "added_at": "2026-12-28T20:37:17Z",
+      "added_by": "31dltz3hvhpzsrk75noiwrowwdo4",
+      "type": "track",
+      "id": "54MXF9I8s3DuiQo3g0gZ5k",
+      "uri": "spotify:track:54MXF9I8s3DuiQo3g0gZ5k",
+      "name": "A Match Into Water",
+      "artists": [
+        "Pierce The Veil"
+      ],
+      "artist_ids": [
+        "4iJLPqClelZOBCBifm8Fzv"
+      ],
+      "album": "Collide With The Sky",
+      "album_id": "661Hz0qJK8WIp7vAWsqKvk",
+      "duration_ms": 212546,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977689+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "US5261216603"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 11,
+      "added_at": "2026-12-28T20:42:49Z",
+      "added_by": "31pgcdf4birjsahnfrujzlc4ex4e",
+      "type": "track",
+      "id": "6Pk74EH6WUornCtIoP12jE",
+      "uri": "spotify:track:6Pk74EH6WUornCtIoP12jE",
+      "name": "14.3 Billion Years",
+      "artists": [
+        "Andrew Prahlow"
+      ],
+      "artist_ids": [
+        "0z4uBJEzO1dJy57Qk5UYt8"
+      ],
+      "album": "Outer Wilds (Original Soundtrack)",
+      "album_id": "1U0A6RPNJB05PtuBcaTM7o",
+      "duration_ms": 320277,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977691+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCAEG1973767"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 12,
+      "added_at": "2026-12-28T20:43:15Z",
+      "added_by": "31pgcdf4birjsahnfrujzlc4ex4e",
+      "type": "track",
+      "id": "6UeSC8jEhf9XmUL8EX2rni",
+      "uri": "spotify:track:6UeSC8jEhf9XmUL8EX2rni",
+      "name": "FIRESTARTER",
+      "artists": [
+        "K/DA",
+        "League of Legends",
+        "i-dle",
+        "Mimi Webb",
+        "Sophie Powers",
+        "MIYEON",
+        "SOYEON"
+      ],
+      "artist_ids": [
+        "4gOc8TsQed9eqnqJct2c5v",
+        "47mIJdHORyRerp4os813jD",
+        "2AfmfGFbe0A0WsTYm0SDTx",
+        "3GxKJzJK4LpsYGXQrw77wz",
+        "0hrMKLqgNEIemiF4Ag8dTI",
+        "779v40cWIJUUoIDtC1IGaF",
+        "6Xg22wJOAcnvPUfk5WvODH"
+      ],
+      "album": "FIRESTARTER",
+      "album_id": "1yz28fnKHjF4Yr06M6oCep",
+      "duration_ms": 187280,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977694+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZH6S1901232"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 13,
+      "added_at": "2026-12-28T20:47:00Z",
+      "added_by": "31pgcdf4birjsahnfrujzlc4ex4e",
+      "type": "track",
+      "id": "26qTfV9DiLTT5fBXgvXfFx",
+      "uri": "spotify:track:26qTfV9DiLTT5fBXgvXfFx",
+      "name": "Your Soul",
+      "artists": [
+        "Forrest.",
+        "Biskwiq"
+      ],
+      "artist_ids": [
+        "6chWbUfdu6ibyaCXM1w8kQ",
+        "7J4Pg0NGyrWoMrROYhnlP6"
+      ],
+      "album": "Warm",
+      "album_id": "6ztViGc34OPQEKJTuvE9TS",
+      "duration_ms": 178285,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977697+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZDA51860475"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 14,
+      "added_at": "2026-12-28T20:47:36Z",
+      "added_by": "31pgcdf4birjsahnfrujzlc4ex4e",
+      "type": "track",
+      "id": "25OHd4BcTuhkeDCxKuCFAm",
+      "uri": "spotify:track:25OHd4BcTuhkeDCxKuCFAm",
+      "name": "options",
+      "artists": [
+        "again&again"
+      ],
+      "artist_ids": [
+        "3CIq9N0VQGWfBpCAMzMZZN"
+      ],
+      "album": "options",
+      "album_id": "5oMug9PYFxLqmj5wstpWgc",
+      "duration_ms": 149538,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977699+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZNWQ2009231"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 15,
+      "added_at": "2026-12-30T03:39:44Z",
+      "added_by": "popo.nicholas",
+      "type": "track",
+      "id": "1aQUGQ7AcRxk96SX69gd4S",
+      "uri": "spotify:track:1aQUGQ7AcRxk96SX69gd4S",
+      "name": "Desert Chant - from \"Dune: Part Three\"",
+      "artists": [
+        "Timothée Chalamet",
+        "Hans Zimmer"
+      ],
+      "artist_ids": [
+        "6XowGYJnrtyso0fKDfK7xb",
+        "0YC192cP3KPCRWx8zr8MfZ"
+      ],
+      "album": "Desert Chant (from \"Dune: Part Three\")",
+      "album_id": "4tx2F8aO2trYTjJjD9bDsm",
+      "duration_ms": 153999,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977701+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USNLR2601070"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 16,
+      "added_at": "2026-12-28T20:50:47Z",
+      "added_by": "31pgcdf4birjsahnfrujzlc4ex4e",
+      "type": "track",
+      "id": "4wxk5rwph1eACxBUJBZO9a",
+      "uri": "spotify:track:4wxk5rwph1eACxBUJBZO9a",
+      "name": "nownow",
+      "artists": [
+        "again&again"
+      ],
+      "artist_ids": [
+        "3CIq9N0VQGWfBpCAMzMZZN"
+      ],
+      "album": "nownow",
+      "album_id": "7qfjnlGz4ylUj4SHANZ5KM",
+      "duration_ms": 169680,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977703+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZK6N2113646"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 17,
+      "added_at": "2026-12-28T21:36:54Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "1nm67cyNeh7NjvcoyF3W2z",
+      "uri": "spotify:track:1nm67cyNeh7NjvcoyF3W2z",
+      "name": "The Things They Did for Me Out of Love",
+      "artists": [
+        "yeule"
+      ],
+      "artist_ids": [
+        "1WZarnZpWEv7dDtjAETt4X"
+      ],
+      "album": "The Things They Did for Me Out of Love",
+      "album_id": "0obHbHmn8An6nwOKRdt2pH",
+      "duration_ms": 17040000,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977706+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QM6YT2103913"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 18,
+      "added_at": "2026-12-30T03:40:29Z",
+      "added_by": "popo.nicholas",
+      "type": "track",
+      "id": "0Ig8VVSaUYP3hA4UVr6V6k",
+      "uri": "spotify:track:0Ig8VVSaUYP3hA4UVr6V6k",
+      "name": "Into the Wilds",
+      "artists": [
+        "Andrew Prahlow"
+      ],
+      "artist_ids": [
+        "0z4uBJEzO1dJy57Qk5UYt8"
+      ],
+      "album": "Outer Wilds (Original Soundtrack)",
+      "album_id": "1U0A6RPNJB05PtuBcaTM7o",
+      "duration_ms": 106707,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977708+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCAEG1973774"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 19,
+      "added_at": "2026-12-28T21:47:32Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "4gMXVenj2pGhWi2yGtYOLL",
+      "uri": "spotify:track:4gMXVenj2pGhWi2yGtYOLL",
+      "name": "The Fool",
+      "artists": [
+        "Roan Zen Martin"
+      ],
+      "artist_ids": [
+        "6dKA6U1Cf5Bc5GYLAXVbQO"
+      ],
+      "album": "The Fool",
+      "album_id": "0KT6ttAbOTQOuFoUCWlb0h",
+      "duration_ms": 307926,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977710+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZES82294881"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 20,
+      "added_at": "2026-12-28T22:45:18Z",
+      "added_by": "31dltz3hvhpzsrk75noiwrowwdo4",
+      "type": "track",
+      "id": "3BTU4Jfx1gFLL7xXKRVyDM",
+      "uri": "spotify:track:3BTU4Jfx1gFLL7xXKRVyDM",
+      "name": "Paint The Town Blue - from the series Arcane League of Legends",
+      "artists": [
+        "Arcane",
+        "Ashnikko"
+      ],
+      "artist_ids": [
+        "57nPqD7z62gDdq37US9XJR",
+        "3PyJHH2wyfQK3WZrk9rpmP"
+      ],
+      "album": "Arcane League of Legends: Season 2 (Soundtrack from the Animated Series)",
+      "album_id": "18r1yGUJUNHXYj1DQU0qIE",
+      "duration_ms": 114600,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977713+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USA2P2451928"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 21,
+      "added_at": "2026-12-29T00:11:16Z",
+      "added_by": "31dltz3hvhpzsrk75noiwrowwdo4",
+      "type": "track",
+      "id": "4ADzTcj96y0vtzqWEPl8ny",
+      "uri": "spotify:track:4ADzTcj96y0vtzqWEPl8ny",
+      "name": "SPINE",
+      "artists": [
+        "WesGhost"
+      ],
+      "artist_ids": [
+        "6YmJPuYzqe1HsJArGYcHBJ"
+      ],
+      "album": "DON'T WORRY, I'LL BE FINE",
+      "album_id": "09natI8LumZF8kRgCuUSRe",
+      "duration_ms": 180715,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977717+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USQX92401497"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 22,
+      "added_at": "2026-12-30T03:46:19Z",
+      "added_by": "popo.nicholas",
+      "type": "track",
+      "id": "4cNfcmyCGw53tOSOsRI3z8",
+      "uri": "spotify:track:4cNfcmyCGw53tOSOsRI3z8",
+      "name": "Odysseus",
+      "artists": [
+        "Ludwig Göransson"
+      ],
+      "artist_ids": [
+        "24eDfi2MSYo3A87hCcgpIL"
+      ],
+      "album": "The Odyssey (Original Motion Picture Soundtrack)",
+      "album_id": "22A9rMK5gv0rQyW1yrhXZR",
+      "duration_ms": 521461,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-30T14:21:22.977719+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USQ4E2600370"
+      },
+      "available_markets_count": 0
+    }
+  ]
+}

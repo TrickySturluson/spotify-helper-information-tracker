@@ -5878,6 +5878,31 @@
             "silt."
           ],
           "album": "frozen over fountain"
+        },
+        {
+          "uri": "spotify:track:4iDgWH5g5W0JWBjSbitFyb",
+          "name": "Race",
+          "artists": [
+            "People I Love",
+            "Fish Hunt"
+          ],
+          "album": "Window to Another World"
+        },
+        {
+          "uri": "spotify:track:328Ya00HO0DEXdcUmum91f",
+          "name": "Outside",
+          "artists": [
+            "Purple Pilgrims"
+          ],
+          "album": "Given to the Night"
+        },
+        {
+          "uri": "spotify:track:4d6C75m1z47cUlhQD0QA7K",
+          "name": "Cloud of Beaujolais",
+          "artists": [
+            "Ryley Walker"
+          ],
+          "album": "Cloud of Beaujolais"
         }
       ]
     },
