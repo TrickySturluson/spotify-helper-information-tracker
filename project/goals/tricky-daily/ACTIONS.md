@@ -383,3 +383,10 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - Confirmed by source inspection: `spotify_daily_playlist.py` consumes `plays`/`last_scrobble` without per-field provenance validation; `discovery_ingestion.py` persists Spotify IDs/URIs and catalogue metadata; Daily feedback and recommendation-memory schemas include distinct but mixed-origin evidence.
 - No Spotify-derived records were opened. No provider calls, tests, runtime edits, workflow changes, playlist writes, migrations or deletions were performed.
 - Next: design and test a synthetic-only independent provenance contract; verify external metadata terms before implementation.
+
+
+## 2026-12-30 — Compliance activity revalidation (metadata only)
+
+- Reconciled the Daily compliance report against later mainline commit metadata: `a854ea1e5df825b2839fed955d4531870a6965d5` (snapshot/removal-feedback refresh) and `54d6e44503b3ec6239af2f24f5f21ac88d21b175` (feedback-observation refresh). These titles evidence continued automation activity, not payload contents, compliant retention, or successful Spotify mutation.
+- Updated `project/goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md` and issue #219 with the evidence and unchanged feature classifications.
+- No provider calls, workflow edits/dispatches, playlist operations, data migration/deletion, credential changes or deployment. No tests/CI/live verification claimed.
