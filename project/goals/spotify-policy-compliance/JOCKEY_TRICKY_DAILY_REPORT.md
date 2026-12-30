@@ -215,3 +215,17 @@ A read-only GitHub Actions metadata check confirms that the following Daily-rela
 **Why this matters:** the source-defined schedules are not merely dormant code; GitHub metadata shows scheduled execution continues shortly before the 2027-01-07 effective date. This strengthens the urgency of the owner-level operational disposition decision, but it does not authorize Jockey to disable workflows or change production behavior during the report phase. The three Daily workflow files remain unchanged and active in this assessment. The policy statuses above remain unchanged.
 
 **Evidence links:** [Midnight cycle run 52314763659](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/52314763659), [Live preflight run 52339616894](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/52339616894), [Reference Library run 52339198389](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/runs/52339198389), [Feedback workflow](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/workflows/402605094), [Snapshot refresh workflow](https://github.com/TrickySturluson/spotify-helper-information-tracker/actions/workflows/409575617).
+
+
+## 2026-12-30 — follow-on Daily activity after Buddy checkpoint (metadata only)
+
+A later read-only recent-commit inventory, after the earlier Buddy checkpoint, found two additional Daily-related commits on current main:
+
+- `a854ea1e5df825b2839fed955d4531870a6965d5` — “Refresh Tricky Daily snapshot and removal feedback” (2026-12-30 14:33:36Z).
+- `54d6e44503b3ec6239af2f24f5f21ac88d21b175` — “Refresh Tricky Daily feedback observations” (2026-12-30 16:06:23Z).
+
+The commit titles establish continued snapshot/feedback automation activity after the Dec 30 stage/snapshot/cycle sequence already recorded by Buddy. They do **not** establish the exact contents, source fields, policy compliance, or a successful Spotify playlist mutation. No commit diff, generated data, workflow log, artifact, provider response, playlist contents or user record was opened. The push-trigger workflow-run lookup for `54d6e44503b3ec6239af2f24f5f21ac88d21b175` returned no associated runs; this is not evidence that scheduled executions are absent.
+
+**Assessment:** no policy status changes. Daily's independent-source planner remains **RECOVERABLE BY REDESIGN**; Spotify catalogue resolution, automated API publication/reads, scheduled execution, snapshots/staging and automatic Spotify feedback remain **CLARIFICATION REQUIRED** under the conservative interim boundary; Spotify-derived listenership analytics remain **NO REALISTIC ROUTE CURRENTLY KNOWN** under III.13; explicit user-authored preferences remain **VIABLE WITH CONDITIONS**. The local planner still needs a field-level provenance allowlist before it can be called source-separated; the Dec 26 audit found the current `track_features.json` consumer accepts generic `plays` / `last_scrobble` fields without verifying source provenance, and shared discovery ingestion persists Spotify-origin catalogue identifiers/metadata.
+
+**Owner decision remains time-sensitive:** determine the operational disposition of the active Spotify-dependent Daily schedules and their persistence/feedback path before the Policy/Terms effective date of 2027-01-07. This is an evidence update only, not authority to disable workflows, alter runtime behavior, call providers, mutate playlists, migrate/delete data, change credentials or deploy. No tests, CI or live behavior are claimed.
