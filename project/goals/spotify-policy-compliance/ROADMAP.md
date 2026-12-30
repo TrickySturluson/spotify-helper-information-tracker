@@ -107,3 +107,9 @@ Boots revalidated the live Spotify Policy/Terms and independently checked MusicB
 **Done:** isolated module contract and synthetic test plan documented in [BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md](BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md). The scorer is deliberately separate from Spotify resolution and the existing shared discovery call path.
 
 **Next:** verify current main and lane ownership, then implement pure scoring + synthetic tests without provider access. Do not integrate into shared discovery until a separate impact review confirms consumers and compatibility.
+
+## 2026-12-30 — Boots source and policy revalidation
+
+Boots revalidated current official clauses and current mainline source/workflow evidence in [BOOTS_LIBRARY_REVALIDATION_2026-12-30.md](BOOTS_LIBRARY_REVALIDATION_2026-12-30.md). The update confirms the field-level join risk between Spotify playlist ingestion and canonical Library rows; distinguishes snapshot/backup/playability uncertainty from the explicit Policy I.13 bar on Spotify-derived listenership metrics; and records MusicBrainz/local independent-profile options with cost and licence constraints. No production behavior or data was changed.
+
+**Next:** Boots owns synthetic provenance tests and independent-profile similarity redesign; Buddy owns consolidation and written Spotify clarification tracking. Existing playlist snapshot, playability and assistant-operation uncertainties remain unresolved pending authoritative answers.
