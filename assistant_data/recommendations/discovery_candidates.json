@@ -124,6 +124,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -354,6 +362,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -386,6 +402,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -1274,6 +1298,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-27"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -1897,6 +1929,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -3056,6 +3096,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -3170,6 +3218,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -4954,6 +5010,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -4978,6 +5042,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -6126,6 +6198,31 @@
     }
   },
   {
+    "spotify_id": "2Wzir5YF6ByaU1m5fATxwM",
+    "spotify_uri": "spotify:track:2Wzir5YF6ByaU1m5fATxwM",
+    "artist": "Daniel Menche",
+    "track": "Static Burn, Pt. 6",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "6YeUTstb4pY8jUE3xWhX0d",
     "spotify_uri": "spotify:track:6YeUTstb4pY8jUE3xWhX0d",
     "artist": "Danny Ryan Jazz Band",
@@ -6577,6 +6674,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -6609,6 +6714,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-29"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "1nOYUFcdWqKRUUmZ9RsGpL",
+    "spotify_uri": "spotify:track:1nOYUFcdWqKRUUmZ9RsGpL",
+    "artist": "Deti Picasso",
+    "track": "Ангел",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -6708,6 +6838,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-10"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "6X5NYmX9qOnp5Y066LhmuF",
+    "spotify_uri": "spotify:track:6X5NYmX9qOnp5Y066LhmuF",
+    "artist": "Devon Hendryx",
+    "track": "Neon Kitchen",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -6834,6 +6989,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-16"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -6949,6 +7112,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-21"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -7616,6 +7787,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -8054,6 +8233,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -8218,6 +8405,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-16"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -8787,6 +8982,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -10817,6 +11020,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-20"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -11392,6 +11603,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -11943,6 +12162,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -12009,6 +12236,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -12239,6 +12474,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -12856,6 +13099,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -14393,6 +14644,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -14548,6 +14807,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -15111,6 +15378,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -15267,6 +15542,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -15596,6 +15879,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -16082,6 +16373,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -17757,6 +18056,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -17907,6 +18214,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-16"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "7mPmkmwrZil5Cw4oJrLped",
+    "spotify_uri": "spotify:track:7mPmkmwrZil5Cw4oJrLped",
+    "artist": "Nawather",
+    "track": "Khatwa",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -18734,6 +19066,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -18847,6 +19187,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -19055,6 +19403,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -19251,6 +19607,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -19283,6 +19647,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-24"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -19458,6 +19830,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -19540,6 +19920,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -19826,6 +20214,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -20680,6 +21076,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -22131,6 +22535,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -22686,6 +23098,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -22759,6 +23179,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -22850,6 +23278,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -23282,6 +23718,31 @@
     }
   },
   {
+    "spotify_id": "2gU5iYr402A4F6vmmwaXsX",
+    "spotify_uri": "spotify:track:2gU5iYr402A4F6vmmwaXsX",
+    "artist": "Siobhan Donaghy",
+    "track": "Dialect",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "5Ng6UbryNd3eds2zQk9MUf",
     "spotify_uri": "spotify:track:5Ng6UbryNd3eds2zQk9MUf",
     "artist": "Siouxsie and the Banshees",
@@ -23380,6 +23841,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-16"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -24329,6 +24798,31 @@
     }
   },
   {
+    "spotify_id": "6ll6fp5cLnpMbdBhKyn6ME",
+    "spotify_uri": "spotify:track:6ll6fp5cLnpMbdBhKyn6ME",
+    "artist": "Sueño Latino",
+    "track": "La Puerta del Sol - Magia Mix",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
     "spotify_id": "4KacUpvbA3Mfo05gttTjhN",
     "spotify_uri": "spotify:track:4KacUpvbA3Mfo05gttTjhN",
     "artist": "Sum 41",
@@ -24853,6 +25347,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -25108,6 +25610,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-27"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -25222,6 +25732,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -25522,6 +26040,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-25"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -25817,6 +26343,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -25941,6 +26475,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -26056,6 +26598,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -27093,6 +27643,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -28215,6 +28773,14 @@
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-28"
         }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
+        }
       }
     ],
     "listening_evidence": {
@@ -28314,6 +28880,31 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-11-05"
+        }
+      }
+    ],
+    "listening_evidence": {
+      "plays": null,
+      "scrobbles": null,
+      "saved": null
+    }
+  },
+  {
+    "spotify_id": "1ObRAyEJWvPpD4Phn8Dnec",
+    "spotify_uri": "spotify:track:1ObRAyEJWvPpD4Phn8Dnec",
+    "artist": "Tinka",
+    "track": "can't hang",
+    "album": null,
+    "duration_ms": null,
+    "isrc": null,
+    "track_mbid": null,
+    "discovery_evidence": [
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
@@ -28820,6 +29411,14 @@
         "context": {
           "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
           "cycle_date_eastern": "2026-12-27"
+        }
+      },
+      {
+        "source": "tricky_daily_recommendations",
+        "observed_at": "2026-12-30T12:39:38.089080+00:00",
+        "context": {
+          "playlist_id": "4yUVHSMQySfWeEowfIMcx7",
+          "cycle_date_eastern": "2026-12-30"
         }
       }
     ],
