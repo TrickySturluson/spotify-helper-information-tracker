@@ -223,3 +223,10 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 
 - Added a metadata-only follow-on audit of Daily snapshot/removal-feedback and feedback-observation commits to the Jockey report; posted the evidence to issue #219.
 - Feature statuses unchanged. No Spotify Content/user records, workflow logs or artifacts were opened; no provider calls, workflow/runtime changes, playlist operations, data migration/deletion, credential changes or deployment. No tests/CI/live verification claimed.
+
+## 2026-12-30 — Boots Library / playback policy revalidation
+
+- **Shipped / documentation:** [Boots' current Library/Playback Compliance Revalidation](goals/spotify-policy-compliance/BOOTS_LIBRARY_REVALIDATION_2026-12-30.md) rechecks Spotify's 2027-01-07 policy deadline and exact source/workflow paths for reference playlist snapshots, backups/mutations, playability, mixed-source Library records, playback analytics, general Last.fm similarity and the local freshness workflow.
+- **Preservation conclusion:** independent Last.fm history, independent metadata, local similarity and local freshness review can be retained with provenance and source-term controls. Spotify playlist catalogue/snapshot, playability and playlist mutation remain clarification-required. Spotify-derived playback metrics remain blocked by explicit Policy I.13; Last.fm history is not a substitute for those metrics.
+- **Evidence:** source-only inspection of `scripts/spotify/spotify_reference_library.py`, `spotify_playlist_manager.py`, `spotify_playback_tracker.py`, `spotify_discovery.py`, `scripts/music/music_library.py`, `scripts/analytics/build_playback_analytics.py`, and `.github/workflows/spotify-reference-library.yml` / `library-freshness-review.yml`. Official Spotify policy/terms and MusicBrainz API/licensing docs were rechecked.
+- **Not claimed:** policy approval, compliance certification, runtime change, data-retention approval, provider operation or live verification. No user records or Spotify Content were opened.
