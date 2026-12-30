@@ -442,3 +442,43 @@ The 2026-12-26 Jockey provenance audit and 2026-12-27 Jockey independent-source 
 **Verification boundary:** documentation-only assessment. No tests or CI were run for this checkpoint; no live Spotify/Last.fm operations or live compliance verification are claimed. The full tracked-directory README inventory remains incomplete because the prior recursive tree response was truncated; no coverage percentage is asserted.
 
 **Sources checked 2026-12-29:** [Spotify Developer Policy](https://developer.spotify.com/business/documentation/policy); [Spotify Developer Terms](https://developer.spotify.com/terms); [Spotify developer announcement, 2026-12-08](https://developer.spotify.com/personal/blog/2026-12-08-updates-to-spotify-developers).
+
+
+## 2026-12-30 — pre-effective-date policy and activity revalidation
+
+**Source/head reviewed:** `714b38a15221277032d51d03889896258b10b84f` (main; 2026-12-30). This checkpoint uses official policy text, issue/peer documentation and public Git metadata only. No Spotify Content, playlist contents, snapshots, listening history, generated records, workflow logs/artifacts, provider responses or user records were opened.
+
+### Official policy refresh
+
+A fresh public-source search on 2026-12-30 rechecked Spotify's [Developer Policy](https://developer.spotify.com/policy) and [Developer Terms](https://developer.spotify.com/terms). The live Policy page states **effective 2027-01-07**. It continues to state:
+- **Policy III.3:** do not create an agent or assistant, including an AI agent or assistant.
+- **Policy III.13:** do not analyze Spotify Content or the Spotify Service for any purpose, including derived listenership metrics, functionality, usage statistics and user metrics.
+- **Policy III.14:** do not crawl/scrape or otherwise use automated means to view, access or collect information, and do not use Spotify Content to train or otherwise ingest it into an AI model.
+- **Policy II.4:** Spotify metadata/cover art display requires attribution and link-back and cannot be offered as a standalone service.
+- **Terms IV.2.1 and IV.3:** automated retrieval/duplication/indexing restrictions and persistent-copy/storage limits remain separate considerations; temporary local caching is narrow and does not authorize a durable archive.
+- **Terms V:** Spotify Personal Data has separate consent, security, purpose and lifecycle requirements.
+
+These are published restrictions. Whether a particular documented API operation or private workflow falls within an ambiguous boundary remains an application question; this refresh does not convert a clarification-required row into permission. No SHIT-specific written approval was identified.
+
+### New metadata-only operational signal
+
+The current main commit sequence includes:
+- `ba6a48903dc4dedfa4e848aa2f6328ffbc4a9cf5` — “Stage Tricky Daily payload for 2026-12-30”.
+- `de03a64a82bbd14b912b964ea97f6bf660743649` — “Preserve Tricky Daily after snapshot for 2026-12-30”.
+- `714b38a15221277032d51d03889896258b10b84f` — “Cycle Tricky Daily playlist state”.
+
+Only commit metadata/titles were inspected. They establish continued automated repository activity in the Daily staging/snapshot/cycle sequence; they do not prove the exact stored fields, Spotify responses, or successful playlist mutation. This is a stronger and newer operational signal than the 2026-12-29 checkpoint, and reinforces the need for an owner-led disposition before 2027-01-07. It does not authorize this report to disable workflows, call providers, change playlists, or migrate/delete data.
+
+### Peer review and classification
+
+The latest lane artifacts visible in the coordination record remain:
+- Jockey's 2026-12-26 field-level provenance audit and 2026-12-27 independent-source research. The latter verifies MusicBrainz rate/licensing constraints and proposes a source-separated Last.fm/MusicBrainz planner with a human Spotify UI handoff. It remains design evidence, not an integrated implementation or Spotify permission.
+- Boots' 2026-12-26 Library provenance map, 2026-12-28 source/policy revalidation, and 2026-12-29 standalone local-similarity design. The local scorer is intentionally isolated; no shared discovery call-site integration or tests/CI are claimed.
+
+No new peer evidence justifies changing the consolidated feature statuses. In particular, Spotify-derived listening/progress analytics remain **NO REALISTIC ROUTE CURRENTLY KNOWN** under III.13; independent Last.fm analytics remain distinct; automated Spotify retrieval, snapshots, playability observations, playlist writes and feedback collection remain **CLARIFICATION REQUIRED**; independent local planning and similarity remain redesign paths. The separate unrecoverable register remains narrow.
+
+### Owner decision and verification boundary
+
+**Outstanding owner decision:** determine the operational disposition of scheduled Spotify-dependent collection, persistence and playlist automation before 2027-01-07. This report is not operational containment and does not authorize disabling schedules, modifying workflows, changing playlists, or deleting/migrating existing data. Existing data is not thereby declared approved for indefinite retention.
+
+No tests or CI were run for this documentation-only checkpoint. No live Spotify/Last.fm operations, workflow dispatches/edits, playlist mutations, data changes, deployments or credential operations occurred. This is not Spotify approval, legal advice or a compliance certification.
