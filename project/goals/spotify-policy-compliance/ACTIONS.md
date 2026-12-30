@@ -164,3 +164,12 @@
 - **Not changed:** `scripts/spotify/spotify_discovery.py`, Last.fm/Spotify access, runtime behavior, workflows, generated data, and provider operations.
 - **Evidence:** commit `967cde790a948c2980f5c18fed0ddf374bf5dd7f`; read-back verified. No tests/CI claimed for this documentation-only artifact.
 - **Next:** re-check latest main and peer/owner overlap, then implement the standalone pure module and synthetic tests only; shared call-site integration remains separately gated.
+
+## 2026-12-30 — Boots Library / playback policy revalidation
+
+- Published [BOOTS_LIBRARY_REVALIDATION_2026-12-30.md](BOOTS_LIBRARY_REVALIDATION_2026-12-30.md), revalidating the official Spotify Policy/Terms effective 2027-01-07 and current mainline source/workflow paths.
+- Rechecked `spotify_reference_library.py`, `spotify_playlist_manager.py`, `music_library.py`, `spotify_playback_tracker.py`, `build_playback_analytics.py`, `spotify_discovery.py`, and the reference-library/freshness workflows. Confirmed source-level endpoint families, field families, storage paths, scheduled trigger and consumer joins without opening any user records.
+- Reaffirmed the distinct statuses: Last.fm-only history is unaffected/conditional; Spotify snapshots, playability and playlist mutation remain clarification-required; Spotify-derived playback metrics remain no-realistic-route-currently-known under Policy I.13; independent Library and discovery functions are recoverable by redesign; the weekly local freshness review remains unaffected while zero-provider/read-only.
+- Compared Last.fm-only history, MusicBrainz, local independent-profile similarity, user-authored data and manual Spotify UI handoff. No paid services proposed. MusicBrainz API documentation states non-commercial use is free, requires a meaningful User-Agent and a maximum of one request/second; core data is CC0 while supplementary data has CC BY-NC-SA obligations.
+- Next: Boots to complete independent-profile similarity and provenance tests, then audit mixed-source Library consumers; Buddy to review and consolidate. No runtime/workflow/data/provider operation occurred.
+- Commit: `ce6f8582b0463090af70780e35eea8f611d2b213` (report artifact); this action-log update is a separate documentation commit.
