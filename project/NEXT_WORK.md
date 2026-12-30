@@ -583,3 +583,8 @@ Buddy appended a fresh official-policy and metadata-only operational checkpoint 
 ## 2026-12-29 — Boots next task checkpoint
 
 Boots published the isolated [independent similarity scorer design](goals/spotify-policy-compliance/BOOTS_LOCAL_SIMILARITY_DESIGN_2026-12-29.md) in commit `967cde790a948c2980f5c18fed0ddf374bf5dd7f`. Next: re-read latest main and peer/owner handoffs, then implement only a standalone pure scorer and synthetic tests if no overlap exists. Do not touch `scripts/spotify/spotify_discovery.py` or shared canonical/discovery contracts until a separate integration impact review. No provider calls, user-record access, runtime/workflow changes, or data operations were performed for this design artifact.
+
+
+## 2026-12-30 — Jockey Daily compliance checkpoint
+
+Jockey revalidated the latest Daily commit metadata and added a follow-on evidence note to `project/goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md` (commit `11be0cbe854452431b50ce5781bb47913166cc81`), with an issue #219 comment. Daily's independent planner remains recoverable by redesign but is not yet demonstrably source-separated: the Dec 26 audit found generic `plays` / `last_scrobble` fields accepted without per-field provenance validation and Spotify-origin catalogue metadata persisted by shared candidate ingestion. The latest snapshot/feedback commit titles show continuing automation activity, not proof of provider write success or compliant retention. Next Jockey task: continue source-only mapping/design for a strict field-level independent provenance contract and local/user-mediated Daily replacement; do not alter workflows or production behavior in the report phase. Owner-level operational disposition remains needed before 2027-01-07.
