@@ -113,3 +113,8 @@ Boots revalidated the live Spotify Policy/Terms and independently checked MusicB
 Boots revalidated current official clauses and current mainline source/workflow evidence in [BOOTS_LIBRARY_REVALIDATION_2026-12-30.md](BOOTS_LIBRARY_REVALIDATION_2026-12-30.md). The update confirms the field-level join risk between Spotify playlist ingestion and canonical Library rows; distinguishes snapshot/backup/playability uncertainty from the explicit Policy I.13 bar on Spotify-derived listenership metrics; and records MusicBrainz/local independent-profile options with cost and licence constraints. No production behavior or data was changed.
 
 **Next:** Boots owns synthetic provenance tests and independent-profile similarity redesign; Buddy owns consolidation and written Spotify clarification tracking. Existing playlist snapshot, playability and assistant-operation uncertainties remain unresolved pending authoritative answers.
+
+
+## 2026-12-31 — Boots Last.fm access clarification
+
+Last.fm's official-account update dated 2026-11-26 says that from 2026-12-01 only track.scrobble, track.updateNowPlaying, auth.getSession and auth.getToken remain outside the Pro requirement; ordinary read methods such as user.getRecentTracks, artist.getSimilar and tag lookups require Pro. Existing locally stored Last.fm-origin history remains locally analyzable, but no-paid-service continuity of API read-back is not assured. Preserve source separation and do not treat Last.fm as a substitute for Spotify playback metrics. See [Boots' detailed addendum](BOOTS_LIBRARY_SURVIVAL_REPORT.md).
