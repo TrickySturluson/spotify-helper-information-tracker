@@ -229,3 +229,28 @@ The commit titles establish continued snapshot/feedback automation activity afte
 **Assessment:** no policy status changes. Daily's independent-source planner remains **RECOVERABLE BY REDESIGN**; Spotify catalogue resolution, automated API publication/reads, scheduled execution, snapshots/staging and automatic Spotify feedback remain **CLARIFICATION REQUIRED** under the conservative interim boundary; Spotify-derived listenership analytics remain **NO REALISTIC ROUTE CURRENTLY KNOWN** under III.13; explicit user-authored preferences remain **VIABLE WITH CONDITIONS**. The local planner still needs a field-level provenance allowlist before it can be called source-separated; the Dec 26 audit found the current `track_features.json` consumer accepts generic `plays` / `last_scrobble` fields without verifying source provenance, and shared discovery ingestion persists Spotify-origin catalogue identifiers/metadata.
 
 **Owner decision remains time-sensitive:** determine the operational disposition of the active Spotify-dependent Daily schedules and their persistence/feedback path before the Policy/Terms effective date of 2027-01-07. This is an evidence update only, not authority to disable workflows, alter runtime behavior, call providers, mutate playlists, migrate/delete data, change credentials or deploy. No tests, CI or live behavior are claimed.
+
+
+## 2026-12-31 — policy-effective-date and current-main activity checkpoint
+
+**Fresh public-source revalidation (2026-12-31):** Spotify's currently published [Developer Policy](https://developer.spotify.com/policy) says it is effective 7 January 2027. The current [Developer Terms](https://developer.spotify.com/terms) are Version 11, effective 7 January 2027. The relevant text remains:
+- Policy III.3: do not create an agent or assistant, including an AI agent or AI assistant.
+- Policy III.13: do not analyze Spotify Content or the Spotify Service for any purpose, expressly including derived listenership metrics, functionality, usage statistics and user profiles.
+- Policy III.14: do not crawl/scrape or otherwise use automated means to view, access or collect information from the Platform/Service; do not ingest Spotify Content into an AI model.
+- Terms IV.3.1: no persistent copies, storage, aggregation, compilations or databases of Spotify Content except narrowly permitted temporary storage essential to immediate operation; delete when that need ends.
+- Terms IV.4: the AI-assisted development allowance is limited to Documentation, Sample Materials and Platform APIs for SDA development, not Spotify Content or user records.
+
+**Additional public staff guidance found:** a Spotify staff-moderator response dated 11 December 2026 says III.3 has no written-permission route and declines case-by-case pre-approval; another staff response says dated copies of a user's own playlists and Liked Songs do not fit the temporary-storage rule and should not be kept long-term. These are staff statements in the Spotify Community, not formal SHIT-specific legal advice, but materially reinforce the conservative reading of III.3 and IV.3.1. Sources: [III.3 clarification](https://community.spotify.com/forum/en/discussion/comment/7567387), [playlist/liked history retention clarification](https://community.spotify.com/forum/en/discussion/comment/7567367).
+
+**Current-main metadata-only delta:** the latest commit inventory now includes:
+- `23dbe620527c7c12efff2500199cba185697868f` — “Refresh Tricky Daily snapshot and removal feedback” (2026-12-31).
+- `12c5227920962b3147e4426efa65a6a9535cf938` — “Refresh Tricky Daily feedback observations” (2026-12-31).
+- `afbb427040d3e4bb3bd435b0f8bac26fb7b4fca2` — “Enrich music durations and artist profiles” (2026-12-31), with a large file-path inventory across shared assistant/music data, including Spotify-keyed and MusicBrainz-keyed song paths.
+
+Only commit metadata, messages and changed-path names were examined. No diffs, generated files, payloads, records, workflow logs/artifacts, playlist contents or provider responses were opened. These commits prove repository writes occurred, not what values they contain, whether a Spotify playlist was mutated, or whether the operations are compliant. The snapshot/feedback titles show that the same persistence and feedback surfaces identified in the Dec 26 provenance audit remain active on current main.
+
+**Classification remains unchanged:** independent-source candidate generation/local selection **RECOVERABLE BY REDESIGN**; user-authored allow/deny preferences **VIABLE WITH CONDITIONS**; Spotify catalogue Search/resolution, scheduled/API reads and writes, snapshots/staging, and Spotify feedback **CLARIFICATION REQUIRED** (conservative interim position: do not treat these operations as cleared); Spotify-derived listenership analytics **NO REALISTIC ROUTE CURRENTLY KNOWN** under III.13. The provenance-blind generic `plays`/`last_scrobble` input and mixed-origin shared ingestion remain unresolved engineering/data-boundary defects, not evidence that Last.fm itself is prohibited.
+
+**Decision significance:** the 7 January date is one week away. Existing repository activity is still occurring, while the report-phase boundary forbids Jockey from disabling schedules, changing production behavior, calling providers, mutating playlists, migrating/deleting data, deploying or changing credentials. The owner must decide operational disposition separately; this note does not silently take that action.
+
+No runtime/workflow changes, provider calls, playlist operations, data migration/deletion, credential changes or deployments were made. No tests, CI or live-operational verification are claimed.
