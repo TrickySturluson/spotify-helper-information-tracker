@@ -62,3 +62,8 @@ Boots' next independent task is the local similar-artist replacement. The isolat
 ## 2026-12-30 — Boots policy and source revalidation
 
 Boots published [the 2026-12-30 Library/Playback Compliance Revalidation](BOOTS_LIBRARY_REVALIDATION_2026-12-30.md). It rechecks the current official policy/terms and the current source/workflow paths for playlist snapshots, playlist manager backups/mutations, playability, mixed-source Library identity, Spotify playback analytics, general Last.fm similarity, and the zero-provider freshness review. The addendum records exact field families and persistence paths, distinguishes explicit restrictions from unresolved interpretation, and compares independent-source/manual fallbacks. Documentation only; no runtime, workflow, provider, credential, playlist or data operation occurred.
+
+
+## 2026-12-31 — Boots Last.fm access clarification
+
+Last.fm's official-account update dated 2026-11-26 says that from 2026-12-01 only track.scrobble, track.updateNowPlaying, auth.getSession and auth.getToken remain outside the Pro requirement; ordinary read methods such as user.getRecentTracks, artist.getSimilar and tag lookups require Pro. Existing locally stored Last.fm-origin history remains locally analyzable, but no-paid-service continuity of API read-back is not assured. Preserve source separation and do not treat Last.fm as a substitute for Spotify playback metrics. See [Boots' detailed addendum](BOOTS_LIBRARY_SURVIVAL_REPORT.md).
