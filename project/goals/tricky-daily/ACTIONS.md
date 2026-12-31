@@ -390,3 +390,12 @@ Newest entries first. Separate implemented behavior from plans, test evidence, l
 - Reconciled the Daily compliance report against later mainline commit metadata: `a854ea1e5df825b2839fed955d4531870a6965d5` (snapshot/removal-feedback refresh) and `54d6e44503b3ec6239af2f24f5f21ac88d21b175` (feedback-observation refresh). These titles evidence continued automation activity, not payload contents, compliant retention, or successful Spotify mutation.
 - Updated `project/goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md` and issue #219 with the evidence and unchanged feature classifications.
 - No provider calls, workflow edits/dispatches, playlist operations, data migration/deletion, credential changes or deployment. No tests/CI/live verification claimed.
+
+
+## 2026-12-31 — policy and current-main checkpoint
+
+- Rechecked Spotify's currently published Policy and Terms: both remain effective 2027-01-07. III.3/III.13/III.14 and Terms IV.3.1/IV.4 remain material. Spotify staff-moderator responses dated Dec 11 reinforce that III.3 has no written-permission route and long-term playlist/Liked Songs snapshots do not fit IV.3.1; these are staff guidance, not SHIT-specific approval.
+- Metadata-only current-main review found Dec 31 commits for Daily snapshot/removal feedback (`23dbe62`), Daily feedback observations (`12c5227`), and shared music duration/artist-profile enrichment (`afbb427`). No changed file contents or user records were opened; commit metadata does not prove Spotify writes or compliant retention.
+- Full evidence and unchanged classifications: [Jockey Daily report](../spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md).
+- No provider calls, playlist operations, workflow/runtime changes, data migration/deletion, credentials or deployment. No tests/CI/live verification claimed.
+- Next: preserve the report boundary; finish a synthetic-only, strict per-field provenance contract design and test plan without wiring it into shared production consumers. Owner operational disposition of active Spotify-dependent schedules/persistence remains separate and time-sensitive before 2027-01-07.
