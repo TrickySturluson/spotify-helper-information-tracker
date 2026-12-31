@@ -60,3 +60,8 @@ The current automated Spotify cycle, Spotify-derived feedback observer and durab
 ## Field-level provenance audit — 2026-12-26
 
 Jockey's [field-provenance audit](../spotify-policy-compliance/JOCKEY_TRICKY_DAILY_PROVENANCE_AUDIT_2026-12-26.md) found that the current local curator input does not validate per-field provenance, shared candidate ingestion durably stores Spotify-origin catalogue identifiers/metadata, and the feedback/memory schemas mix independent Last.fm with Spotify-origin observations. This is a source/schema finding only; no user records were opened and no runtime or data was changed.
+
+
+## 2026-12-31 policy checkpoint
+
+Spotify's published Developer Policy and Developer Terms remain scheduled to take effect for existing applications on 2027-01-07. Jockey's latest [Daily report](../spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md) records the fresh clause review, Spotify staff-moderator guidance on III.3 and IV.3.1, and metadata-only evidence that Daily snapshot/feedback commits continued on Dec 31. No Spotify records or commit payloads were inspected, and no runtime or operational behavior was changed.
