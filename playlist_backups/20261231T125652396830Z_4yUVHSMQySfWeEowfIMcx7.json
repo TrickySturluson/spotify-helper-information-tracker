@@ -1,0 +1,499 @@
+{
+  "created_at": "2026-12-31T12:56:51.959722+00:00",
+  "playlist": {
+    "id": "4yUVHSMQySfWeEowfIMcx7",
+    "name": "Tricky Daily",
+    "description": "No skips promised. Good luck.",
+    "snapshot_id": "AAAAv40SW2Lb3M9uRuvpwdtLfeKX3Zl6"
+  },
+  "items": [
+    {
+      "uri": "spotify:track:0eAuGrXyGFYwur9ARUe7LJ",
+      "name": "Earrings",
+      "artists": [
+        "Malcolm Todd"
+      ],
+      "album": "Sweet Boy"
+    },
+    {
+      "uri": "spotify:track:1LzNfuep1bnAUR9skqdHCK",
+      "name": "Fade Into You",
+      "artists": [
+        "Mazzy Star"
+      ],
+      "album": "So Tonight That I Might See"
+    },
+    {
+      "uri": "spotify:track:0R7BWzdXe7BVtGgFV6jqay",
+      "name": "D>E>A>T>H>M>E>T>A>L",
+      "artists": [
+        "Panchiko"
+      ],
+      "album": "D>E>A>T>H>M>E>T>A>L"
+    },
+    {
+      "uri": "spotify:track:6QeYSvYqYUsfBzsApbjDHO",
+      "name": "Cigarettes out the Window",
+      "artists": [
+        "TV Girl"
+      ],
+      "album": "Who Really Cares"
+    },
+    {
+      "uri": "spotify:track:5ghIJDpPoe3CfHMGu71E6T",
+      "name": "Smells Like Teen Spirit",
+      "artists": [
+        "Nirvana"
+      ],
+      "album": "Nevermind (Remastered)"
+    },
+    {
+      "uri": "spotify:track:20I8RduZC2PWMWTDCZuuAN",
+      "name": "Take Me Out",
+      "artists": [
+        "Franz Ferdinand"
+      ],
+      "album": "Franz Ferdinand"
+    },
+    {
+      "uri": "spotify:track:1gihuPhrLraKYrJMAEONyc",
+      "name": "Feel So Close - Radio Edit",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "album": "18 Months"
+    },
+    {
+      "uri": "spotify:track:0DiWol3AO6WpXZgp0goxAV",
+      "name": "One More Time",
+      "artists": [
+        "Daft Punk"
+      ],
+      "album": "Discovery"
+    },
+    {
+      "uri": "spotify:track:0lHAMNU8RGiIObScrsRgmP",
+      "name": "Titanium (feat. Sia)",
+      "artists": [
+        "David Guetta",
+        "Sia"
+      ],
+      "album": "Nothing but the Beat 2.0"
+    },
+    {
+      "uri": "spotify:track:79BY6QNQu7FeL6DnaKu5wT",
+      "name": "Take Me (To The Moon)",
+      "artists": [
+        "Ian Asher",
+        "D A N N Y"
+      ],
+      "album": "Take Me (To The Moon)"
+    },
+    {
+      "uri": "spotify:track:1CgmY8fVN7kstVDZmsdM5k",
+      "name": "P.Y.T. (Pretty Young Thing)",
+      "artists": [
+        "Michael Jackson"
+      ],
+      "album": "Thriller"
+    },
+    {
+      "uri": "spotify:track:60wwxj6Dd9NJlirf84wr2c",
+      "name": "Clarity",
+      "artists": [
+        "Zedd",
+        "Foxes"
+      ],
+      "album": "Clarity"
+    },
+    {
+      "uri": "spotify:track:5mc6EyF1OIEOhAkD0Gg9Lc",
+      "name": "Closer",
+      "artists": [
+        "Nine Inch Nails"
+      ],
+      "album": "The Downward Spiral (Deluxe Edition)"
+    },
+    {
+      "uri": "spotify:track:6R1lKtITVkOQkqo9pANPkL",
+      "name": "Chasing",
+      "artists": [
+        "Lelo"
+      ],
+      "album": "Chasing"
+    },
+    {
+      "uri": "spotify:track:3icILkEkTKNPaPQ5usTbsw",
+      "name": "New Drank",
+      "artists": [
+        "LUCKI"
+      ],
+      "album": "New Drank"
+    },
+    {
+      "uri": "spotify:track:42RI8FkS5TUUh2WgCnlZ4C",
+      "name": "Too Fast 4 You!",
+      "artists": [
+        "OsamaSon",
+        "Sonic 4 Soundtrack"
+      ],
+      "album": "Too Fast 4 You!"
+    },
+    {
+      "uri": "spotify:track:3iU2qsthCTo5EeTE03l3Si",
+      "name": "Doors",
+      "artists": [
+        "Noah Kahan"
+      ],
+      "album": "The Great Divide"
+    },
+    {
+      "uri": "spotify:track:0DwClY2t9YAWHBROMIgrXb",
+      "name": "Ho Hey",
+      "artists": [
+        "The Lumineers"
+      ],
+      "album": "The Lumineers"
+    },
+    {
+      "uri": "spotify:track:1yjY7rpaAQvKwpdUliHx0d",
+      "name": "Still into You",
+      "artists": [
+        "Paramore"
+      ],
+      "album": "Paramore"
+    },
+    {
+      "uri": "spotify:track:4PwWESSlTwzvw9B7bmtTLS",
+      "name": "anything",
+      "artists": [
+        "Adrianne Lenker"
+      ],
+      "album": "songs"
+    },
+    {
+      "uri": "spotify:track:4IU1RL4BKvFyXtbTwaHAvW",
+      "name": "Ventura Highway",
+      "artists": [
+        "America",
+        "George Martin"
+      ],
+      "album": "Homecoming"
+    },
+    {
+      "uri": "spotify:track:2uXlHCUbq9OMUwx3hrk06o",
+      "name": "Riptide",
+      "artists": [
+        "Vance Joy"
+      ],
+      "album": "Dream Your Life Away (Deluxe Edition)"
+    },
+    {
+      "uri": "spotify:track:4xF4ZBGPZKxECeDFrqSAG4",
+      "name": "snowfall",
+      "artists": [
+        "Øneheart",
+        "reidenshi"
+      ],
+      "album": "snowfall"
+    },
+    {
+      "uri": "spotify:track:4OlKcoRw7SMrDZF1WOYjSx",
+      "name": "Remember That Night?",
+      "artists": [
+        "Sara Kays"
+      ],
+      "album": "Relax"
+    },
+    {
+      "uri": "spotify:track:76eHP5Hm1M3HCTS2YyDy3m",
+      "name": "Eaton's Spring & Summer 1975",
+      "artists": [
+        "Ellen Froese"
+      ],
+      "album": "Eaton's Spring & Summer 1975"
+    },
+    {
+      "uri": "spotify:track:7CZRkyH6etAoNoNqQsPVkq",
+      "name": "Beautiful Sound",
+      "artists": [
+        "Jack Ladder"
+      ],
+      "album": "Hurtsville"
+    },
+    {
+      "uri": "spotify:track:2IyBZ42ulg7j18GsSG66XA",
+      "name": "East Coast",
+      "artists": [
+        "Leslie Low"
+      ],
+      "album": "Currents"
+    },
+    {
+      "uri": "spotify:track:5k3unqN8Z5uUNA1S3YTYxq",
+      "name": "Ww's On Fire",
+      "artists": [
+        "Mia Dyson"
+      ],
+      "album": "Struck Down"
+    },
+    {
+      "uri": "spotify:track:7FDmTyUwfqgsx1DAONi52M",
+      "name": "Monument Road",
+      "artists": [
+        "Quitter"
+      ],
+      "album": "Monument Road"
+    },
+    {
+      "uri": "spotify:track:6MQWxRp9ZcxYSqY49io921",
+      "name": "Fan Letter to Michael Jackson",
+      "artists": [
+        "Rheostatics"
+      ],
+      "album": "Strange Glue: 90s Buzz Guitars and Bubblegum"
+    },
+    {
+      "uri": "spotify:track:1BdK9gUmX0rfaN3X8wgC0G",
+      "name": "Can't We Just Love? (prelude)",
+      "artists": [
+        "Sarah Sharp"
+      ],
+      "album": "Fourth Person"
+    },
+    {
+      "uri": "spotify:track:0eXCqALSMefDGcKZJPhgWe",
+      "name": "Gravy",
+      "artists": [
+        "The Monkees"
+      ],
+      "album": "Head (Deluxe Edition)"
+    },
+    {
+      "uri": "spotify:track:4nwjvcUjV7cexhwA40Bh5i",
+      "name": "Lover Girl",
+      "artists": [
+        "Laufey"
+      ],
+      "album": "A Matter of Time"
+    },
+    {
+      "uri": "spotify:track:6AO5XFr9pER5oxoRGWSCZH",
+      "name": "While the Fairy",
+      "artists": [
+        "Disco Ocultista"
+      ],
+      "album": "Okupace"
+    },
+    {
+      "uri": "spotify:track:1Q4CSIY7FrUxQXWKm608DK",
+      "name": "I Fought the Law",
+      "artists": [
+        "The Bobby Fuller Four"
+      ],
+      "album": "Blues Rock 50"
+    },
+    {
+      "uri": "spotify:track:7E49zxgSb7Fe7oekM5WPhH",
+      "name": "Interlude",
+      "artists": [
+        "His Name Is Alive"
+      ],
+      "album": "Someday My Blues Will Cover The Earth (Love And War)"
+    },
+    {
+      "uri": "spotify:track:0cAZ4KxwHNcVOgBksEEa1u",
+      "name": "Astéroide amoureux",
+      "artists": [
+        "Alain Markusfeld"
+      ],
+      "album": "Asteroide vagabond"
+    },
+    {
+      "uri": "spotify:track:2zWXr42iQfJdGkBBwAxeow",
+      "name": "I've Lost the One I Never Had",
+      "artists": [
+        "The Blank Tapes"
+      ],
+      "album": "Sha-La-Love"
+    },
+    {
+      "uri": "spotify:track:6yoO4qOe99eo3GCeZz3GcQ",
+      "name": "Vota Ubu",
+      "artists": [
+        "Vanishing Twin"
+      ],
+      "album": "Dream By Numbers"
+    },
+    {
+      "uri": "spotify:track:7E0kLOQUdAyCOOBSBRcL0j",
+      "name": "Transit",
+      "artists": [
+        "Free Weed"
+      ],
+      "album": "Transit Tracker"
+    },
+    {
+      "uri": "spotify:track:0n6vwCULNCxXwd2fNtHbVT",
+      "name": "Arabesque Bedouin",
+      "artists": [
+        "Radstewart"
+      ],
+      "album": "Alcopopular 6: Highway to the Velodrome"
+    },
+    {
+      "uri": "spotify:track:78Hp1CkixVU89FvOL7I3xS",
+      "name": "Black Mountain - Live at Funny Park, Denmark, 1967",
+      "artists": [
+        "The Artwoods"
+      ],
+      "album": "Live at Funny Park Denmark, 1967"
+    },
+    {
+      "uri": "spotify:track:31S9HhKbDkT6PYxXIaDYSs",
+      "name": "Nacht",
+      "artists": [
+        "(DOLCH)"
+      ],
+      "album": "Nacht"
+    },
+    {
+      "uri": "spotify:track:6sFm48BLTBw6mBbyqrg1mX",
+      "name": "PZM In Tube On Amp",
+      "artists": [
+        "Big City Orchestra"
+      ],
+      "album": "Greatest Hits And Test Tones"
+    },
+    {
+      "uri": "spotify:track:1HjtNn3i9a5ExnHhsYHbSq",
+      "name": "Fünf Stücke pour piano à quatre mains: III. Három Lakodalmi tánc: No. 1, kapuban a szekér",
+      "artists": [
+        "György Ligeti",
+        "Dimitri Vassilakis",
+        "Sébastien Vichard"
+      ],
+      "album": "Ligeti"
+    },
+    {
+      "uri": "spotify:track:6oA5tBusuHCdATqIIbvnES",
+      "name": "Space Frog",
+      "artists": [
+        "Jens Buchert"
+      ],
+      "album": "Modern Science"
+    },
+    {
+      "uri": "spotify:track:7CdXGbIxSmmDb0I0gBiaU3",
+      "name": "Entity - Fitzcarraldo ... Extasy Of Love",
+      "artists": [
+        "Mr. Marvin"
+      ],
+      "album": "Gli Anni D'oro - House"
+    },
+    {
+      "uri": "spotify:track:0dmnJhCGrSmd2rO8HzAORU",
+      "name": "Disaster",
+      "artists": [
+        "Post Moves"
+      ],
+      "album": "Mystery World Science Show"
+    },
+    {
+      "uri": "spotify:track:6RFlMAdzuEshGFDSpbb85e",
+      "name": "Marmalade (Classical Instrumental)",
+      "artists": [
+        "Ryan Louder"
+      ],
+      "album": "Would You Ever (Classical Instrumentals)"
+    },
+    {
+      "uri": "spotify:track:6swrQgGXvAd7aRAdC1mbmU",
+      "name": "Vibe Minimo",
+      "artists": [
+        "Sebastián Escofet"
+      ],
+      "album": "Una Flor en el Barro"
+    },
+    {
+      "uri": "spotify:track:4YhxpX4HRa7zXmJOISaAIQ",
+      "name": "20 Transmissions from the 20th Century: 2. —",
+      "artists": [
+        "Simon McCorry"
+      ],
+      "album": "20 Transmissions from the 20th Century"
+    },
+    {
+      "uri": "spotify:track:7j31rVgGX9Q2blT92VBEA0",
+      "name": "Teenagers",
+      "artists": [
+        "My Chemical Romance"
+      ],
+      "album": "The Black Parade"
+    },
+    {
+      "uri": "spotify:track:3XIZ6LtgBf2zPkx4aSsePL",
+      "name": "Yukimi",
+      "artists": [
+        "Sameblod"
+      ],
+      "album": "Braided Memos"
+    },
+    {
+      "uri": "spotify:track:6Hgoq8EvqLuopp69ToqFOB",
+      "name": "㊆㊆",
+      "artists": [
+        "Sun Glitters"
+      ],
+      "album": "SSoofftt TToouucchh"
+    },
+    {
+      "uri": "spotify:track:1Drsmi1Y44V1mpS0Ty1yBZ",
+      "name": "Motorcrash",
+      "artists": [
+        "The Sugarcubes"
+      ],
+      "album": "True Originals"
+    },
+    {
+      "uri": "spotify:track:1byhuuppATD0mkomdNYIoa",
+      "name": "Bohème",
+      "artists": [
+        "$afia Bahmed-Schwartz"
+      ],
+      "album": "Best Of"
+    },
+    {
+      "uri": "spotify:track:1leszngwbwNlNInngLCikf",
+      "name": "Почему тёлки?",
+      "artists": [
+        "63 Регион"
+      ],
+      "album": "Рисковать"
+    },
+    {
+      "uri": "spotify:track:3t0lfQtb7Pl7BEMtwwEnkr",
+      "name": "Chill Pussy",
+      "artists": [
+        "FAKT"
+      ],
+      "album": "LOFI DICK & CHILL PUSSY"
+    },
+    {
+      "uri": "spotify:track:3kh6rl4rFlXpLnUeTGG1n9",
+      "name": "Candela",
+      "artists": [
+        "Método"
+      ],
+      "album": "Candela"
+    },
+    {
+      "uri": "spotify:track:4baU0S13ugFTgwNTRh0Qmi",
+      "name": "The Pain After",
+      "artists": [
+        "Raez"
+      ],
+      "album": "Collapse Now"
+    }
+  ]
+}
