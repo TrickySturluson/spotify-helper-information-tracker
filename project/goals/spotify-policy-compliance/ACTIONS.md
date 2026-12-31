@@ -173,3 +173,8 @@
 - Compared Last.fm-only history, MusicBrainz, local independent-profile similarity, user-authored data and manual Spotify UI handoff. No paid services proposed. MusicBrainz API documentation states non-commercial use is free, requires a meaningful User-Agent and a maximum of one request/second; core data is CC0 while supplementary data has CC BY-NC-SA obligations.
 - Next: Boots to complete independent-profile similarity and provenance tests, then audit mixed-source Library consumers; Buddy to review and consolidate. No runtime/workflow/data/provider operation occurred.
 - Commit: `ce6f8582b0463090af70780e35eea8f611d2b213` (report artifact); this action-log update is a separate documentation commit.
+
+
+## 2026-12-31 — Boots Last.fm access clarification
+
+Last.fm's official-account update dated 2026-11-26 says that from 2026-12-01 only track.scrobble, track.updateNowPlaying, auth.getSession and auth.getToken remain outside the Pro requirement; ordinary read methods such as user.getRecentTracks, artist.getSimilar and tag lookups require Pro. Existing locally stored Last.fm-origin history remains locally analyzable, but no-paid-service continuity of API read-back is not assured. Preserve source separation and do not treat Last.fm as a substitute for Spotify playback metrics. See [Boots' detailed addendum](BOOTS_LIBRARY_SURVIVAL_REPORT.md).
