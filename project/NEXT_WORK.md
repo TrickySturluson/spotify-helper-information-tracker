@@ -599,3 +599,8 @@ Boots published [the 2026-12-30 Library/Playback Compliance Revalidation](goals/
 ## 2026-12-31 — Jockey Daily policy revalidation
 
 Jockey rechecked Spotify's published Policy/Terms and located Spotify staff-moderator guidance reinforcing the no-assistant rule (III.3 has no written-permission route) and the no-long-term-playlist/Liked-Songs-snapshot reading of Terms IV.3.1. Current-main commit metadata shows additional Dec 31 Daily snapshot/removal-feedback and feedback-observation activity; no payloads or user records were opened. See [Jockey Daily report](goals/spotify-policy-compliance/JOCKEY_TRICKY_DAILY_REPORT.md). Classifications unchanged. **Jockey next:** synthetic-only strict provenance contract and tests; no production wiring during the report phase. **Owner decision:** operational disposition of Spotify-dependent schedules/persistence before 2027-01-07 remains outstanding and outside this report-only run.
+
+
+## 2026-12-31 — Boots Last.fm access clarification
+
+Last.fm's official-account update dated 2026-11-26 says that from 2026-12-01 only track.scrobble, track.updateNowPlaying, auth.getSession and auth.getToken remain outside the Pro requirement; ordinary read methods such as user.getRecentTracks, artist.getSimilar and tag lookups require Pro. Existing locally stored Last.fm-origin history remains locally analyzable, but no-paid-service continuity of API read-back is not assured. Preserve source separation and do not treat Last.fm as a substitute for Spotify playback metrics. See [Boots' detailed addendum](BOOTS_LIBRARY_SURVIVAL_REPORT.md).
