@@ -482,3 +482,52 @@ No new peer evidence justifies changing the consolidated feature statuses. In pa
 **Outstanding owner decision:** determine the operational disposition of scheduled Spotify-dependent collection, persistence and playlist automation before 2027-01-07. This report is not operational containment and does not authorize disabling schedules, modifying workflows, changing playlists, or deleting/migrating existing data. Existing data is not thereby declared approved for indefinite retention.
 
 No tests or CI were run for this documentation-only checkpoint. No live Spotify/Last.fm operations, workflow dispatches/edits, playlist mutations, data changes, deployments or credential operations occurred. This is not Spotify approval, legal advice or a compliance certification.
+
+
+## 2026-12-31 — effective-date eve revalidation and source-tree inventory correction
+
+**Source/head reviewed:** `23dbe620527c7c12efff2500199cba185697868f` (main, 2026-12-31). The main branch is unprotected according to the branch metadata returned in this run; no branch-rule bypass was used. This checkpoint is documentation-only.
+
+### Official policy refresh
+
+A fresh public-source search on 2026-12-31 re-opened Spotify's official [Developer Policy](https://developer.spotify.com/policy) and [Developer Terms](https://developer.spotify.com/terms). The Policy page and Terms Version 11 continue to state an effective date of **2027-01-07**. The controlling published text remains:
+- **Policy III.3:** no agent or assistant, including an AI agent/assistant.
+- **Policy III.13:** no analysis of Spotify Content or the Spotify Service for any purpose, including derived listenership metrics, functionality, usage statistics or user metrics.
+- **Policy III.14:** no crawling/scraping or other automated means to view, access or collect information; no use of Spotify Content to train or otherwise ingest it into AI/ML.
+- **Terms IV.2.4.1:** improper-use restrictions relevant to retrieval/duplication/indexing tools (nested numbering is IV → 2 → 4 → 1).
+- **Terms IV.3.1–IV.3.2:** persistent storage/aggregation is generally prohibited except narrow temporary immediate-operation storage with prompt deletion; local caching is separately constrained.
+- **Terms IV.4.1–IV.4.4:** AI-assisted development tool restrictions; the limited development-input allowance is not permission to submit Spotify Content or Spotify-derived user records.
+- **Terms V:** Spotify Personal Data has separate consent, security, purpose and lifecycle requirements.
+
+These clauses are explicit text. Whether a specific private, owner-only API workflow qualifies as an allowed operation remains unresolved; private, local, non-commercial or user-triggered operation is not treated as an automatic exception. No SHIT-specific authoritative written approval was found in this check. This is not legal advice or a compliance certification.
+
+### Metadata-only operational signal
+
+Read-only Git commit metadata shows continued scheduled automation-authored repository activity on 2026-12-31:
+- `c1b41305783d92fc97004437b56cc5a8996194dd` — “Preserve Tricky Daily after snapshot for 2026-12-31”.
+- `0ddb914291dc8f04d9fde9cb0d20f9293859b673` — “Cycle Tricky Daily playlist state”.
+- `d0c7d6130a4c7160ddab7078c6b59b1a6fc1b5f4` — “Refresh Spotify reference library and removal feedback”.
+- `23dbe620527c7c12efff2500199cba185697868f` — “Refresh Tricky Daily snapshot and removal feedback”.
+
+Only commit metadata and titles were inspected. They establish continuing repository automation activity around Daily staging/snapshot/cycle/feedback and Reference Library refresh; they do **not** establish record contents, exact stored fields, Spotify response contents, policy compliance, or successful Spotify playlist mutation. No workflow logs, artifacts, snapshots, playlist contents, playback rows, Spotify Content or user records were opened. This makes the outstanding owner operational-disposition decision time-sensitive ahead of 2027-01-07; this report does not authorize workflow disablement, provider calls, playlist changes, or data migration/deletion.
+
+### Independent lane review
+
+Re-read the current Boots Library Survival Report and Jockey Tricky Daily report, alongside the latest peer handoffs in issue #219. Their source separation and status conclusions remain consistent with the consolidated report:
+- Last.fm-only scrobble analytics remain separate from Spotify playback and do not recreate Spotify playback duration, saved state or playlist state.
+- Independent MusicBrainz/core-data metadata and user-authored preferences can support a local-first planner, subject to field-level licence/provenance controls.
+- A local similarity scorer is a plausible redesign only over independently sourced, provenance-allowlisted profiles; it must reject Spotify-origin and mixed-derived fields. The published Boots artifact is a design, not an integrated or tested replacement.
+- Spotify-derived listenership/playback analytics remain **NO REALISTIC ROUTE CURRENTLY KNOWN** under the categorical text of Policy III.13; local computation does not change the source or analytical purpose.
+- Spotify API retrieval/resolution, scheduled collection, playlist snapshots/staging, playability history, writes and feedback remain **CLARIFICATION REQUIRED**. The existing independent-source/manual Spotify UI handoff preserves some planning value but does not preserve automated Spotify integration.
+
+No new peer evidence justifies upgrading any status or broadening the genuinely unrecoverable register.
+
+### Directory inventory correction
+
+A fresh GitHub recursive tree request for main SHA `23dbe620527c7c12efff2500199cba185697868f` returned `truncated=true`. The response included 54,699 entries but is not a complete tracked-tree inventory. An initial count derived from that partial response (27,291 directories and 8 README files) is therefore **invalid and must not be used**. It also omitted the later-lexicographic `project/` subtree, confirmed separately through the Contents API. The previous 2026-12-27 inventory limitation remains unresolved: no valid total directory count, missing-README count or coverage percentage is asserted. Next safe method is paginated/non-recursive tree traversal by subtree SHA, collecting tree metadata only and excluding the immutable archive paths without opening any data blobs.
+
+### Owner decision and verification boundary
+
+**Outstanding owner decision:** determine the operational disposition of Spotify-dependent scheduled collection, persistence, feedback and playlist automation before 2027-01-07. The policy report is not an operational containment action. No workflow was disabled/edited, no provider was called, no playlist was changed, no data was migrated/deleted, and no credentials or deployment were touched.
+
+This checkpoint changed documentation only. No tests or CI were run, and no live operational behavior or compliance was verified.
