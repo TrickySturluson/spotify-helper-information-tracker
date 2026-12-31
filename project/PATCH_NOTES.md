@@ -230,3 +230,10 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 - **Preservation conclusion:** independent Last.fm history, independent metadata, local similarity and local freshness review can be retained with provenance and source-term controls. Spotify playlist catalogue/snapshot, playability and playlist mutation remain clarification-required. Spotify-derived playback metrics remain blocked by explicit Policy I.13; Last.fm history is not a substitute for those metrics.
 - **Evidence:** source-only inspection of `scripts/spotify/spotify_reference_library.py`, `spotify_playlist_manager.py`, `spotify_playback_tracker.py`, `spotify_discovery.py`, `scripts/music/music_library.py`, `scripts/analytics/build_playback_analytics.py`, and `.github/workflows/spotify-reference-library.yml` / `library-freshness-review.yml`. Official Spotify policy/terms and MusicBrainz API/licensing docs were rechecked.
 - **Not claimed:** policy approval, compliance certification, runtime change, data-retention approval, provider operation or live verification. No user records or Spotify Content were opened.
+
+
+## 2026-12-31 — Jockey Daily policy / activity checkpoint
+
+- Revalidated Spotify's official Policy/Terms and found staff-moderator guidance on III.3 and IV.3.1; added source links, interpretation caveats and current-main metadata evidence to the Jockey Daily report.
+- Dec 31 commit metadata shows further Daily snapshot/removal-feedback and feedback-observation writes. No content, payloads, Spotify records or workflow logs were inspected; no provider success/compliance claim is made.
+- Statuses unchanged; no runtime/workflow/provider/playlist/data/credential/deployment operations. No tests/CI/live verification claimed.
