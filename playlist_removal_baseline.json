@@ -8661,6 +8661,24 @@
           "Re:ZERO Music"
         ],
         "album": "OVA「Re:ZERO -Starting Life in Another World- Memory Snow」Memory Album"
+      },
+      {
+        "uri": "spotify:track:5MgP38G0rjDyiqRsnL5P5V",
+        "name": "No Turning Back",
+        "artists": [
+          "PROJECT SOUL",
+          "Bandai Namco Game Music"
+        ],
+        "album": "SOULCALIBUR Ⅱ ORIGINAL SOUNDTRACK"
+      },
+      {
+        "uri": "spotify:track:52ZeEaRs4Ka8Tv1O7WzRcf",
+        "name": "Hellfire",
+        "artists": [
+          "PROJECT SOUL",
+          "Bandai Namco Game Music"
+        ],
+        "album": "SOULCALIBUR Ⅱ ORIGINAL SOUNDTRACK"
       }
     ],
     "5wRSUXlFbT8EX9p1kfa6GG": [
@@ -39204,6 +39222,14 @@
         "album": "A Sweet Passerby"
       },
       {
+        "uri": "spotify:track:7fQO9cmg7jRh7w5bTRBXcJ",
+        "name": "What's Your Excuse",
+        "artists": [
+          "HONEYMOAN"
+        ],
+        "album": "Squaring the Circle"
+      },
+      {
         "uri": "spotify:track:3jYJms9akNqKtGo8X0ks4d",
         "name": "Keep On Calling",
         "artists": [
@@ -39529,14 +39555,6 @@
           "Erin Rae"
         ],
         "album": "Sorry, Kid"
-      },
-      {
-        "uri": "spotify:track:7fQO9cmg7jRh7w5bTRBXcJ",
-        "name": "What's Your Excuse",
-        "artists": [
-          "HONEYMOAN"
-        ],
-        "album": "Squaring the Circle"
       },
       {
         "uri": "spotify:track:3lt7ZqkryK8qsdBDIR6DGV",
@@ -58873,14 +58891,6 @@
           "Flora from Kansas"
         ],
         "album": "The End"
-      },
-      {
-        "uri": "spotify:track:00prDywHwnS670dcxYZ1TP",
-        "name": "Saturnus",
-        "artists": [
-          "Morabeza Tobacco"
-        ],
-        "album": "Shadow of the Cherry"
       },
       {
         "uri": "spotify:track:0lMLxjZGoEh7dYcrG3rFoW",
@@ -102901,14 +102911,6 @@
     ],
     "1JqxLAUiIhgl8KrFRs1Ggl": [
       {
-        "uri": "spotify:track:1nU7jUfUP0ZxIm6t5CkJME",
-        "name": "My Goblin",
-        "artists": [
-          "AILIFDOPA"
-        ],
-        "album": "Exormantis"
-      },
-      {
         "uri": "spotify:track:1hqxcdENA1WdZ3fwYxi4W8",
         "name": "Elegy for the Rings",
         "artists": [
@@ -103045,28 +103047,12 @@
         "album": "nownow"
       },
       {
-        "uri": "spotify:track:1nm67cyNeh7NjvcoyF3W2z",
-        "name": "The Things They Did for Me Out of Love",
-        "artists": [
-          "yeule"
-        ],
-        "album": "The Things They Did for Me Out of Love"
-      },
-      {
         "uri": "spotify:track:0Ig8VVSaUYP3hA4UVr6V6k",
         "name": "Into the Wilds",
         "artists": [
           "Andrew Prahlow"
         ],
         "album": "Outer Wilds (Original Soundtrack)"
-      },
-      {
-        "uri": "spotify:track:4gMXVenj2pGhWi2yGtYOLL",
-        "name": "The Fool",
-        "artists": [
-          "Roan Zen Martin"
-        ],
-        "album": "The Fool"
       },
       {
         "uri": "spotify:track:3BTU4Jfx1gFLL7xXKRVyDM",
@@ -103092,10 +103078,154 @@
           "Ludwig Göransson"
         ],
         "album": "The Odyssey (Original Motion Picture Soundtrack)"
+      },
+      {
+        "uri": "spotify:track:5vZ8xvP4q68ZDiAhdOSPJC",
+        "name": "Pure As A Lamb",
+        "artists": [
+          "Baby Bugs"
+        ],
+        "album": "Heavenly"
+      },
+      {
+        "uri": "spotify:track:4XkyX9llfxjzamoLSRe2Q4",
+        "name": "Holy Ground",
+        "artists": [
+          "Rosewater Park"
+        ],
+        "album": "Holy Ground"
+      },
+      {
+        "uri": "spotify:track:3gsdNIBjoXbW3CFYpFEL9F",
+        "name": "Thia Kane",
+        "artists": [
+          "Emerson Woolf & the Wishbones"
+        ],
+        "album": "Too Easy To Kill"
+      },
+      {
+        "uri": "spotify:track:1u8lE1YTkgQrXnMpPpVUC6",
+        "name": "Fuck Me",
+        "artists": [
+          "Vernon Jane"
+        ],
+        "album": "Fuck Me"
+      },
+      {
+        "uri": "spotify:track:0jJsh1MJI4pJbZuoaboK5g",
+        "name": "Monstarrr",
+        "artists": [
+          "Ennaria"
+        ],
+        "album": "Monstarrr"
+      },
+      {
+        "uri": "spotify:track:0g9GhfqFotNeAt2TuggiEh",
+        "name": "BEG!",
+        "artists": [
+          "Vana"
+        ],
+        "album": "BEG!"
+      },
+      {
+        "uri": "spotify:track:63gCdrDtZlt1PMIGrzYEqt",
+        "name": "Love Options",
+        "artists": [
+          "BESTie"
+        ],
+        "album": "Love Options"
+      },
+      {
+        "uri": "spotify:track:3NxWJWftvkstyxvb1pZlFo",
+        "name": "Teeth",
+        "artists": [
+          "5 Seconds of Summer"
+        ],
+        "album": "CALM"
+      },
+      {
+        "uri": "spotify:track:12usPU2WnqgCHAW1EK2dfd",
+        "name": "青のすみか",
+        "artists": [
+          "Tatsuya Kitani"
+        ],
+        "album": "青のすみか"
+      },
+      {
+        "uri": "spotify:track:6UeSC8jEhf9XmUL8EX2rni",
+        "name": "FIRESTARTER",
+        "artists": [
+          "K/DA",
+          "League of Legends",
+          "i-dle",
+          "Mimi Webb",
+          "Sophie Powers",
+          "MIYEON",
+          "SOYEON"
+        ],
+        "album": "FIRESTARTER"
+      },
+      {
+        "uri": "spotify:track:6rlU0kRQNjMZ7t5I92yCIi",
+        "name": "Dashboard",
+        "artists": [
+          "Noah Kahan"
+        ],
+        "album": "The Great Divide"
+      }
+    ],
+    "5HQ6uWlfbUOcqeMjahH9ak": [
+      {
+        "uri": "spotify:track:5vZ8xvP4q68ZDiAhdOSPJC",
+        "name": "Pure As A Lamb",
+        "artists": [
+          "Baby Bugs"
+        ],
+        "album": "Heavenly"
+      },
+      {
+        "uri": "spotify:track:4XkyX9llfxjzamoLSRe2Q4",
+        "name": "Holy Ground",
+        "artists": [
+          "Rosewater Park"
+        ],
+        "album": "Holy Ground"
+      },
+      {
+        "uri": "spotify:track:3gsdNIBjoXbW3CFYpFEL9F",
+        "name": "Thia Kane",
+        "artists": [
+          "Emerson Woolf & the Wishbones"
+        ],
+        "album": "Too Easy To Kill"
+      },
+      {
+        "uri": "spotify:track:1u8lE1YTkgQrXnMpPpVUC6",
+        "name": "Fuck Me",
+        "artists": [
+          "Vernon Jane"
+        ],
+        "album": "Fuck Me"
+      },
+      {
+        "uri": "spotify:track:0jJsh1MJI4pJbZuoaboK5g",
+        "name": "Monstarrr",
+        "artists": [
+          "Ennaria"
+        ],
+        "album": "Monstarrr"
+      },
+      {
+        "uri": "spotify:track:0g9GhfqFotNeAt2TuggiEh",
+        "name": "BEG!",
+        "artists": [
+          "Vana"
+        ],
+        "album": "BEG!"
       }
     ]
   },
-  "seeded_from_reference_library_at": "2026-12-30T14:21:21.891444+00:00",
+  "seeded_from_reference_library_at": "2026-12-31T14:34:01.809851+00:00",
   "seeded_playlist_count": 0,
   "daily_cycle_marker": "2026-12-31T12:56:54.048115+00:00",
   "daily_cycle_playlist_id": "4yUVHSMQySfWeEowfIMcx7"

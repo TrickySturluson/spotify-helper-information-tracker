@@ -5903,6 +5903,14 @@
             "Ryley Walker"
           ],
           "album": "Cloud of Beaujolais"
+        },
+        {
+          "uri": "spotify:track:00prDywHwnS670dcxYZ1TP",
+          "name": "Saturnus",
+          "artists": [
+            "Morabeza Tobacco"
+          ],
+          "album": "Shadow of the Cherry"
         }
       ]
     },
@@ -5964,6 +5972,35 @@
     },
     "1JqxLAUiIhgl8KrFRs1Ggl": {
       "name": "NYE 2026 AT THE MOODS",
+      "removed": [
+        {
+          "uri": "spotify:track:1nU7jUfUP0ZxIm6t5CkJME",
+          "name": "My Goblin",
+          "artists": [
+            "AILIFDOPA"
+          ],
+          "album": "Exormantis"
+        },
+        {
+          "uri": "spotify:track:4gMXVenj2pGhWi2yGtYOLL",
+          "name": "The Fool",
+          "artists": [
+            "Roan Zen Martin"
+          ],
+          "album": "The Fool"
+        },
+        {
+          "uri": "spotify:track:1nm67cyNeh7NjvcoyF3W2z",
+          "name": "The Things They Did for Me Out of Love",
+          "artists": [
+            "yeule"
+          ],
+          "album": "The Things They Did for Me Out of Love"
+        }
+      ]
+    },
+    "5HQ6uWlfbUOcqeMjahH9ak": {
+      "name": "Temp",
       "removed": []
     }
   }

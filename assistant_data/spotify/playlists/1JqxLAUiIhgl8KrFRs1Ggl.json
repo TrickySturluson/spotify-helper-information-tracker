@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-30T14:21:22.977722+00:00",
+  "captured_at": "2026-12-31T14:34:03.633830+00:00",
   "id": "1JqxLAUiIhgl8KrFRs1Ggl",
   "name": "NYE 2026 AT THE MOODS",
   "description": "",
@@ -10,47 +10,18 @@
   },
   "public": true,
   "collaborative": false,
-  "snapshot_id": "AAAAIWdB2Wo28kWDH/cQ89qT8TCsCewX",
-  "total_items_reported": 23,
-  "item_count_fetched": 23,
+  "snapshot_id": "AAAAScRQAZuStIeggzsypCq5yKjggyYL",
+  "total_items_reported": 31,
+  "item_count_fetched": 31,
   "items_accessible": true,
   "items_error": null,
-  "last_items_accessible_at": "2026-12-30T14:21:22.977725+00:00",
-  "items_snapshot_id": "AAAAIWdB2Wo28kWDH/cQ89qT8TCsCewX",
+  "last_items_accessible_at": "2026-12-31T14:34:03.633835+00:00",
+  "items_snapshot_id": "AAAAScRQAZuStIeggzsypCq5yKjggyYL",
   "playability_market": "from_token",
   "playability_market_context": "spotify_user_account_country",
   "items": [
     {
       "position": 0,
-      "added_at": "2026-12-28T20:02:15Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "1nU7jUfUP0ZxIm6t5CkJME",
-      "uri": "spotify:track:1nU7jUfUP0ZxIm6t5CkJME",
-      "name": "My Goblin",
-      "artists": [
-        "AILIFDOPA"
-      ],
-      "artist_ids": [
-        "26MXGRtGUZF1lhlnGFwdxc"
-      ],
-      "album": "Exormantis",
-      "album_id": "0z7dEWZAorqatvPKXehTUy",
-      "duration_ms": 237250,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977632+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "JPZ922013767"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 1,
       "added_at": "2026-12-30T03:37:17Z",
       "added_by": "popo.nicholas",
       "type": "track",
@@ -69,7 +40,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977653+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633720+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -79,7 +50,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 2,
+      "position": 1,
       "added_at": "2026-12-28T20:11:04Z",
       "added_by": "ishan_patel",
       "type": "track",
@@ -98,7 +69,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977657+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633743+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -108,7 +79,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 3,
+      "position": 2,
       "added_at": "2026-12-28T20:11:21Z",
       "added_by": "ishan_patel",
       "type": "track",
@@ -127,7 +98,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977660+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633748+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -137,7 +108,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 4,
+      "position": 3,
       "added_at": "2026-12-30T03:40:15Z",
       "added_by": "popo.nicholas",
       "type": "track",
@@ -156,7 +127,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977664+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633751+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -166,7 +137,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 5,
+      "position": 4,
       "added_at": "2026-12-28T20:11:33Z",
       "added_by": "ishan_patel",
       "type": "track",
@@ -185,7 +156,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977667+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633754+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -195,7 +166,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 6,
+      "position": 5,
       "added_at": "2026-12-28T20:18:09Z",
       "added_by": "a_thought",
       "type": "track",
@@ -214,7 +185,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977669+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633757+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -224,7 +195,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 7,
+      "position": 6,
       "added_at": "2026-12-28T20:35:15Z",
       "added_by": "31dltz3hvhpzsrk75noiwrowwdo4",
       "type": "track",
@@ -243,7 +214,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977676+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633759+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -253,7 +224,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 8,
+      "position": 7,
       "added_at": "2026-12-30T03:40:35Z",
       "added_by": "popo.nicholas",
       "type": "track",
@@ -272,7 +243,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977681+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633763+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -282,7 +253,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 9,
+      "position": 8,
       "added_at": "2026-12-28T20:36:10Z",
       "added_by": "31dltz3hvhpzsrk75noiwrowwdo4",
       "type": "track",
@@ -301,7 +272,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977684+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633765+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -311,7 +282,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 10,
+      "position": 9,
       "added_at": "2026-12-28T20:37:17Z",
       "added_by": "31dltz3hvhpzsrk75noiwrowwdo4",
       "type": "track",
@@ -330,7 +301,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977689+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633768+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -340,7 +311,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 11,
+      "position": 10,
       "added_at": "2026-12-28T20:42:49Z",
       "added_by": "31pgcdf4birjsahnfrujzlc4ex4e",
       "type": "track",
@@ -359,7 +330,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977691+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633772+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -369,7 +340,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 12,
+      "position": 11,
       "added_at": "2026-12-28T20:43:15Z",
       "added_by": "31pgcdf4birjsahnfrujzlc4ex4e",
       "type": "track",
@@ -400,7 +371,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977694+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633776+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -410,7 +381,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 13,
+      "position": 12,
       "added_at": "2026-12-28T20:47:00Z",
       "added_by": "31pgcdf4birjsahnfrujzlc4ex4e",
       "type": "track",
@@ -431,7 +402,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977697+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633779+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -441,7 +412,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 14,
+      "position": 13,
       "added_at": "2026-12-28T20:47:36Z",
       "added_by": "31pgcdf4birjsahnfrujzlc4ex4e",
       "type": "track",
@@ -460,7 +431,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977699+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633782+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -470,7 +441,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 15,
+      "position": 14,
       "added_at": "2026-12-30T03:39:44Z",
       "added_by": "popo.nicholas",
       "type": "track",
@@ -491,7 +462,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977701+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633784+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -501,7 +472,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 16,
+      "position": 15,
       "added_at": "2026-12-28T20:50:47Z",
       "added_by": "31pgcdf4birjsahnfrujzlc4ex4e",
       "type": "track",
@@ -520,7 +491,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977703+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633787+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -530,36 +501,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 17,
-      "added_at": "2026-12-28T21:36:54Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "1nm67cyNeh7NjvcoyF3W2z",
-      "uri": "spotify:track:1nm67cyNeh7NjvcoyF3W2z",
-      "name": "The Things They Did for Me Out of Love",
-      "artists": [
-        "yeule"
-      ],
-      "artist_ids": [
-        "1WZarnZpWEv7dDtjAETt4X"
-      ],
-      "album": "The Things They Did for Me Out of Love",
-      "album_id": "0obHbHmn8An6nwOKRdt2pH",
-      "duration_ms": 17040000,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977706+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "QM6YT2103913"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 18,
+      "position": 16,
       "added_at": "2026-12-30T03:40:29Z",
       "added_by": "popo.nicholas",
       "type": "track",
@@ -578,7 +520,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977708+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633789+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -588,36 +530,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 19,
-      "added_at": "2026-12-28T21:47:32Z",
-      "added_by": "a_thought",
-      "type": "track",
-      "id": "4gMXVenj2pGhWi2yGtYOLL",
-      "uri": "spotify:track:4gMXVenj2pGhWi2yGtYOLL",
-      "name": "The Fool",
-      "artists": [
-        "Roan Zen Martin"
-      ],
-      "artist_ids": [
-        "6dKA6U1Cf5Bc5GYLAXVbQO"
-      ],
-      "album": "The Fool",
-      "album_id": "0KT6ttAbOTQOuFoUCWlb0h",
-      "duration_ms": 307926,
-      "is_local": false,
-      "is_playable": true,
-      "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977710+00:00",
-      "playability_market": "from_token",
-      "restrictions": {},
-      "linked_from": null,
-      "external_ids": {
-        "isrc": "QZES82294881"
-      },
-      "available_markets_count": 0
-    },
-    {
-      "position": 20,
+      "position": 17,
       "added_at": "2026-12-28T22:45:18Z",
       "added_by": "31dltz3hvhpzsrk75noiwrowwdo4",
       "type": "track",
@@ -638,7 +551,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977713+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633792+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -648,7 +561,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 21,
+      "position": 18,
       "added_at": "2026-12-29T00:11:16Z",
       "added_by": "31dltz3hvhpzsrk75noiwrowwdo4",
       "type": "track",
@@ -667,7 +580,7 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977717+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633795+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
@@ -677,7 +590,7 @@
       "available_markets_count": 0
     },
     {
-      "position": 22,
+      "position": 19,
       "added_at": "2026-12-30T03:46:19Z",
       "added_by": "popo.nicholas",
       "type": "track",
@@ -696,12 +609,343 @@
       "is_local": false,
       "is_playable": true,
       "is_playable_present": true,
-      "playability_checked_at": "2026-12-30T14:21:22.977719+00:00",
+      "playability_checked_at": "2026-12-31T14:34:03.633798+00:00",
       "playability_market": "from_token",
       "restrictions": {},
       "linked_from": null,
       "external_ids": {
         "isrc": "USQ4E2600370"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 20,
+      "added_at": "2026-12-31T06:44:32Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "5vZ8xvP4q68ZDiAhdOSPJC",
+      "uri": "spotify:track:5vZ8xvP4q68ZDiAhdOSPJC",
+      "name": "Pure As A Lamb",
+      "artists": [
+        "Baby Bugs"
+      ],
+      "artist_ids": [
+        "3TBTcHpZ3aV1g8rk8i1zb5"
+      ],
+      "album": "Heavenly",
+      "album_id": "5YcEX5Ba2iuOr0DfwYZK1J",
+      "duration_ms": 194046,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.633801+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZHN92357412"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 21,
+      "added_at": "2026-12-31T06:44:37Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "4XkyX9llfxjzamoLSRe2Q4",
+      "uri": "spotify:track:4XkyX9llfxjzamoLSRe2Q4",
+      "name": "Holy Ground",
+      "artists": [
+        "Rosewater Park"
+      ],
+      "artist_ids": [
+        "1kGy7SN3yICrgKkIpWkAfO"
+      ],
+      "album": "Holy Ground",
+      "album_id": "0Cqm70x7EZy1ccFZMwoW9A",
+      "duration_ms": 178500,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.633803+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZZ782526085"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 22,
+      "added_at": "2026-12-31T06:44:41Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "3gsdNIBjoXbW3CFYpFEL9F",
+      "uri": "spotify:track:3gsdNIBjoXbW3CFYpFEL9F",
+      "name": "Thia Kane",
+      "artists": [
+        "Emerson Woolf & the Wishbones"
+      ],
+      "artist_ids": [
+        "2OnsErKwa1u7dZPGwm9HCK"
+      ],
+      "album": "Too Easy To Kill",
+      "album_id": "6YXWjJWqPBeOgzieUxHP3C",
+      "duration_ms": 162242,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.633806+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZZ7X2511681"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 23,
+      "added_at": "2026-12-31T06:44:46Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "1u8lE1YTkgQrXnMpPpVUC6",
+      "uri": "spotify:track:1u8lE1YTkgQrXnMpPpVUC6",
+      "name": "Fuck Me",
+      "artists": [
+        "Vernon Jane"
+      ],
+      "artist_ids": [
+        "77aDWNQLrjzW7i6YBRhCbQ"
+      ],
+      "album": "Fuck Me",
+      "album_id": "5X7aXBpPLFxNvQGlZv7Nl6",
+      "duration_ms": 289494,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.633808+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCADC1756497"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 24,
+      "added_at": "2026-12-31T06:44:51Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "0jJsh1MJI4pJbZuoaboK5g",
+      "uri": "spotify:track:0jJsh1MJI4pJbZuoaboK5g",
+      "name": "Monstarrr",
+      "artists": [
+        "Ennaria"
+      ],
+      "artist_ids": [
+        "0vKadOdp1SPc45oHfkZd4U"
+      ],
+      "album": "Monstarrr",
+      "album_id": "1GU7PcE1JSjAOMvGvAhQz4",
+      "duration_ms": 217206,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.633810+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTB42366419"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 25,
+      "added_at": "2026-12-31T07:05:39Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "0g9GhfqFotNeAt2TuggiEh",
+      "uri": "spotify:track:0g9GhfqFotNeAt2TuggiEh",
+      "name": "BEG!",
+      "artists": [
+        "Vana"
+      ],
+      "artist_ids": [
+        "6o2D1YBpFJDDaMwZYGyW3T"
+      ],
+      "album": "BEG!",
+      "album_id": "2J0StL6VInyddAmQvM7bRC",
+      "duration_ms": 162531,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.633813+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZZ662450904"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 26,
+      "added_at": "2026-12-31T14:01:47Z",
+      "added_by": "_doobs_",
+      "type": "track",
+      "id": "63gCdrDtZlt1PMIGrzYEqt",
+      "uri": "spotify:track:63gCdrDtZlt1PMIGrzYEqt",
+      "name": "Love Options",
+      "artists": [
+        "BESTie"
+      ],
+      "artist_ids": [
+        "1HiZjIv6iLp9cs5vX0AJKo"
+      ],
+      "album": "Love Options",
+      "album_id": "48aNxerOupoy4EbC0el0l8",
+      "duration_ms": 194066,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.633815+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "KRA381205268"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 27,
+      "added_at": "2026-12-31T14:01:51Z",
+      "added_by": "_doobs_",
+      "type": "track",
+      "id": "3NxWJWftvkstyxvb1pZlFo",
+      "uri": "spotify:track:3NxWJWftvkstyxvb1pZlFo",
+      "name": "Teeth",
+      "artists": [
+        "5 Seconds of Summer"
+      ],
+      "artist_ids": [
+        "5Rl15oVamLq7FbSb0NNBNy"
+      ],
+      "album": "CALM",
+      "album_id": "46K4raQPIGem3N031upNj9",
+      "duration_ms": 205502,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.633818+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUG11902528"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 28,
+      "added_at": "2026-12-31T14:01:58Z",
+      "added_by": "_doobs_",
+      "type": "track",
+      "id": "12usPU2WnqgCHAW1EK2dfd",
+      "uri": "spotify:track:12usPU2WnqgCHAW1EK2dfd",
+      "name": "青のすみか",
+      "artists": [
+        "Tatsuya Kitani"
+      ],
+      "artist_ids": [
+        "7mvhRvEAHiCTQHUnH7fgnv"
+      ],
+      "album": "青のすみか",
+      "album_id": "4QjNVlIw8Rx6jItSZtn2VS",
+      "duration_ms": 196466,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.633821+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "JPU902302107"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 29,
+      "added_at": "2026-12-31T14:02:31Z",
+      "added_by": "_doobs_",
+      "type": "track",
+      "id": "6UeSC8jEhf9XmUL8EX2rni",
+      "uri": "spotify:track:6UeSC8jEhf9XmUL8EX2rni",
+      "name": "FIRESTARTER",
+      "artists": [
+        "K/DA",
+        "League of Legends",
+        "i-dle",
+        "Mimi Webb",
+        "Sophie Powers",
+        "MIYEON",
+        "SOYEON"
+      ],
+      "artist_ids": [
+        "4gOc8TsQed9eqnqJct2c5v",
+        "47mIJdHORyRerp4os813jD",
+        "2AfmfGFbe0A0WsTYm0SDTx",
+        "3GxKJzJK4LpsYGXQrw77wz",
+        "0hrMKLqgNEIemiF4Ag8dTI",
+        "779v40cWIJUUoIDtC1IGaF",
+        "6Xg22wJOAcnvPUfk5WvODH"
+      ],
+      "album": "FIRESTARTER",
+      "album_id": "1yz28fnKHjF4Yr06M6oCep",
+      "duration_ms": 187280,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.633824+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZH6S1901232"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 30,
+      "added_at": "2026-12-31T14:02:43Z",
+      "added_by": "_doobs_",
+      "type": "track",
+      "id": "6rlU0kRQNjMZ7t5I92yCIi",
+      "uri": "spotify:track:6rlU0kRQNjMZ7t5I92yCIi",
+      "name": "Dashboard",
+      "artists": [
+        "Noah Kahan"
+      ],
+      "artist_ids": [
+        "2RQXRUsr4IW1f3mKyKsy4B"
+      ],
+      "album": "The Great Divide",
+      "album_id": "2fnkyn9EybagIoFJ7a13oz",
+      "duration_ms": 230787,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.633827+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "USUM72600180"
       },
       "available_markets_count": 0
     }

@@ -1,1 +1,1 @@
-{"album_ids":[],"artist":"FAKT","evidence":{},"id":"name:81aeba1a7ac28684fcb9","identity":{"artist_mbid":null,"identity_quality":"name_fallback"},"schema_version":1}
+{"album_ids":["album:a474cc5a2b0bfa1d8d5c"],"artist":"FAKT","evidence":{},"id":"name:81aeba1a7ac28684fcb9","identity":{"artist_mbid":null,"identity_quality":"name_fallback"},"schema_version":1}

@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-31T14:34:03.367679+00:00",
+  "id": "5HQ6uWlfbUOcqeMjahH9ak",
+  "name": "Temp",
+  "description": "",
+  "owner": {
+    "id": "a_thought",
+    "display_name": "Tricky Sturluson"
+  },
+  "public": true,
+  "collaborative": false,
+  "snapshot_id": "AAAABzMSRMe06qWHgcz05yR3kRtvASYP",
+  "total_items_reported": 6,
+  "item_count_fetched": 6,
+  "items_accessible": true,
+  "items_error": null,
+  "last_items_accessible_at": "2026-12-31T14:34:03.367684+00:00",
+  "items_snapshot_id": "AAAABzMSRMe06qWHgcz05yR3kRtvASYP",
+  "playability_market": "from_token",
+  "playability_market_context": "spotify_user_account_country",
+  "items": [
+    {
+      "position": 0,
+      "added_at": "2026-12-31T06:34:01Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "5vZ8xvP4q68ZDiAhdOSPJC",
+      "uri": "spotify:track:5vZ8xvP4q68ZDiAhdOSPJC",
+      "name": "Pure As A Lamb",
+      "artists": [
+        "Baby Bugs"
+      ],
+      "artist_ids": [
+        "3TBTcHpZ3aV1g8rk8i1zb5"
+      ],
+      "album": "Heavenly",
+      "album_id": "5YcEX5Ba2iuOr0DfwYZK1J",
+      "duration_ms": 194046,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.367641+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZHN92357412"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 1,
+      "added_at": "2026-12-31T06:34:08Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "4XkyX9llfxjzamoLSRe2Q4",
+      "uri": "spotify:track:4XkyX9llfxjzamoLSRe2Q4",
+      "name": "Holy Ground",
+      "artists": [
+        "Rosewater Park"
+      ],
+      "artist_ids": [
+        "1kGy7SN3yICrgKkIpWkAfO"
+      ],
+      "album": "Holy Ground",
+      "album_id": "0Cqm70x7EZy1ccFZMwoW9A",
+      "duration_ms": 178500,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.367662+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZZ782526085"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 2,
+      "added_at": "2026-12-31T06:34:16Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "3gsdNIBjoXbW3CFYpFEL9F",
+      "uri": "spotify:track:3gsdNIBjoXbW3CFYpFEL9F",
+      "name": "Thia Kane",
+      "artists": [
+        "Emerson Woolf & the Wishbones"
+      ],
+      "artist_ids": [
+        "2OnsErKwa1u7dZPGwm9HCK"
+      ],
+      "album": "Too Easy To Kill",
+      "album_id": "6YXWjJWqPBeOgzieUxHP3C",
+      "duration_ms": 162242,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.367666+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZZ7X2511681"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 3,
+      "added_at": "2026-12-31T06:34:22Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "1u8lE1YTkgQrXnMpPpVUC6",
+      "uri": "spotify:track:1u8lE1YTkgQrXnMpPpVUC6",
+      "name": "Fuck Me",
+      "artists": [
+        "Vernon Jane"
+      ],
+      "artist_ids": [
+        "77aDWNQLrjzW7i6YBRhCbQ"
+      ],
+      "album": "Fuck Me",
+      "album_id": "5X7aXBpPLFxNvQGlZv7Nl6",
+      "duration_ms": 289494,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.367669+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "TCADC1756497"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 4,
+      "added_at": "2026-12-31T06:34:30Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "0jJsh1MJI4pJbZuoaboK5g",
+      "uri": "spotify:track:0jJsh1MJI4pJbZuoaboK5g",
+      "name": "Monstarrr",
+      "artists": [
+        "Ennaria"
+      ],
+      "artist_ids": [
+        "0vKadOdp1SPc45oHfkZd4U"
+      ],
+      "album": "Monstarrr",
+      "album_id": "1GU7PcE1JSjAOMvGvAhQz4",
+      "duration_ms": 217206,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.367673+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZTB42366419"
+      },
+      "available_markets_count": 0
+    },
+    {
+      "position": 5,
+      "added_at": "2026-12-31T07:05:40Z",
+      "added_by": "a_thought",
+      "type": "track",
+      "id": "0g9GhfqFotNeAt2TuggiEh",
+      "uri": "spotify:track:0g9GhfqFotNeAt2TuggiEh",
+      "name": "BEG!",
+      "artists": [
+        "Vana"
+      ],
+      "artist_ids": [
+        "6o2D1YBpFJDDaMwZYGyW3T"
+      ],
+      "album": "BEG!",
+      "album_id": "2J0StL6VInyddAmQvM7bRC",
+      "duration_ms": 162531,
+      "is_local": false,
+      "is_playable": true,
+      "is_playable_present": true,
+      "playability_checked_at": "2026-12-31T14:34:03.367676+00:00",
+      "playability_market": "from_token",
+      "restrictions": {},
+      "linked_from": null,
+      "external_ids": {
+        "isrc": "QZZ662450904"
+      },
+      "available_markets_count": 0
+    }
+  ]
+}
