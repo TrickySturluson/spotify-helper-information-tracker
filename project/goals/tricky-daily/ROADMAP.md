@@ -144,3 +144,11 @@ The live-cycle trigger `.github/test-triggers/tricky-daily-live-cycle.json` is n
 ## Compliance provenance checkpoint — 2026-12-26
 
 Jockey's [field-level provenance audit](../spotify-policy-compliance/JOCKEY_TRICKY_DAILY_PROVENANCE_AUDIT_2026-12-26.md) identifies a missing source-validation boundary in `spotify_daily_playlist.py`, durable Spotify catalogue fields in shared discovery ingestion, and mixed-origin Daily feedback/memory schemas. Next: synthetic-only validator/planner contract. No production wiring, workflow, playlist or data changes are authorized in this report phase.
+
+
+## 2026-12-31 compliance checkpoint
+
+- Current official Policy/Terms remain effective 2027-01-07. Staff-moderator guidance strengthens the conservative position on III.3 (no written-permission route) and IV.3.1 (no long-term playlist/Liked Songs snapshots); see the Jockey report for source links and caveats.
+- Dec 31 current-main commit metadata confirms further Daily snapshot/removal-feedback and feedback-observation commits. Metadata only; no payloads, records, provider responses or workflow logs were inspected.
+- Statuses unchanged. Independent planning remains recoverable by redesign but needs a strict field-level provenance allowlist. Spotify-dependent reads/writes, snapshots and feedback remain clarification-required; Spotify-derived listenership analytics remain blocked under III.13.
+- No production, workflow, provider, playlist, credential or data operation performed. Next: synthetic-only provenance contract/test design; owner retains the separate operational disposition decision before 2027-01-07.
