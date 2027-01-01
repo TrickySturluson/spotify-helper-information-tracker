@@ -242,3 +242,11 @@ Older dated entries remain here as history. Do not silently rewrite or remove pr
 ## 2026-12-31 — Boots Last.fm access clarification
 
 Last.fm's official-account update dated 2026-11-26 says that from 2026-12-01 only track.scrobble, track.updateNowPlaying, auth.getSession and auth.getToken remain outside the Pro requirement; ordinary read methods such as user.getRecentTracks, artist.getSimilar and tag lookups require Pro. Existing locally stored Last.fm-origin history remains locally analyzable, but no-paid-service continuity of API read-back is not assured. Preserve source separation and do not treat Last.fm as a substitute for Spotify playback metrics. See [Boots' detailed addendum](BOOTS_LIBRARY_SURVIVAL_REPORT.md).
+
+
+## 2027-01-01 — Spotify policy effective-date revalidation
+
+- Rechecked the live official Developer Policy and Version 11 Terms; the January 7, 2027 effective date remains unchanged.
+- Added exact-clause analysis for Policy III.3/III.13/III.14 and Terms IV.2.4.1/IV.3.1/IV.4 to the consolidated survival report. Clarified that III.14's automated-means language is broader than HTML scraping; documented API use is not automatically exempt, but the exact boundary for ordinary user-initiated calls remains unresolved.
+- Feature classifications unchanged. No SHIT-specific written permission located. No provider calls, user-record reads, workflow/runtime changes, playlist operations, data migration/deletion, credential operations or deployments.
+- Report commit: `17473af3290aef5017cf520ee25516c5e6f93ff2`; exact read-back blob: `1ed872a1345f1799be28fe1867e1d50151f8a4ff`. Documentation only; no tests/CI/live-operational verification claimed.
