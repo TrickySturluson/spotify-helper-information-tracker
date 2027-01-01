@@ -178,3 +178,13 @@
 ## 2026-12-31 — Boots Last.fm access clarification
 
 Last.fm's official-account update dated 2026-11-26 says that from 2026-12-01 only track.scrobble, track.updateNowPlaying, auth.getSession and auth.getToken remain outside the Pro requirement; ordinary read methods such as user.getRecentTracks, artist.getSimilar and tag lookups require Pro. Existing locally stored Last.fm-origin history remains locally analyzable, but no-paid-service continuity of API read-back is not assured. Preserve source separation and do not treat Last.fm as a substitute for Spotify playback metrics. See [Boots' detailed addendum](BOOTS_LIBRARY_SURVIVAL_REPORT.md).
+
+
+## 2027-01-01 — official policy effective-date revalidation
+
+- Rechecked Spotify's live Developer Policy and Version 11 Developer Terms on January 1. Policy still states an effective date of 2027-01-07; no later official change or SHIT-specific written permission was located.
+- Reconciled the exact clauses: Policy III.3 (agent/assistant prohibition), III.13 (Spotify Content/Service analysis and derived listenership metrics), III.14 (automated means to view/access/collect plus AI ingestion); Terms IV.2.4.1 (retrieval/duplication/indexing including playlist data), IV.3.1 (persistent storage/database restriction and narrow temporary-storage rule), IV.4 (limited AI-assisted development inputs).
+- Clarified that III.14 is not limited to HTML scraping. Scheduled API polling/search/pagination/read-back cannot be assumed permitted solely because documented endpoints are used. Whether ordinary user-initiated API requests are within the wording remains unresolved; no exemption is inferred.
+- Matrix statuses unchanged. Spotify-derived listenership analytics remain no-realistic-route-currently-known under III.13; Spotify API collection, snapshots, playability and playlist writes remain clarification-required; independent-source planning and Last.fm-origin history remain separately assessed.
+- No user records or Spotify Content were opened; no provider calls, workflow dispatches, playlist operations, runtime changes, data operations, credentials or deployments occurred. No tests/CI/live verification claimed.
+- Canonical evidence: [Feature Survival & Recovery Report](FEATURE_SURVIVAL_REPORT.md), commit `17473af3290aef5017cf520ee25516c5e6f93ff2`; exact read-back blob `1ed872a1345f1799be28fe1867e1d50151f8a4ff`.
