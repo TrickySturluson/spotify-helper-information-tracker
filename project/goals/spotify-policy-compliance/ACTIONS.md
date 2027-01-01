@@ -188,3 +188,12 @@ Last.fm's official-account update dated 2026-11-26 says that from 2026-12-01 onl
 - Matrix statuses unchanged. Spotify-derived listenership analytics remain no-realistic-route-currently-known under III.13; Spotify API collection, snapshots, playability and playlist writes remain clarification-required; independent-source planning and Last.fm-origin history remain separately assessed.
 - No user records or Spotify Content were opened; no provider calls, workflow dispatches, playlist operations, runtime changes, data operations, credentials or deployments occurred. No tests/CI/live verification claimed.
 - Canonical evidence: [Feature Survival & Recovery Report](FEATURE_SURVIVAL_REPORT.md), commit `17473af3290aef5017cf520ee25516c5e6f93ff2`; exact read-back blob `1ed872a1345f1799be28fe1867e1d50151f8a4ff`.
+
+
+## 2027-01-01 — Boots policy / endpoint-availability checkpoint
+
+- Revalidated the current official Spotify Policy and Developer Terms: both are effective for existing applications on 2027-01-07; Policy III.13/III.14 and Terms IV.2.4.1/IV.3.1 remain materially unchanged for Library/playback/analytics risk.
+- Checked Spotify's December 2026 Web API changelog: Personal-tier playlist-item and multi-track catalogue access is restored/clarified, but endpoint availability does not grant a policy exception for automated indexing, persistent snapshots, playability histories or Spotify-derived analytics.
+- Appended the dated evidence and status reaffirmation to [BOOTS_LIBRARY_SURVIVAL_REPORT.md](BOOTS_LIBRARY_SURVIVAL_REPORT.md). Commit: b3e46cfc9789ef5cfdbaad0c1622f0d309ff634b.
+- No Spotify/Last.fm calls, user-record reads, runtime/workflow/data/credential changes, playlist operations or deployments. Documentation-only; no tests, CI or live verification claimed.
+- Next: continue Boots-owned isolated synthetic similarity/provenance work; no shared integration without ownership and impact review.
