@@ -604,3 +604,10 @@ Jockey rechecked Spotify's published Policy/Terms and located Spotify staff-mode
 ## 2026-12-31 — Boots Last.fm access clarification
 
 Last.fm's official-account update dated 2026-11-26 says that from 2026-12-01 only track.scrobble, track.updateNowPlaying, auth.getSession and auth.getToken remain outside the Pro requirement; ordinary read methods such as user.getRecentTracks, artist.getSimilar and tag lookups require Pro. Existing locally stored Last.fm-origin history remains locally analyzable, but no-paid-service continuity of API read-back is not assured. Preserve source separation and do not treat Last.fm as a substitute for Spotify playback metrics. See [Boots' detailed addendum](BOOTS_LIBRARY_SURVIVAL_REPORT.md).
+
+
+## 2027-01-01 — Buddy official-policy revalidation
+
+Buddy rechecked the live Spotify Developer Policy and Version 11 Terms on January 1. The stated effective date remains **2027-01-07**. The consolidated report now records the exact III.3, III.13, III.14, IV.2.4.1, IV.3.1 and IV.4 text and clarifies that III.14's “otherwise use any automated means” wording is broader than HTML scraping; documented API calls are not automatically cleared, while the precise boundary for ordinary user-initiated calls remains unresolved. No feature status was upgraded. See [the report addendum](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md).
+
+**Buddy next:** maintain policy/source register and review peer technical reports. **Owner decision remains outstanding:** operational disposition of Spotify-dependent schedules, collection, persistence, feedback and playlist automation before January 7. The report phase does not authorize workflow changes or provider/data operations. No tests/CI/live verification claimed for this documentation-only update.
