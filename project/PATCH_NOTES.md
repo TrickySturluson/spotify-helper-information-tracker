@@ -250,3 +250,10 @@ Last.fm's official-account update dated 2026-11-26 says that from 2026-12-01 onl
 - Added exact-clause analysis for Policy III.3/III.13/III.14 and Terms IV.2.4.1/IV.3.1/IV.4 to the consolidated survival report. Clarified that III.14's automated-means language is broader than HTML scraping; documented API use is not automatically exempt, but the exact boundary for ordinary user-initiated calls remains unresolved.
 - Feature classifications unchanged. No SHIT-specific written permission located. No provider calls, user-record reads, workflow/runtime changes, playlist operations, data migration/deletion, credential operations or deployments.
 - Report commit: `17473af3290aef5017cf520ee25516c5e6f93ff2`; exact read-back blob: `1ed872a1345f1799be28fe1867e1d50151f8a4ff`. Documentation only; no tests/CI/live-operational verification claimed.
+
+
+## 2027-01-01 — Boots policy revalidation
+
+- Boots revalidated the live Spotify Policy/Terms and December 2026 Web API changelog. Restored Personal-tier playlist-item and multi-track endpoint availability does not relax the separate policy restrictions on automated collection, persistent Spotify Content storage or Spotify-derived analytics.
+- Updated [Boots Library survival report](goals/spotify-policy-compliance/BOOTS_LIBRARY_SURVIVAL_REPORT.md); commit b3e46cfc9789ef5cfdbaad0c1622f0d309ff634b.
+- No provider calls, user-record reads, workflow/runtime/data changes, playlist operations, credential changes or deployments. Documentation-only; no tests/CI/live verification claimed.
