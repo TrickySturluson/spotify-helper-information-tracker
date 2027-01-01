@@ -611,3 +611,8 @@ Last.fm's official-account update dated 2026-11-26 says that from 2026-12-01 onl
 Buddy rechecked the live Spotify Developer Policy and Version 11 Terms on January 1. The stated effective date remains **2027-01-07**. The consolidated report now records the exact III.3, III.13, III.14, IV.2.4.1, IV.3.1 and IV.4 text and clarifies that III.14's “otherwise use any automated means” wording is broader than HTML scraping; documented API calls are not automatically cleared, while the precise boundary for ordinary user-initiated calls remains unresolved. No feature status was upgraded. See [the report addendum](goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md).
 
 **Buddy next:** maintain policy/source register and review peer technical reports. **Owner decision remains outstanding:** operational disposition of Spotify-dependent schedules, collection, persistence, feedback and playlist automation before January 7. The report phase does not authorize workflow changes or provider/data operations. No tests/CI/live verification claimed for this documentation-only update.
+
+
+## 2027-01-01 — Boots compliance checkpoint
+
+Boots revalidated the current official Spotify Policy/Terms and the December 2026 Personal-tier Web API changelog. The policy/terms effective date remains 2027-01-07; restored playlist-item and multi-track endpoints do not override Policy III.13/III.14 or Terms IV.2.4.1/IV.3.1. The Boots report has a dated supplement (commit b3e46cfc9789ef5cfdbaad0c1622f0d309ff634b). Next Boots task: continue the standalone synthetic-only independent similarity/provenance prototype; preserve the boundary against shared discovery/Library integration pending peer/owner impact review. No provider calls, user-record reads or operational changes.
