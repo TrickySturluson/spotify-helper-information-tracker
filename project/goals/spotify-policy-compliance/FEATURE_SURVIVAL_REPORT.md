@@ -531,3 +531,23 @@ A fresh GitHub recursive tree request for main SHA `23dbe620527c7c12efff2500199c
 **Outstanding owner decision:** determine the operational disposition of Spotify-dependent scheduled collection, persistence, feedback and playlist automation before 2027-01-07. The policy report is not an operational containment action. No workflow was disabled/edited, no provider was called, no playlist was changed, no data was migrated/deleted, and no credentials or deployment were touched.
 
 This checkpoint changed documentation only. No tests or CI were run, and no live operational behavior or compliance was verified.
+
+
+## 2027-01-01 — effective-date revalidation
+
+**Fresh official-source check (2027-01-01):** Spotify's live [Developer Policy](https://developer.spotify.com/business/documentation/policy) still says it is effective **2027-01-07**. The live [Developer Terms, Version 11](https://developer.spotify.com/personal/documentation/terms) still show the December 8, 2026 update and the same January 7 policy framework. No later official change or SHIT-specific written permission was located in this check.
+
+The exact published text materially relevant to the matrix is:
+
+- **Policy III.3:** prohibits creating an agent or assistant, including an AI agent or AI assistant. The text is categorical; it does not state a personal-use or deterministic-automation exception.
+- **Policy III.13:** prohibits analysis of Spotify Content or the Spotify Service for any purpose, expressly including derived listenership metrics, functionality, usage statistics and user profiles.
+- **Policy III.14:** prohibits crawling/scraping and “otherwise” using automated means (including bots, scrapers and spiders) to view, access or collect information from the Platform or Service, and prohibits Spotify Content ingestion into machine-learning/AI models.
+- **Terms IV.2.4.1:** separately prohibits tools used to retrieve, duplicate or index any portion of the Spotify Service or Spotify Content, expressly including playlist data, as well as collecting information about Spotify users for an unauthorized purpose.
+- **Terms IV.3.1:** bars persistent copies, storage, aggregation, compilations and databases of Spotify Content except where otherwise expressly provided; temporary storage is limited to what is essential for immediate operation/performance/delivery and must be promptly deleted once that need ends.
+- **Terms IV.4:** permits only the specified Documentation, Sample Materials and Platform API inputs into an AI-assisted development tool for SDA development; it does not authorize Spotify Content or Spotify-derived user records.
+
+**Interpretation correction / confidence:** The III.14 wording is broader than a prohibition on HTML scraping alone: it expressly reaches other automated means used to view, access or collect information. Accordingly, scheduled API polling, automated search/pagination and read-back cannot be treated as cleared merely because they use documented endpoints. Whether every ordinary, user-initiated documented API request is within this language remains an unresolved application question; no safe exemption is inferred. The combined IV.2.4.1 and IV.3.1 text independently makes recurring playlist indexing and durable snapshots high risk. This supports retaining **CLARIFICATION REQUIRED** for catalogue/API operations and playlist management rather than claiming all API use is categorically impossible.
+
+**Status and phase boundary:** No matrix status is upgraded. Spotify-derived listening analytics remain **NO REALISTIC ROUTE CURRENTLY KNOWN** under III.13; agent/assistant functionality remains blocked on the plain text of III.3; API retrieval/automated collection, snapshots, playability and playlist writes remain **CLARIFICATION REQUIRED**; independent-source planning and Last.fm-only history remain separate capabilities with their existing provider-term constraints. The effective date is six days away. This report does not disable schedules or alter production behavior. No Spotify/Last.fm calls, workflow dispatches, playlist operations, user-record reads, data migration/deletion, credential changes or deployments occurred. No tests, CI or live-operational verification are claimed.
+
+**Official sources reviewed:** [Spotify Developer Policy](https://developer.spotify.com/business/documentation/policy) (effective 2027-01-07; III.3, III.13–14); [Spotify Developer Terms, Version 11](https://developer.spotify.com/personal/documentation/terms) (updated 2026-12-08; IV.2.4.1, IV.3.1, IV.4, V.7–8); [Spotify's December 8, 2026 announcement](https://developer.spotify.com/personal/blog/2026-12-08-updates-to-spotify-for-developers).
