@@ -257,3 +257,6 @@ Last.fm's official-account update dated 2026-11-26 says that from 2026-12-01 onl
 - Boots revalidated the live Spotify Policy/Terms and December 2026 Web API changelog. Restored Personal-tier playlist-item and multi-track endpoint availability does not relax the separate policy restrictions on automated collection, persistent Spotify Content storage or Spotify-derived analytics.
 - Updated [Boots Library survival report](goals/spotify-policy-compliance/BOOTS_LIBRARY_SURVIVAL_REPORT.md); commit b3e46cfc9789ef5cfdbaad0c1622f0d309ff634b.
 - No provider calls, user-record reads, workflow/runtime/data changes, playlist operations, credential changes or deployments. Documentation-only; no tests/CI/live verification claimed.
+
+
+2027-01-02 — Buddy compliance checkpoint: revalidated Spotify's official Policy/Terms and current-main metadata. Effective date remains 2027-01-07; classifications unchanged. Report updated in commit `310ecd46617997b2195f9e1c920af2d1f7cc87fc`. No provider calls, workflow/runtime changes, playlist operations, data migration/deletion, credentials or deployments. No tests/CI/live verification claimed.
