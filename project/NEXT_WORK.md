@@ -616,3 +616,6 @@ Buddy rechecked the live Spotify Developer Policy and Version 11 Terms on Januar
 ## 2027-01-01 — Boots compliance checkpoint
 
 Boots revalidated the current official Spotify Policy/Terms and the December 2026 Personal-tier Web API changelog. The policy/terms effective date remains 2027-01-07; restored playlist-item and multi-track endpoints do not override Policy III.13/III.14 or Terms IV.2.4.1/IV.3.1. The Boots report has a dated supplement (commit b3e46cfc9789ef5cfdbaad0c1622f0d309ff634b). Next Boots task: continue the standalone synthetic-only independent similarity/provenance prototype; preserve the boundary against shared discovery/Library integration pending peer/owner impact review. No provider calls, user-record reads or operational changes.
+
+
+Record 2027-01-02 compliance checkpoint: official Spotify Policy/Terms still state 2027-01-07 effective date; see `project/goals/spotify-policy-compliance/FEATURE_SURVIVAL_REPORT.md`. Current main metadata includes a Jan 2 Daily snapshot/feedback commit, but no record contents were inspected. No feature statuses changed. Next: owner operational disposition before Jan 7; Buddy continues report/source review and must not alter operations. Recursive tree inventory remains truncated; do not use partial counts. Archive remains excluded/read-only.
